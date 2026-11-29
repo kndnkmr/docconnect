@@ -442,4 +442,6 @@ export const titlesHi = {
   "best-cooking-oil-rice-grains-indian-food-mustard-oil-guide": "Khaane Ke Liye Sabse Achha Tel, Chawal Aur Atta Kaun Sa? (Kya Sarson Ka Tel Nuksaan Karta Hai?)",
   "safe-cooking-utensils-aluminium-non-stick-steel-iron-guide": "Khaana Banaane Ke Liye Kaun Se Bartan Surakshit Hain? Aluminium, Non-Stick, Steel, Lohe Aur Mitti Ki Tulna",
   "sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide": "Cheeni, Gud, Shahad Ya Sweetener: Sach Mein Kaun Sa Behtar Hai?",
+  "milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide": "A1 Ya A2 Doodh, Gaay Ya Bhains, Packet Ya Khula: Doodh Ka Poora Sach",
+  "food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide": "Khaane Mein Milawat Kaise Pehchaanein? Doodh, Haldi, Mirch, Shahad Aur Atte Ke Aasaan Ghar Ke Test",
 };

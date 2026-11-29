@@ -48463,5 +48463,907 @@ export const articles = [
         "text": "Yeh trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO guideline on non-sugar sweeteners (2023), WHO and IARC/JECFA aspartame assessment (2023), FSSAI) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
       }
     ]
+  },
+  {
+    "slug": "milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide",
+    "title": "A1 vs A2 Milk, Cow vs Buffalo, Packet vs Loose: The Truth About Milk",
+    "description": "Is A2 milk worth the price? Cow or buffalo milk? Must packet milk be boiled? Is milk in India adulterated? Facts on milk, how much to drink, and common myths.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-02",
+    "readTime": "8 min",
+    "image": "🥛",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Milk is part of almost every Indian day, and so are the questions about it. Is costly **A2 milk** really healthier? Is **buffalo milk** too heavy? Must **packet milk** be boiled? Is the milk we buy **adulterated**? This guide sorts the facts from the forwards, so you can choose what suits your family without paying extra for claims that do not hold up."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A2 milk is not proven to be healthier** than regular milk; reviews find **no evidence that A1 milk harms health**, though A2 may feel easier on the stomach for some people. **Buffalo milk has about twice the fat** of cow milk; choose **toned or double-toned** milk if you watch weight or cholesterol. **Pasteurised packet milk** is already heated to kill germs and is safe if kept cold and used before its date; **loose or raw milk must always be boiled**. FSSAI's national survey found **93% of milk samples safe**. About **300 ml of milk or curd a day** is a good amount for most adults."
+      },
+      {
+        "type": "heading",
+        "text": "A1 vs A2 Milk: What Is Real"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A1 and A2 are two forms of a milk protein (beta-casein). **Indian desi cows and buffaloes** mostly give **A2** milk; many **crossbred and foreign-breed** cows give a mix",
+          "The claim that A1 milk causes heart disease, diabetes or autism came from **limited, early studies**. A European Food Safety Authority review and later systematic reviews found **no cause-and-effect link**",
+          "Some small studies suggest **A2 milk may cause less bloating** in people who feel discomfort after milk",
+          "A2 milk has the **same lactose**, so it does **not help lactose intolerance**",
+          "**Verdict:** if you like it and can afford it, fine. It is not needed for good health"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Which Milk to Choose"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Milk",
+          "What to know",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Full cream (about 6% fat)",
+            "Most fat and calories",
+            "Growing children over 2, people who need to gain weight"
+          ],
+          [
+            "Toned (about 3% fat)",
+            "A balance of taste and fat",
+            "Most adults"
+          ],
+          [
+            "Double toned (about 1.5% fat)",
+            "Lower fat, same protein and calcium",
+            "Weight control, high cholesterol, diabetes"
+          ],
+          [
+            "Skimmed (under 0.5% fat)",
+            "Almost no fat",
+            "Adults on strict fat limits"
+          ],
+          [
+            "Cow milk",
+            "About 3 to 4% fat; lighter to digest for many",
+            "Everyday drinking"
+          ],
+          [
+            "Buffalo milk",
+            "About 6 to 8% fat; more calories; thick, good for curd and paneer",
+            "Curd and sweets; adults should prefer it toned"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Packet, Loose or Tetra Pack?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Safety",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Pasteurised packet milk",
+            "Heated at the dairy to kill germs",
+            "Keep it cold and use before the date. Boiling again is optional"
+          ],
+          [
+            "UHT (tetra pack) milk",
+            "Heated to a very high temperature and sealed",
+            "No boiling needed; once opened, refrigerate and finish in 1 to 2 days"
+          ],
+          [
+            "Loose milk from a dairy or vendor",
+            "May carry germs or be watered down",
+            "Always boil before drinking"
+          ],
+          [
+            "Raw milk straight from the animal",
+            "Can spread infections like TB and brucellosis",
+            "Always boil; never give raw milk to children, the elderly or pregnant women"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Milk Is Right?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Adults**: about **300 ml of milk or curd a day**, as ICMR-NIN suggests, is a good amount",
+          "**Babies under 1 year**: breast milk or infant formula as the main drink, **not cow or buffalo milk**",
+          "**Children over 1 year**: about 300 to 500 ml a day; **too much milk** can fill them up, **crowd out iron-rich food and cause anaemia**",
+          "**Lactose intolerance** (gas, bloating, loose stools after milk) is common in Indian adults. Most people still tolerate **curd, buttermilk and paneer**, or small amounts of milk with meals",
+          "People who take no dairy can get calcium from **ragi, til, green leafy vegetables, soy and pulses**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Packet milk is synthetic.\"",
+            "Packet milk is real milk, tested and pasteurised. FSSAI found most milk in India safe"
+          ],
+          [
+            "\"Drinking milk with fish causes white patches (vitiligo).\"",
+            "Vitiligo is an immune condition. Food combinations do not cause it"
+          ],
+          [
+            "\"Milk causes cough and cold.\"",
+            "Milk does not cause infections. It may feel thicker in the throat, but it is fine during a cold"
+          ],
+          [
+            "\"Boiling milk destroys all its nutrition.\"",
+            "Boiling causes only a small loss of some B vitamins. Protein and calcium stay"
+          ],
+          [
+            "\"A2 milk cures many diseases.\"",
+            "There is no good evidence that A2 milk cures or prevents disease"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "No discomfort with milk or curd",
+            "About 300 ml a day; choose the fat level that suits you"
+          ],
+          [
+            "🟡 See a doctor",
+            "Repeated bloating or loose stools after milk, a child drinking more than 500 ml a day or looking pale, a baby under 1 year on cow milk, or high cholesterol and weight concerns",
+            "Book a consultation"
+          ],
+          [
+            "🔴 Urgent",
+            "Lip or face swelling, wheezing or hives after milk (allergy), or blood in a baby's stools with poor feeding",
+            "Get medical help now; call 108 for breathing trouble"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**How much milk, curd and paneer** each family member has in a day",
+          "**Symptoms** after dairy and how soon they start",
+          "For children: **age, weight**, and their other foods",
+          "Recent **haemoglobin, cholesterol or sugar** reports",
+          "Which **milk type** you buy (brand, fat level, packet or loose)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician or pediatrician can tell you how much milk suits each family member, whether symptoms point to lactose intolerance or allergy, and how to meet calcium needs. (See our guides on cooking oils and grains, sugar and sweeteners, iron deficiency anaemia, and how to test food for adulteration at home.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (FSSAI National Milk Safety and Quality Survey, European Food Safety Authority review on beta-casomorphins (2009), ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Doodh lagbhag har Bharatiya din ka hissa hai, aur iske baare mein sawaal bhi. Kya mehenga **A2 doodh** sach mein zyada swasth hai? Kya **bhains ka doodh** bahut bhaari hai? Kya **packet ka doodh** ubaalna zaroori hai? Kya hum jo doodh khareedte hain usme **milawat** hai? Yeh guide forward se sach alag karti hai, taaki aap apne parivaar ke liye sahi chunein aur aise daavon ke liye zyada paisa na dein jo tikte nahi."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**A2 doodh aam doodh se zyada swasth saabit nahi hai**; reviews mein **A1 doodh se nuksaan ka koi saboot nahi** mila, haalaanki kuch logon ko A2 pet par halka lag sakta hai. **Bhains ke doodh mein gaay ke doodh se lagbhag dugna fat** hota hai; vazan ya cholesterol ka dhyaan rakhte hain to **toned ya double-toned** doodh lein. **Pasteurised packet doodh** pehle se germs maarne ke liye garam kiya hota hai aur thanda rakh kar tareekh se pehle istemaal karne par surakshit hai; **khula ya kachcha doodh hamesha ubaalein**. FSSAI ke rashtriya survey mein **93% doodh ke namune surakshit** paaye gaye. Zyadatar vyaskon ke liye **roz lagbhag 300 ml doodh ya dahi** achhi maatra hai."
+      },
+      {
+        "type": "heading",
+        "text": "A1 vs A2 Doodh: Sach Kya Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A1 aur A2 doodh ke ek protein (beta-casein) ke do roop hain. **Bharatiya desi gaay aur bhains** zyadatar **A2** doodh deti hain; kai **crossbred aur videshi nasl** ki gaayein mila-jula doodh deti hain",
+          "A1 doodh se dil ki beemari, diabetes ya autism ka daava **seemit, shuruaati adhyayanon** se aaya. European Food Safety Authority ki review aur baad ki systematic reviews mein **koi seedha sambandh nahi** mila",
+          "Kuch chhote adhyayan batate hain ki doodh ke baad takleef mehsoos karne walon mein **A2 doodh se pet kam phool sakta** hai",
+          "A2 doodh mein **lactose utna hi** hota hai, isliye yeh **lactose intolerance mein madad nahi** karta",
+          "**Faisla:** pasand hai aur kharch utha sakte hain to theek. Achhi sehat ke liye yeh zaroori nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaun Sa Doodh Chunein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Doodh",
+          "Kya jaanein",
+          "Kiske liye sabse achha"
+        ],
+        "rows": [
+          [
+            "Full cream (lagbhag 6% fat)",
+            "Sabse zyada fat aur calorie",
+            "2 saal se bade badhte bachche, jinhe vazan badhaana hai"
+          ],
+          [
+            "Toned (lagbhag 3% fat)",
+            "Swaad aur fat ka santulan",
+            "Zyadatar vyask"
+          ],
+          [
+            "Double toned (lagbhag 1.5% fat)",
+            "Kam fat, protein aur calcium utna hi",
+            "Vazan control, high cholesterol, diabetes"
+          ],
+          [
+            "Skimmed (0.5% se kam fat)",
+            "Lagbhag bina fat",
+            "Sakht fat seema wale vyask"
+          ],
+          [
+            "Gaay ka doodh",
+            "Lagbhag 3 se 4% fat; kai logon ke liye pachne mein halka",
+            "Roz peene ke liye"
+          ],
+          [
+            "Bhains ka doodh",
+            "Lagbhag 6 se 8% fat; zyada calorie; gaadha, dahi aur paneer ke liye achha",
+            "Dahi aur mithai; vyask toned lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Packet, Khula Ya Tetra Pack?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakaar",
+          "Suraksha",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Pasteurised packet doodh",
+            "Dairy mein germs maarne ke liye garam kiya gaya",
+            "Thanda rakhein aur tareekh se pehle istemaal karein. Dobara ubaalna aapki marzi"
+          ],
+          [
+            "UHT (tetra pack) doodh",
+            "Bahut oonche taapmaan par garam karke seal kiya gaya",
+            "Ubaalne ki zaroorat nahi; kholne ke baad fridge mein rakhein aur 1 se 2 din mein khatm karein"
+          ],
+          [
+            "Dairy ya doodhwale ka khula doodh",
+            "Germs ho sakte hain ya paani mila ho sakta hai",
+            "Peene se pehle hamesha ubaalein"
+          ],
+          [
+            "Seedha jaanwar se kachcha doodh",
+            "TB aur brucellosis jaise infection faila sakta hai",
+            "Hamesha ubaalein; bachchon, buzurgon ya pregnant mahilaon ko kabhi kachcha doodh na dein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitna Doodh Sahi Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vyask**: ICMR-NIN ke anusaar **roz lagbhag 300 ml doodh ya dahi** achhi maatra hai",
+          "**1 saal se chhote bachche**: mukhya peene ke roop mein maa ka doodh ya infant formula, **gaay ya bhains ka doodh nahi**",
+          "**1 saal se bade bachche**: roz lagbhag 300 se 500 ml; **zyada doodh** pet bhar deta hai, **iron wale khaane ki jagah le leta hai aur khoon ki kami** kar sakta hai",
+          "**Lactose intolerance** (doodh ke baad gas, pet phoolna, dast) Bharatiya vyaskon mein aam hai. Zyadatar log phir bhi **dahi, chhaach aur paneer**, ya khaane ke saath thoda doodh le lete hain",
+          "Jo dairy nahi lete woh **ragi, til, hari pattedaar sabziyon, soya aur daal** se calcium le sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Packet ka doodh nakli hota hai.\"",
+            "Packet ka doodh asli doodh hai, jaancha aur pasteurise kiya hua. FSSAI ne Bharat mein zyadatar doodh surakshit paaya"
+          ],
+          [
+            "\"Machhli ke saath doodh peene se safed daag (vitiligo) hote hain.\"",
+            "Vitiligo immune system ki dikkat hai. Khaane ke combination se nahi hota"
+          ],
+          [
+            "\"Doodh se khaansi-zukaam hota hai.\"",
+            "Doodh se infection nahi hota. Gale mein gaadha lag sakta hai, par zukaam mein theek hai"
+          ],
+          [
+            "\"Doodh ubaalne se saara poshan khatm ho jaata hai.\"",
+            "Ubaalne se kuch B vitamins thode hi kam hote hain. Protein aur calcium bane rehte hain"
+          ],
+          [
+            "\"A2 doodh kai beemariyan theek karta hai.\"",
+            "Koi achha saboot nahi ki A2 doodh beemari theek karta ya rokta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Salah Leni Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadatar log",
+            "Doodh ya dahi se koi takleef nahi",
+            "Roz lagbhag 300 ml; apne liye sahi fat level chunein"
+          ],
+          [
+            "🟡 Doctor ko dikhaayein",
+            "Doodh ke baad baar baar pet phoolna ya dast, bachcha roz 500 ml se zyada pee raha ho ya peela lage, 1 saal se chhota bachcha gaay ka doodh pee raha ho, ya high cholesterol aur vazan ki chinta",
+            "Consultation book karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Doodh ke baad honth ya chehre par soojan, saans mein seeti ya pitti (allergy), ya bachche ke mal mein khoon ke saath kam doodh peena",
+            "Abhi madad lein; saans ki takleef mein 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Parivaar ka har sadasya roz **kitna doodh, dahi aur paneer** leta hai",
+          "Dairy ke baad **lakshan** aur woh kitni jaldi shuru hote hain",
+          "Bachchon ke liye: **umar, vazan**, aur unka baaki khaana",
+          "Haal ki **haemoglobin, cholesterol ya sugar** reports",
+          "Aap kaun sa **doodh** khareedte hain (brand, fat level, packet ya khula)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician ya pediatrician se chhota **online consultation** bata sakta hai ki parivaar ke har sadasya ke liye kitna doodh sahi hai, lakshan lactose intolerance ya allergy ki taraf ishaara karte hain ya nahi, aur calcium ki zaroorat kaise poori karein. (Khaane ke tel aur anaaj, cheeni aur sweetener, iron ki kami, aur ghar par khaane mein milawat jaanchne par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (FSSAI National Milk Safety and Quality Survey, European Food Safety Authority review on beta-casomorphins (2009), ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide",
+    "title": "Is Your Food Adulterated? Simple Home Tests for Milk, Haldi, Chilli, Honey and More",
+    "description": "Easy home tests from FSSAI for water and detergent in milk, colour in haldi and chilli, starch in ghee, chalk in sugar, plus how to buy safely and where to complain.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-02",
+    "readTime": "8 min",
+    "image": "🔍",
+    "content": [
+      {
+        "type": "intro",
+        "text": "News of fake milk, coloured haldi and brick powder in chilli makes every family wonder about their own kitchen. The food safety regulator, **FSSAI**, has published simple tests you can do at home with a glass of water and a few drops of iodine. They **cannot catch everything**, but they catch the most common tricks. Here are the easiest ones, how to read them, and what to do if something fails."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Most tests need only **water, a glass and a white plate**. **Milk**: a drop on a slanting surface should flow slowly and leave a white trail. **Haldi and chilli**: stirred into water they should **not leave bright colour streaks**, and chilli should not leave **gritty brick powder** at the bottom. **Ghee and milk**: a few drops of **iodine** should **not turn blue**. These tests are only a first check. **Buy sealed, branded food with the FSSAI licence number**, and report suspected adulteration to **FSSAI (Food Safety Connect app or helpline 1800-11-2100)**."
+      },
+      {
+        "type": "heading",
+        "text": "Milk and Dairy"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Check for",
+          "How to test",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Water in milk",
+            "Put a drop of milk on a polished, slanting surface",
+            "Pure milk flows slowly and leaves a white trail. Watered milk runs fast with no trail"
+          ],
+          [
+            "Detergent in milk",
+            "Shake a little milk with an equal amount of water in a bottle",
+            "Thick, lasting lather suggests detergent. Pure milk gives only a thin froth"
+          ],
+          [
+            "Starch in milk or paneer",
+            "Boil a little with water, cool it, add 2 to 3 drops of iodine (tincture from a chemist)",
+            "Blue colour means starch was added"
+          ],
+          [
+            "Starch or mashed potato in ghee or butter",
+            "Add 2 to 3 drops of iodine to half a teaspoon of melted ghee",
+            "Blue colour means starch"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Spices"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Check for",
+          "How to test",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Artificial colour in haldi",
+            "Stir a teaspoon of haldi into a glass of water and leave it",
+            "Pure haldi settles and leaves light yellow water. Bright yellow water suggests added colour"
+          ],
+          [
+            "Brick powder or sand in chilli",
+            "Stir a teaspoon of chilli powder into water and rub what settles between your fingers",
+            "Gritty residue suggests brick powder or sand; a soapy feel suggests soapstone"
+          ],
+          [
+            "Artificial colour in chilli",
+            "Sprinkle chilli powder on the surface of a glass of water",
+            "Coloured streaks running down suggest added colour"
+          ],
+          [
+            "Colour on ragi or grains",
+            "Rub with a cotton ball soaked in water or oil, or stir grains in water",
+            "Colour on the cotton or in the water suggests dye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Other Kitchen Staples"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "How to test",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Atta (excess bran)",
+            "Sprinkle a spoon on water",
+            "Lots of bran floating suggests extra bran was added"
+          ],
+          [
+            "Sugar or salt (chalk)",
+            "Dissolve a spoon in a glass of water",
+            "White sediment at the bottom suggests chalk"
+          ],
+          [
+            "Tea leaves (colour)",
+            "Spread tea leaves on wet white tissue or blotting paper",
+            "Coloured spots suggest exhausted tea with added colour"
+          ],
+          [
+            "Coffee (chicory)",
+            "Sprinkle coffee on water",
+            "Coffee floats; chicory sinks quickly leaving a brown trail"
+          ],
+          [
+            "Honey",
+            "Put a drop into a glass of water",
+            "Pure honey usually stays as a drop; adulterated honey disperses. This test is not definite"
+          ],
+          [
+            "Sela rice (haldi colour)",
+            "Sprinkle a little soaked lime (chuna) on a few grains",
+            "Red colour suggests the rice was coloured with haldi"
+          ],
+          [
+            "Dal (khesari, other seeds)",
+            "Spread on a white plate and look closely",
+            "Odd-shaped, square, or black seeds can be picked out"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Buy Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Prefer **sealed, branded packs** with the **FSSAI licence or registration number**, batch number and dates",
+          "Avoid **loose spices, oils and ghee** from open containers",
+          "Be wary of food that is **unusually bright in colour** or **much cheaper** than normal",
+          "Buy **whole spices** and grind them at home when possible",
+          "Keep the **pack and bill** if you plan to complain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Suspect Adulteration"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stop using** the product and keep a sample in its pack",
+          "Report it on the **Food Safety Connect app**, the FSSAI website, or the **helpline 1800-11-2100**",
+          "You can get food tested at an **FSSAI-notified laboratory**; if it is found unsafe, the cost of testing is **reimbursed**",
+          "Inform your local **Food Safety Officer** (district food safety department)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Most milk in India is fake or synthetic.\"",
+            "FSSAI's national survey found about 93% of samples safe and very few adulterated"
+          ],
+          [
+            "\"Videos of rubbery rice prove plastic rice.\"",
+            "Cooked rice starch can form sticky, bouncy balls. Such claims have not been confirmed by food safety tests"
+          ],
+          [
+            "\"A home test can prove food is safe.\"",
+            "Home tests catch common tricks only. Pesticides, toxins and many chemicals need a laboratory"
+          ],
+          [
+            "\"Bright colour means fresh and good quality.\"",
+            "Very bright haldi, chilli or sweets are a warning sign of added colour"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When Food May Have Made You Ill"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild",
+            "A test raises doubt, but nobody is unwell",
+            "Stop using it, keep the sample, and report it"
+          ],
+          [
+            "🟡 See a doctor",
+            "Stomach upset, rash or itching after a particular food, especially in several family members",
+            "Book a consultation and mention the food"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe vomiting or diarrhoea, blood in stools, swelling of the legs and breathlessness after a common food (as in past adulterated-oil outbreaks), or confusion",
+            "Go to hospital now and take the food pack with you"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Which food** you suspect, the brand, and when it was bought",
+          "**Who is unwell** and their symptoms, and when they started",
+          "Whether **others who ate it** are also unwell",
+          "Any **test you did** at home and what you saw",
+          "Keep the **pack, bill and a sample**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you feel unwell after a food you suspect, an **online consultation** with a general physician can help decide whether it needs treatment or tests, and your report to FSSAI protects other families. Serious symptoms need a hospital. (See our guides on milk facts, cooking oils and grains, food poisoning, and reading food labels.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (FSSAI DART (Detect Adulteration with Rapid Test) guide, FSSAI National Milk Safety and Quality Survey, FSSAI consumer guidance). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Nakli doodh, rangi haldi aur mirch mein eent ke choorey ki khabarein har parivaar ko apni rasoi ke baare mein sochne par majboor karti hain. Khaane ki suraksha ke niyamak **FSSAI** ne aise aasaan test bataaye hain jo aap ghar par ek glass paani aur iodine ki kuch boondon se kar sakte hain. Yeh **sab kuch nahi pakad sakte**, par sabse aam milawat pakad lete hain. Yahan sabse aasaan test hain, unhe kaise padhein, aur kuch fail ho to kya karein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "Zyadatar test ke liye sirf **paani, ek glass aur safed plate** chahiye. **Doodh**: dhalaan wali satah par ek boond dheere behni chahiye aur safed nishaan chhodni chahiye. **Haldi aur mirch**: paani mein milaane par **chamakdaar rang ki dhaariyan nahi** chhodni chahiye, aur mirch neeche **kirkira eent ka choora** nahi chhodni chahiye. **Ghee aur doodh**: **iodine** ki kuch boondein **neeli nahi** honi chahiye. Yeh test sirf pehli jaanch hain. **FSSAI licence number wala seal band, brand ka khaana khareedein**, aur milawat ka shaq ho to **FSSAI (Food Safety Connect app ya helpline 1800-11-2100)** par shikayat karein."
+      },
+      {
+        "type": "heading",
+        "text": "Doodh Aur Dairy"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kya jaanchein",
+          "Kaise test karein",
+          "Matlab"
+        ],
+        "rows": [
+          [
+            "Doodh mein paani",
+            "Chikni, dhalaan wali satah par doodh ki ek boond daalein",
+            "Shuddh doodh dheere behta hai aur safed nishaan chhodta hai. Paani mila doodh tez behta hai, nishaan nahi"
+          ],
+          [
+            "Doodh mein detergent",
+            "Botal mein thoda doodh barabar paani ke saath hilaayein",
+            "Gaadha, der tak rehne wala jhaag detergent ka sanket hai. Shuddh doodh mein patla jhaag"
+          ],
+          [
+            "Doodh ya paneer mein starch",
+            "Thoda paani ke saath ubaalein, thanda karein, iodine ki 2 se 3 boondein daalein (chemist se tincture)",
+            "Neela rang matlab starch milaaya gaya"
+          ],
+          [
+            "Ghee ya makhan mein starch ya aaloo",
+            "Aadhi chammach pighle ghee mein iodine ki 2 se 3 boondein daalein",
+            "Neela rang matlab starch"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Masale"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kya jaanchein",
+          "Kaise test karein",
+          "Matlab"
+        ],
+        "rows": [
+          [
+            "Haldi mein nakli rang",
+            "Ek glass paani mein ek chammach haldi ghol kar chhod dein",
+            "Shuddh haldi neeche baith jaati hai aur halka peela paani chhodti hai. Chamakdaar peela paani nakli rang ka sanket"
+          ],
+          [
+            "Mirch mein eent ka choora ya ret",
+            "Ek chammach mirch paani mein ghol kar neeche baithe hisse ko ungliyon mein ragdein",
+            "Kirkira lage to eent ka choora ya ret; saabun jaisa lage to soapstone"
+          ],
+          [
+            "Mirch mein nakli rang",
+            "Paani ke glass ki satah par mirch chhidkein",
+            "Neeche behti rangeen dhaariyan nakli rang ka sanket"
+          ],
+          [
+            "Ragi ya anaaj par rang",
+            "Paani ya tel mein bhigi rui se ragdein, ya anaaj paani mein ghumaayein",
+            "Rui par ya paani mein rang aaye to dye ka sanket"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Rasoi Ki Doosri Cheezein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cheez",
+          "Kaise test karein",
+          "Matlab"
+        ],
+        "rows": [
+          [
+            "Atta (zyada chokar)",
+            "Paani par ek chammach chhidkein",
+            "Bahut chokar tairta dikhe to extra chokar milaaya gaya"
+          ],
+          [
+            "Cheeni ya namak (chalk)",
+            "Ek glass paani mein ek chammach gholein",
+            "Neeche safed tah jame to chalk ka sanket"
+          ],
+          [
+            "Chai patti (rang)",
+            "Geele safed tissue ya blotting paper par patti failaayein",
+            "Rangeen dhabbe istemaal ki hui patti mein rang ka sanket"
+          ],
+          [
+            "Coffee (chicory)",
+            "Paani par coffee chhidkein",
+            "Coffee tairti hai; chicory jaldi doob kar bhoori lakeer chhodti hai"
+          ],
+          [
+            "Shahad",
+            "Ek glass paani mein ek boond daalein",
+            "Shuddh shahad aam taur par boond ki tarah rehta hai; milawati ghul jaata hai. Yeh test pakka nahi"
+          ],
+          [
+            "Sela chawal (haldi ka rang)",
+            "Kuch daanon par bhiga chuna chhidkein",
+            "Laal rang matlab chawal ko haldi se rang gaya"
+          ],
+          [
+            "Daal (khesari, doosre beej)",
+            "Safed plate par failaa kar dhyaan se dekhein",
+            "Ajeeb aakaar wale, chaukor, ya kaale beej alag kiye ja sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Kaise Khareedein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**FSSAI licence ya registration number**, batch number aur tareekh wale **seal band, brand ke pack** chunein",
+          "Khule bartanon se **khule masale, tel aur ghee** se bachein",
+          "Jo khaana **asaamaanya chamakdaar rang** ka ho ya **bahut sasta** ho, usse saavdhaan rahein",
+          "Ho sake to **sabut masale** khareed kar ghar par peesein",
+          "Shikayat karni ho to **pack aur bill** sambhaal kar rakhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Milawat Ka Shaq Ho To"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Product **istemaal band karein** aur uske pack mein namuna rakhein",
+          "**Food Safety Connect app**, FSSAI website, ya **helpline 1800-11-2100** par shikayat karein",
+          "Aap **FSSAI-notified lab** mein khaana jaanch karwa sakte hain; asurakshit nikle to jaanch ka kharcha **waapas** milta hai",
+          "Apne zile ke **Food Safety Officer** (khaadya suraksha vibhaag) ko batayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Bharat mein zyadatar doodh nakli ya synthetic hai.\"",
+            "FSSAI ke rashtriya survey mein lagbhag 93% namune surakshit mile aur bahut kam mein milawat thi"
+          ],
+          [
+            "\"Rabar jaise chawal ke video plastic chawal saabit karte hain.\"",
+            "Pake chawal ka starch chipchipi, uchhalne wali goli bana sakta hai. Aise daave khaadya suraksha jaanch mein pakke nahi hue"
+          ],
+          [
+            "\"Ghar ka test khaane ko surakshit saabit kar sakta hai.\"",
+            "Ghar ke test sirf aam milawat pakadte hain. Pesticide, zehar aur kai chemicals ke liye lab chahiye"
+          ],
+          [
+            "\"Chamakdaar rang matlab taaza aur achhi quality.\"",
+            "Bahut chamakdaar haldi, mirch ya mithai nakli rang ka chetaavni sanket hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jab Khaane Se Beemar Hone Ka Shaq Ho"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka",
+            "Test se shaq hua, par koi beemar nahi",
+            "Istemaal band karein, namuna rakhein, aur shikayat karein"
+          ],
+          [
+            "🟡 Doctor ko dikhaayein",
+            "Kisi khaas khaane ke baad pet kharaab, daane ya khujli, khaaskar parivaar ke kai logon ko",
+            "Consultation book karein aur khaane ka zikr karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Tez ulti ya dast, mal mein khoon, aam khaane ke baad pairon mein soojan aur saans phoolna (jaise pehle milawati tel ke maamlon mein), ya confusion",
+            "Abhi hospital jaayein aur khaane ka pack saath le jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Kis khaane** par shaq hai, brand, aur kab khareeda",
+          "**Kaun beemar** hai, unke lakshan, aur kab shuru hue",
+          "Kya **jinhone khaaya woh sab** beemar hain",
+          "Ghar par kiya **koi test** aur kya dikha",
+          "**Pack, bill aur namuna** sambhaal kar rakhein"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Shaq wale khaane ke baad beemar mehsoos karein to general physician se **online consultation** tay karne mein madad kar sakta hai ki ilaaj ya jaanch chahiye ya nahi, aur FSSAI ko aapki shikayat doosre parivaaron ko bachaati hai. Gambhir lakshanon mein hospital jaayein. (Doodh ka sach, khaane ke tel aur anaaj, food poisoning, aur food label padhne par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (FSSAI DART (Detect Adulteration with Rapid Test) guide, FSSAI National Milk Safety and Quality Survey, FSSAI consumer guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
   }
 ];

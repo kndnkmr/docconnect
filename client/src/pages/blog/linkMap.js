@@ -206,4 +206,12 @@ export const INTERNAL_LINKS = {
   'sweeteners': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
   'aspartame': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
   'stevia': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
+  'a2 milk': 'milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide',
+  'a1 milk': 'milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide',
+  'buffalo milk': 'milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide',
+  'packet milk': 'milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide',
+  'lactose intolerance': 'milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide',
+  'food adulteration': 'food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide',
+  'adulteration': 'food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide',
+  'fssai dart': 'food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide',
 };
