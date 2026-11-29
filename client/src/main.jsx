@@ -40,6 +40,10 @@ import './index.css';
 // Records which page was opened and what structured data it came with, at
 // start-up (before any navigation) — see utils/prerenderLd.js.
 import './utils/prerenderLd';
+// Record first-touch marketing attribution (utm tags, ad click IDs, referrer)
+// at start-up, before any navigation changes the URL — see utils/attribution.js.
+import { captureAttribution } from './utils/attribution';
+captureAttribution();
 // Import our global styles (Tailwind CSS directives)
 
 // ---- Render the app ----

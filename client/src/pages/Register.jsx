@@ -19,6 +19,7 @@ import PasswordToggleIcon from '../components/PasswordToggleIcon';
 import Spinner from '../components/Spinner';
 import toast from 'react-hot-toast';
 import { trackEvent } from '../components/Analytics';
+import { getAttribution, attributionSource } from '../utils/attribution';
 import { loadDraft, clearDraft, DRAFT_TTL } from '../utils/drafts';
 import useAutoDraft from '../utils/useAutoDraft';
 import { useLang } from '../context/LangContext';
@@ -212,12 +213,18 @@ function Register() {
 
     try {
       // Send registration request
+      // First-touch marketing attribution (where this visitor came from),
+      // captured on their first page load. The server stores it on the new
+      // user so we can later see which sources bring patients who actually
+      // book and pay. null when there's nothing to send.
+      const attribution = getAttribution();
       const response = await authAPI.register({
         name: formData.name,
         email: formData.email,
         password: formData.password,
         phone: formData.phone,
-        role: formData.role
+        role: formData.role,
+        ...(attribution ? { attribution } : {})
       });
       // Note: we don't send confirmPassword to the server — it's just for client validation
 
@@ -229,6 +236,9 @@ function Register() {
 
       toast.success(T.success);
       trackEvent('register_success', { role: user.role, booking: bookingIntent ? 'yes' : 'no' });
+      // GA4 standard conversion event (feeds Google Ads if it's linked), with
+      // the source so you can see sign-ups by channel.
+      trackEvent('sign_up', { method: user.role, source: attributionSource() });
       // A new doctor always lands on their dashboard to finish onboarding; a
       // new patient is returned to wherever they were headed (e.g. the booking
       // page), falling back to the dashboard.

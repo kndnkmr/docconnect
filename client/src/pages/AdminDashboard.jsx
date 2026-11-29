@@ -47,6 +47,10 @@ function AdminDashboard() {
   const [needsRefresh, setNeedsRefresh] = useState(0);
   const [analytics, setAnalytics] = useState(null);
 
+  // Marketing readout (which sources bring patients who book and pay).
+  const [marketing, setMarketing] = useState(null);
+  const [marketingDays, setMarketingDays] = useState(90);
+
   // Announcements state
   const [announcements, setAnnouncements] = useState([]);
   const [announcementForm, setAnnouncementForm] = useState({ title: '', message: '', audience: 'doctors' });
@@ -500,6 +504,15 @@ function AdminDashboard() {
     }
   };
 
+  const fetchMarketing = async (days = marketingDays) => {
+    try {
+      const response = await adminAPI.getMarketing(days);
+      setMarketing(response.data);
+    } catch (error) {
+      toast.error('Failed to load marketing data');
+    }
+  };
+
   const fetchAnnouncements = async () => {
     try {
       const response = await announcementAPI.getAll();
@@ -851,6 +864,7 @@ function AdminDashboard() {
     { key: 'users', label: 'Users', icon: '👥' },
     { key: 'appointments', label: 'Appointments', icon: '📅' },
     { key: 'analytics', label: 'Revenue & Analytics', icon: '💰', onSelect: fetchAnalytics },
+    { key: 'marketing', label: 'Marketing', icon: '📣', onSelect: () => fetchMarketing() },
     { key: 'announcements', label: 'Announcements', icon: '📣', onSelect: fetchAnnouncements },
     { key: 'complaints', label: 'Complaints', icon: '💬' },
     { key: 'reviews', label: 'Reviews', icon: '⭐' },
@@ -1792,6 +1806,96 @@ function AdminDashboard() {
               </div>
             )}
           </div>
+        </div>
+      )}
+
+      {/* === MARKETING TAB === */}
+      {activeTab === 'marketing' && (
+        <div>
+          <div className="bg-white rounded-xl shadow-md p-6 mb-6">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 className="text-lg font-semibold text-gray-800">Where patients come from</h3>
+                <p className="text-sm text-gray-500 mt-1">
+                  Of patients who signed up, how many booked, paid and completed, grouped by source.
+                  Use this to judge ad spend by real patients, not clicks.
+                </p>
+              </div>
+              <div className="flex items-center gap-2">
+                <label className="text-sm text-gray-600">Signed up in last</label>
+                <select
+                  value={marketingDays}
+                  onChange={(e) => { const d = Number(e.target.value); setMarketingDays(d); fetchMarketing(d); }}
+                  className="border border-gray-300 rounded-lg px-2 py-1 text-sm"
+                >
+                  <option value={30}>30 days</option>
+                  <option value={90}>90 days</option>
+                  <option value={180}>180 days</option>
+                  <option value={365}>1 year</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          {!marketing ? (
+            <div className="text-gray-500">Loading…</div>
+          ) : marketing.totals.signups === 0 ? (
+            <div className="bg-white rounded-xl shadow-md p-6 text-gray-600">
+              No patient signups in this period yet. Once ads send visitors who sign up, their source
+              (for example <span className="font-mono">google / cpc</span>) will show here.
+              Tip: add <span className="font-mono">?utm_source=google&utm_medium=cpc&utm_campaign=bhilai</span> to your ad's link.
+            </div>
+          ) : (
+            <>
+              {/* Totals */}
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 mb-6">
+                {[
+                  { label: 'Signups', value: marketing.totals.signups, color: 'text-primary-600' },
+                  { label: 'Booked', value: marketing.totals.patientsBooked, color: 'text-indigo-600' },
+                  { label: 'Paid', value: marketing.totals.patientsPaid, color: 'text-green-600' },
+                  { label: 'Completed', value: marketing.totals.patientsCompleted, color: 'text-teal-600' },
+                  { label: 'Revenue', value: `Rs. ${Number(marketing.totals.revenue || 0).toLocaleString()}`, color: 'text-green-700' },
+                ].map((c) => (
+                  <div key={c.label} className="bg-white rounded-xl shadow-md p-4 text-center">
+                    <div className={`text-2xl font-bold ${c.color}`}>{c.value}</div>
+                    <div className="text-xs text-gray-500 mt-1">{c.label}</div>
+                  </div>
+                ))}
+              </div>
+
+              {/* By source */}
+              <div className="bg-white rounded-xl shadow-md p-4 sm:p-6 overflow-x-auto">
+                <table className="w-full text-sm">
+                  <thead>
+                    <tr className="text-left text-gray-500 border-b">
+                      <th className="py-2 pr-4">Source</th>
+                      <th className="py-2 px-2 text-right">Signups</th>
+                      <th className="py-2 px-2 text-right">Booked</th>
+                      <th className="py-2 px-2 text-right">Paid</th>
+                      <th className="py-2 px-2 text-right">Completed</th>
+                      <th className="py-2 pl-2 text-right">Revenue</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {marketing.sources.map((s) => (
+                      <tr key={s.source} className="border-b last:border-0">
+                        <td className="py-2 pr-4 font-medium text-gray-800">{s.source}</td>
+                        <td className="py-2 px-2 text-right">{s.signups}</td>
+                        <td className="py-2 px-2 text-right">{s.patientsBooked}</td>
+                        <td className="py-2 px-2 text-right">{s.patientsPaid}</td>
+                        <td className="py-2 px-2 text-right">{s.patientsCompleted}</td>
+                        <td className="py-2 pl-2 text-right">Rs. {Number(s.revenue || 0).toLocaleString()}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                <p className="text-xs text-gray-400 mt-4">
+                  "direct" = no campaign tag and no known referring site (typed the address, a bookmark, or an app).
+                  A patient is counted once per column even with several appointments.
+                </p>
+              </div>
+            </>
+          )}
         </div>
       )}
 

@@ -28,6 +28,8 @@ import { useLang } from '../context/LangContext';
 import { dayTiles, groupSlots, slotStart, symptomsFor, missingStep } from '../utils/bookingUi';
 import { formatDoctorName } from '../utils/formatName';
 import VoiceSearch, { isVoiceSupported } from '../components/VoiceSearch';
+import { trackEvent } from '../components/Analytics';
+import { attributionSource } from '../utils/attribution';
 
 // Any one of the medical info fields being set is enough to consider it
 // "on file" — no need for every field to be filled in.
@@ -455,6 +457,14 @@ function BookAppointment() {
       // ?id= lets the page load the live booking (refresh, alert link) and
       // show the payment box the moment the doctor confirms.
       const newId = bookRes?.appointment?._id;
+      // Funnel conversion: a booking request was created (not yet paid). Lets
+      // Google Ads optimise for bookings, split by where the patient came from.
+      trackEvent('booking_created', {
+        specialization: doctor?.specialization || '',
+        consultation_type: formData.consultationType || '',
+        is_follow_up: repeatData.isFollowUp ? 'yes' : 'no',
+        source: attributionSource(),
+      });
       navigate(newId ? `/booking-confirmation?id=${newId}` : '/booking-confirmation', {
         state: {
           doctorName: doctor?.name,

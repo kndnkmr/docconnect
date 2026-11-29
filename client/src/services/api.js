@@ -388,6 +388,9 @@ export const adminAPI = {
   // Get analytics (revenue, consultation types, top doctors)
   getAnalytics: () => API.get('/admin/analytics'),
 
+  // Marketing: which traffic sources bring patients who book and pay.
+  getMarketing: (days) => API.get('/admin/marketing', { params: days ? { days } : {} }),
+
   // One-time: migrate legacy base64 images to Cloudinary
   migrateImages: () => API.post('/admin/migrate-images'),
 

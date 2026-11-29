@@ -19,6 +19,10 @@ router.get('/needs-help', require('../controllers/adminController').getNeedsHelp
 // GET /api/admin/stats - Overview numbers
 router.get('/stats', getStats);
 
+// GET /api/admin/marketing - which traffic sources bring patients who book
+// and pay (reads attribution stored at signup). ?days=90 by default.
+router.get('/marketing', require('../controllers/adminController').getMarketing);
+
 // GET /api/admin/users - All users (with search/filter)
 router.get('/users', getAllUsers);
 

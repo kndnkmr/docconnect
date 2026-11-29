@@ -30,6 +30,29 @@ const {
 // We'll call this after successful register or login.
 // It creates a token containing the user's ID, signed with our secret key.
 
+// ---- Helper: sanitize marketing attribution from the client ----
+// The client sends a first-touch attribution object (where the visitor came
+// from) at registration. It's untrusted input, so we take only the fields we
+// expect, force them to short strings, and ignore anything else. Returns a
+// clean object (empty if nothing usable), never throws.
+const cleanAttribution = (raw) => {
+  const out = {};
+  if (!raw || typeof raw !== 'object') return out;
+  const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
+  out.source = str(raw.utm_source ?? raw.source, 120);
+  out.medium = str(raw.utm_medium ?? raw.medium, 120);
+  out.campaign = str(raw.utm_campaign ?? raw.campaign, 150);
+  out.term = str(raw.utm_term ?? raw.term, 150);
+  out.content = str(raw.utm_content ?? raw.content, 150);
+  out.gclid = str(raw.gclid, 200);
+  out.fbclid = str(raw.fbclid, 200);
+  out.referrer = str(raw.referrer, 150);
+  out.landingPath = str(raw.landingPath, 200);
+  const d = raw.firstSeen ? new Date(raw.firstSeen) : null;
+  out.firstSeen = d && !Number.isNaN(d.getTime()) ? d : null;
+  return out;
+};
+
 const generateToken = (userId) => {
   return jwt.sign(
     { id: userId },
@@ -168,6 +191,7 @@ const register = async (req, res) => {
       phone: formattedPhone,
       isVerified: role === 'patient',
       consentAcceptedAt: new Date(),
+      attribution: cleanAttribution(req.body.attribution),
       lastLoginIP: req.headers['x-forwarded-for'] || req.ip || ''
     });
 

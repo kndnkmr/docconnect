@@ -876,6 +876,89 @@ const getAnalytics = async (req, res) => {
 };
 
 // ============================================
+// MARKETING READOUT — which sources bring patients who book and pay
+// ============================================
+// Endpoint: GET /api/admin/marketing
+//
+// This is the honest answer to "is our ad spend working?". For each traffic
+// source (utm_source/medium, or an ad click id, or the referring site, or
+// "direct"), it counts: how many PATIENTS signed up from that source, and of
+// those, how many went on to book, to pay, and to complete a consultation —
+// plus the revenue collected from them. Server-authoritative: it reads the
+// attribution we stored on each patient at registration and their real
+// appointment outcomes, so it can't be skewed by ad-blockers or by a doctor's
+// browser (unlike client-side analytics). Read-only; changes nothing.
+const getMarketing = async (req, res) => {
+  try {
+    // How far back to look at signups (days). Default 90, capped 1..365.
+    let days = parseInt(req.query.days, 10);
+    if (Number.isNaN(days) || days < 1) days = 90;
+    if (days > 365) days = 365;
+    const since = new Date(Date.now() - days * 24 * 60 * 60 * 1000);
+
+    // A readable source label from the stored attribution, mirroring the
+    // client's attributionSource(): "utm_source / utm_medium", else a click id
+    // bucket, else the referring site, else "direct".
+    const sourceExpr = {
+      $let: {
+        vars: { a: { $ifNull: ['$attribution', {}] } },
+        in: {
+          $switch: {
+            branches: [
+              { case: { $gt: [{ $strLenCP: { $ifNull: ['$$a.source', ''] } }, 0] },
+                then: { $concat: ['$$a.source', { $cond: [{ $gt: [{ $strLenCP: { $ifNull: ['$$a.medium', ''] } }, 0] }, { $concat: [' / ', '$$a.medium'] }, ''] }] } },
+              { case: { $gt: [{ $strLenCP: { $ifNull: ['$$a.gclid', ''] } }, 0] }, then: 'google / cpc' },
+              { case: { $gt: [{ $strLenCP: { $ifNull: ['$$a.fbclid', ''] } }, 0] }, then: 'facebook / paid' },
+              { case: { $gt: [{ $strLenCP: { $ifNull: ['$$a.referrer', ''] } }, 0] }, then: '$$a.referrer' },
+            ],
+            default: 'direct',
+          },
+        },
+      },
+    };
+
+    // Start from patients who signed up in the window. Join their appointments
+    // and fold each patient's outcomes into booked/paid/completed flags, then
+    // group by source.
+    const rows = await User.aggregate([
+      { $match: { role: 'patient', isDeleted: { $ne: true }, createdAt: { $gte: since } } },
+      { $project: { source: sourceExpr, campaign: { $ifNull: ['$attribution.campaign', ''] } } },
+      { $lookup: { from: 'appointments', localField: '_id', foreignField: 'patient', as: 'appts' } },
+      { $project: {
+        source: 1,
+        booked: { $cond: [{ $gt: [{ $size: '$appts' }, 0] }, 1, 0] },
+        paid: { $cond: [{ $gt: [{ $size: { $filter: { input: '$appts', as: 'x', cond: { $eq: ['$$x.paymentStatus', 'paid'] } } } }, 0] }, 1, 0] },
+        completed: { $cond: [{ $gt: [{ $size: { $filter: { input: '$appts', as: 'x', cond: { $eq: ['$$x.status', 'completed'] } } } }, 0] }, 1, 0] },
+        revenue: { $sum: { $map: { input: { $filter: { input: '$appts', as: 'x', cond: { $eq: ['$$x.paymentStatus', 'paid'] } } }, as: 'p', in: { $ifNull: ['$$p.amountCollected', 0] } } } },
+      } },
+      { $group: {
+        _id: '$source',
+        signups: { $sum: 1 },
+        patientsBooked: { $sum: '$booked' },
+        patientsPaid: { $sum: '$paid' },
+        patientsCompleted: { $sum: '$completed' },
+        revenue: { $sum: '$revenue' },
+      } },
+      { $project: { _id: 0, source: '$_id', signups: 1, patientsBooked: 1, patientsPaid: 1, patientsCompleted: 1, revenue: 1 } },
+      { $sort: { signups: -1 } },
+    ]);
+
+    const totals = rows.reduce((t, r) => ({
+      signups: t.signups + r.signups,
+      patientsBooked: t.patientsBooked + r.patientsBooked,
+      patientsPaid: t.patientsPaid + r.patientsPaid,
+      patientsCompleted: t.patientsCompleted + r.patientsCompleted,
+      revenue: t.revenue + r.revenue,
+    }), { signups: 0, patientsBooked: 0, patientsPaid: 0, patientsCompleted: 0, revenue: 0 });
+
+    res.json({ days, since, totals, sources: rows });
+  } catch (error) {
+    console.error('Get marketing error:', error.message);
+    res.status(500).json({ message: 'Error fetching marketing data' });
+  }
+};
+
+// ============================================
 // MIGRATE BASE64 IMAGES → Cloudinary (admin, one-time)
 // ============================================
 // Endpoint: POST /api/admin/migrate-images
@@ -1474,4 +1557,4 @@ const backupDownload = (req, res) => {
   }
 };
 
-module.exports = { getBackups, runBackupNow, backupDownload, getDbCheck, fixSlotIndexAdmin, getNeedsHelp, getStats, getAllUsers, getUserById, getAllAppointments, deleteUser, setUserSuspension, setDoctorVerification, getAnalytics, migrateBase64Images, generateResetLink, findDuplicatePhones, freeUpContactInfo, backfillPatientIds, backfillDoctorLanguages, sendDoctorSetupReminder, markEmailVerified, updateDoctorContact, updateDoctorLocation, updateDoctorAvailability, updateDoctorProfileAdmin, confirmAppointmentAsAdmin, fixEmailIndexAdmin, warnUser, investigateAppointment, addAdminNote, previewOldAppointments, tidyOldAppointments, remindPaymentAsAdmin };
+module.exports = { getBackups, runBackupNow, backupDownload, getDbCheck, fixSlotIndexAdmin, getNeedsHelp, getStats, getAllUsers, getUserById, getAllAppointments, deleteUser, setUserSuspension, setDoctorVerification, getAnalytics, migrateBase64Images, generateResetLink, findDuplicatePhones, freeUpContactInfo, backfillPatientIds, backfillDoctorLanguages, sendDoctorSetupReminder, markEmailVerified, updateDoctorContact, updateDoctorLocation, updateDoctorAvailability, updateDoctorProfileAdmin, confirmAppointmentAsAdmin, fixEmailIndexAdmin, warnUser, investigateAppointment, addAdminNote, previewOldAppointments, tidyOldAppointments, remindPaymentAsAdmin, getMarketing };

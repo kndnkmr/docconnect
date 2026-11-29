@@ -504,6 +504,26 @@ const userSchema = new mongoose.Schema({
     // When user first agreed to T&C (stored during registration)
   },
 
+  // --- Marketing attribution (where this user came from) ---
+  // First-touch source captured on the client's first page visit and sent at
+  // registration (see client/src/utils/attribution.js + Register.jsx). Used by
+  // the admin Marketing readout to see which sources bring patients who book
+  // and pay. Marketing tags only — no health or message data. A nested object
+  // like `alarmTest` above; all fields optional, so existing users simply have
+  // an empty object.
+  attribution: {
+    source: { type: String, default: '' },      // utm_source, e.g. "google"
+    medium: { type: String, default: '' },       // utm_medium, e.g. "cpc"
+    campaign: { type: String, default: '' },     // utm_campaign
+    term: { type: String, default: '' },         // utm_term
+    content: { type: String, default: '' },      // utm_content
+    gclid: { type: String, default: '' },         // Google Ads click id (present => paid click)
+    fbclid: { type: String, default: '' },        // Meta click id (present => paid click)
+    referrer: { type: String, default: '' },      // referring site host
+    landingPath: { type: String, default: '' },   // first page they landed on
+    firstSeen: { type: Date, default: null },      // when first captured (client clock)
+  },
+
   // --- Email Verification ---
   isVerified: {
     type: Boolean,
