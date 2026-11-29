@@ -8,6 +8,8 @@
 // other under "More from the kitchen". Order here doesn't matter; the tab
 // shows newest first.
 export const KITCHEN_SLUGS = [
+  'cooking-without-losing-vitamins-boil-steam-pressure-cook-guide',
+  'frying-tadka-oven-temperature-how-hot-how-long-safe-guide',
   'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
   'milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide',
   'food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide',

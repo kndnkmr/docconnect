@@ -49365,5 +49365,801 @@ export const articles = [
         "text": "Yeh trusted public health guidance (FSSAI DART (Detect Adulteration with Rapid Test) guide, FSSAI National Milk Safety and Quality Survey, FSSAI consumer guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
       }
     ]
+  },
+  {
+    "slug": "cooking-without-losing-vitamins-boil-steam-pressure-cook-guide",
+    "title": "Cooking Without Losing Vitamins: Boil, Steam or Pressure Cook?",
+    "description": "Does boiling destroy vitamins? Steam, pressure cook or microwave? Wash then cut? Add soda to dal? Simple, science-backed ways to keep more nutrition in home food.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-04",
+    "readTime": "8 min",
+    "image": "🥦",
+    "content": [
+      {
+        "type": "intro",
+        "text": "We spend money on fresh vegetables, dal and rice, then lose part of their goodness at the stove. The good news: a few small habits keep much more of the vitamins in your food, with no special equipment. This guide explains **why** vitamins are lost, and the easy steps that save them, based on ICMR-National Institute of Nutrition advice and cooking studies."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Vitamins are lost in three main ways: **heat** (vitamin C and B vitamins break down when cooked long and hot), **water** (they dissolve and get thrown away with the cooking water), and **air and light** (cut surfaces lose vitamins to the air). So: **wash vegetables before cutting, not after**; **cut into bigger pieces**; **steam or pressure cook** instead of boiling in lots of water; **use less water and keep the lid on**; **do not overcook**; and **reuse the cooking water** in dal, gravy or dough. Boiling broccoli can lose about **half its vitamin C**; steaming loses far less."
+      },
+      {
+        "type": "heading",
+        "text": "Why Vitamins Die in the Kitchen"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Heat**: vitamin C and many B vitamins are delicate. The hotter and longer you cook, the more break down",
+          "**Water**: these same vitamins dissolve in water. Boil vegetables in a big pot and throw the water away, and you throw the vitamins away too",
+          "**Air (oxygen)**: once you cut a vegetable, the exposed surface slowly loses vitamins to the air. More cut surface means more loss",
+          "**Light and time**: vegetables kept cut and lying around, or cooked food left standing for hours, keep losing nutrients",
+          "Minerals like **iron and calcium** survive heat, but can also be lost into thrown-away water"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Which Method Keeps the Most?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Method",
+          "Vitamin saving",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Steaming",
+            "Best for vitamin C and B vitamins",
+            "Food does not sit in water, so little is washed out. Great for green vegetables"
+          ],
+          [
+            "Pressure cooking",
+            "Good; cooks fast with little water",
+            "Short time and less water means less loss. Use only the water you need"
+          ],
+          [
+            "Microwaving",
+            "Good; fast and uses little water",
+            "Short cooking, little water. Fine for reheating and for vegetables"
+          ],
+          [
+            "Stir-fry (light sauté)",
+            "Fair; quick but hot",
+            "Fast and with little water, but high heat; keep it brief"
+          ],
+          [
+            "Boiling in lots of water",
+            "Worst; big losses into the water",
+            "Only if you keep and use the water (dal, soup, gravy)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Simple Habits That Save Nutrition"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Wash first, cut later.** Washing vegetables, rice or dal after cutting rinses vitamins and minerals straight down the drain",
+          "**Cut into bigger pieces** and cut just before cooking, not hours ahead",
+          "**Use less water** and keep a **lid on** the pot; the lid traps steam and cooks faster",
+          "**Do not overcook.** Vegetables should stay a little firm and bright, not mushy and dull",
+          "**Keep the cooking water.** Use the water from boiled vegetables or dal in gravies, soup, rice or atta dough",
+          "**Avoid cooking (baking) soda** to make dal or vegetables soft or green; it destroys B vitamins. ICMR advises against it",
+          "**Do not overcook dal.** Long boiling lowers its protein quality; add only as much water as needed",
+          "**Soak and sprout.** Soaking grains and pulses, and sprouting, improves how well the body absorbs minerals"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Leftovers and Reheating"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Cool leftovers fast** (within about an hour) and keep them in the fridge, not out on the counter",
+          "**Rice is special.** Cooked rice left warm for hours can grow a bug (Bacillus cereus) that causes vomiting and loose motions. Cool it quickly, refrigerate, use within a day, and **reheat only once** until piping hot",
+          "**Reheat only what you will eat.** Repeated heating and cooling lowers nutrition and raises the food-poisoning risk",
+          "**Eat cooked food fresh** where you can; vitamins keep dropping the longer food is kept warm or stored"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Cooking destroys all the nutrition, so raw is always best.\"",
+            "Cooking also kills germs and makes some nutrients easier to absorb. The method matters more than cooked vs raw"
+          ],
+          [
+            "\"A pressure cooker kills all the vitamins.\"",
+            "The opposite for many foods: it cooks fast with little water, so it often saves more than open boiling"
+          ],
+          [
+            "\"Adding soda keeps vegetables green and healthy.\"",
+            "Soda keeps the colour but destroys B vitamins. Skip it"
+          ],
+          [
+            "\"Microwaving food makes it harmful or radioactive.\"",
+            "Microwaves only heat the water in food. They do not make food radioactive, and they save nutrients well"
+          ],
+          [
+            "\"Throwing away dal or vegetable water is fine.\"",
+            "That water holds dissolved vitamins and minerals. Use it in gravy, soup or dough"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When Food Choices Need a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Eating a varied home diet and cooking it sensibly",
+            "Keep the habits above; no special diet needed"
+          ],
+          [
+            "🟡 See a doctor or dietitian",
+            "A proven deficiency (iron, B12, vitamin D), pregnancy, diabetes or kidney disease needing a special diet, or a child who is a very fussy eater",
+            "Book a consultation for a plan that fits you"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe weakness, breathlessness or fainting with a very poor diet, or signs of food poisoning with blood, high fever or no urine",
+            "Get medical help now; call 108 if serious"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "A rough **day of meals** for your family, and how you cook them",
+          "Any **foods avoided** (vegetarian, no milk, allergies)",
+          "**Symptoms** like tiredness, hair fall or frequent illness",
+          "Recent reports: **haemoglobin, B12, vitamin D**",
+          "Age and situation: **pregnancy, a growing child, or an older person** at home"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can tell you whether your tiredness or a child's poor eating needs a blood test and a simple diet plan, rather than costly supplements you may not need. (See our guides on a balanced plate, which cooking oils and grains to use, which utensils are safe, and how to test food for adulteration at home.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, UK Food Standards Agency (reheating rice), cooking studies on vitamin C retention (steaming vs boiling), WHO). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Feeling tired, or worried a family member is not eating well? Consult a general physician online from home for a simple, honest plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Hum paise kharch karke taaza sabzi, dal aur chawal laate hain, phir unki aadhi goodness chulhe par hi kho dete hain. Achhi baat yeh hai: kuch chhoti aadatein khaane ke bahut saare vitamin bacha leti hain, bina kisi khaas machine ke. Yeh guide samjhaati hai ki **vitamin kyun** khatam hote hain, aur unhe bachaane ke aasaan tareeke, ICMR-National Institute of Nutrition ki salah aur cooking studies par aadhaarit."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "Vitamin teen tareeke se jaate hain: **garmi** (vitamin C aur B vitamin zyada der aur tez aanch par toot-te hain), **paani** (ve ghul kar cooking water ke saath phenk diye jaate hain), aur **hawa aur roshni** (kati hui satah hawa mein vitamin kho deti hai). Isliye: **sabzi kaatne se pehle dhoyein, baad mein nahi**; **bade tukde kaatein**; zyada paani mein ubaalne ke bajaay **steam ya cooker** istemaal karein; **kam paani aur dhakkan laga kar** pakaayein; **zyada mat pakaayein**; aur **bacha hua cooking water** dal, gravy ya aate mein daalein. Broccoli ubaalne mein lagbhag **aadha vitamin C** jaata hai; steam mein bahut kam."
+      },
+      {
+        "type": "heading",
+        "text": "Rasoi Mein Vitamin Kyun Marte Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Garmi**: vitamin C aur kai B vitamin naazuk hote hain. Jitni tez aur jitni der pakaayein, utne zyada toot-te hain",
+          "**Paani**: yahi vitamin paani mein ghul jaate hain. Sabzi ko bade bartan mein ubaal kar paani phenk dein, to vitamin bhi phenk dete hain",
+          "**Hawa (oxygen)**: sabzi kaatne ke baad, khuli satah dheere-dheere hawa mein vitamin kho deti hai. Jitni zyada kati satah, utna zyada nuksaan",
+          "**Roshni aur samay**: kati hui sabzi der tak padi rahe, ya paka khaana ghanton rakha rahe, to vitamin ghat-te rehte hain",
+          "**Iron aur calcium** jaise mineral garmi se bache rehte hain, par phenke gaye paani ke saath nikal sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaun Sa Tareeka Sabse Zyada Bachaata Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tareeka",
+          "Vitamin bachat",
+          "Jaanne layak"
+        ],
+        "rows": [
+          [
+            "Steaming (bhaap)",
+            "Vitamin C aur B vitamin ke liye sabse achha",
+            "Khaana paani mein nahi baithta, isliye kam dhulta hai. Hari sabzi ke liye badhiya"
+          ],
+          [
+            "Pressure cooking",
+            "Achha; kam paani mein jaldi pakta hai",
+            "Kam samay aur kam paani matlab kam nuksaan. Utna hi paani dalein jitna chahiye"
+          ],
+          [
+            "Microwave",
+            "Achha; tez aur kam paani",
+            "Thoda samay, kam paani. Reheat aur sabzi ke liye theek"
+          ],
+          [
+            "Stir-fry (halka bhuna)",
+            "Theek-thaak; jaldi par tez aanch",
+            "Tez aur kam paani, par aanch tez; thoda hi karein"
+          ],
+          [
+            "Zyada paani mein ubaalna",
+            "Sabse kharaab; paani mein bada nuksaan",
+            "Sirf tab theek jab paani rakh kar istemaal karein (dal, soup, gravy)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aasaan Aadatein Jo Nutrition Bachaati Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle dhoyein, baad mein kaatein.** Kaatne ke baad sabzi, chawal ya dal dhone se vitamin aur mineral seedhe naali mein chale jaate hain",
+          "**Bade tukde kaatein** aur pakaane se thodi der pehle kaatein, ghanton pehle nahi",
+          "**Kam paani** istemaal karein aur bartan par **dhakkan** rakhein; dhakkan bhaap rokta hai aur jaldi pakaata hai",
+          "**Zyada mat pakaayein.** Sabzi thodi crunchy aur rang mein chamakdaar rahe, galli aur bedhangi nahi",
+          "**Cooking water bacha lein.** Ubli sabzi ya dal ka paani gravy, soup, chawal ya aate mein istemaal karein",
+          "**Khaane wala soda (meetha soda)** se dal ya sabzi ko mulaayam ya hara karne se bachein; yeh B vitamin khatam karta hai. ICMR isse mana karta hai",
+          "**Dal zyada mat ubaalein.** Lambi ubaal dal ki protein quality ghataati hai; utna hi paani dalein jitna chahiye",
+          "**Bhigona aur ankurit karna.** Anaaj-dal bhigona, aur ankurit (sprout) karna, mineral ko behtar avshoshit karne mein madad karta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bacha Khaana Aur Dobaara Garam Karna"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bache khaane ko jaldi thanda karein** (lagbhag ek ghante mein) aur fridge mein rakhein, counter par nahi",
+          "**Chawal khaas hai.** Paka chawal ghanton garam-sa pada rahe to usmein ek keeta (Bacillus cereus) pan-ap sakta hai jo ulti aur dast karta hai. Jaldi thanda karein, fridge mein rakhein, ek din mein istemaal karein, aur **sirf ek baar** khoob garam karke khaayein",
+          "**Utna hi garam karein jitna khaana hai.** Baar-baar garam-thanda karna nutrition ghataata hai aur food-poisoning ka khatra badhaata hai",
+          "**Paka khaana taaza khaayein** jahan ho sake; jitni der khaana garam ya rakha rehta hai, vitamin utne ghat-te hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Pakaane se saari nutrition khatam, isliye kachcha hi sabse achha.\"",
+            "Pakaana keetanu bhi maarta hai aur kuch nutrient aasaani se avshoshit hone deta hai. Tareeka, kachche vs pake se zyada maayne rakhta hai"
+          ],
+          [
+            "\"Pressure cooker saare vitamin maar deta hai.\"",
+            "Kai khaanon mein ulta: kam paani mein jaldi pakta hai, isliye khule ubaal se zyada bachaata hai"
+          ],
+          [
+            "\"Soda daalne se sabzi hari aur healthy rehti hai.\"",
+            "Soda rang to rakhta hai par B vitamin khatam karta hai. Chhod dein"
+          ],
+          [
+            "\"Microwave khaana ko nuksaandeh ya radioactive bana deta hai.\"",
+            "Microwave sirf khaane ka paani garam karta hai. Khaana radioactive nahi hota, aur nutrition achhi tarah bachta hai"
+          ],
+          [
+            "\"Dal ya sabzi ka paani phenk dena theek hai.\"",
+            "Us paani mein ghule hue vitamin aur mineral hote hain. Use gravy, soup ya aate mein istemaal karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kab Khaane Ke Liye Doctor Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Alag-alag ghar ka khaana khaate aur samajhdaari se pakaate hain",
+            "Upar wali aadatein rakhein; koi khaas diet nahi chahiye"
+          ],
+          [
+            "🟡 Doctor ya dietitian se milein",
+            "Koi saabit kami (iron, B12, vitamin D), pregnancy, diabetes ya kidney rog jisme khaas diet chahiye, ya bahut nakhre wala bachcha",
+            "Apne hisaab se plan ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Bahut kamzori, saans phoolna ya behoshi aur bahut kharaab khaan-paan, ya food poisoning jisme khoon, tez bukhaar ya peshaab band",
+            "Abhi medical madad lein; gambhir ho to 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Parivaar ke **ek din ke khaane** ka mota andaaza, aur aap use kaise pakaate hain",
+          "Koi **chhoda hua khaana** (shaakaahaari, doodh nahi, allergy)",
+          "**Lakshan** jaise thakaan, baal jhadna ya baar-baar beemaar padna",
+          "Haal ki report: **haemoglobin, B12, vitamin D**",
+          "Umar aur sthiti: ghar mein **pregnancy, badhta bachcha, ya budzurg**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** bata sakti hai ki aapki thakaan ya bachche ka kam khaana koi blood test aur aasaan diet plan maangta hai, na ki mehnge supplement jinki shaayad zaroorat hi nahi. (Hamaare guide dekhein: balanced plate, kaun se cooking oil aur anaaj, kaun se bartan safe hain, aur ghar par milawat kaise jaanchein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, UK Food Standards Agency (chawal reheat), vitamin C bachat par cooking studies (steam vs ubaal), WHO) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Thakaan mehsoos ho rahi hai, ya chinta hai ki ghar mein koi theek se nahi khaata? Ghar baithe general physician se online consult karein, ek aasaan aur sachchi salah ke liye."
+      }
+    ]
+  },
+  {
+    "slug": "frying-tadka-oven-temperature-how-hot-how-long-safe-guide",
+    "title": "Frying, Tadka and Oven Heat: How Hot and How Long Is Safe?",
+    "description": "How hot should frying oil be? How many times can you reuse oil? Why is burnt, dark food risky? Oven and tadka temperatures made simple, with ICMR and FSSAI advice.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-04",
+    "readTime": "8 min",
+    "image": "🍳",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Pakora, poori, tadka, tandoori, cake, these all need heat, but **how much** heat and for **how long** changes whether the food is tasty and safe, or harmful. This guide gives simple numbers and the reasons behind them: what happens to oil when it smokes, why reusing it again and again is risky, and why very dark, burnt food is best avoided. Based on ICMR-National Institute of Nutrition and FSSAI guidance."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Heat oil until it **shimmers, not smokes**; smoking oil is breaking down and tastes bitter. For deep frying, aim for a **medium-high heat (about 160 to 180°C)**, not the maximum. **Do not reuse frying oil more than 2 to 3 times**, and never once it turns dark, thick, foamy or smells off; FSSAI says oil with more than 25% \"total polar compounds\" is unsafe. Better: after one fry, **filter the oil and use it in a curry within a day or two**, not for frying again. **Very dark, burnt or charred food** (over-fried snacks, blackened toast, heavily charred tandoori) forms harmful compounds; cook to **golden, not brown**."
+      },
+      {
+        "type": "heading",
+        "text": "What Heat Does to Oil"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Every oil has a **smoke point**, the heat at which it starts to smoke and break down. Past this, it releases an irritating smoke and forms harmful substances",
+          "**Refined oils** (groundnut, sunflower, rice bran) take higher heat, so they suit deep frying. **Cold-pressed and mustard oils** have a lower smoke point and suit light cooking and tadka",
+          "When oil is heated **again and again**, it builds up \"total polar compounds\". ICMR links repeatedly reheated oil to a higher risk of **heart disease and cancer**",
+          "Signs the oil is spent: it is **dark, thick or sticky, foams, smokes early, or smells rancid**. Throw it away"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frying: How Hot, How Often"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "Simple answer"
+        ],
+        "rows": [
+          [
+            "How hot for deep frying?",
+            "Medium-high, about 160 to 180°C. A pinch of batter should sizzle and rise in a few seconds, not burn at once"
+          ],
+          [
+            "Oil is smoking, is that right?",
+            "No. Smoking means it is too hot and breaking down. Lower the flame"
+          ],
+          [
+            "How many times can I reuse frying oil?",
+            "At most 2 to 3 times, if it still looks and smells fine. Top up with fresh oil, do not just keep reheating the old"
+          ],
+          [
+            "Better use for once-fried oil?",
+            "Filter it and use it in a curry within a day or two, not for frying again"
+          ],
+          [
+            "When to throw oil away?",
+            "When it is dark, thick, foamy, smokes early or smells off"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Burnt and Over-Fried Food Is Risky"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Starchy foods (potato, bread, some snacks) cooked very hot and dark form **acrylamide**, a compound of concern. The rule of thumb from food agencies: **\"go for golden, not brown.\"**",
+          "Grilling and tandoori cooking that leaves heavy **black charring** forms other harmful compounds; scrape off burnt bits and avoid flames touching the food",
+          "**Deep frying adds a lot of calories** and, with overused oil, unhealthy fats; keep fried food an occasional treat, not daily",
+          "**Reheated, broken-down oil** is linked to acidity, inflammation and, over years, heart and cancer risk"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Oven, Tadka and Everyday Heat"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cooking",
+          "Rough heat",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Baking cakes, cookies",
+            "About 160 to 180°C",
+            "Follow the recipe; aim for golden, not dark brown edges"
+          ],
+          [
+            "Roasting vegetables, chicken",
+            "About 180 to 200°C",
+            "Good crust without heavy charring; turn pieces so they cook evenly"
+          ],
+          [
+            "Tadka (tempering spices)",
+            "Hot oil, but brief",
+            "Add spices for seconds; if they turn black and bitter, the oil was too hot"
+          ],
+          [
+            "Sauté and bhuna",
+            "Medium heat",
+            "Keep stirring; aim for soft and golden, not burnt and stuck"
+          ],
+          [
+            "Reheating food",
+            "Until piping hot throughout",
+            "Heat once, eat; do not reheat the same food many times"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"The hotter the oil, the better the frying.\"",
+            "Too hot burns the outside, leaves the inside raw, and breaks the oil down. Medium-high is right"
+          ],
+          [
+            "\"Smoking oil means it is ready.\"",
+            "Smoking means it is overheated and forming harmful smoke. Use shimmering, not smoking, oil"
+          ],
+          [
+            "\"Old frying oil is fine if you just add fresh oil each time.\"",
+            "Topping up helps a little, but endlessly reheating the same oil still builds harmful compounds. Limit reuse"
+          ],
+          [
+            "\"A little black char adds flavour and is harmless.\"",
+            "Heavy charring forms harmful compounds. Scrape off burnt bits; go for golden"
+          ],
+          [
+            "\"Air fryers and ovens make food totally safe.\"",
+            "They use less oil, which is good, but very dark, overcooked food still forms acrylamide. Do not overcook"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Take Extra Care"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Fry occasionally, use fresh oil, cook to golden",
+            "No worry; just keep fried food a treat, not daily"
+          ],
+          [
+            "🟡 See a doctor or dietitian",
+            "Heart disease, high cholesterol, diabetes, acidity or a family history of these, with a fried-food-heavy diet",
+            "Get a plan to cut fried and reheated-oil food"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, breathlessness, or severe burning and vomiting after very oily food",
+            "Get medical help now; call 108 for chest pain or breathing trouble"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "How often the family eats **deep-fried food** in a week",
+          "Which **oil** you use and **how many times** you reuse it",
+          "Any **heart, cholesterol, sugar or acidity** problems in the family",
+          "**Symptoms** like chest heaviness, acidity or weight gain",
+          "Whether you cook mostly at **home or eat out / order in**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can tell you how much fried food is safe for your family, help with acidity or cholesterol, and suggest easy swaps. (See our guides on which cooking oils and grains to use, which utensils are safe, cooking without losing vitamins, and sugar and sweeteners.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI directions on reused cooking oil (total polar compounds limit 25%), UK Food Standards Agency acrylamide guidance, WHO). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Acidity after oily food, or worried about cholesterol? Consult a general physician online from home for simple, honest advice."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Pakora, poori, tadka, tandoori, cake, in sab ko garmi chahiye, par **kitni** garmi aur **kitni der** tay karti hai ki khaana swaadisht aur safe rahe, ya nuksaandeh ban jaaye. Yeh guide aasaan number aur unke peeche ki wajah deti hai: tel dhuaan de to kya hota hai, baar-baar istemaal kyun khatarnaak hai, aur bahut kaala, jala khaana kyun chhodna chahiye. ICMR-National Institute of Nutrition aur FSSAI ki salah par aadhaarit."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "Tel ko **chamakne tak garam karein, dhuaan dene tak nahi**; dhuaan dete tel toot raha hota hai aur kadwa lagta hai. Deep frying ke liye **medium-high aanch (lagbhag 160 se 180°C)** rakhein, poori tez nahi. **Frying tel 2 se 3 baar se zyada mat istemaal karein**, aur jab yeh kaala, gaadha, jhaagdaar ho ya badboo de to bilkul nahi; FSSAI kehta hai 25% se zyada \"total polar compounds\" wala tel unsafe hai. Behtar: ek baar talne ke baad **tel chhaan kar ek-do din mein curry mein istemaal karein**, dobaara talne ke liye nahi. **Bahut kaala, jala ya charred khaana** (zyada tala snack, jala toast, bahut jala tandoori) nuksaandeh compound banaata hai; **golden tak pakaayein, bhoora nahi**."
+      },
+      {
+        "type": "heading",
+        "text": "Garmi Tel Ke Saath Kya Karti Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Har tel ka ek **smoke point** hota hai, woh garmi jahan yeh dhuaan dena aur toot-na shuru karta hai. Iske aage yeh chubhne wala dhuaan chhodta hai aur nuksaandeh cheezein banaata hai",
+          "**Refined tel** (moongphali, sunflower, rice bran) zyada garmi jhelte hain, isliye deep frying ke liye theek. **Cold-pressed aur sarson ke tel** ka smoke point kam hota hai, halki cooking aur tadka ke liye theek",
+          "Jab tel **baar-baar** garam hota hai, usmein \"total polar compounds\" badhte hain. ICMR baar-baar garam tel ko **dil ki beemaari aur cancer** ke zyada khatre se jodta hai",
+          "Tel kharaab hone ke sanket: yeh **kaala, gaadha ya chipchipa, jhaagdaar, jaldi dhuaan dene wala, ya badbudaar** ho. Phenk dein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Talna: Kitni Tez, Kitni Baar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Aasaan jawaab"
+        ],
+        "rows": [
+          [
+            "Deep frying ke liye kitni tez?",
+            "Medium-high, lagbhag 160 se 180°C. Chutki bhar batter kuch second mein sizzle karke upar aaye, foran jale nahi"
+          ],
+          [
+            "Tel dhuaan de raha hai, theek hai?",
+            "Nahi. Dhuaan matlab bahut garam aur toot raha. Aanch kam karein"
+          ],
+          [
+            "Frying tel kitni baar istemaal karein?",
+            "Zyada se zyada 2 se 3 baar, agar abhi dikhne aur sunghne mein theek ho. Thoda taaza tel milaayein, sirf purana baar-baar garam mat karein"
+          ],
+          [
+            "Ek baar tale tel ka behtar istemaal?",
+            "Chhaan kar ek-do din mein curry mein, dobaara talne ke liye nahi"
+          ],
+          [
+            "Tel kab phenkein?",
+            "Jab kaala, gaadha, jhaagdaar, jaldi dhuaan de ya badboo de"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jala Aur Zyada Tala Khaana Kyun Khatarnaak"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Starch wale khaane (aloo, bread, kuch snack) bahut tez aanch par kaale pakne par **acrylamide** banaate hain, ek chinta wala compound. Food agency ka niyam: **\"golden tak jaayein, bhoora nahi.\"**",
+          "Grilling aur tandoori jisme bahut **kaala charring** reh jaaye, doosre nuksaandeh compound banaate hain; jale hisse hata dein aur aag ko khaane se door rakhein",
+          "**Deep frying bahut calorie badhaati hai** aur zyada istemaal tel ke saath unhealthy fat; tala khaana kabhi-kabhi ka treat rakhein, rozana nahi",
+          "**Baar-baar garam, toota tel** acidity, soojan, aur saalon mein dil aur cancer ke khatre se juda hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Oven, Tadka Aur Rozana Garmi"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cooking",
+          "Lagbhag garmi",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Cake, cookies bake karna",
+            "Lagbhag 160 se 180°C",
+            "Recipe follow karein; golden rakhein, kinaare kaale-bhoore nahi"
+          ],
+          [
+            "Sabzi, chicken roast karna",
+            "Lagbhag 180 se 200°C",
+            "Bina bahut jale achhi parat; tukde palat-te rahein taaki ek-saman pakein"
+          ],
+          [
+            "Tadka (masala chhaunkna)",
+            "Garam tel, par thodi der",
+            "Masala kuch second ke liye daalein; kaale aur kadwe ho jaayein to tel bahut garam tha"
+          ],
+          [
+            "Sauté aur bhuna",
+            "Medium aanch",
+            "Chalaate rahein; mulaayam aur golden rakhein, jala aur chipka nahi"
+          ],
+          [
+            "Khaana garam karna",
+            "Poora khoob garam hone tak",
+            "Ek baar garam karke khaayein; wahi khaana baar-baar garam mat karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Tel jitna garam, utni achhi frying.\"",
+            "Bahut garam bahar se jalaata hai, andar kachcha chhodta hai, aur tel todta hai. Medium-high sahi hai"
+          ],
+          [
+            "\"Dhuaan dena matlab tel taiyaar hai.\"",
+            "Dhuaan matlab zyada garam aur nuksaandeh dhuaan ban raha. Chamakta tel istemaal karein, dhuaan wala nahi"
+          ],
+          [
+            "\"Purana frying tel theek hai agar har baar thoda taaza mila dein.\"",
+            "Thoda milaana kuch madad karta hai, par wahi tel baar-baar garam karne se nuksaandeh compound phir bhi banta hai. Istemaal seemit karein"
+          ],
+          [
+            "\"Thoda kaala char swaad badhaata hai aur harmless hai.\"",
+            "Zyada charring nuksaandeh compound banaati hai. Jale hisse hata dein; golden tak jaayein"
+          ],
+          [
+            "\"Air fryer aur oven khaana poori tarah safe bana dete hain.\"",
+            "Ve kam tel istemaal karte hain, jo achha hai, par bahut kaala, zyada paka khaana phir bhi acrylamide banaata hai. Zyada mat pakaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Zyada Dhyaan Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Kabhi-kabhi talte hain, taaza tel, golden tak pakaate hain",
+            "Koi chinta nahi; bas tala khaana treat rakhein, rozana nahi"
+          ],
+          [
+            "🟡 Doctor ya dietitian se milein",
+            "Dil ki beemaari, high cholesterol, diabetes, acidity ya parivaar mein inka itihaas, aur bahut tala khaane wali diet",
+            "Tala aur baar-baar garam tel wala khaana ghataane ka plan lein"
+          ],
+          [
+            "🔴 Turant",
+            "Seene mein dard, saans phoolna, ya bahut tel wale khaane ke baad tez jalan aur ulti",
+            "Abhi medical madad lein; seene ke dard ya saans ke liye 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Parivaar hafte mein kitni baar **deep-fried khaana** khaata hai",
+          "Aap kaun sa **tel** istemaal karte hain aur **kitni baar** dobaara",
+          "Parivaar mein koi **dil, cholesterol, sugar ya acidity** ki samasya",
+          "**Lakshan** jaise seene mein bhaaripan, acidity ya wazan badhna",
+          "Aap zyadaatar **ghar par pakaate hain ya bahar / order karte hain**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** bata sakti hai ki aapke parivaar ke liye kitna tala khaana safe hai, acidity ya cholesterol mein madad kar sakti hai, aur aasaan badlaav bata sakti hai. (Hamaare guide dekhein: kaun se cooking oil aur anaaj, kaun se bartan safe hain, vitamin bachaate hue pakaana, aur sugar aur sweeteners.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI reused cooking oil directions (total polar compounds seema 25%), UK Food Standards Agency acrylamide salah, WHO) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Tel wale khaane ke baad acidity, ya cholesterol ki chinta? Ghar baithe general physician se online consult karein, aasaan aur sachchi salah ke liye."
+      }
+    ]
   }
 ];

@@ -444,4 +444,6 @@ export const titlesHi = {
   "sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide": "Cheeni, Gud, Shahad Ya Sweetener: Sach Mein Kaun Sa Behtar Hai?",
   "milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide": "A1 Ya A2 Doodh, Gaay Ya Bhains, Packet Ya Khula: Doodh Ka Poora Sach",
   "food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide": "Khaane Mein Milawat Kaise Pehchaanein? Doodh, Haldi, Mirch, Shahad Aur Atte Ke Aasaan Ghar Ke Test",
+  "cooking-without-losing-vitamins-boil-steam-pressure-cook-guide": "Vitamin Bachaate Hue Pakaayein: Ubaalein, Steam Karein Ya Cooker Mein?",
+  "frying-tadka-oven-temperature-how-hot-how-long-safe-guide": "Talna, Tadka Aur Oven Ki Garmi: Kitni Tez Aur Kitni Der Safe?",
 };
