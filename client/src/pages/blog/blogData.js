@@ -46872,5 +46872,798 @@ export const articles = [
         "text": "Yeh trusted public health guidance (Ministry of Health and Family Welfare (India) Universal Immunization Programme, Indian Academy of Pediatrics, WHO, NHS) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
       }
     ]
+  },
+  {
+    "slug": "best-cooking-oil-rice-grains-indian-food-mustard-oil-guide",
+    "title": "Best Cooking Oil, Rice and Atta for Indian Food (and Is Mustard Oil Safe?)",
+    "description": "Is mustard oil really banned in the US? The facts, the healthiest cooking oils compared, how much oil a family needs, the best rice and atta, and what to avoid.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-01",
+    "readTime": "11 min",
+    "image": "🫒",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Every Indian kitchen faces the same questions: **which oil, which rice, which atta?** And a WhatsApp forward claims mustard oil causes heart attacks and is \"banned in America\". The truth is more useful than the fear. **No single oil or grain is perfect.** What matters most is **how much oil you use, mixing the right oils, and choosing whole grains over refined ones**. This guide gives you the facts behind the mustard oil story, clear comparisons, and a simple plan for your family."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Mustard oil does not cause heart attacks.** In the US it cannot be sold as a cooking oil because of **erucic acid**, based mainly on **animal studies at high doses**. Indian research has found mustard oil users had a **lower** risk of heart disease than sunflower oil users. The healthiest plan: **use about 30 g (6 teaspoons) of oil, ghee and butter in total per person per day**, **mix two oils** (for example mustard or soybean with groundnut, rice bran or sesame), **never reuse frying oil again and again**, and **avoid vanaspati**. For grains, choose **whole wheat atta, millets, and brown or parboiled rice** more often than white rice and maida."
+      },
+      {
+        "type": "heading",
+        "text": "The Mustard Oil Story: What Is True"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**True:** the US Food and Drug Administration does not permit expressed mustard oil to be sold as a cooking oil. Bottles there are labelled **\"for external use only\"**",
+          "**Why:** traditional mustard oil contains **erucic acid** (often 20 to 40% or more). In **rats fed large amounts**, erucic acid caused fat build-up and damage in the heart muscle",
+          "**Not shown:** that mustard oil causes heart attacks in people. A study from Delhi and Bengaluru found people cooking with mustard oil had **about half the risk** of heart disease compared with sunflower oil users",
+          "**A real plus:** mustard oil is rich in **omega-3 (alpha-linolenic acid)** and low in saturated fat",
+          "**Fair caution:** because of erucic acid, it is wise not to make mustard oil your **only** oil. **Low-erucic mustard** varieties and **blends** are now available in India"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "The real danger: adulterated loose oil",
+        "text": "In 1998, hundreds of people in Delhi fell ill with **epidemic dropsy** (swelling, breathlessness, heart failure). The cause was mustard oil **mixed with argemone oil**, a toxic adulterant, not mustard oil itself. Buy **sealed, branded oil with the FSSAI licence number**, not loose oil from open tins."
+      },
+      {
+        "type": "heading",
+        "text": "Cooking Oils Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Oil",
+          "Good for",
+          "Watch out"
+        ],
+        "rows": [
+          [
+            "Mustard (sarson)",
+            "Tadka, sabzi, pickles, frying. Rich in omega-3, low saturated fat",
+            "Erucic acid: prefer low-erucic or blends, and mix with another oil"
+          ],
+          [
+            "Groundnut (moongphali)",
+            "Everyday cooking and frying. Mostly healthy unsaturated fat",
+            "Low in omega-3; pair with mustard or soybean oil"
+          ],
+          [
+            "Rice bran",
+            "Frying and everyday cooking; contains oryzanol, which can help cholesterol",
+            "Low in omega-3; pair with mustard or soybean oil"
+          ],
+          [
+            "Sesame (til)",
+            "South Indian cooking, chutneys; natural antioxidants",
+            "Low in omega-3; strong flavour"
+          ],
+          [
+            "Soybean",
+            "Everyday cooking; has some omega-3",
+            "Mostly omega-6; do not use alone"
+          ],
+          [
+            "Sunflower / safflower",
+            "Light cooking",
+            "Very high omega-6, almost no omega-3; best mixed with mustard or soybean oil"
+          ],
+          [
+            "Olive (extra virgin)",
+            "Salads, light sautéing",
+            "Costly, not needed for Indian cooking; refined \"pomace\" olive oil has no special benefit"
+          ],
+          [
+            "Coconut",
+            "Traditional South Indian dishes in small amounts",
+            "About 90% saturated fat; keep it limited"
+          ],
+          [
+            "Ghee and butter",
+            "Taste, in small amounts (1 to 2 teaspoons a day)",
+            "High in saturated fat; count it within the daily oil limit"
+          ],
+          [
+            "Palm oil / palmolein",
+            "Mostly in packaged snacks and restaurant frying",
+            "High saturated fat; limit snacks fried in it"
+          ],
+          [
+            "Vanaspati / dalda",
+            "Nothing",
+            "Industrial trans fat raises heart risk. Avoid"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Oil Is Too Much?"
+      },
+      {
+        "type": "paragraph",
+        "text": "ICMR-NIN and FSSAI advise about **30 g of oil, ghee and butter together per adult per day** (about **6 teaspoons**) for a 2,000-calorie diet. Most Indian homes use far more. A simple check: a family of **4 adults** needs only about **3.5 to 4 litres of oil a month**, ghee included."
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Measure oil with a **spoon**, not by pouring from the bottle",
+          "Use a **non-stick or heavy-bottomed pan** that needs less oil",
+          "**Steam, boil, roast, bake or air-fry** more often; keep deep-frying for occasions",
+          "Do **tadka at the end** with a small amount, rather than cooking everything in oil",
+          "**Count hidden oil**: namkeen, biscuits, bhujia, pakoras and restaurant food"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Smart Way: Mix Your Oils"
+      },
+      {
+        "type": "paragraph",
+        "text": "No single oil has the ideal balance. ICMR-NIN suggests using **a combination of oils**. One easy way is to keep **two bottles** and use them on alternate days or for different dishes:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pair",
+          "Why it works"
+        ],
+        "rows": [
+          [
+            "Mustard + groundnut",
+            "Omega-3 from mustard, stable everyday oil from groundnut"
+          ],
+          [
+            "Mustard + rice bran",
+            "Omega-3 plus a good frying oil"
+          ],
+          [
+            "Soybean + sesame",
+            "Some omega-3 plus antioxidants"
+          ],
+          [
+            "Groundnut + soybean",
+            "A good option where mustard oil is not liked"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Rice: Which Is Best?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rice",
+          "What to know",
+          "Best use"
+        ],
+        "rows": [
+          [
+            "White (polished) rice",
+            "Raises blood sugar fastest; most fibre and B vitamins removed",
+            "Fine in a moderate portion with plenty of dal and vegetables"
+          ],
+          [
+            "Parboiled (sela, ukda)",
+            "Partly cooked in the husk; keeps more B vitamins and raises sugar a little more slowly",
+            "A good everyday choice, common in South and East India"
+          ],
+          [
+            "Brown rice",
+            "Bran kept: more fibre, magnesium and B vitamins; gentler on blood sugar",
+            "Best for diabetes and weight control; cook a little longer"
+          ],
+          [
+            "Basmati",
+            "Usually raises blood sugar a little less than ordinary white rice",
+            "Choose brown basmati when possible"
+          ],
+          [
+            "Red / black rice",
+            "Whole-grain rice with natural antioxidants",
+            "A healthy change from white rice"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Rice tips that help blood sugar",
+        "text": "Keep rice to **about a quarter of the plate**, fill half with **vegetables**, and add **dal, curd or another protein**. Eat it with a **salad or sabzi first**. Rice cooked and **cooled before eating** forms some resistant starch, which is gentler on sugar (store cooked rice in the fridge and eat it within a day)."
+      },
+      {
+        "type": "heading",
+        "text": "Atta, Millets and Other Grains"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Grain",
+          "What to know",
+          "How to use"
+        ],
+        "rows": [
+          [
+            "Whole wheat atta (chakki)",
+            "Keeps the bran: more fibre than maida",
+            "Do not sieve out the chokar (bran)"
+          ],
+          [
+            "Maida (refined flour)",
+            "Bran and germ removed; little fibre",
+            "Limit: naan, white bread, samosa, biscuits"
+          ],
+          [
+            "Ragi (finger millet)",
+            "Much more calcium than rice or wheat; good fibre",
+            "Ragi roti, dosa, porridge, for all ages"
+          ],
+          [
+            "Jowar and bajra",
+            "High fibre; bajra is rich in iron",
+            "Rotis, bhakri, khichdi; bajra especially in winter"
+          ],
+          [
+            "Small millets (foxtail, kodo, little, barnyard)",
+            "High fibre and minerals; gentle on blood sugar",
+            "Cook like rice or in upma and khichdi"
+          ],
+          [
+            "Oats and dalia (broken wheat)",
+            "Whole grain, good for breakfast",
+            "Plain oats or dalia, not sugary instant packets"
+          ],
+          [
+            "\"Multigrain\" atta",
+            "Only as good as its ingredients",
+            "Check the label: whole grains first, no maida"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Switch slowly**: start by mixing **one part millet with three parts wheat**, then increase",
+          "**Soak or ferment** millets and dals (idli, dosa, dhokla) for easier digestion",
+          "**Pair grains with pulses** (dal-chawal, khichdi, roti-rajma) for complete protein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Avoid or Limit"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vanaspati, dalda and \"bakery shortening\"**: trans fats. FSSAI limits industrial trans fat to 2%, but it is best avoided",
+          "**Reusing frying oil** again and again: oil that turns **dark, thick, sticky or smoky** forms harmful compounds. Ideally do not reuse; at most use it once more for cooking, not frying",
+          "**Loose, unlabelled oil**: risk of adulteration",
+          "**Deep-fried snacks every day**: namkeen, pakoras, samosas, chips",
+          "**Maida-based** breads, biscuits and bakery items as daily staples",
+          "**\"Zero cholesterol\" labels**: all plant oils have zero cholesterol; it tells you nothing"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Your Questions Answered"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Which is the single best cooking oil?",
+            "There is no single best. Two oils used in rotation, in small amounts, beat any one \"best\" oil"
+          ],
+          [
+            "Is ghee healthy or harmful?",
+            "Small amounts (1 to 2 teaspoons a day) are fine for most people. Count it as part of the daily oil limit"
+          ],
+          [
+            "Is cold-pressed (kachi ghani) oil better?",
+            "It keeps more natural antioxidants and flavour. It is still oil, so the quantity rule matters more"
+          ],
+          [
+            "Is olive oil best for Indian cooking?",
+            "Not necessary. Mustard, groundnut, rice bran or sesame oils serve Indian cooking well and cost less"
+          ],
+          [
+            "Should people with diabetes stop eating rice?",
+            "Not necessarily. Smaller portions, brown or parboiled rice, and more dal and vegetables help a lot"
+          ],
+          [
+            "Are millets good for children?",
+            "Yes. Ragi especially is a traditional first food. Introduce them as part of normal family meals"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Mustard oil causes heart attacks; that is why the US banned it.\"",
+            "The US rule is based on erucic acid in animal studies. Indian studies link mustard oil with lower, not higher, heart risk"
+          ],
+          [
+            "\"Refined oil is healthier than traditional oil.\"",
+            "Refining removes impurities but also some natural antioxidants. Quantity and the mix matter more"
+          ],
+          [
+            "\"Brown rice is just rice with colour.\"",
+            "Brown rice keeps the bran, which holds most of the fibre, vitamins and minerals"
+          ],
+          [
+            "\"Millets are poor people's food.\"",
+            "Millets are among the most nutritious grains, now promoted as Shree Anna"
+          ],
+          [
+            "\"A little vanaspati in sweets is harmless.\"",
+            "Industrial trans fat harms the heart even in small amounts. Use ghee or oil instead, sparingly"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Get Advice From a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Healthy adults",
+            "Normal weight, normal sugar, BP and cholesterol",
+            "Follow the 30 g oil limit, mix oils, choose whole grains"
+          ],
+          [
+            "🟡 See a doctor",
+            "High cholesterol, diabetes or prediabetes, high BP, fatty liver, overweight, or a strong family history of heart disease",
+            "Book a consultation for a personal diet and test plan"
+          ],
+          [
+            "🔴 Emergency (108)",
+            "Chest pain or pressure, pain spreading to the arm, jaw or back, sweating, sudden breathlessness",
+            "Call 108 now. These can be signs of a heart attack"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your latest **cholesterol (lipid profile), sugar (HbA1c) and liver** reports",
+          "Your **weight, waist size and BP**",
+          "**How much oil, ghee and butter** your family uses in a month",
+          "What you usually eat in a day, including **snacks and outside food**",
+          "Medicines you take, and any family history of heart disease or diabetes"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Food questions are a great fit for an **online consultation** with a general physician: share your reports and a typical day of meals, and get a simple, practical plan for your family, including how much oil to use and which grains suit you. (See our guides on cholesterol, diabetes diet, fatty liver, hidden sugar, and heart attack warning signs.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI, US FDA Import Alert 26-04, Rastogi et al. American Journal of Clinical Nutrition 2004, WHO healthy diet guidance). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Har Bharatiya rasoi mein yahi sawaal hain: **kaun sa tel, kaun sa chawal, kaun sa atta?** Aur ek WhatsApp forward kehta hai ki sarson ka tel heart attack karta hai aur \"America mein ban\" hai. Sach dar se zyada kaam ka hai. **Koi ek tel ya anaaj perfect nahi hai.** Sabse zyada maayne rakhta hai **aap kitna tel istemaal karte hain, sahi tel milaana, aur maida ki jagah sabut anaaj chunna**. Yeh guide sarson ke tel ki kahani ke peechhe ka sach, saaf tulna, aur aapke parivaar ke liye aasaan plan deti hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**Sarson ka tel heart attack nahi karta.** America mein ise khaane ke tel ke roop mein **erucic acid** ki wajah se nahi bech sakte, jo mukhya roop se **jaanwaron par zyada dose ke prayog** par aadhaarit hai. Bharat ke research mein sarson ka tel istemaal karne walon mein sunflower tel walon ke mukable dil ki beemari ka khatra **kam** paaya gaya. Sabse swasth tarika: **har vyakti roz tel, ghee aur makhan milakar lagbhag 30 g (6 chammach)**, **do tel milaakar** (jaise sarson ya soyabean ke saath moongphali, rice bran ya til), **talne ka tel baar baar na dohraayein**, aur **vanaspati se bachein**. Anaaj mein **sabut gehun ka atta, millets, aur brown ya ubla (sela) chawal** safed chawal aur maida se zyada chunein."
+      },
+      {
+        "type": "heading",
+        "text": "Sarson Ke Tel Ki Kahani: Sach Kya Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sach:** America ka Food and Drug Administration (FDA) sarson ke tel ko khaane ke tel ke roop mein bechne ki anumati nahi deta. Wahan botal par **\"sirf baahari istemaal ke liye\"** likha hota hai",
+          "**Kyun:** paramparik sarson ke tel mein **erucic acid** (aksar 20 se 40% ya zyada) hota hai. **Chuhon ko zyada maatra** mein dene par erucic acid se dil ki maanspeshi mein charbi jamna aur nuksaan dekha gaya",
+          "**Saabit nahi:** ki sarson ka tel insaanon mein heart attack karta hai. Delhi aur Bengaluru ke ek adhyayan mein sarson ke tel mein khaana banaane walon mein sunflower tel walon ke mukable dil ki beemari ka **lagbhag aadha khatra** paaya gaya",
+          "**Asli fayda:** sarson ke tel mein **omega-3 (alpha-linolenic acid)** bharpoor aur saturated fat kam hota hai",
+          "**Jaayaz saavdhaani:** erucic acid ki wajah se sarson ke tel ko **akela** tel na banaana samajhdaari hai. Bharat mein ab **kam erucic wali sarson** aur **blend** milte hain"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Asli khatra: milawati khula tel",
+        "text": "1998 mein Delhi mein saikdon log **epidemic dropsy** (soojan, saans phoolna, dil ka kamzor hona) se beemar hue. Wajah thi sarson ke tel mein **argemone tel ki milawat**, ek zehreela milawati padaarth, sarson ka tel khud nahi. **FSSAI licence number wala seal band, brand ka tel** khareedein, khule peepe ka tel nahi."
+      },
+      {
+        "type": "heading",
+        "text": "Khaane Ke Tel Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tel",
+          "Kis kaam ka",
+          "Dhyaan dein"
+        ],
+        "rows": [
+          [
+            "Sarson",
+            "Tadka, sabzi, achaar, talna. Omega-3 bharpoor, saturated fat kam",
+            "Erucic acid: kam erucic ya blend chunein, aur doosre tel ke saath milaayein"
+          ],
+          [
+            "Moongphali (groundnut)",
+            "Roz ka khaana aur talna. Zyadatar swasth unsaturated fat",
+            "Omega-3 kam; sarson ya soyabean ke tel ke saath jodein"
+          ],
+          [
+            "Rice bran",
+            "Talna aur roz ka khaana; oryzanol hota hai jo cholesterol mein madad kar sakta hai",
+            "Omega-3 kam; sarson ya soyabean ke tel ke saath jodein"
+          ],
+          [
+            "Til",
+            "Dakshin Bharatiya khaana, chutney; kudrati antioxidants",
+            "Omega-3 kam; tez swaad"
+          ],
+          [
+            "Soyabean",
+            "Roz ka khaana; thoda omega-3",
+            "Zyadatar omega-6; akela istemaal na karein"
+          ],
+          [
+            "Sunflower / safflower",
+            "Halka khaana banaana",
+            "Bahut zyada omega-6, omega-3 lagbhag nahi; sarson ya soyabean ke saath milaana behtar"
+          ],
+          [
+            "Olive (extra virgin)",
+            "Salad, halka bhoonna",
+            "Mehenga, Bharatiya khaane ke liye zaroori nahi; refined \"pomace\" olive tel ka koi khaas fayda nahi"
+          ],
+          [
+            "Nariyal",
+            "Paramparik dakshin Bharatiya khaana, kam maatra mein",
+            "Lagbhag 90% saturated fat; kam rakhein"
+          ],
+          [
+            "Ghee aur makhan",
+            "Swaad ke liye kam maatra (din mein 1 se 2 chammach)",
+            "Saturated fat zyada; roz ki tel ki seema mein ginein"
+          ],
+          [
+            "Palm tel / palmolein",
+            "Zyadatar packet ke snack aur restaurant mein talna",
+            "Saturated fat zyada; isme tale snack kam karein"
+          ],
+          [
+            "Vanaspati / dalda",
+            "Kisi kaam ka nahi",
+            "Industrial trans fat dil ka khatra badhaata hai. Bachein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitna Tel Zyada Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "ICMR-NIN aur FSSAI 2,000 calorie ke khaane ke liye **har vyask ko roz tel, ghee aur makhan milakar lagbhag 30 g** (lagbhag **6 chammach**) ki salah dete hain. Zyadatar Bharatiya gharon mein isse kahin zyada lagta hai. Aasaan jaanch: **4 vyaskon** ke parivaar ko ghee samet **mahine mein sirf lagbhag 3.5 se 4 litre tel** chahiye."
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Tel botal se daalne ki jagah **chammach se naapein**",
+          "**Non-stick ya mote tale ka bartan** istemaal karein jisme kam tel lage",
+          "Zyada baar **bhaap, ubaalna, bhoonna, bake ya air-fry** karein; talna khaas mauke ke liye rakhein",
+          "Sab kuch tel mein pakaane ki jagah **aakhir mein thoda tel se tadka** lagaayein",
+          "**Chhupa tel ginein**: namkeen, biscuit, bhujia, pakode aur restaurant ka khaana"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Samajhdaari Ka Tarika: Tel Milaayein"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kisi ek tel mein sahi santulan nahi hota. ICMR-NIN **tel ko milaakar** istemaal karne ki salah deta hai. Ek aasaan tarika hai **do botal** rakhna aur ek din chhod kar ya alag pakwaanon ke liye istemaal karna:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Jodi",
+          "Kyun kaam karti hai"
+        ],
+        "rows": [
+          [
+            "Sarson + moongphali",
+            "Sarson se omega-3, moongphali se roz ka tikaau tel"
+          ],
+          [
+            "Sarson + rice bran",
+            "Omega-3 aur talne ka achha tel"
+          ],
+          [
+            "Soyabean + til",
+            "Thoda omega-3 aur antioxidants"
+          ],
+          [
+            "Moongphali + soyabean",
+            "Jahan sarson ka tel pasand na ho wahan achha vikalp"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chawal: Kaun Sa Sabse Achha?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Chawal",
+          "Kya jaanein",
+          "Sabse achha istemaal"
+        ],
+        "rows": [
+          [
+            "Safed (polish) chawal",
+            "Sugar sabse tezi se badhaata hai; zyadatar fibre aur B vitamins nikal jaate hain",
+            "Bharpoor daal aur sabzi ke saath sahi maatra mein theek"
+          ],
+          [
+            "Ubla chawal (sela, ukda)",
+            "Chhilke mein aadha paka; zyada B vitamins bachte hain aur sugar thoda dheere badhaata hai",
+            "Roz ke liye achha vikalp, dakshin aur poorvi Bharat mein aam"
+          ],
+          [
+            "Brown chawal",
+            "Choker bacha rehta hai: zyada fibre, magnesium aur B vitamins; sugar par naram",
+            "Diabetes aur vazan control ke liye sabse achha; thoda zyada pakaayein"
+          ],
+          [
+            "Basmati",
+            "Aam safed chawal se aam taur par sugar thoda kam badhaata hai",
+            "Ho sake to brown basmati chunein"
+          ],
+          [
+            "Laal / kaala chawal",
+            "Kudrati antioxidants wala sabut chawal",
+            "Safed chawal ki jagah swasth badlaav"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sugar ke liye chawal ke tips",
+        "text": "Chawal **thaali ka lagbhag ek-chauthai** rakhein, aadhi thaali **sabzi** se bharein, aur **daal, dahi ya koi protein** jodein. Pehle **salad ya sabzi** khaayein. Paka kar **thanda kiya hua chawal** kuch resistant starch banaata hai jo sugar par naram hai (paka chawal fridge mein rakhein aur ek din mein kha lein)."
+      },
+      {
+        "type": "heading",
+        "text": "Atta, Millets Aur Doosre Anaaj"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Anaaj",
+          "Kya jaanein",
+          "Kaise istemaal karein"
+        ],
+        "rows": [
+          [
+            "Sabut gehun ka atta (chakki)",
+            "Choker bacha rehta hai: maida se zyada fibre",
+            "Chokar chhaan kar na nikaalein"
+          ],
+          [
+            "Maida",
+            "Choker aur germ nikal jaate hain; fibre bahut kam",
+            "Kam karein: naan, safed bread, samosa, biscuit"
+          ],
+          [
+            "Ragi (madua)",
+            "Chawal ya gehun se kahin zyada calcium; achha fibre",
+            "Ragi roti, dosa, daliya, har umar ke liye"
+          ],
+          [
+            "Jowar aur bajra",
+            "Fibre zyada; bajra mein iron bharpoor",
+            "Roti, bhakri, khichdi; bajra khaaskar sardi mein"
+          ],
+          [
+            "Chhote millets (kangni, kodo, kutki, saanwa)",
+            "Fibre aur minerals zyada; sugar par naram",
+            "Chawal ki tarah ya upma aur khichdi mein pakaayein"
+          ],
+          [
+            "Oats aur daliya",
+            "Sabut anaaj, naashte ke liye achha",
+            "Saada oats ya daliya, meethe instant packet nahi"
+          ],
+          [
+            "\"Multigrain\" atta",
+            "Utna hi achha jitni uski saamagri",
+            "Label dekhein: pehle sabut anaaj, maida nahi"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dheere badlein**: shuru mein **ek hissa millet aur teen hisse gehun** milaayein, phir badhaayein",
+          "Aasaan pachan ke liye millets aur daal ko **bhigoyein ya khameer uthaayein** (idli, dosa, dhokla)",
+          "Poore protein ke liye **anaaj ke saath daal** khaayein (daal-chawal, khichdi, roti-rajma)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kisse Bachein Ya Kam Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vanaspati, dalda aur \"bakery shortening\"**: trans fat. FSSAI industrial trans fat ko 2% tak seemit karta hai, par isse bachna hi behtar hai",
+          "**Talne ka tel baar baar dohraana**: jo tel **kaala, gaadha, chipchipa ya dhuaan dene** lage usme nuksaandeh padaarth bante hain. Behtar hai dohraayein nahi; zyada se zyada ek baar khaana banaane ke liye, talne ke liye nahi",
+          "**Khula, bina label ka tel**: milawat ka khatra",
+          "**Roz tale snack**: namkeen, pakode, samose, chips",
+          "Roz ke khaane mein **maida wale** bread, biscuit aur bakery items",
+          "**\"Zero cholesterol\" label**: saare paudhon ke tel mein cholesterol zero hota hai; isse kuch pata nahi chalta"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aapke Sawaalon Ke Jawaab"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Jawaab"
+        ],
+        "rows": [
+          [
+            "Sabse achha ek tel kaun sa hai?",
+            "Koi ek sabse achha nahi. Kam maatra mein baari baari do tel kisi bhi ek \"best\" tel se behtar hain"
+          ],
+          [
+            "Ghee faydemand hai ya nuksaandeh?",
+            "Zyadatar logon ke liye kam maatra (din mein 1 se 2 chammach) theek hai. Ise roz ki tel ki seema mein ginein"
+          ],
+          [
+            "Kya kachi ghani (cold-pressed) tel behtar hai?",
+            "Isme kudrati antioxidants aur swaad zyada bachte hain. Phir bhi yeh tel hi hai, isliye maatra ka niyam zyada zaroori hai"
+          ],
+          [
+            "Kya olive tel Bharatiya khaane ke liye sabse achha hai?",
+            "Zaroori nahi. Sarson, moongphali, rice bran ya til ka tel Bharatiya khaane ke liye achha aur sasta hai"
+          ],
+          [
+            "Kya diabetes mein chawal band kar dena chahiye?",
+            "Zaroori nahi. Kam maatra, brown ya sela chawal, aur zyada daal aur sabzi bahut madad karte hain"
+          ],
+          [
+            "Kya millets bachchon ke liye achhe hain?",
+            "Haan. Ragi khaaskar paramparik pehla khaana hai. Inhe parivaar ke roz ke khaane mein shaamil karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Sarson ka tel heart attack karta hai; isliye America ne ban kiya.\"",
+            "America ka niyam jaanwaron par erucic acid ke adhyayan par aadhaarit hai. Bharatiya adhyayan sarson ke tel ko dil ke kam, zyada nahi, khatre se jodte hain"
+          ],
+          [
+            "\"Refined tel paramparik tel se zyada swasth hai.\"",
+            "Refining ashuddhiyan hataati hai par kuch kudrati antioxidants bhi. Maatra aur milaawat zyada maayne rakhti hai"
+          ],
+          [
+            "\"Brown chawal bas rangeen chawal hai.\"",
+            "Brown chawal mein choker bacha rehta hai, jisme zyadatar fibre, vitamins aur minerals hote hain"
+          ],
+          [
+            "\"Millets gareebon ka khaana hai.\"",
+            "Millets sabse poshtik anaajon mein se hain, ab Shree Anna ke naam se badhaawa diya ja raha hai"
+          ],
+          [
+            "\"Mithai mein thoda vanaspati nuksaan nahi karta.\"",
+            "Industrial trans fat thodi maatra mein bhi dil ko nuksaan karta hai. Iski jagah ghee ya tel kam maatra mein lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Doctor Se Salah Leni Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Swasth vyask",
+            "Normal vazan, normal sugar, BP aur cholesterol",
+            "30 g tel ki seema maanein, tel milaayein, sabut anaaj chunein"
+          ],
+          [
+            "🟡 Doctor ko dikhaayein",
+            "High cholesterol, diabetes ya prediabetes, high BP, fatty liver, zyada vazan, ya parivaar mein dil ki beemari ka mazboot itihaas",
+            "Apne liye khaane aur jaanch ke plan ke liye consultation book karein"
+          ],
+          [
+            "🔴 Emergency (108)",
+            "Seene mein dard ya dabaav, baanh, jabde ya peeth tak jaata dard, paseena, achanak saans phoolna",
+            "Abhi 108 call karein. Yeh heart attack ke sanket ho sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapki haal ki **cholesterol (lipid profile), sugar (HbA1c) aur liver** reports",
+          "Aapka **vazan, kamar ka naap aur BP**",
+          "Aapka parivaar mahine mein **kitna tel, ghee aur makhan** istemaal karta hai",
+          "Din bhar mein aam taur par kya khaate hain, **snack aur bahar ka khaana** bhi",
+          "Li ja rahi dawaayein, aur parivaar mein dil ki beemari ya diabetes ka itihaas"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Khaane ke sawaal general physician se **online consultation** ke liye bahut sahi hain: apni reports aur ek din ka khaana share karein, aur apne parivaar ke liye aasaan, kaam ka plan paayein, jaise kitna tel istemaal karein aur kaun sa anaaj aapke liye sahi hai. (Cholesterol, diabetes diet, fatty liver, chhupi cheeni, aur heart attack ke sanket par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI, US FDA Import Alert 26-04, Rastogi et al. American Journal of Clinical Nutrition 2004, WHO healthy diet guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
   }
 ];

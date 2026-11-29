@@ -439,4 +439,5 @@ export const titlesHi = {
   "baby-weight-height-chart-by-month-guide": "Bachche Ka Vazan Aur Lambai Kitni Honi Chahiye? Umar Ke Hisaab Se Chart (0 Se 5 Saal)",
   "baby-poop-colour-what-is-normal-guide": "Bachche Ki Potty Ka Rang: Kya Normal Hai Aur Kab Chinta Karein",
   "fever-after-vaccination-baby-what-to-do-guide": "Teeka Lagne Ke Baad Bachche Ko Bukhaar: Kya Normal Hai Aur Kya Karein",
+  "best-cooking-oil-rice-grains-indian-food-mustard-oil-guide": "Khaane Ke Liye Sabse Achha Tel, Chawal Aur Atta Kaun Sa? (Kya Sarson Ka Tel Nuksaan Karta Hai?)",
 };

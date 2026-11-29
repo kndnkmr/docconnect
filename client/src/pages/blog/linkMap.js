@@ -190,4 +190,11 @@ export const INTERNAL_LINKS = {
   'poop colour': 'baby-poop-colour-what-is-normal-guide',
   'fever after vaccination': 'fever-after-vaccination-baby-what-to-do-guide',
   'fever after a vaccine': 'fever-after-vaccination-baby-what-to-do-guide',
+  'mustard oil': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'cooking oil': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'cooking oils': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'sarson ka tel': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'brown rice': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'parboiled rice': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'vanaspati': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
 };
