@@ -579,6 +579,8 @@ function BlogArticle({ defaultLang = 'en' }) {
   if (!article) {
     return (
       <div className="container mx-auto px-4 py-16 text-center">
+        {/* Tell Google this address has no page (avoids "Soft 404"). */}
+        <Helmet><title>Page not found | ProMedicoz</title><meta name="robots" content="noindex, follow" /></Helmet>
         <h1 className="text-2xl font-bold text-gray-800">Article not found</h1>
         <Link to="/blog" className="text-primary-600 hover:underline mt-4 inline-block">← Back to blog</Link>
       </div>

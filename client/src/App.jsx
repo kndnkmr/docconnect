@@ -21,6 +21,7 @@ import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 // Navigate = redirects to another route
 
 import { Toaster } from 'react-hot-toast';
+import { Helmet } from 'react-helmet-async';
 // Toaster = renders toast notifications (popup messages)
 
 import { useAuth } from './context/AuthContext';
@@ -294,6 +295,8 @@ function App() {
             element={
               <div className="flex items-center justify-center min-h-[60vh]">
                 <div className="text-center">
+                  {/* Unknown address: tell Google there is no page here. */}
+                  <Helmet><title>Page not found | ProMedicoz</title><meta name="robots" content="noindex, follow" /></Helmet>
                   <h1 className="text-4xl font-bold text-gray-800 mb-4">404</h1>
                   <p className="text-gray-600 mb-4">Page not found</p>
                   <a href="/" className="text-primary-600 hover:underline">

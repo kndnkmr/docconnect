@@ -14,6 +14,7 @@ import { useParams, Link } from 'react-router-dom';
 import { doctorAPI, reviewAPI, availabilityAPI, getUploadUrl } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import SEO from '../components/SEO';
+import { Helmet } from 'react-helmet-async';
 import { DoctorSchema } from '../components/StructuredData';
 import VerifiedBadge from '../components/VerifiedBadge';
 import { formatDoctorName } from '../utils/formatName';
@@ -307,6 +308,8 @@ function DoctorProfile({ clinicMode = false }) {
     return (
       <div className="flex items-center justify-center min-h-[60vh]">
         <div className="text-center">
+          {/* Tell Google this address has no page (avoids "Soft 404"). */}
+          <Helmet><title>Page not found | ProMedicoz</title><meta name="robots" content="noindex, follow" /></Helmet>
           <div className="text-5xl mb-4">😕</div>
           <h2 className="text-2xl font-bold text-gray-800">{t.notFoundTitle}</h2>
           <p className="text-gray-600 mt-2">{t.notFoundMsg}</p>

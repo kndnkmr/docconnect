@@ -1548,6 +1548,20 @@ async function main() {
     process.exit(1);
   }
 
+  // A real "not found" page. Vercel serves dist/404.html with HTTP status 404
+  // for addresses that have no file and no rewrite (unknown /blog/... URLs,
+  // see vercel.json). Before this, every unknown URL answered "200 OK" with
+  // the home page title, which Google reports as "Soft 404". No canonical,
+  // and noindex, so it can never be indexed.
+  {
+    const nf = applyMeta(template, {
+      path: '/404',
+      title: 'Page not found',
+      description: 'This page does not exist on ProMedicoz. Find verified doctors, health guides and free tools from the home page.',
+      noindex: true,
+    });
+    await writeFile(join(DIST, '404.html'), nf.html.replace(/\s*<link rel="canonical"[^>]*>/, ''), 'utf8');
+  }
   // Regenerate sitemap.xml from the same route list, so it always matches the
   // pages we actually ship (Vite already copied public/sitemap.xml into dist;
   // this overwrites it with the up-to-date one).
