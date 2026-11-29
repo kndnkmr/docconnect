@@ -47665,5 +47665,803 @@ export const articles = [
         "text": "Yeh trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI, US FDA Import Alert 26-04, Rastogi et al. American Journal of Clinical Nutrition 2004, WHO healthy diet guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
       }
     ]
+  },
+  {
+    "slug": "safe-cooking-utensils-aluminium-non-stick-steel-iron-guide",
+    "title": "Which Cooking Utensils Are Safe? Aluminium, Non-Stick, Steel, Iron and Clay Compared",
+    "description": "Does aluminium cause Alzheimer's? Is non-stick toxic? The facts on aluminium, non-stick, steel, iron, copper, clay and plastic, and simple rules for a safe kitchen.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-01",
+    "readTime": "9 min",
+    "image": "🍳",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Throw out your aluminium cooker, it causes Alzheimer's.\" \"Non-stick pans give you cancer.\" Messages like these make families replace whole kitchens. The real picture is calmer: **most utensils are safe when used the right way**, and a few simple habits matter far more than the metal itself. This guide compares the common Indian utensils and tells you what to keep, what to replace, and how to use each one safely."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Aluminium is not proven to cause Alzheimer's**, but it can leach a little into **sour or salty food**, so avoid cooking or storing tamarind, tomato or pickles in plain aluminium for long. **Non-stick is safe at normal cooking heat**; just **do not heat it empty on high flame**, and replace it when the coating **scratches or peels**. **Stainless steel** is the best all-rounder, an **iron kadhai adds useful iron**, and **unlined copper or brass** should not be used for cooking sour food. **Do not heat food in plastic**."
+      },
+      {
+        "type": "heading",
+        "text": "Utensils Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Utensil",
+          "Good for",
+          "Use it safely"
+        ],
+        "rows": [
+          [
+            "Stainless steel",
+            "Almost everything. Does not react with food",
+            "Choose good quality (often marked 304 or 18/8). Fine for daily use"
+          ],
+          [
+            "Iron (kadhai, tawa)",
+            "Sabzi, roti, frying. Adds a little iron to food, which helps many Indian women and children",
+            "Do not store sour food in it; dry and oil it to stop rust"
+          ],
+          [
+            "Aluminium (cooker, patila)",
+            "Boiling, dal, rice",
+            "Avoid long cooking or storing sour or salty food; replace badly pitted, worn vessels. Hard-anodised aluminium leaches less"
+          ],
+          [
+            "Non-stick (PTFE / Teflon)",
+            "Dosa, omelette, low-oil cooking",
+            "Medium heat only, never heat empty; use wooden spatulas; replace when scratched or peeling"
+          ],
+          [
+            "Copper (tamba)",
+            "Storing drinking water",
+            "For cooking, only with a tin lining (kalai). Do not keep sour food or curd in plain copper"
+          ],
+          [
+            "Brass (peetal)",
+            "Traditional cooking with kalai",
+            "Get the kalai redone when it wears off"
+          ],
+          [
+            "Clay (mitti)",
+            "Dahi, curries, water pots",
+            "Buy unglazed or from trusted makers; some cheap glazes contain lead"
+          ],
+          [
+            "Glass and ceramic",
+            "Microwave heating, baking, storage",
+            "Use microwave-safe dishes; avoid sudden temperature shocks"
+          ],
+          [
+            "Plastic",
+            "Storing cold, dry food",
+            "Do not heat or microwave food in plastic, or pour hot food into plastic"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Aluminium Question"
+      },
+      {
+        "type": "list",
+        "items": [
+          "The idea that aluminium pots cause **Alzheimer's disease** came from studies decades ago. Later research **has not shown a link** from cookware",
+          "Most of the aluminium we take in comes from **food and water**, not pots, and the body passes most of it out through the kidneys",
+          "Leaching rises with **sour (tamarind, tomato, lemon, kokum), salty, and long-cooked** food, and with **old, pitted** vessels",
+          "**People with kidney disease** should be more careful and prefer steel",
+          "**Aluminium foil**: fine for short wrapping, but avoid wrapping hot, sour or salty food in foil for hours"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Non-Stick: What Is Real"
+      },
+      {
+        "type": "list",
+        "items": [
+          "The coating (PTFE, often called Teflon) is **stable at normal cooking temperatures**",
+          "It can give off fumes above about **260°C**, which happens when an **empty pan is left on high flame** for several minutes",
+          "An older chemical used in making it (**PFOA**) has been **phased out** by major makers",
+          "If flakes are swallowed they pass through the body, but a **scratched or peeling pan should be replaced**",
+          "Keep birds away from the kitchen when cooking with non-stick on high heat; they are very sensitive to fumes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Plastic and the Microwave"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Heat food in **glass, ceramic or steel** (steel not in the microwave), not in plastic boxes",
+          "Do not pour **hot dal, tea or oil** into plastic containers or polythene bags",
+          "Do not reuse **single-use bottles** for hot water",
+          "Use **wooden or steel spoons** for cooking instead of plastic ones",
+          "Throw away plastic containers that are **cracked, cloudy or scratched**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Aluminium cookers cause Alzheimer's.\"",
+            "Research has not shown this. Just avoid long-cooking or storing sour food in plain aluminium"
+          ],
+          [
+            "\"Non-stick pans cause cancer.\"",
+            "Not when used at normal heat. Avoid overheating an empty pan and replace damaged ones"
+          ],
+          [
+            "\"Copper vessels are good for cooking everything.\"",
+            "Plain copper reacts with sour food. Use it for water, or cook only in tin-lined (kalai) copper"
+          ],
+          [
+            "\"Clay pots are always the healthiest.\"",
+            "Good if unglazed or safely glazed. Some cheap glazes contain lead"
+          ],
+          [
+            "\"Cooking in an iron kadhai is old-fashioned.\"",
+            "It is one of the easiest ways to add iron to the family diet"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Extra Careful"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most families",
+            "Healthy adults and children",
+            "Follow the simple rules above; no need to replace good utensils"
+          ],
+          [
+            "🟡 Ask your doctor",
+            "Kidney disease (aluminium), iron overload conditions (iron cookware), nickel allergy (some steel), or pregnancy with worries about lead from clay or old utensils",
+            "Book a consultation to choose what suits you"
+          ],
+          [
+            "🔴 Urgent",
+            "Cough, fever, chills or breathlessness after an empty non-stick pan overheated in a closed kitchen, or a child swallowing something from a damaged utensil and choking",
+            "Get fresh air and see a doctor today; call 108 for breathing trouble"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Which **utensils** you use most and for what",
+          "Any **kidney, liver or blood** condition",
+          "Recent **blood reports** (haemoglobin, iron, kidney function)",
+          "**Symptoms** you are worried about and when they started",
+          "Whether you are **pregnant or have young children**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Kitchen worries are easy to sort out in an **online consultation** with a general physician: the doctor can tell you which cautions apply to your family, especially with kidney disease, pregnancy or anaemia. (See our guides on cooking oils, rice and atta, iron deficiency anaemia, ultra-processed foods, and reading food labels.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Health Canada, Singapore Food Agency, US FDA, Alzheimer's research reviews, FSSAI). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Aluminium ka cooker phenk do, isse Alzheimer's hota hai.\" \"Non-stick se cancer hota hai.\" Aise messages se parivaar poori rasoi badal dete hain. Asli tasveer shaant hai: **sahi tarike se istemaal karne par zyadatar bartan surakshit hain**, aur kuch aasaan aadatein dhaatu se kahin zyada maayne rakhti hain. Yeh guide Bharatiya rasoi ke aam bartanon ki tulna karti hai aur batati hai kya rakhein, kya badlein, aur har ek ko surakshit kaise istemaal karein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**Aluminium se Alzheimer's saabit nahi hai**, par **khatte ya namkeen khaane** mein yeh thoda ghul sakta hai, isliye imli, tamatar ya achaar saade aluminium mein der tak na pakaayein na rakhein. **Normal aanch par non-stick surakshit hai**; bas **khaali bartan tez aanch par garam na karein**, aur parat **ghis jaaye ya utarne lage** to badal dein. **Stainless steel** sabse achha har-kaam ka bartan hai, **lohe ki kadhai kaam ka iron jodti hai**, aur **bina kalai ke taambe ya peetal** mein khatta khaana na pakaayein. **Plastic mein khaana garam na karein**."
+      },
+      {
+        "type": "heading",
+        "text": "Bartanon Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Bartan",
+          "Kis kaam ka",
+          "Surakshit istemaal"
+        ],
+        "rows": [
+          [
+            "Stainless steel",
+            "Lagbhag sab kuch. Khaane se reaction nahi karta",
+            "Achhi quality chunein (aksar 304 ya 18/8 likha hota hai). Roz ke liye theek"
+          ],
+          [
+            "Loha (kadhai, tawa)",
+            "Sabzi, roti, talna. Khaane mein thoda iron jodta hai, jo kai Bharatiya mahilaon aur bachchon ke kaam aata hai",
+            "Isme khatta khaana na rakhein; jang se bachaane ke liye sukha kar tel lagaayein"
+          ],
+          [
+            "Aluminium (cooker, patila)",
+            "Ubaalna, daal, chawal",
+            "Khatta ya namkeen khaana der tak pakaane ya rakhne se bachein; bahut ghise, gaddhe wale bartan badlein. Hard-anodised aluminium kam ghulta hai"
+          ],
+          [
+            "Non-stick (PTFE / Teflon)",
+            "Dosa, omelette, kam tel ka khaana",
+            "Sirf madhyam aanch, khaali kabhi garam na karein; lakdi ka chamcha; ghisne ya utarne par badlein"
+          ],
+          [
+            "Taamba",
+            "Peene ka paani rakhna",
+            "Pakaane ke liye sirf kalai wala. Saade taambe mein khatta khaana ya dahi na rakhein"
+          ],
+          [
+            "Peetal",
+            "Kalai ke saath paramparik khaana",
+            "Kalai utar jaaye to dobara karwaayein"
+          ],
+          [
+            "Mitti",
+            "Dahi, curry, paani ke matke",
+            "Bina glaze wale ya bharosemand banaane wale se lein; kuch saste glaze mein lead hota hai"
+          ],
+          [
+            "Kaanch aur ceramic",
+            "Microwave mein garam karna, baking, rakhna",
+            "Microwave-safe bartan istemaal karein; achanak garam-thanda na karein"
+          ],
+          [
+            "Plastic",
+            "Thanda, sookha khaana rakhna",
+            "Plastic mein khaana garam ya microwave na karein, na garam khaana plastic mein daalein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aluminium Ka Sawaal"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Aluminium ke bartan se **Alzheimer's** ka vichaar dashakon pehle ke adhyayanon se aaya. Baad ke research mein bartanon se **koi sambandh nahi dikha**",
+          "Hum jo aluminium lete hain uska zyadatar hissa **khaane aur paani** se aata hai, bartanon se nahi, aur shareer zyadatar ko kidney ke zariye nikaal deta hai",
+          "**Khatte (imli, tamatar, nimbu, kokum), namkeen, aur der tak pake** khaane mein, aur **purane, gaddhe wale** bartanon mein zyada ghulta hai",
+          "**Kidney ki beemari wale** zyada saavdhaan rahein aur steel chunein",
+          "**Aluminium foil**: thodi der lapetne ke liye theek, par garam, khatta ya namkeen khaana ghanton tak foil mein na lapetein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Non-Stick: Sach Kya Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Parat (PTFE, aksar Teflon kehte hain) **normal aanch par sthir** rehti hai",
+          "Lagbhag **260°C** se upar isse dhuaan nikal sakta hai, jo tab hota hai jab **khaali bartan kai minute tez aanch par** chhod diya jaaye",
+          "Ise banaane mein istemaal hone wala ek purana chemical (**PFOA**) bade nirmaataon ne **band** kar diya hai",
+          "Parat ke tukde nigal liye jaayein to shareer se nikal jaate hain, par **ghisa ya utarta bartan badal dena chahiye**",
+          "Tez aanch par non-stick mein pakaate samay paltu panchhiyon ko rasoi se door rakhein; woh dhuaan ke prati bahut sanvedansheel hote hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Plastic Aur Microwave"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Khaana plastic dibbe mein nahi, **kaanch, ceramic ya steel** mein garam karein (steel microwave mein nahi)",
+          "**Garam daal, chai ya tel** plastic ke dibbe ya polythene mein na daalein",
+          "**Ek baar wali botal** garam paani ke liye dobara istemaal na karein",
+          "Pakaane ke liye plastic ki jagah **lakdi ya steel ke chamche** lein",
+          "**Tooti, dhundhli ya ghisi** plastic ki dibbiyan phenk dein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Aluminium ke cooker se Alzheimer's hota hai.\"",
+            "Research mein yeh nahi dikha. Bas saade aluminium mein khatta khaana der tak na pakaayein na rakhein"
+          ],
+          [
+            "\"Non-stick se cancer hota hai.\"",
+            "Normal aanch par nahi. Khaali bartan zyada garam karne se bachein aur kharaab bartan badlein"
+          ],
+          [
+            "\"Taambe ke bartan har cheez pakaane ke liye achhe hain.\"",
+            "Saada taamba khatte khaane se reaction karta hai. Ise paani ke liye istemaal karein, ya sirf kalai wale taambe mein pakaayein"
+          ],
+          [
+            "\"Mitti ke bartan hamesha sabse swasth hain.\"",
+            "Bina glaze ya surakshit glaze wale achhe hain. Kuch saste glaze mein lead hota hai"
+          ],
+          [
+            "\"Lohe ki kadhai mein pakaana purani baat hai.\"",
+            "Parivaar ke khaane mein iron jodne ke sabse aasaan tarikon mein se ek hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Zyada Saavdhaan Rehna Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadatar parivaar",
+            "Swasth vyask aur bachche",
+            "Upar ke aasaan niyam maanein; achhe bartan badalne ki zaroorat nahi"
+          ],
+          [
+            "🟡 Doctor se poochhein",
+            "Kidney ki beemari (aluminium), iron zyada jamne ki beemari (lohe ke bartan), nickel allergy (kuch steel), ya pregnancy mein mitti ya purane bartanon se lead ki chinta",
+            "Apne liye sahi chunne ke liye consultation book karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Band rasoi mein khaali non-stick zyada garam hone ke baad khaansi, bukhaar, kaanpna ya saans phoolna, ya bachche ka kharaab bartan se kuch nigal kar ghutna",
+            "Taazi hawa mein jaayein aur aaj hi doctor ko dikhaayein; saans ki takleef mein 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Kaun se **bartan** sabse zyada aur kis kaam ke liye istemaal karte hain",
+          "Koi **kidney, liver ya khoon** ki beemari",
+          "Haal ki **khoon ki reports** (haemoglobin, iron, kidney function)",
+          "Jin **lakshanon** ki chinta hai aur woh kab shuru hue",
+          "Kya aap **pregnant hain ya ghar mein chhote bachche** hain"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Rasoi ki chintaayein general physician se **online consultation** mein aasaani se suljhaayi ja sakti hain: doctor bata sakte hain ki kaun si saavdhaani aapke parivaar par laagu hoti hai, khaaskar kidney ki beemari, pregnancy ya khoon ki kami mein. (Khaane ke tel, chawal aur atta, iron ki kami, ultra-processed foods, aur food label padhne par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Health Canada, Singapore Food Agency, US FDA, Alzheimer's research reviews, FSSAI) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide",
+    "title": "Sugar, Jaggery, Honey or Sweeteners: Which Is Really Healthier?",
+    "description": "Is gud healthier than sugar? Is honey safe for diabetes? Are sweeteners like aspartame and stevia harmful? A clear comparison and how much sweet is safe a day.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-01",
+    "readTime": "8 min",
+    "image": "🍯",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many families switch from white sugar to **gud, honey, brown sugar or \"sugar-free\" tablets** to be healthier, especially when someone has diabetes. Some of these swaps help a little; others are just sugar with a better reputation. This guide compares them honestly, explains the aspartame news, and tells you how much sweetness is safe in a day."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Jaggery, honey, brown sugar, coconut sugar and date syrup are all mostly sugar.** They **raise blood sugar almost like white sugar** and have the same calories; their extra minerals are tiny amounts. The real goal is to **eat less of all of them**: ICMR-NIN advises **no more than about 25 g (5 teaspoons) of added sugar a day** for adults. **Approved sweeteners** (stevia, sucralose, aspartame) are **safe within limits** and can help people with diabetes cut sugar, but WHO advises **not to rely on them for weight loss**. **Never give honey to a baby under 1 year**."
+      },
+      {
+        "type": "heading",
+        "text": "The Sweeteners Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sweetener",
+          "What it really is",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "White sugar",
+            "Pure sucrose; calories with no nutrients",
+            "Limit to the daily cap"
+          ],
+          [
+            "Jaggery (gud)",
+            "Unrefined cane sugar; mostly sucrose with small amounts of iron and minerals",
+            "Slightly better than sugar, but still sugar. Not a diabetes food"
+          ],
+          [
+            "Honey",
+            "Natural sugars (fructose and glucose) with traces of antioxidants",
+            "Same rule as sugar. Not for babies under 1 year"
+          ],
+          [
+            "Brown sugar",
+            "White sugar with a little molasses added back",
+            "No real advantage"
+          ],
+          [
+            "Coconut sugar, date syrup, khandsari",
+            "Less refined sugars",
+            "Still sugar; use in the same small amounts"
+          ],
+          [
+            "Stevia",
+            "Plant-based sweetener with almost no calories",
+            "Safe within limits; useful for diabetes"
+          ],
+          [
+            "Sucralose, aspartame",
+            "Artificial sweeteners with almost no calories",
+            "Safe within limits; avoid aspartame if you have phenylketonuria"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Sweet Is Safe a Day?"
+      },
+      {
+        "type": "paragraph",
+        "text": "ICMR-NIN suggests **no more than about 25 g of added sugar a day** for an adult, about **5 teaspoons**, counting sugar, gud and honey together. **Children under 2 should have no added sugar.** A single glass of packaged juice or a cold drink can contain more than the whole day's limit."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chai**: 2 cups with 2 teaspoons each already uses most of the day's limit",
+          "**Mithai**: one gulab jamun or 2 pieces of barfi can hold 3 to 5 teaspoons",
+          "**Packaged juice, cold drinks, flavoured milk and energy drinks**: often 5 to 10 teaspoons per bottle",
+          "**Biscuits, breakfast cereals, ketchup, flavoured yoghurt**: hidden sugar adds up"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sweeteners: The Aspartame News"
+      },
+      {
+        "type": "list",
+        "items": [
+          "In 2023 the WHO cancer agency (IARC) called aspartame **\"possibly carcinogenic\"**, a category based on **limited evidence**",
+          "At the same time, WHO's food additive experts (JECFA) said the **safe daily limit stays at 40 mg per kg of body weight**. An adult would need many cans of diet drink every day to cross it",
+          "WHO also advises **not to use non-sugar sweeteners to lose weight**, because long-term studies did not show lasting weight loss",
+          "For **people with diabetes**, an approved sweetener in tea is a reasonable step while **slowly reducing sweetness** altogether"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Easy Ways to Cut Sugar"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Reduce slowly**: half a teaspoon less in chai each week; taste buds adjust in a few weeks",
+          "Choose **whole fruit** instead of juice; the fibre slows the sugar down",
+          "Sweeten with **fruit, dates or raisins** in small amounts in kheer, porridge or halwa",
+          "Keep mithai for **festivals and occasions**, not daily",
+          "**Read labels**: sugar hides as glucose, fructose, corn syrup, maltodextrin and invert sugar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Gud is healthy, so I can eat as much as I like.\"",
+            "Gud is still about 70 to 85% sugar. It raises blood sugar and adds the same calories"
+          ],
+          [
+            "\"Honey is safe for diabetes.\"",
+            "Honey raises blood sugar too. People with diabetes should count it like sugar"
+          ],
+          [
+            "\"Sugar-free sweets are free to eat.\"",
+            "They often have plenty of fat, maida and calories, and can still raise sugar"
+          ],
+          [
+            "\"Sweeteners cause cancer.\"",
+            "Approved sweeteners are considered safe within the daily limits set by experts"
+          ],
+          [
+            "\"Eating sugar directly causes diabetes.\"",
+            "Diabetes has many causes, but too much sugar adds weight and raises the risk"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Healthy adults",
+            "Normal weight and sugar levels",
+            "Keep added sugar under about 5 teaspoons a day"
+          ],
+          [
+            "🟡 See a doctor",
+            "Diabetes or prediabetes, overweight, fatty liver, high triglycerides, or children who drink a lot of sweet drinks",
+            "Book a consultation for a personal plan and tests"
+          ],
+          [
+            "🔴 Urgent",
+            "Very high sugar readings with extreme thirst, vomiting, drowsiness or confusion, or a person with diabetes who is sweaty, shaky and confused (low sugar)",
+            "Get medical help now; give sugar for suspected low sugar if they can swallow, and call 108 if they are confused or unconscious"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **sugar reports** (fasting, after food, HbA1c)",
+          "How many **teaspoons of sugar, gud or honey** you use in a day",
+          "**Sweet drinks, mithai and packaged snacks** in a usual week",
+          "Your **weight and waist** size",
+          "Medicines for diabetes, and any low-sugar episodes"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Cutting sugar is easier with a plan. An **online consultation** with a general physician can look at your reports, check whether you are at risk of diabetes, and suggest practical swaps for your family. (See our guides on hidden sugar, the diabetes diet, prediabetes, cooking oils and grains, and how to read a food label.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO guideline on non-sugar sweeteners (2023), WHO and IARC/JECFA aspartame assessment (2023), FSSAI). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Kai parivaar swasth rehne ke liye safed cheeni ki jagah **gud, shahad, brown sugar ya \"sugar-free\" goliyan** lene lagte hain, khaaskar jab kisi ko diabetes ho. Inmein se kuch badlaav thoda madad karte hain; baaki bas achhi chhavi wali cheeni hain. Yeh guide inki imaandaar tulna karti hai, aspartame ki khabar samjhaati hai, aur batati hai din mein kitna meetha surakshit hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**Gud, shahad, brown sugar, nariyal cheeni aur khajoor syrup sab zyadatar cheeni hi hain.** Yeh **blood sugar lagbhag safed cheeni jitna hi badhaate** hain aur calorie bhi utni hi hain; inke extra minerals bahut thodi maatra mein hote hain. Asli lakshya hai **sabko kam khaana**: ICMR-NIN vyaskon ko **roz lagbhag 25 g (5 chammach) se zyada added sugar nahi** lene ki salah deta hai. **Manzoor sweetener** (stevia, sucralose, aspartame) **seema mein surakshit** hain aur diabetes walon ko cheeni kam karne mein madad kar sakte hain, par WHO **vazan ghataane ke liye inpar nirbhar na rehne** ki salah deta hai. **1 saal se chhote bachche ko kabhi shahad na dein**."
+      },
+      {
+        "type": "heading",
+        "text": "Meethe Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Meetha",
+          "Asal mein kya hai",
+          "Faisla"
+        ],
+        "rows": [
+          [
+            "Safed cheeni",
+            "Shuddh sucrose; calorie par koi poshan nahi",
+            "Roz ki seema tak rakhein"
+          ],
+          [
+            "Gud",
+            "Bina saaf kiya ganne ka meetha; zyadatar sucrose, thoda iron aur minerals",
+            "Cheeni se thoda behtar, par phir bhi cheeni. Diabetes ka khaana nahi"
+          ],
+          [
+            "Shahad",
+            "Kudrati sugar (fructose aur glucose) ke saath thode antioxidants",
+            "Cheeni wala hi niyam. 1 saal se chhote bachchon ke liye nahi"
+          ],
+          [
+            "Brown sugar",
+            "Safed cheeni mein thoda molasses waapas milaaya hua",
+            "Koi asli fayda nahi"
+          ],
+          [
+            "Nariyal cheeni, khajoor syrup, khandsari",
+            "Kam saaf ki gayi cheeni",
+            "Phir bhi cheeni; utni hi kam maatra mein lein"
+          ],
+          [
+            "Stevia",
+            "Paudhe se bana, lagbhag bina calorie ka sweetener",
+            "Seema mein surakshit; diabetes mein kaam ka"
+          ],
+          [
+            "Sucralose, aspartame",
+            "Lagbhag bina calorie ke banaavti sweetener",
+            "Seema mein surakshit; phenylketonuria ho to aspartame se bachein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Din Mein Kitna Meetha Surakshit Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "ICMR-NIN vyask ke liye **roz lagbhag 25 g se zyada added sugar nahi**, yaani lagbhag **5 chammach**, ki salah deta hai, cheeni, gud aur shahad sab milakar. **2 saal se chhote bachchon ko koi added sugar nahi.** Packet ke juice ya cold drink ka ek glass poore din ki seema se zyada ho sakta hai."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chai**: 2-2 chammach ke saath 2 cup hi din ki zyadatar seema le lete hain",
+          "**Mithai**: ek gulab jamun ya barfi ke 2 tukde mein 3 se 5 chammach ho sakti hai",
+          "**Packet juice, cold drink, flavoured doodh aur energy drink**: aksar har botal mein 5 se 10 chammach",
+          "**Biscuit, breakfast cereal, ketchup, flavoured dahi**: chhupi cheeni jud jaati hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sweetener: Aspartame Ki Khabar"
+      },
+      {
+        "type": "list",
+        "items": [
+          "2023 mein WHO ki cancer agency (IARC) ne aspartame ko **\"shayad cancer karne wala\"** kaha, jo **seemit saboot** par aadhaarit shreni hai",
+          "Usi samay WHO ke food additive vishesh-gyon (JECFA) ne kaha ki **surakshit roz ki seema 40 mg prati kg shareer vazan hi rahegi**. Vyask ko ise paar karne ke liye roz kai cane diet drink peena padega",
+          "WHO yeh bhi salah deta hai ki **vazan ghataane ke liye bina-cheeni wale sweetener na lein**, kyunki lambe adhyayanon mein sthaayi vazan ghatna nahi dikha",
+          "**Diabetes walon** ke liye chai mein manzoor sweetener ek theek kadam hai, saath mein **dheere dheere meetha hi kam** karte hue"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cheeni Kam Karne Ke Aasaan Tarike"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Dheere kam karein**: har hafte chai mein aadhi chammach kam; kuch hafton mein swaad aadat daal leta hai",
+          "Juice ki jagah **sabut phal** chunein; fibre sugar ko dheema karta hai",
+          "Kheer, daliya ya halwe mein thodi maatra mein **phal, khajoor ya kishmish** se meetha karein",
+          "Mithai **tyohaar aur khaas mauke** ke liye rakhein, roz ke liye nahi",
+          "**Label padhein**: cheeni glucose, fructose, corn syrup, maltodextrin aur invert sugar ke naam se chhupi hoti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Gud swasth hai, to jitna chaahe kha sakte hain.\"",
+            "Gud mein phir bhi lagbhag 70 se 85% cheeni hoti hai. Yeh blood sugar badhaata hai aur calorie bhi utni hi"
+          ],
+          [
+            "\"Diabetes mein shahad surakshit hai.\"",
+            "Shahad bhi blood sugar badhaata hai. Diabetes wale ise cheeni ki tarah ginein"
+          ],
+          [
+            "\"Sugar-free mithai jitni chaahe kha sakte hain.\"",
+            "Inmein aksar bharpoor fat, maida aur calorie hoti hai, aur yeh phir bhi sugar badha sakti hain"
+          ],
+          [
+            "\"Sweetener se cancer hota hai.\"",
+            "Manzoor sweetener vishesh-gyon ki tay roz ki seema mein surakshit maane jaate hain"
+          ],
+          [
+            "\"Cheeni khaane se seedha diabetes hota hai.\"",
+            "Diabetes ki kai wajahein hain, par zyada cheeni vazan badhaati hai aur khatra badhaati hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Salah Leni Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Swasth vyask",
+            "Normal vazan aur sugar level",
+            "Added sugar roz lagbhag 5 chammach se kam rakhein"
+          ],
+          [
+            "🟡 Doctor ko dikhaayein",
+            "Diabetes ya prediabetes, zyada vazan, fatty liver, high triglycerides, ya bachche jo bahut meethe drink peete hain",
+            "Apne plan aur jaanch ke liye consultation book karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Bahut zyada sugar reading ke saath tez pyaas, ulti, susti ya confusion, ya diabetes wala vyakti jo paseene mein, kaanpta aur confused ho (kam sugar)",
+            "Abhi madad lein; kam sugar ka shaq ho aur nigal sake to cheeni dein, aur confused ya behosh ho to 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapki **sugar reports** (fasting, khaane ke baad, HbA1c)",
+          "Din mein kitne **chammach cheeni, gud ya shahad** lete hain",
+          "Aam hafte mein **meethe drink, mithai aur packet ke snack**",
+          "Aapka **vazan aur kamar** ka naap",
+          "Diabetes ki dawaayein, aur kabhi sugar kam hone ki ghatna"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Plan ho to cheeni kam karna aasaan hai. General physician se **online consultation** aapki reports dekh sakta hai, diabetes ka khatra jaanch sakta hai, aur parivaar ke liye kaam ke badlaav suggest kar sakta hai. (Chhupi cheeni, diabetes diet, prediabetes, khaane ke tel aur anaaj, aur food label padhne par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO guideline on non-sugar sweeteners (2023), WHO and IARC/JECFA aspartame assessment (2023), FSSAI) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
   }
 ];

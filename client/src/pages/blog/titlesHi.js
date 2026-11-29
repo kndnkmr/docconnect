@@ -440,4 +440,6 @@ export const titlesHi = {
   "baby-poop-colour-what-is-normal-guide": "Bachche Ki Potty Ka Rang: Kya Normal Hai Aur Kab Chinta Karein",
   "fever-after-vaccination-baby-what-to-do-guide": "Teeka Lagne Ke Baad Bachche Ko Bukhaar: Kya Normal Hai Aur Kya Karein",
   "best-cooking-oil-rice-grains-indian-food-mustard-oil-guide": "Khaane Ke Liye Sabse Achha Tel, Chawal Aur Atta Kaun Sa? (Kya Sarson Ka Tel Nuksaan Karta Hai?)",
+  "safe-cooking-utensils-aluminium-non-stick-steel-iron-guide": "Khaana Banaane Ke Liye Kaun Se Bartan Surakshit Hain? Aluminium, Non-Stick, Steel, Lohe Aur Mitti Ki Tulna",
+  "sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide": "Cheeni, Gud, Shahad Ya Sweetener: Sach Mein Kaun Sa Behtar Hai?",
 };

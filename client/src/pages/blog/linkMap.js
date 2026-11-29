@@ -197,4 +197,13 @@ export const INTERNAL_LINKS = {
   'brown rice': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
   'parboiled rice': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
   'vanaspati': 'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'non-stick': 'safe-cooking-utensils-aluminium-non-stick-steel-iron-guide',
+  'aluminium utensils': 'safe-cooking-utensils-aluminium-non-stick-steel-iron-guide',
+  'cooking utensils': 'safe-cooking-utensils-aluminium-non-stick-steel-iron-guide',
+  'iron kadhai': 'safe-cooking-utensils-aluminium-non-stick-steel-iron-guide',
+  'jaggery': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
+  'artificial sweeteners': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
+  'sweeteners': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
+  'aspartame': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
+  'stevia': 'sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide',
 };
