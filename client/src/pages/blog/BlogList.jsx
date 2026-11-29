@@ -17,6 +17,7 @@ import { trackEvent } from '../../components/Analytics';
 import { useLang } from '../../context/LangContext';
 import VoiceSearch, { isVoiceSupported } from '../../components/VoiceSearch';
 import { searchArticles } from '../../utils/blogSearch';
+import { KITCHEN_SLUGS } from './kitchenArticles';
 import { getContinue, getSaved } from '../../utils/blogReading';
 // Fetch-ahead helpers, themselves loaded after the list has shown (the map of
 // all article files is ~12 KB; the list's first paint shouldn't wait for it).
@@ -59,11 +60,16 @@ const CATEGORIES = [
   { key: 'general', en: 'General & Wellness', hi: 'सामान्य स्वास्थ्य', icon: '🩺', specs: ['General Physician'] },
 ];
 const catOf = (spec) => CATEGORIES.find((c) => c.specs && c.specs.includes(spec));
+// "Kitchen & Food" groups articles by slug, not specialty, so each card
+// still shows its own specialty label (see kitchenArticles.js).
+const KITCHEN_TAB = { key: 'kitchen', en: 'Kitchen & Food', hi: 'रसोई व खाना', icon: '🍳', specs: null, slugs: new Set(KITCHEN_SLUGS) };
 // Topic row on the blog page (swipe sideways): the specialties ProMedicoz
-// has doctors for come first, then every other topic in its usual order.
+// has doctors for come first, then Kitchen & Food, then every other topic in
+// its usual order.
 const FIRST_TABS = ['all', 'women', 'general', 'brain'];
 const TOPIC_TABS = [
   ...FIRST_TABS.map((k) => CATEGORIES.find((c) => c.key === k)),
+  KITCHEN_TAB,
   ...CATEGORIES.filter((c) => !FIRST_TABS.includes(c.key)),
 ].map((c) => (c.key === 'general' ? { ...c, en: 'General Physician', hi: 'सामान्य चिकित्सक' } : c));
 
@@ -125,6 +131,7 @@ function BlogList() {
   const active = TOPIC_TABS.find((c) => c.key === category) || TOPIC_TABS[0];
   const list = useMemo(() => {
     const base = q ? searchArticles(sorted, q, titlesHi || {}) : sorted;
+    if (active.slugs) return base.filter((a) => active.slugs.has(a.slug));
     return active.specs ? base.filter((a) => active.specs.includes(a.specialization)) : base;
   }, [q, sorted, titlesHi, active]);
   useEffect(() => { setShown(PAGE); }, [q, category]);

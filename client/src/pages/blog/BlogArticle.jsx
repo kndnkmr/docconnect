@@ -954,7 +954,7 @@ function BlogArticle({ defaultLang = 'en' }) {
             with other recent articles. This keeps people reading instead of
             bouncing after one article. */}
         <div className="mt-10">
-          <h3 className="text-lg font-semibold text-gray-800 mb-4">{hiUi ? 'Aur padhein' : 'More to read'}</h3>
+          <h3 className="text-lg font-semibold text-gray-800 mb-4">{article.kitchen ? (hiUi ? '🍳 Rasoi se aur' : '🍳 More from the kitchen') : (hiUi ? 'Aur padhein' : 'More to read')}</h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {relatedArticles.map(a => (
               <Link key={a.slug} to={hiUi && a.titleHi ? `/blog/${a.slug}/hi` : `/blog/${a.slug}`} onPointerDown={() => prefetchArticle(a.slug)} onMouseEnter={() => prefetchArticle(a.slug)} className="p-4 bg-white border border-gray-100 rounded-lg hover:shadow-md transition-shadow">

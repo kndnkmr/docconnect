@@ -93,15 +93,24 @@ async function main() {
   // own light meta too, so the article page needs no other blog data at all.
   const byDate = (x, y) => new Date(y.publishedDate) - new Date(x.publishedDate);
   const light = (x) => ({ slug: x.slug, title: x.title, titleHi: titlesHi[x.slug] || '', specialization: x.specialization, image: x.image });
+  // Kitchen & Food articles point at each other first ("More from the
+  // kitchen"), newest first. The list lives in kitchenArticles.js.
+  const { KITCHEN_SLUGS } = await import(`file://${join(BLOG_DIR, 'kitchenArticles.js')}`);
+  const kitchen = new Set(KITCHEN_SLUGS);
+  const missingKitchen = KITCHEN_SLUGS.filter((s) => !articles.some((a) => a.slug === s));
+  if (missingKitchen.length) throw new Error(`[gen-blog-meta] kitchenArticles.js lists unknown slug(s): ${missingKitchen.join(', ')}`);
   for (const a of articles) {
     const others = articles.filter((x) => x.slug !== a.slug);
-    const related = [
-      ...others.filter((x) => x.specialization === a.specialization).sort(byDate),
-      ...others.filter((x) => x.specialization !== a.specialization).sort(byDate),
-    ].slice(0, 3).map(light);
+    const isKitchen = kitchen.has(a.slug);
+    const related = (isKitchen
+      ? [...others.filter((x) => kitchen.has(x.slug)).sort(byDate), ...others.filter((x) => !kitchen.has(x.slug) && x.specialization === a.specialization).sort(byDate)]
+      : [
+        ...others.filter((x) => x.specialization === a.specialization).sort(byDate),
+        ...others.filter((x) => x.specialization !== a.specialization).sort(byDate),
+      ]).slice(0, 3).map(light);
     const meta = {};
     for (const f of META_FIELDS) meta[f] = a[f];
-    const bodyOnly = { ...meta, content: a.content || [], contentHi: a.contentHi || [], titleHi: titlesHi[a.slug] || '', related };
+    const bodyOnly = { ...meta, content: a.content || [], contentHi: a.contentHi || [], titleHi: titlesHi[a.slug] || '', related, ...(isKitchen ? { kitchen: true } : {}) };
     await writeFile(
       join(ARTICLES_DIR, `${a.slug}.js`),
       `// AUTO-GENERATED from blogData.js by scripts/gen-blog-meta.mjs — do not edit.\nexport default ${JSON.stringify(bodyOnly)};\n`,
