@@ -16,6 +16,8 @@ export const reportPath = (lang) => (lang === 'hi' ? `${REPORT_PATH}/hi` : REPOR
 
 // Lab-test articles that show the "Understand your report" card.
 export const REPORT_ARTICLE_SLUGS = new Set([
+  'widal-test-typhoid-report-meaning-guide',
+  'thyroid-test-tsh-t3-t4-report-meaning-guide',
   'understanding-blood-test-report-cbc-guide',
   'blood-tests-explained-which-test-for-what-guide',
   'iron-deficiency-anaemia-women-guide',
@@ -35,6 +37,9 @@ export const vaccinePath = (lang) => (lang === 'hi' ? `${VACCINE_PATH}/hi` : VAC
 
 // Baby / child-health articles that show the "Baby's vaccine dates" card.
 export const BABY_ARTICLE_SLUGS = new Set([
+  'baby-weight-height-chart-by-month-guide',
+  'baby-poop-colour-what-is-normal-guide',
+  'fever-after-vaccination-baby-what-to-do-guide',
   'childhood-vaccines-schedule-why-they-matter-guide',
   'new-parent-baby-first-year-health-guide',
   'newborn-baby-common-concerns-guide',
@@ -50,6 +55,8 @@ export const BABY_ARTICLE_SLUGS = new Set([
 
 // Pregnancy articles that show the "Pregnant? Find your due date" card.
 export const PREGNANCY_ARTICLE_SLUGS = new Set([
+  'labour-pain-signs-true-vs-false-labour-guide',
+  'anaemia-in-pregnancy-low-haemoglobin-guide',
   'pregnancy-week-by-week-baby-growth-guide',
   'early-pregnancy-signs-first-trimester-care-guide',
   'pregnancy-diet-nutrition-trimester-guide',
@@ -63,6 +70,7 @@ export const PREGNANCY_ARTICLE_SLUGS = new Set([
 // Period / fertility articles that show the "Find your fertile days" card.
 // (Deliberately not the puberty, menopause or contraception articles.)
 export const CYCLE_ARTICLE_SLUGS = new Set([
+  'implantation-bleeding-vs-period-difference-guide',
   'ovulation-fertile-days-when-can-you-get-pregnant-guide',
   'trying-to-conceive-fertility-basics-guide',
   'irregular-periods-menstrual-cycle-basics-guide',

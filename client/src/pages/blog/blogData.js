@@ -43398,5 +43398,3479 @@ export const articles = [
         "text": "Yeh trusted public health guidance (WHO antenatal care recommendations, Ministry of Health and Family Welfare (India) maternal health guidelines, NHS, ACOG) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
       }
     ]
+  },
+  {
+    "slug": "implantation-bleeding-vs-period-difference-guide",
+    "title": "Implantation Bleeding or Period? How to Tell the Difference",
+    "description": "Spotting before your period could be implantation bleeding. Colour, flow, timing and cramps compared, when to test, and when bleeding needs a doctor.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-11-30",
+    "readTime": "6 min",
+    "image": "🩸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A little spotting a few days before your period is due can be confusing, especially if you are hoping to get pregnant. It may be **implantation bleeding**, which can happen when a fertilised egg attaches to the lining of the womb. It may also be an early or light period, or spotting for another reason. Here is how they usually differ, when a test gives a reliable answer, and which kinds of bleeding should not wait."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Implantation bleeding, when it happens, is usually **light spotting, pink or brown, lasting a few hours to 2 days**, around **6 to 12 days after ovulation** (close to when your period is due). A period is usually **red, heavier, and lasts 3 to 7 days**. Many pregnant women have **no implantation bleeding at all**. The surest way to know is a **pregnancy test on or after the day your period was due**. If you have a positive test with **heavy bleeding, severe one-sided pain, shoulder-tip pain or dizziness**, go to hospital at once."
+      },
+      {
+        "type": "heading",
+        "text": "Implantation Bleeding vs Period"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Implantation bleeding",
+          "Period"
+        ],
+        "rows": [
+          [
+            "Colour",
+            "Light pink or brown",
+            "Bright or dark red"
+          ],
+          [
+            "Amount",
+            "Spotting: a few drops, often only on tissue or a liner",
+            "Flow that needs a pad, usually heavier on days 1 and 2"
+          ],
+          [
+            "How long",
+            "A few hours to 2 days",
+            "Usually 3 to 7 days"
+          ],
+          [
+            "Clots",
+            "No",
+            "Can have small clots"
+          ],
+          [
+            "Cramps",
+            "None or very mild",
+            "Often moderate, especially on day 1"
+          ],
+          [
+            "Timing",
+            "About 6 to 12 days after ovulation, often a few days before the expected period",
+            "On or around the expected date"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Other Reasons for Spotting"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ovulation spotting** in the middle of the cycle",
+          "**Hormonal contraception**, the emergency pill, or a copper IUD",
+          "**After sex**, from a sensitive cervix",
+          "**Stress, travel or weight change**, which can shift your cycle",
+          "**Thyroid problems or PCOS**",
+          "**Infections** or a cervical polyp, which need a check-up"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Take a Pregnancy Test"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Wait until **the day your period was due** or later. Testing earlier often shows a false negative",
+          "Use **first morning urine** for the strongest result",
+          "A **faint line usually still means positive**. Repeat in 2 to 3 days if unsure",
+          "If the test is negative but your period still has not come, **test again after a week**",
+          "A **blood test (beta hCG)** at a lab can confirm earlier and more exactly"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Every pregnant woman gets implantation bleeding.\"",
+            "Many women have none. Its absence does not mean you are not pregnant"
+          ],
+          [
+            "\"If I am bleeding, I cannot be pregnant.\"",
+            "Light bleeding in early pregnancy is common. A test tells you, not the bleeding"
+          ],
+          [
+            "\"Implantation bleeding can be heavy like a period.\"",
+            "It is usually only spotting. Heavy bleeding needs a doctor, pregnant or not"
+          ],
+          [
+            "\"A home test the day after spotting will show it.\"",
+            "Too early. hCG takes a few days to rise enough for a home test"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Light pink or brown spotting for a day or two, no pain",
+            "Take a pregnancy test on the day your period is due"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "Spotting between periods that keeps happening, bleeding after sex, or periods that have become very irregular",
+            "Book a gynaecologist consultation"
+          ],
+          [
+            "🔴 Go to hospital now",
+            "Positive test with heavy bleeding, severe pain on one side, shoulder-tip pain, fainting or dizziness",
+            "Go now. This can be an ectopic pregnancy or a miscarriage"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "The **first day of your last period** and your usual cycle length",
+          "When the spotting started, its **colour, amount and how long** it lasted",
+          "Any **pregnancy test** results and dates",
+          "Contraception or medicines you take",
+          "Any pain, fever or unusual discharge"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are unsure what your spotting means, an **online consultation** with a gynaecologist can help you understand the timing, decide when to test, and choose whether you need a blood test or a scan. Heavy bleeding or severe pain is an **emergency**, so go to a hospital straight away. (See our guides on early pregnancy signs, pregnancy tests, bleeding in early pregnancy, and ovulation and fertile days.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS, American College of Obstetricians and Gynecologists, Cleveland Clinic). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Period aane se kuch din pehle halki spotting uljhan mein daal sakti hai, khaaskar agar aap pregnancy chahti hain. Yeh **implantation bleeding** ho sakti hai, jo tab hoti hai jab fertilised anda garbhashay ki parat se judta hai. Yeh jaldi aaya ya halka period bhi ho sakta hai, ya kisi aur wajah se spotting. Yahan jaaniye dono aam taur par kaise alag hote hain, test kab sahi jawaab deta hai, aur kaun si bleeding mein intezaar nahi karna chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "Implantation bleeding, agar hoti hai, to aam taur par **halki spotting, gulaabi ya bhoori, kuch ghanton se 2 din tak**, **ovulation ke 6 se 12 din baad** (period ki tareekh ke paas) hoti hai. Period aam taur par **laal, zyada aur 3 se 7 din** ka hota hai. Kai pregnant mahilaon ko **implantation bleeding bilkul nahi hoti**. Pakka jaanne ka tarika hai **period ki tareekh par ya uske baad pregnancy test**. Test positive ho aur **zyada bleeding, ek taraf tez dard, kandhe ki nok mein dard ya chakkar** ho to turant hospital jaayein."
+      },
+      {
+        "type": "heading",
+        "text": "Implantation Bleeding vs Period"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Implantation bleeding",
+          "Period"
+        ],
+        "rows": [
+          [
+            "Rang",
+            "Halka gulaabi ya bhoora",
+            "Chamakdaar ya gehra laal"
+          ],
+          [
+            "Maatra",
+            "Spotting: kuch boondein, aksar sirf tissue ya liner par",
+            "Pad ki zaroorat, aam taur par pehle 2 din zyada"
+          ],
+          [
+            "Kitne din",
+            "Kuch ghante se 2 din",
+            "Aam taur par 3 se 7 din"
+          ],
+          [
+            "Thakke",
+            "Nahi",
+            "Chhote thakke aa sakte hain"
+          ],
+          [
+            "Dard",
+            "Nahi ya bahut halka",
+            "Aksar madhyam, khaaskar pehle din"
+          ],
+          [
+            "Samay",
+            "Ovulation ke lagbhag 6 se 12 din baad, aksar period se kuch din pehle",
+            "Period ki tareekh par ya aas-paas"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Spotting Ki Doosri Wajahein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Cycle ke beech **ovulation spotting**",
+          "**Hormonal contraception**, emergency goli, ya copper IUD",
+          "Sensitive cervix ki wajah se **sambandh ke baad**",
+          "**Tanaav, safar ya vazan badalna**, jisse cycle khisak sakti hai",
+          "**Thyroid ki dikkat ya PCOS**",
+          "**Infection** ya cervix ka polyp, jinki jaanch zaroori hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pregnancy Test Kab Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Period ki tareekh** tak ya uske baad tak rukein. Pehle test karne se aksar galat negative aata hai",
+          "Sabse pakke result ke liye **subah ki pehli peshaab** istemaal karein",
+          "**Halki line bhi aam taur par positive** hoti hai. Shaq ho to 2 se 3 din baad dohraayein",
+          "Test negative ho par period na aaye to **ek hafte baad phir test** karein",
+          "Lab mein **blood test (beta hCG)** pehle aur zyada sahi confirm kar sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Har pregnant mahila ko implantation bleeding hoti hai.\"",
+            "Kai mahilaon ko nahi hoti. Na hone ka matlab yeh nahi ki aap pregnant nahi hain"
+          ],
+          [
+            "\"Bleeding ho rahi hai to pregnancy nahi ho sakti.\"",
+            "Shuruaati pregnancy mein halki bleeding aam hai. Test batata hai, bleeding nahi"
+          ],
+          [
+            "\"Implantation bleeding period jaisi zyada ho sakti hai.\"",
+            "Yeh aam taur par sirf spotting hoti hai. Zyada bleeding mein doctor ko dikhaayein, pregnant hon ya na hon"
+          ],
+          [
+            "\"Spotting ke agle din ghar ka test dikha dega.\"",
+            "Bahut jaldi hai. Ghar ke test ke liye hCG badhne mein kuch din lagte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhti hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Ek-do din halki gulaabi ya bhoori spotting, dard nahi",
+            "Period ki tareekh par pregnancy test karein"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "Periods ke beech baar baar spotting, sambandh ke baad bleeding, ya period bahut be-niyam ho gaye hon",
+            "Gynaecologist se consultation book karein"
+          ],
+          [
+            "🔴 Abhi hospital jaayein",
+            "Test positive ke saath zyada bleeding, ek taraf tez dard, kandhe ki nok mein dard, behoshi ya chakkar",
+            "Abhi jaayein. Yeh ectopic pregnancy ya miscarriage ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Aakhri period ka pehla din** aur aapki aam cycle ki lambai",
+          "Spotting kab shuru hui, uska **rang, maatra aur kitni der** rahi",
+          "Koi **pregnancy test** ke result aur tareekhein",
+          "Contraception ya li ja rahi dawaayein",
+          "Koi dard, bukhaar ya alag tarah ka discharge"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar aapko samajh nahi aa raha ki spotting ka kya matlab hai, to gynaecologist se **online consultation** timing samajhne, test kab karna hai yeh tay karne, aur blood test ya scan ki zaroorat hai ya nahi yeh jaanne mein madad kar sakta hai. Zyada bleeding ya tez dard **emergency** hai, seedha hospital jaayein. (Shuruaati pregnancy ke sanket, pregnancy test, shuruaati pregnancy mein bleeding, aur ovulation aur fertile days par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS, American College of Obstetricians and Gynecologists, Cleveland Clinic) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "labour-pain-signs-true-vs-false-labour-guide",
+    "title": "Signs of Labour: True vs False Labour Pains and When to Go to Hospital",
+    "description": "How to tell real labour from practice contractions, other signs labour is starting, the 5-1-1 rule, and the signs that mean you should leave for hospital now.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-11-30",
+    "readTime": "7 min",
+    "image": "🏥",
+    "content": [
+      {
+        "type": "intro",
+        "text": "In the last weeks of pregnancy, every tightening of the tummy raises the same question: is this it? Many women feel **practice contractions (Braxton Hicks)** for weeks before real labour. Knowing the difference saves wasted trips at 2 AM, and, more importantly, makes sure you do not stay home when you should be in hospital. This guide explains the signs, the timing rule doctors use, and the situations where you should go straight away."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**False labour** contractions are **irregular, do not get stronger**, and often **ease with rest, a walk or a glass of water**. **True labour** contractions come **regularly, get stronger, longer and closer together**, and do not stop with rest. For a first baby, go to hospital when contractions come **every 5 minutes, last about 1 minute, for 1 hour** (the 5-1-1 rule), or sooner if your doctor advised. **Go immediately** if your **waters break**, you have **bleeding like a period**, the **baby moves less**, or you have regular contractions **before 37 weeks**."
+      },
+      {
+        "type": "heading",
+        "text": "True vs False Labour"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "False labour (Braxton Hicks)",
+          "True labour"
+        ],
+        "rows": [
+          [
+            "Pattern",
+            "Irregular, no clear rhythm",
+            "Regular, coming at steady intervals"
+          ],
+          [
+            "Over time",
+            "Stay the same or fade",
+            "Get stronger, longer and closer together"
+          ],
+          [
+            "With rest or walking",
+            "Often ease or stop",
+            "Continue whatever you do"
+          ],
+          [
+            "Where you feel it",
+            "Mostly the front of the tummy",
+            "Often starts in the lower back and wraps to the front"
+          ],
+          [
+            "Other signs",
+            "Usually none",
+            "Show, waters breaking, backache, loose stools"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Other Signs Labour Is Starting"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**The \"show\"**: a sticky plug of mucus, often pink or brown, from the cervix. Labour may still be hours or days away",
+          "**Waters breaking**: a gush or a steady trickle of clear fluid you cannot stop",
+          "**Lower backache** that comes and goes in waves",
+          "**Loose stools or an upset stomach**",
+          "**The baby \"drops\"** lower into the pelvis, making breathing easier but urination more frequent"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Getting Ready at Home"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "From **36 weeks**, keep a **hospital bag** packed: your antenatal card and reports, ID, clothes for you and the baby, sanitary pads, and phone charger",
+          "Save the numbers for your **hospital, doctor and ambulance (108; 102 for free maternity transport in many states)**",
+          "**Time your contractions** from the start of one to the start of the next, using a phone app or watch",
+          "In early labour at home: **drink water, eat light food, walk and rest** in turns",
+          "Under the **Janani Shishu Suraksha Karyakram (JSSK)**, delivery and transport in government hospitals are free"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Castor oil or a lot of ghee will start labour safely.\"",
+            "They can cause vomiting, loose motions and dehydration. Do not try to start labour at home"
+          ],
+          [
+            "\"Pain in the back means something is wrong.\"",
+            "Labour often starts as lower back pain coming in waves"
+          ],
+          [
+            "\"If waters break, there is no hurry.\"",
+            "Go to hospital when your waters break, especially if the fluid is green, brown or smelly"
+          ],
+          [
+            "\"First babies always come late.\"",
+            "First babies are often born after the due date, but labour can start any time from 37 weeks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Wait at home",
+            "Irregular tightenings that ease with rest, or a show without contractions (37 weeks or more)",
+            "Rest, drink water, time any contractions"
+          ],
+          [
+            "🟡 Call your hospital",
+            "Contractions getting regular, or you are unsure whether it has started",
+            "Call and follow their advice. Go in if they ask, or follow the 5-1-1 rule"
+          ],
+          [
+            "🔴 Go to hospital now",
+            "Waters broken, bleeding like a period, fewer baby movements, constant severe pain, fever, severe headache or blurred vision, or regular contractions before 37 weeks",
+            "Go now or call 108/102"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "How many **weeks pregnant** you are",
+          "**When the contractions started**, how often they come and how long they last",
+          "Whether your **waters have broken**, and the colour of the fluid",
+          "Any **bleeding** or reduced baby movements",
+          "Your previous deliveries (normal or C-section) and any problems in this pregnancy"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** with a gynaecologist in the last month is a good time to plan: when to leave for hospital, what to pack, and what to do if labour starts at night. Once labour has begun, or if any red-flag sign appears, go to the hospital in person. (See our guides on pregnancy week by week, baby movements, high BP in pregnancy, and recovery after delivery.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS, American College of Obstetricians and Gynecologists, Ministry of Health and Family Welfare (India)). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Pregnancy ke aakhri hafton mein pet ki har jakdan par ek hi sawaal aata hai: kya yeh delivery ka dard hai? Kai mahilaon ko asli labour se hafton pehle **practice contractions (Braxton Hicks)** mehsoos hote hain. Fark jaanne se raat 2 baje ke bekaar chakkar bachte hain, aur sabse zaroori, yeh pakka hota hai ki jab hospital mein hona chahiye tab aap ghar par na rahein. Yeh guide sanket, doctor ka timing rule, aur woh sthitiyan batati hai jinmein turant jaana chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**Nakli labour** ke contraction **be-niyam** hote hain, **tez nahi hote**, aur aksar **aaraam, tehalne ya ek glass paani se kam** ho jaate hain. **Asli labour** ke contraction **niyamit aate hain, tez, lambe aur paas paas** hote jaate hain, aur aaraam se nahi rukte. Pehle bachche mein hospital tab jaayein jab contraction **har 5 minute, lagbhag 1 minute ke, 1 ghante tak** aayein (5-1-1 rule), ya doctor ne pehle bulaaya ho. **Turant jaayein** agar **paani ki thaili phat jaaye**, **period jaisi bleeding** ho, **bachcha kam hile**, ya **37 hafte se pehle** niyamit contraction hon."
+      },
+      {
+        "type": "heading",
+        "text": "Asli vs Nakli Labour"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Nakli labour (Braxton Hicks)",
+          "Asli labour"
+        ],
+        "rows": [
+          [
+            "Pattern",
+            "Be-niyam, koi saaf rhythm nahi",
+            "Niyamit, tay antaraal par"
+          ],
+          [
+            "Samay ke saath",
+            "Waise hi rehte hain ya kam ho jaate hain",
+            "Tez, lambe aur paas paas hote jaate hain"
+          ],
+          [
+            "Aaraam ya tehalne par",
+            "Aksar kam ya band",
+            "Kuch bhi karein, jaari rehte hain"
+          ],
+          [
+            "Kahan mehsoos hota hai",
+            "Zyadatar pet ke saamne",
+            "Aksar kamar ke neeche se shuru hokar saamne aata hai"
+          ],
+          [
+            "Doosre sanket",
+            "Aam taur par nahi",
+            "Show, paani girna, kamar dard, dast"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Labour Shuru Hone Ke Doosre Sanket"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**\"Show\"**: cervix se chipchipa mucus, aksar gulaabi ya bhoora. Labour phir bhi ghanton ya dinon door ho sakta hai",
+          "**Paani ki thaili phatna**: saaf paani ka ek dum bahaav ya lagaataar risna jo ruke nahi",
+          "**Kamar ke neeche dard** jo lehron mein aaye aur jaaye",
+          "**Dast ya pet kharaab**",
+          "**Bachcha neeche khisakna** pelvis mein, jisse saans aasaan par peshaab baar baar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Taiyari"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**36 hafte** se **hospital bag** pack rakhein: antenatal card aur reports, ID, apne aur bachche ke kapde, sanitary pad, aur phone charger",
+          "**Hospital, doctor aur ambulance (108; kai rajyon mein muft maternity transport ke liye 102)** ke number save rakhein",
+          "Phone app ya ghadi se **contraction ka samay** ek ke shuru se agle ke shuru tak ginein",
+          "Ghar par shuruaati labour mein: **paani piyein, halka khaana khaayein, baari baari tehlein aur aaraam karein**",
+          "**Janani Shishu Suraksha Karyakram (JSSK)** ke tahat sarkari hospital mein delivery aur transport muft hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Arandi ka tel ya zyada ghee se labour surakshit shuru hota hai.\"",
+            "Inse ulti, dast aur paani ki kami ho sakti hai. Ghar par labour shuru karne ki koshish na karein"
+          ],
+          [
+            "\"Kamar mein dard matlab kuch gadbad hai.\"",
+            "Labour aksar lehron mein aane wale kamar ke dard se shuru hota hai"
+          ],
+          [
+            "\"Paani phat jaaye to koi jaldi nahi.\"",
+            "Paani phatne par hospital jaayein, khaaskar agar paani hara, bhoora ya badboodaar ho"
+          ],
+          [
+            "\"Pehla bachcha hamesha der se aata hai.\"",
+            "Pehla bachcha aksar due date ke baad aata hai, par labour 37 hafte se kabhi bhi shuru ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhti hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Ghar par rukein",
+            "Be-niyam jakdan jo aaraam se kam ho, ya bina contraction ke show (37 hafte ya zyada)",
+            "Aaraam karein, paani piyein, contraction ka samay ginein"
+          ],
+          [
+            "🟡 Hospital ko call karein",
+            "Contraction niyamit hone lagein, ya pakka na ho ki shuru hua ya nahi",
+            "Call karke unki salah maanein. Bulaayein to jaayein, ya 5-1-1 rule maanein"
+          ],
+          [
+            "🔴 Abhi hospital jaayein",
+            "Paani phat gaya, period jaisi bleeding, bachche ki harkat kam, lagaataar tez dard, bukhaar, tez sir dard ya dhundhla dikhna, ya 37 hafte se pehle niyamit contraction",
+            "Abhi jaayein ya 108/102 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aap **kitne hafte pregnant** hain",
+          "**Contraction kab shuru hue**, kitni der mein aate hain aur kitni der rehte hain",
+          "**Paani phata ya nahi**, aur paani ka rang",
+          "Koi **bleeding** ya bachche ki harkat kam hona",
+          "Pichhli delivery (normal ya C-section) aur is pregnancy mein koi dikkat"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Aakhri mahine mein gynaecologist se **online consultation** plan banaane ka achha samay hai: hospital kab nikalna hai, kya pack karna hai, aur raat ko labour shuru ho to kya karein. Labour shuru ho jaaye, ya koi khatre ka sanket dikhe, to hospital mein milkar dikhaayein. (Pregnancy week by week, bachche ki harkat, pregnancy mein high BP, aur delivery ke baad recovery par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS, American College of Obstetricians and Gynecologists, Ministry of Health and Family Welfare (India)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "anaemia-in-pregnancy-low-haemoglobin-guide",
+    "title": "Low Haemoglobin in Pregnancy: Causes, Safe Treatment and What to Eat",
+    "description": "About half of pregnant women in India have anaemia. What your Hb number means, why it matters, how to take iron tablets properly, the foods that help, and the myths.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-11-30",
+    "readTime": "7 min",
+    "image": "🩸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Your Hb is low\" is one of the most common things pregnant women in India hear. Around **half of pregnant women in India have anaemia**, according to national surveys. It is common, but it is not harmless: it can leave you exhausted, and it raises the risk of an early birth, a small baby, and heavy bleeding at delivery. The good news is that it is **usually easy to treat** when found early and treated properly."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "In pregnancy, a **haemoglobin (Hb) below 11 g/dL** is called anaemia. Most of it is from **low iron**. Take your **iron-folic acid (IFA) tablets every day as prescribed**, with water or a vitamin C food like amla, lemon or guava, and **not with tea, coffee, milk or calcium tablets**. Your Hb is checked at the first visit and again later. See a doctor quickly if you have **breathlessness at rest, chest pain, a racing heart, fainting, or Hb below 7**."
+      },
+      {
+        "type": "heading",
+        "text": "What Your Hb Number Means"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Hb in pregnancy",
+          "What it means",
+          "Usually"
+        ],
+        "rows": [
+          [
+            "11 g/dL or more",
+            "Not anaemic",
+            "Continue the routine IFA tablets"
+          ],
+          [
+            "10 to 10.9",
+            "Mild anaemia",
+            "Daily iron, food changes, recheck as advised"
+          ],
+          [
+            "7 to 9.9",
+            "Moderate anaemia",
+            "Iron treatment as your doctor decides, sometimes iron by drip (IV), closer follow-up"
+          ],
+          [
+            "Below 7",
+            "Severe anaemia",
+            "Needs urgent hospital care"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs and Causes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Signs**: tiredness, breathlessness on stairs, pale skin, nails or inner eyelids, dizziness, headache, a fast heartbeat, cracked lips, or craving ice or mud",
+          "**Low iron** from diet and the baby's growing needs is the most common cause",
+          "**Low folate or vitamin B12**, especially in vegetarian diets",
+          "**Worms**, which is why deworming is offered in the second trimester under national guidelines",
+          "**Thalassaemia trait** or other inherited conditions, which iron does not fix and need a special blood test",
+          "**Pregnancies close together** or twins"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Take Iron Tablets Properly"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Take them **every day** for as long as prescribed, usually through the second half of pregnancy and after delivery",
+          "Take with **water or a vitamin C food** (amla, lemon water, guava, orange)",
+          "Keep a gap of about **2 hours from tea, coffee, milk and calcium tablets**, which block iron",
+          "If they upset your stomach, ask your doctor about **taking them at night or with a little food**",
+          "**Black stools are normal** with iron. For constipation, drink more water and eat fibre"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Foods That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dark green leafy vegetables**: palak, methi, bathua, sarson, drumstick leaves",
+          "**Pulses and beans**: rajma, chana, moong, masoor, soy",
+          "**Eggs, fish, chicken and liver** (if you eat them; avoid excess liver in pregnancy)",
+          "**Dates, raisins, ragi, bajra and jaggery** in normal amounts",
+          "Cooking in an **iron kadhai** adds a little iron",
+          "Add a **vitamin C** food to iron-rich meals"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Eating palak and jaggery is enough to fix it.\"",
+            "Food helps, but most pregnant women also need iron tablets to reach a healthy Hb"
+          ],
+          [
+            "\"Iron tablets make the baby big and delivery hard.\"",
+            "Iron does not make the baby too big. It protects you from bleeding risks at delivery"
+          ],
+          [
+            "\"Black stools mean bleeding.\"",
+            "With iron tablets, black stools are expected. Black, sticky stools with tummy pain or fainting need a check"
+          ],
+          [
+            "\"If I feel fine, my Hb must be fine.\"",
+            "Mild anaemia often has no symptoms. Only a blood test tells"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild",
+            "Hb 10 to 10.9, you feel well",
+            "Iron daily, food changes, recheck as advised"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "Hb not improving after a few weeks of tablets, tablets you cannot tolerate, Hb 7 to 9.9, or a family history of thalassaemia",
+            "Book a consultation to change the plan or test further"
+          ],
+          [
+            "🔴 Urgent",
+            "Hb below 7, breathless at rest, chest pain, a racing heart, fainting, or heavy bleeding",
+            "Go to hospital today"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **Hb reports** with dates, and any CBC report",
+          "**Weeks of pregnancy**",
+          "Which **iron tablets** you take, how often, and any side effects",
+          "Your **diet** (vegetarian or not) and tea or coffee habits",
+          "Any family history of **thalassaemia** or anaemia"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Anaemia is a perfect topic for an **online consultation** with a gynaecologist: share your reports, review how you take your tablets, and decide whether you need a different treatment or more tests. Severe symptoms need a hospital visit straight away. (See our guides on pregnancy week by week, iron deficiency anaemia in women, pregnancy diet by trimester, and understanding your CBC report.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO, National Family Health Survey (NFHS-5), Ministry of Health and Family Welfare (India) Anaemia Mukt Bharat, NHS). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Aapka Hb kam hai\" Bharat mein pregnant mahilaon ko sabse zyada sunne wali baaton mein se ek hai. Rashtriya survey ke anusaar Bharat mein **lagbhag aadhi pregnant mahilaon ko khoon ki kami (anaemia)** hai. Yeh aam hai, lekin bekhatar nahi: isse aap bahut thak sakti hain, aur samay se pehle janm, chhota bachcha, aur delivery mein zyada bleeding ka khatra badhta hai. Achhi baat yeh hai ki jaldi pakadne aur sahi ilaaj se yeh **aam taur par aasaani se theek** ho jaata hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "Pregnancy mein **haemoglobin (Hb) 11 g/dL se kam** ho to use anaemia kehte hain. Zyadatar yeh **iron ki kami** se hota hai. **Iron-folic acid (IFA) ki goliyan roz doctor ke anusaar** lein, paani ya amla, nimbu, amrood jaise vitamin C wale khaane ke saath, aur **chai, coffee, doodh ya calcium ki goli ke saath nahi**. Hb pehli visit par aur phir baad mein check hota hai. Jaldi doctor ko dikhaayein agar **aaraam mein saans phoole, seene mein dard, dil tez dhadke, behoshi, ya Hb 7 se kam** ho."
+      },
+      {
+        "type": "heading",
+        "text": "Aapke Hb Number Ka Matlab"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pregnancy mein Hb",
+          "Matlab",
+          "Aam taur par"
+        ],
+        "rows": [
+          [
+            "11 g/dL ya zyada",
+            "Anaemia nahi",
+            "Roz ki IFA goliyan jaari rakhein"
+          ],
+          [
+            "10 se 10.9",
+            "Halka anaemia",
+            "Roz iron, khaane mein badlaav, salah anusaar dobara jaanch"
+          ],
+          [
+            "7 se 9.9",
+            "Madhyam anaemia",
+            "Doctor ke tay kiye iron ilaaj, kabhi drip (IV) se iron, zyada nigraani"
+          ],
+          [
+            "7 se kam",
+            "Gambhir anaemia",
+            "Turant hospital mein ilaaj chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lakshan Aur Wajahein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Lakshan**: thakaan, seedhi chadhne par saans phoolna, peeli chamdi, naakhun ya palkon ke andar ka hissa, chakkar, sir dard, tez dhadkan, phate honth, ya barf ya mitti khaane ki ichchha",
+          "Khaane aur badhte bachche ki zaroorat se **iron ki kami** sabse aam wajah hai",
+          "**Folate ya vitamin B12 ki kami**, khaaskar shakahari khaane mein",
+          "**Pet ke keede**, isliye rashtriya guidelines mein doosre trimester mein deworming di jaati hai",
+          "**Thalassaemia trait** ya doosri khaandaani dikkat, jo iron se theek nahi hoti aur khaas khoon ki jaanch maangti hai",
+          "**Jaldi jaldi pregnancy** ya judwaan bachche"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Iron Ki Goli Sahi Tarike Se Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Jab tak likhi ho tab tak **roz** lein, aam taur par pregnancy ke doosre aadhe hisse mein aur delivery ke baad bhi",
+          "**Paani ya vitamin C wale khaane** (amla, nimbu paani, amrood, santra) ke saath lein",
+          "**Chai, coffee, doodh aur calcium ki goli se lagbhag 2 ghante** ka antar rakhein, yeh iron ko rokte hain",
+          "Pet kharaab ho to doctor se **raat ko ya thode khaane ke saath** lene ke baare mein poochhein",
+          "Iron ke saath **kaala mal normal** hai. Kabz ho to zyada paani aur fibre lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madadgaar Khaana"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Gehri hari pattedaar sabziyan**: palak, methi, bathua, sarson, sahjan ke patte",
+          "**Daal aur fali**: rajma, chana, moong, masoor, soya",
+          "**Anda, machhli, chicken aur kaleji** (agar khaati hain; pregnancy mein zyada kaleji se bachein)",
+          "Normal maatra mein **khajoor, kishmish, ragi, bajra aur gud**",
+          "**Lohe ki kadhai** mein pakaane se thoda iron milta hai",
+          "Iron wale khaane ke saath **vitamin C** wala khaana jodein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Palak aur gud khaane se hi theek ho jaayega.\"",
+            "Khaana madad karta hai, par zyadatar pregnant mahilaon ko swasth Hb ke liye iron ki goli bhi chahiye"
+          ],
+          [
+            "\"Iron ki goli se bachcha bada aur delivery mushkil hoti hai.\"",
+            "Iron se bachcha zarurat se bada nahi hota. Yeh delivery mein bleeding ke khatre se bachaata hai"
+          ],
+          [
+            "\"Kaala mal matlab khoon beh raha hai.\"",
+            "Iron ki goli ke saath kaala mal aana normal hai. Pet dard ya behoshi ke saath kaala, chipchipa mal ho to jaanch karayein"
+          ],
+          [
+            "\"Main theek mehsoos karti hoon to Hb theek hoga.\"",
+            "Halke anaemia mein aksar lakshan nahi hote. Sirf khoon ki jaanch batati hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhti hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka",
+            "Hb 10 se 10.9, aap theek hain",
+            "Roz iron, khaane mein badlaav, salah anusaar dobara jaanch"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "Kuch hafton goli ke baad bhi Hb na sudhre, goliyan bardaasht na hon, Hb 7 se 9.9, ya parivaar mein thalassaemia",
+            "Plan badalne ya aage jaanch ke liye consultation book karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Hb 7 se kam, aaraam mein saans phoolna, seene mein dard, dil tez dhadakna, behoshi, ya zyada bleeding",
+            "Aaj hi hospital jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Tareekh ke saath aapki **Hb reports**, aur koi CBC report",
+          "**Pregnancy ke hafte**",
+          "Kaun si **iron ki goli** lete hain, kitni baar, aur koi side effect",
+          "Aapka **khaana** (shakahari ya nahi) aur chai ya coffee ki aadat",
+          "Parivaar mein **thalassaemia** ya anaemia ki history"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Anaemia gynaecologist se **online consultation** ke liye bilkul sahi vishay hai: reports share karein, goli lene ka tarika dekhein, aur tay karein ki alag ilaaj ya aur jaanch chahiye ya nahi. Gambhir lakshanon mein seedha hospital jaayein. (Pregnancy week by week, mahilaon mein iron ki kami, trimester ke hisaab se pregnancy diet, aur CBC report samajhne par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO, National Family Health Survey (NFHS-5), Ministry of Health and Family Welfare (India) Anaemia Mukt Bharat, NHS) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "widal-test-typhoid-report-meaning-guide",
+    "title": "Widal Test Positive? What the Typhoid Report Really Means",
+    "description": "A positive Widal test does not always mean typhoid. What the O and H numbers show, why the test misleads, the better tests, and when fever needs urgent care.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-11-30",
+    "readTime": "6 min",
+    "image": "🧪",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Fever for a few days, and the report says \"Widal positive\". Many people in India start antibiotics for typhoid on this alone. But the Widal test is **one of the most misread tests**: it is often positive in people who do not have typhoid, and often negative early in people who do. Here is how to read it, which tests are more reliable, and when a fever needs urgent attention."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "The Widal test looks for **antibodies** against typhoid bacteria (O and H). A single positive result **does not confirm typhoid**: past infection, past vaccination, other infections and the high background levels in India all cause positives. It is often **negative in the first week** of real typhoid. The best test is a **blood culture**, ideally **before antibiotics**. A **rise in Widal titres over 7 to 10 days** means more than one result. Do not start or change antibiotics on your own. Go to hospital for **severe tummy pain, blood in stools, confusion, or a high fever with vomiting that will not settle**."
+      },
+      {
+        "type": "heading",
+        "text": "Reading the Report"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "What you see",
+          "What it can mean"
+        ],
+        "rows": [
+          [
+            "TO (O antigen) 1:80, TH (H) 1:80",
+            "Common in healthy people in India. Usually not significant on its own"
+          ],
+          [
+            "TO 1:160 or higher",
+            "Often taken as possibly significant in India, but cut-offs differ by region and lab"
+          ],
+          [
+            "High TH, normal TO",
+            "Can be from past infection or vaccination. Not proof of current typhoid"
+          ],
+          [
+            "A fourfold rise on a repeat test 7 to 10 days later",
+            "Stronger evidence of a recent infection"
+          ],
+          [
+            "Negative in the first 5 to 7 days of fever",
+            "Does not rule out typhoid. Antibodies take time to appear"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Better Ways to Confirm Typhoid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood culture**: the most reliable, best in the first week and before any antibiotic",
+          "**Rapid antibody tests (such as Typhidot)**: quicker, but they also give false positives and negatives",
+          "**Your symptoms and examination**: a doctor weighs the whole picture, not one number",
+          "**Other tests** to rule out dengue, malaria, urine infection or viral fever, which can look similar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Typical Typhoid Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Fever that **rises step by step** over several days, often highest in the evening",
+          "Headache, body ache and weakness",
+          "Tummy pain, loss of appetite, constipation or loose motions",
+          "A coated tongue and, sometimes, a slow pulse for the fever"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Widal positive means typhoid.\"",
+            "Not by itself. Many healthy people in India test positive at low levels"
+          ],
+          [
+            "\"Widal negative means it is not typhoid.\"",
+            "It is often negative early in the illness. A blood culture is better"
+          ],
+          [
+            "\"Start antibiotics as soon as Widal is positive.\"",
+            "Wrong antibiotics or short courses fuel resistance. Treatment should follow a doctor's full assessment"
+          ],
+          [
+            "\"Repeat Widal every few days to see if treatment works.\"",
+            "Antibodies can stay high for weeks. Feeling better is the guide, not the number"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild",
+            "Fever for 1 to 2 days, eating and drinking well",
+            "Rest, fluids, paracetamol if needed; see a doctor if it lasts beyond 3 days"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "Fever for 3 or more days, or a positive Widal report",
+            "Book a consultation before starting any antibiotic"
+          ],
+          [
+            "🔴 Go to hospital now",
+            "Severe tummy pain, blood in stools or black stools, confusion, drowsiness, repeated vomiting, or a very high fever that will not come down",
+            "Go now. These can be complications"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**How many days** of fever, and the highest temperature",
+          "Your **full report**, including the TO and TH numbers and the lab name",
+          "Any **antibiotics already taken**, with names and days",
+          "Other symptoms: tummy pain, loose motions, vomiting, cough, burning urine",
+          "Recent travel, outside food or unsafe water"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A Widal report is a common reason people are confused. An **online consultation** with a general physician can tell you whether it means anything, which test to do next, and whether an antibiotic is really needed. Warning signs need a hospital visit. (See our guides on typhoid fever, viral fever, using antibiotics wisely, and which blood test is for what.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO typhoid fact sheet, Indian Council of Medical Research (ICMR), NHS). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Kuch din se bukhaar, aur report mein likha hai \"Widal positive\". Bharat mein kai log sirf isi par typhoid ki antibiotic shuru kar dete hain. Lekin Widal test **sabse zyada galat padhe jaane wale test** mein se hai: yeh aksar unmein positive aata hai jinhe typhoid nahi, aur aksar shuru mein unmein negative jinhe hai. Yahan jaaniye ise kaise padhein, kaun se test zyada bharosemand hain, aur bukhaar mein kab turant dhyaan chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "Widal test typhoid ke bacteria (O aur H) ke khilaaf **antibodies** dekhta hai. Ek baar positive aana **typhoid pakka nahi karta**: pehle hua infection, pehle laga teeka, doosre infection aur Bharat mein aam taur par zyada levels, sab positive la sakte hain. Asli typhoid ke **pehle hafte mein yeh aksar negative** aata hai. Sabse achha test **blood culture** hai, behtar ho ki **antibiotic se pehle**. **7 se 10 din mein Widal titre ka badhna** ek result se zyada maayne rakhta hai. Apne aap antibiotic shuru ya badlein nahi. **Tez pet dard, mal mein khoon, confusion, ya ulti ke saath tez bukhaar jo na utre** ho to hospital jaayein."
+      },
+      {
+        "type": "heading",
+        "text": "Report Kaise Padhein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Aap kya dekhte hain",
+          "Iska kya matlab ho sakta hai"
+        ],
+        "rows": [
+          [
+            "TO (O antigen) 1:80, TH (H) 1:80",
+            "Bharat mein swasth logon mein aam. Akele aam taur par khaas nahi"
+          ],
+          [
+            "TO 1:160 ya zyada",
+            "Bharat mein aksar shayad khaas maana jaata hai, par cut-off ilaake aur lab ke hisaab se alag hai"
+          ],
+          [
+            "TH zyada, TO normal",
+            "Pehle ke infection ya teeke se ho sakta hai. Abhi ke typhoid ka saboot nahi"
+          ],
+          [
+            "7 se 10 din baad dobara test mein chaar guna badhna",
+            "Haal ke infection ka zyada pakka sanket"
+          ],
+          [
+            "Bukhaar ke pehle 5 se 7 din mein negative",
+            "Typhoid ko rule out nahi karta. Antibodies aane mein samay lagta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Typhoid Pakka Karne Ke Behtar Tarike"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood culture**: sabse bharosemand, pehle hafte mein aur kisi bhi antibiotic se pehle sabse achha",
+          "**Rapid antibody test (jaise Typhidot)**: jaldi aata hai, par isme bhi galat positive aur negative aate hain",
+          "**Aapke lakshan aur jaanch**: doctor poori tasveer dekhte hain, ek number nahi",
+          "Dengue, malaria, peshaab ka infection ya viral bukhaar ko rule out karne ke **doosre test**, jo milte-julte lag sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Typhoid Ke Aam Lakshan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bukhaar jo kai dinon mein **seedhi ki tarah badhta** hai, aksar shaam ko sabse zyada",
+          "Sir dard, badan dard aur kamzori",
+          "Pet dard, bhookh na lagna, kabz ya dast",
+          "Jeebh par safed parat aur kabhi bukhaar ke hisaab se dheemi nabz"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Widal positive matlab typhoid.\"",
+            "Akele nahi. Bharat mein kai swasth logon mein kam level par positive aata hai"
+          ],
+          [
+            "\"Widal negative matlab typhoid nahi.\"",
+            "Beemari ke shuru mein yeh aksar negative aata hai. Blood culture behtar hai"
+          ],
+          [
+            "\"Widal positive aate hi antibiotic shuru karo.\"",
+            "Galat antibiotic ya adhoora course resistance badhaata hai. Ilaaj doctor ki poori jaanch ke baad ho"
+          ],
+          [
+            "\"Ilaaj ka asar dekhne ke liye har kuch din Widal dohraao.\"",
+            "Antibodies hafton tak zyada reh sakti hain. Behtar mehsoos karna asli sanket hai, number nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka",
+            "1 se 2 din bukhaar, achhe se kha-pee rahe hain",
+            "Aaraam, paani, zaroorat ho to paracetamol; 3 din se zyada rahe to doctor ko dikhaayein"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "3 ya zyada din bukhaar, ya Widal report positive",
+            "Koi bhi antibiotic shuru karne se pehle consultation book karein"
+          ],
+          [
+            "🔴 Abhi hospital jaayein",
+            "Tez pet dard, mal mein khoon ya kaala mal, confusion, susti, baar baar ulti, ya bahut tez bukhaar jo na utre",
+            "Abhi jaayein. Yeh complication ho sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Kitne din** se bukhaar, aur sabse zyada taapmaan",
+          "TO aur TH number aur lab ke naam ke saath aapki **poori report**",
+          "**Pehle se li gayi antibiotic**, naam aur din ke saath",
+          "Doosre lakshan: pet dard, dast, ulti, khaansi, peshaab mein jalan",
+          "Haal ka safar, bahar ka khaana ya asurakshit paani"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Widal report logon ki uljhan ki aam wajah hai. General physician se **online consultation** bata sakta hai ki iska koi matlab hai ya nahi, aage kaun sa test karna hai, aur antibiotic sach mein chahiye ya nahi. Khatre ke sanket mein hospital jaayein. (Typhoid bukhaar, viral bukhaar, antibiotic samajhdaari se lena, aur kaun sa blood test kis liye par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO typhoid fact sheet, Indian Council of Medical Research (ICMR), NHS) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "thyroid-test-tsh-t3-t4-report-meaning-guide",
+    "title": "Thyroid Test Report: What High or Low TSH, T3 and T4 Mean",
+    "description": "Read your thyroid report in plain words: what high or low TSH means, how T3 and T4 fit in, thyroid in pregnancy, things that upset the result, and when to recheck.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-11-30",
+    "readTime": "7 min",
+    "image": "🦋",
+    "content": [
+      {
+        "type": "intro",
+        "text": "The thyroid report is one of the most common blood tests in India, and one of the most confusing. A single \"H\" next to TSH can cause a lot of worry. The key is that **TSH works the opposite way to what most people expect**: a high TSH usually means a slow (underactive) thyroid. This guide explains each number, the common patterns, why results can be misleading, and when you need a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**TSH** is the signal from the brain telling the thyroid to work. **High TSH** usually means the thyroid is **underactive (hypothyroidism)**; **low TSH** usually means it is **overactive (hyperthyroidism)**. Many labs use a normal TSH range of about **0.4 to 4.5 mIU/L**, but check your own report. A slightly high TSH with a normal T4 often just needs a **repeat test in 6 to 12 weeks**. In **pregnancy** the targets are lower, so tell your doctor. Avoid **biotin supplements for 2 to 3 days before** the test."
+      },
+      {
+        "type": "heading",
+        "text": "Common Report Patterns"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "TSH",
+          "T4 (free T4)",
+          "What it usually means"
+        ],
+        "rows": [
+          [
+            "High",
+            "Low",
+            "Underactive thyroid (hypothyroidism). Usually treated with a daily tablet"
+          ],
+          [
+            "Slightly high (often 4.5 to 10)",
+            "Normal",
+            "\"Subclinical\" hypothyroidism. Often repeat the test first; treatment depends on symptoms, pregnancy plans and antibodies"
+          ],
+          [
+            "Low",
+            "High (or high T3)",
+            "Overactive thyroid (hyperthyroidism). Needs a doctor soon"
+          ],
+          [
+            "Low",
+            "Normal",
+            "\"Subclinical\" hyperthyroidism, or recovery from an illness. Repeat and review"
+          ],
+          [
+            "Normal",
+            "Normal",
+            "Thyroid working normally"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Thyroid and pregnancy",
+        "text": "The baby depends on the mother's thyroid hormone in early pregnancy, so doctors aim for a **lower TSH in pregnancy**, and those already on thyroid tablets often need a **higher dose as soon as they are pregnant**. If you are pregnant or planning, tell your doctor and get your TSH checked early."
+      },
+      {
+        "type": "heading",
+        "text": "Things That Can Upset Your Result"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Biotin** (in many hair, skin and nail supplements): stop for 2 to 3 days before the test, as advised",
+          "**A recent illness, fever or hospital stay** can shift TSH for a few weeks",
+          "**Time of day**: TSH is a little higher early in the morning",
+          "**Thyroid tablets**: ask your doctor whether to take the morning dose before or after the blood test, and keep it the same each time",
+          "**Different labs** use slightly different ranges, so compare with the range printed on your report"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Take Thyroid Tablets"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Take the tablet **on an empty stomach** with water, **30 to 60 minutes before breakfast** or tea",
+          "Keep **calcium, iron and antacids at least 4 hours** apart",
+          "**Do not skip or stop** on your own; levels drift slowly and you may not feel it at first",
+          "**Recheck TSH 6 to 8 weeks** after any dose change, then usually once a year when stable"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"High TSH means an overactive thyroid.\"",
+            "The opposite. High TSH usually means an underactive thyroid"
+          ],
+          [
+            "\"Thyroid is the reason for all my weight gain.\"",
+            "An underactive thyroid can add a few kilos, but it is rarely the main cause of large weight gain"
+          ],
+          [
+            "\"Once started, thyroid tablets can never be stopped.\"",
+            "For lasting hypothyroidism, yes, usually lifelong. But temporary thyroid problems and some mild cases do not need lifelong tablets"
+          ],
+          [
+            "\"Never eat cabbage or cauliflower with thyroid problems.\"",
+            "Normal cooked amounts are fine. Only very large raw amounts matter, and only with iodine deficiency"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild",
+            "TSH slightly out of range, T4 normal, you feel well",
+            "Repeat the test in 6 to 12 weeks; discuss with a doctor"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "TSH clearly high or low, abnormal T4 or T3, a lump in the neck, or you are pregnant or planning",
+            "Book a consultation this week"
+          ],
+          [
+            "🔴 Urgent",
+            "Racing or irregular heartbeat, severe tremor, high fever with confusion, or extreme drowsiness with a very slow pulse",
+            "Go to hospital today"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **full report** with the lab's normal range, plus any earlier reports",
+          "**Symptoms**: tiredness, weight change, feeling cold or hot, palpitations, hair fall, period changes",
+          "Any **thyroid tablets** and their dose and timing",
+          "Supplements, especially **biotin**",
+          "Whether you are **pregnant, planning, or recently delivered**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Thyroid reports are well suited to an **online consultation** with a general physician: upload the report, go through your symptoms and medicines, and get a clear plan on whether to repeat, treat, or adjust the dose. (See our guides on thyroid problems explained, thyroid nodules, which blood test is for what, and tiredness and weakness.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Thyroid Association, NHS, Endocrine Society of India). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Thyroid report Bharat ke sabse aam blood test mein se hai, aur sabse uljhan bhare mein se bhi. TSH ke aage ek \"H\" bahut chinta de sakta hai. Asli baat yeh hai ki **TSH zyadatar logon ki soch ke ulta kaam karta hai**: TSH zyada ho to aam taur par thyroid dheema (kam kaam karne wala) hota hai. Yeh guide har number, aam pattern, result galat kyun aa sakta hai, aur doctor kab chahiye, yeh samjhaati hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**TSH** dimaag ka sanket hai jo thyroid ko kaam karne ko kehta hai. **TSH zyada** aam taur par matlab thyroid **kam kaam kar raha hai (hypothyroidism)**; **TSH kam** aam taur par matlab **zyada kaam kar raha hai (hyperthyroidism)**. Kai labs normal TSH lagbhag **0.4 se 4.5 mIU/L** maante hain, par apni report dekhein. Thoda zyada TSH aur normal T4 mein aksar bas **6 se 12 hafte baad dobara test** chahiye. **Pregnancy** mein target kam hote hain, isliye doctor ko batayein. Test se **2 se 3 din pehle biotin supplement** na lein."
+      },
+      {
+        "type": "heading",
+        "text": "Report Ke Aam Pattern"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "TSH",
+          "T4 (free T4)",
+          "Aam taur par matlab"
+        ],
+        "rows": [
+          [
+            "Zyada",
+            "Kam",
+            "Thyroid kam kaam kar raha hai (hypothyroidism). Aam taur par roz ki goli se ilaaj"
+          ],
+          [
+            "Thoda zyada (aksar 4.5 se 10)",
+            "Normal",
+            "\"Subclinical\" hypothyroidism. Aksar pehle test dohraate hain; ilaaj lakshan, pregnancy plan aur antibodies par nirbhar"
+          ],
+          [
+            "Kam",
+            "Zyada (ya T3 zyada)",
+            "Thyroid zyada kaam kar raha hai (hyperthyroidism). Jaldi doctor ko dikhaayein"
+          ],
+          [
+            "Kam",
+            "Normal",
+            "\"Subclinical\" hyperthyroidism, ya beemari se ubharna. Dohraayein aur dikhaayein"
+          ],
+          [
+            "Normal",
+            "Normal",
+            "Thyroid normal kaam kar raha hai"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Thyroid aur pregnancy",
+        "text": "Shuruaati pregnancy mein bachcha maa ke thyroid hormone par nirbhar hota hai, isliye doctor **pregnancy mein TSH kam** rakhna chahte hain, aur jo pehle se thyroid ki goli lete hain unhe aksar **pregnant hote hi zyada dose** chahiye hoti hai. Pregnant hain ya plan kar rahi hain to doctor ko batayein aur jaldi TSH check karayein."
+      },
+      {
+        "type": "heading",
+        "text": "Jo Cheezein Result Bigaad Sakti Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Biotin** (baal, chamdi aur naakhun ke kai supplements mein): salah anusaar test se 2 se 3 din pehle band karein",
+          "**Haal ki beemari, bukhaar ya hospital mein rehna** kuch hafton tak TSH badal sakta hai",
+          "**Din ka samay**: subah jaldi TSH thoda zyada hota hai",
+          "**Thyroid ki goli**: doctor se poochhein ki subah ki dose blood test se pehle lein ya baad mein, aur har baar ek jaisa rakhein",
+          "**Alag labs** thodi alag range rakhte hain, isliye apni report par chhapi range se milaayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Aap Thyroid Ki Goli Lete Hain"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Goli **khaali pet** paani ke saath, **naashte ya chai se 30 se 60 minute pehle** lein",
+          "**Calcium, iron aur antacid se kam se kam 4 ghante** ka antar rakhein",
+          "Apne aap **na chhodein na band karein**; level dheere badalte hain aur shuru mein shayad mehsoos na ho",
+          "Dose badalne ke **6 se 8 hafte baad TSH dobara** check karein, phir stable hone par aam taur par saal mein ek baar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"TSH zyada matlab thyroid zyada kaam kar raha hai.\"",
+            "Ulta. TSH zyada aam taur par matlab thyroid kam kaam kar raha hai"
+          ],
+          [
+            "\"Mera saara vazan thyroid ki wajah se badha hai.\"",
+            "Kam kaam karne wala thyroid kuch kilo badha sakta hai, par bade vazan badhne ki mukhya wajah kam hi hota hai"
+          ],
+          [
+            "\"Thyroid ki goli shuru ho gayi to kabhi band nahi hogi.\"",
+            "Sthaayi hypothyroidism mein haan, aam taur par umar bhar. Par kuch asthaayi thyroid dikkaton aur halke maamlon mein umar bhar goli nahi chahiye"
+          ],
+          [
+            "\"Thyroid mein patta gobhi ya phool gobhi kabhi na khaayein.\"",
+            "Normal pakaayi maatra theek hai. Sirf bahut zyada kachchi maatra, aur woh bhi iodine ki kami mein, maayne rakhti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka",
+            "TSH range se thoda bahar, T4 normal, aap theek mehsoos karte hain",
+            "6 se 12 hafte mein test dohraayein; doctor se baat karein"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "TSH saaf zyada ya kam, T4 ya T3 asaamaanya, gale mein gaanth, ya pregnant hain ya plan kar rahi hain",
+            "Isi hafte consultation book karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Dil tez ya be-niyam dhadakna, bahut zyada kaanpna, confusion ke saath tez bukhaar, ya bahut dheemi nabz ke saath atyadhik susti",
+            "Aaj hi hospital jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Lab ki normal range ke saath aapki **poori report**, aur purani reports",
+          "**Lakshan**: thakaan, vazan mein badlaav, thand ya garmi lagna, dhadkan, baal girna, period mein badlaav",
+          "Koi **thyroid ki goli**, uski dose aur samay",
+          "Supplements, khaaskar **biotin**",
+          "Kya aap **pregnant hain, plan kar rahi hain, ya haal mein delivery hui** hai"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Thyroid report general physician se **online consultation** ke liye bahut sahi hai: report upload karein, apne lakshan aur dawaayein batayein, aur saaf plan paayein ki test dohraana hai, ilaaj karna hai, ya dose badalni hai. (Thyroid ki dikkatein, thyroid nodule, kaun sa blood test kis liye, aur thakaan aur kamzori par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Thyroid Association, NHS, Endocrine Society of India) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "eeg-ncv-emg-nerve-brain-tests-explained-guide",
+    "title": "EEG, NCV and EMG Tests: What They Check and What to Expect",
+    "description": "Your neurologist ordered an EEG, NCV or EMG? What each test checks, how it feels, how to prepare, how long it takes, and what the result can and cannot tell.",
+    "specialization": "Neurologist",
+    "publishedDate": "2026-11-30",
+    "readTime": "6 min",
+    "image": "🧠",
+    "content": [
+      {
+        "type": "intro",
+        "text": "When a neurologist writes \"EEG\" or \"NCV/EMG\" on a slip, many people worry: will it hurt, is there a current, does it mean something serious? These are **common, safe tests** that record the electrical signals of your brain, nerves and muscles. Knowing what happens makes the day easier and helps you get a reliable result."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "An **EEG** records your **brain's electrical activity** through small discs on the scalp; it is **painless** and mainly used for **fits (seizures) and epilepsy**. An **NCV (nerve conduction study)** sends tiny electrical pulses along a nerve to check **numbness, tingling, weakness or a pinched nerve**; it feels like brief taps or mild shocks. An **EMG** uses a **thin needle** in a few muscles to check muscle and nerve damage; it causes mild discomfort. **Wash your hair or skin, skip oil and lotion, take your usual medicines unless told otherwise**, and tell the team about a **pacemaker or blood thinners**."
+      },
+      {
+        "type": "heading",
+        "text": "The Three Tests at a Glance"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "What it checks",
+          "How it feels and how long"
+        ],
+        "rows": [
+          [
+            "EEG",
+            "Brain wave patterns: seizures, epilepsy, unexplained fainting or confusion",
+            "Painless. 20 to 60 minutes; sometimes longer or during sleep"
+          ],
+          [
+            "NCV",
+            "How fast and how well nerves carry signals: neuropathy, carpal tunnel, pinched nerve",
+            "Short taps or mild shocks. 20 to 60 minutes"
+          ],
+          [
+            "EMG",
+            "Electrical activity inside muscles: muscle disease, nerve root damage, motor nerve problems",
+            "A thin needle in a few muscles, mild soreness. Often done with NCV"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Prepare"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**EEG**: wash your hair the night before or that morning, **no oil, gel or hair spray**. Eat normally. If a **sleep-deprived EEG** is ordered, follow the exact sleep instructions",
+          "**NCV / EMG**: shower, **no cream or lotion** on the arms or legs, wear loose clothes. Keep hands and feet warm",
+          "**Continue your usual medicines**, including epilepsy medicines, unless the doctor says otherwise",
+          "Tell the team about a **pacemaker or defibrillator** (for NCV) and **blood thinners or bleeding problems** (for EMG)",
+          "Bring your **earlier reports and scans** and the doctor's referral note"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "During and After"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**EEG**: you rest with eyes closed; you may be asked to **breathe deeply** or look at **flashing lights**. A seizure during the test is rare and the team is prepared",
+          "**NCV**: stickers are placed on the skin and a small device gives quick pulses. It is uncomfortable for a moment, not dangerous",
+          "**EMG**: you relax and gently tense a muscle while the needle records. A small bruise or soreness may last a day",
+          "You can usually **go home and back to normal activities** right away (after a sleep-deprived EEG, do not drive)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"EEG passes current into the brain.\"",
+            "No. EEG only records the brain's own signals. Nothing is sent in"
+          ],
+          [
+            "\"A normal EEG means I do not have epilepsy.\"",
+            "Not always. Seizure activity may not appear in a short recording. Your history matters most"
+          ],
+          [
+            "\"NCV can damage the nerves.\"",
+            "The pulses are tiny and safe. They do not harm nerves"
+          ],
+          [
+            "\"These tests can find every nerve problem.\"",
+            "They answer specific questions. Some problems need blood tests or an MRI as well"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Routine",
+            "Waiting for a test the neurologist has ordered",
+            "Prepare as above and take your reports along"
+          ],
+          [
+            "🟡 See your neurologist",
+            "A result says \"abnormal\", or your symptoms continue despite a normal report",
+            "Book a follow-up to understand the result and plan next steps"
+          ],
+          [
+            "🔴 Emergency (108)",
+            "A seizure lasting more than 5 minutes, repeated seizures without waking in between, sudden weakness of one side, or trouble speaking",
+            "Call 108 now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Why the test was ordered** and the main symptom",
+          "**When symptoms started** and how often they happen",
+          "For seizures: a **phone video** of an episode, if someone could record it safely",
+          "All **medicines**, including epilepsy medicines and blood thinners",
+          "Any **diabetes, thyroid or vitamin B12** problems (common causes of nerve issues)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** with a neurologist works well before and after these tests: to understand why a test is needed, how to prepare, and what the report means. The tests themselves are done in person. (See our guides on epilepsy, seizure first aid, peripheral neuropathy, carpal tunnel, and pinched nerve in the neck.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS, Mayo Clinic, American Association of Neuromuscular and Electrodiagnostic Medicine). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jab neurologist parchi par \"EEG\" ya \"NCV/EMG\" likhte hain, to kai log ghabra jaate hain: kya dard hoga, kya current lagega, kya kuch gambhir hai? Yeh **aam, surakshit test** hain jo aapke dimaag, nason aur maanspeshiyon ke bijli ke sanketon ko record karte hain. Kya hota hai yeh jaanne se din aasaan hota hai aur result bharosemand aata hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**EEG** sir par chhoti disc lagaakar **dimaag ki bijli ki activity** record karta hai; yeh **bina dard** ka hai aur mukhya roop se **daure (seizure) aur mirgi** ke liye hota hai. **NCV (nerve conduction study)** nas mein chhote bijli ke pulse bhej kar **sunnpan, jhunjhunahat, kamzori ya dabi nas** dekhta hai; yeh halki thapki ya halke jhatke jaisa lagta hai. **EMG** kuch maanspeshiyon mein **patli sui** lagaakar maanspeshi aur nas ka nuksaan dekhta hai; isme halki takleef hoti hai. **Baal ya chamdi dho lein, tel aur lotion na lagaayein, doctor mana na karein to roz ki dawaayein lein**, aur team ko **pacemaker ya khoon patla karne wali dawa** ke baare mein batayein."
+      },
+      {
+        "type": "heading",
+        "text": "Teenon Test Ek Nazar Mein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Kya jaanchta hai",
+          "Kaisa lagta hai aur kitna samay"
+        ],
+        "rows": [
+          [
+            "EEG",
+            "Dimaag ki tarangein: daure, mirgi, bina wajah behoshi ya confusion",
+            "Bina dard. 20 se 60 minute; kabhi zyada ya neend mein"
+          ],
+          [
+            "NCV",
+            "Nasein sanket kitni tezi aur achhe se le jaati hain: neuropathy, carpal tunnel, dabi nas",
+            "Chhoti thapki ya halke jhatke. 20 se 60 minute"
+          ],
+          [
+            "EMG",
+            "Maanspeshiyon ke andar bijli ki activity: maanspeshi ki beemari, nas ki jad ka nuksaan, motor nas ki dikkat",
+            "Kuch maanspeshiyon mein patli sui, halka dard. Aksar NCV ke saath"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Taiyari Kaise Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**EEG**: raat ko ya us subah baal dho lein, **tel, gel ya hair spray nahi**. Normal khaana khaayein. Agar **neend ki kami wala EEG** likha hai to neend ki salah theek se maanein",
+          "**NCV / EMG**: nahaayein, haath ya pair par **cream ya lotion nahi**, dheele kapde pehnein. Haath aur pair garam rakhein",
+          "Doctor mana na karein to mirgi ki dawa samet **roz ki dawaayein jaari rakhein**",
+          "Team ko **pacemaker ya defibrillator** (NCV ke liye) aur **khoon patla karne wali dawa ya bleeding ki dikkat** (EMG ke liye) batayein",
+          "**Purani reports aur scan** aur doctor ka referral note saath laayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Test Ke Dauraan Aur Baad Mein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**EEG**: aap aankhein band karke aaraam karte hain; aapse **gehri saans** lene ya **chamakti light** dekhne ko kaha ja sakta hai. Test ke dauraan daura kam hi padta hai aur team taiyaar rehti hai",
+          "**NCV**: chamdi par sticker lagte hain aur chhota device jaldi jaldi pulse deta hai. Ek pal ke liye takleef hoti hai, khatarnaak nahi",
+          "**EMG**: aap aaraam karte hain aur sui record karte samay maanspeshi ko halka kasaate hain. Chhota neel ya dard ek din reh sakta hai",
+          "Aam taur par aap **turant ghar ja kar normal kaam** kar sakte hain (neend ki kami wale EEG ke baad gaadi na chalaayein)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"EEG dimaag mein current daalta hai.\"",
+            "Nahi. EEG sirf dimaag ke apne sanket record karta hai. Kuch andar nahi bheja jaata"
+          ],
+          [
+            "\"EEG normal matlab mujhe mirgi nahi.\"",
+            "Hamesha nahi. Chhoti recording mein daure ki activity na dikhe, aisa ho sakta hai. Aapki history sabse zaroori hai"
+          ],
+          [
+            "\"NCV se nason ko nuksaan hota hai.\"",
+            "Pulse bahut chhote aur surakshit hain. Yeh nason ko nuksaan nahi karte"
+          ],
+          [
+            "\"Yeh test har nas ki dikkat pakad lete hain.\"",
+            "Yeh khaas sawaalon ka jawaab dete hain. Kuch dikkaton mein blood test ya MRI bhi chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Routine",
+            "Neurologist ke likhe test ka intezaar",
+            "Upar di gayi taiyari karein aur reports saath le jaayein"
+          ],
+          [
+            "🟡 Neurologist ko dikhaayein",
+            "Result mein \"abnormal\" likha hai, ya normal report ke baad bhi lakshan jaari hain",
+            "Result samajhne aur aage ka plan banaane ke liye follow-up book karein"
+          ],
+          [
+            "🔴 Emergency (108)",
+            "5 minute se lamba daura, beech mein hosh aaye bina baar baar daure, achanak ek taraf kamzori, ya bolne mein dikkat",
+            "Abhi 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Test kyun likha gaya** aur mukhya lakshan",
+          "**Lakshan kab shuru hue** aur kitni baar hote hain",
+          "Daure ke liye: kisi ne surakshit tarike se record kiya ho to episode ka **phone video**",
+          "Mirgi ki dawa aur khoon patla karne wali dawa samet **saari dawaayein**",
+          "Koi **diabetes, thyroid ya vitamin B12** ki dikkat (nas ki dikkaton ki aam wajahein)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Neurologist se **online consultation** in test se pehle aur baad mein achha kaam karta hai: test kyun chahiye, taiyari kaise karein, aur report ka matlab kya hai. Test khud milkar hote hain. (Mirgi, daure mein pehli madad, peripheral neuropathy, carpal tunnel, aur gardan mein dabi nas par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS, Mayo Clinic, American Association of Neuromuscular and Electrodiagnostic Medicine) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "headache-in-children-causes-when-to-worry-guide",
+    "title": "Headache in Children: Common Causes and Signs That Need a Doctor",
+    "description": "Why children get headaches (illness, migraine, sleep, screens, skipped meals), what helps at home, a simple diary, and the warning signs that need a doctor urgently.",
+    "specialization": "Neurologist",
+    "publishedDate": "2026-11-30",
+    "readTime": "6 min",
+    "image": "🧒",
+    "content": [
+      {
+        "type": "intro",
+        "text": "When a child says \"my head hurts\", parents often fear the worst. In fact, headaches are **very common in children**, and most come from everyday causes like a cold, hunger, poor sleep or stress at school. **Migraine** also affects many children and often runs in families. A few headaches need prompt attention, and knowing the warning signs lets you relax about the rest."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Most children's headaches come from **viral illness, tension, migraine, not enough sleep or water, skipped meals, or long screen time**. Rest, water, food and a quiet dark room help most. Ask your doctor about the **right pain medicine and dose for your child's weight**; do **not give aspirin** to children. See a doctor **urgently** if a headache **wakes the child from sleep or comes with morning vomiting**, gets **worse over weeks**, comes with **fever and a stiff neck, a rash, confusion, weakness, a squint or trouble walking**, or follows a **head injury**."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Clues"
+        ],
+        "rows": [
+          [
+            "Viral illness (cold, flu, fever)",
+            "Headache with fever, cough or runny nose; settles as the child recovers"
+          ],
+          [
+            "Tension headache",
+            "Band-like pressure on both sides, after school, exams or a long day"
+          ],
+          [
+            "Migraine",
+            "Throbbing, with nausea, tummy pain, or wanting a dark quiet room; often a parent has migraine"
+          ],
+          [
+            "Not enough sleep, water or food",
+            "Late nights, skipped breakfast, little water at school"
+          ],
+          [
+            "Long screen time",
+            "Headache after hours on a phone, tablet or video games"
+          ],
+          [
+            "Sinus or eye problems",
+            "Blocked nose with face pain, or squinting to see the board (less common than people think)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Helps at Home"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Let the child **rest in a quiet, dim room**; sleep often ends a migraine",
+          "Give **water and a light snack** if they have missed a meal",
+          "A **cool cloth on the forehead** can feel soothing",
+          "For pain medicine, **ask your doctor for the right medicine and dose for your child's weight**. Avoid giving painkillers more than 2 to 3 days a week",
+          "Keep **regular sleep, meals and water**, and limit screens, especially before bed"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Keep a Simple Headache Diary"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Date and time** of each headache and **how long** it lasted",
+          "**What helped** and any medicine given",
+          "**Sleep, meals and screen time** that day",
+          "Other symptoms: **vomiting, light bothering them, vision changes**",
+          "Two to four weeks of notes usually show the pattern clearly"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Children do not get migraine.\"",
+            "Migraine is common in children, sometimes as tummy pain more than headache"
+          ],
+          [
+            "\"A headache means weak eyes and needs glasses.\"",
+            "Eye strain is a less common cause than illness, sleep or migraine. An eye check helps if they squint or struggle to read"
+          ],
+          [
+            "\"Every child with headache needs a brain scan.\"",
+            "Most do not. A doctor decides based on warning signs and examination"
+          ],
+          [
+            "\"The child is making it up to skip school.\"",
+            "Stress can cause real headaches. Talk calmly and look for the pattern"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Occasional headache with a cold, or after a long day; better with rest and food",
+            "Home care and watch"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "Headaches every week, missing school, needing medicine often, or a pattern that looks like migraine",
+            "Book a consultation and bring the diary"
+          ],
+          [
+            "🔴 Urgent",
+            "Wakes from sleep with headache or vomits in the morning, worse each week, fever with stiff neck or rash, confusion, weakness, a new squint or double vision, trouble walking, a fit, after a head injury, or a sudden very severe headache",
+            "See a doctor today or go to hospital"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your child's **age and weight**",
+          "The **headache diary**: how often, how long, what helps",
+          "**Sleep, school stress and screen time**",
+          "Any **family history of migraine**",
+          "Any **injury, fever, vomiting or vision change**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For repeated headaches without warning signs, an **online consultation** with a neurologist or pediatrician is a good first step: the doctor goes through the diary, checks the warning signs, and plans treatment or tests if needed. Any red-flag sign needs to be seen in person the same day. (See our guides on migraine vs headache, tension headache, screen time for children, and head injury.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS, American Academy of Pediatrics (HealthyChildren.org), American Migraine Foundation). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jab bachcha kehta hai \"sir dard ho raha hai\", to maa-baap aksar sabse bura sochte hain. Asal mein sir dard **bachchon mein bahut aam** hai, aur zyadatar sardi, bhookh, kam neend ya school ke tanaav jaisi roz ki wajahon se hota hai. **Migraine** bhi kai bachchon ko hota hai aur aksar parivaar mein chalta hai. Kuch sir dard mein jaldi dhyaan chahiye, aur khatre ke sanket jaanne se baaki ke baare mein aap be-fikr reh sakte hain."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "Bachchon ke zyadatar sir dard **viral beemari, tanaav, migraine, kam neend ya paani, khaana chhodna, ya lamba screen time** se hote hain. Aaraam, paani, khaana aur shaant andhera kamra zyadatar mein madad karte hain. Doctor se **bachche ke vazan ke hisaab se sahi dawa aur dose** poochhein; bachchon ko **aspirin na dein**. **Turant** doctor ko dikhaayein agar sir dard **bachche ko neend se uthaaye ya subah ulti ke saath** ho, **hafton mein badhta** jaaye, **bukhaar aur gardan akadna, daane, confusion, kamzori, bhenga dikhna ya chalne mein dikkat** ke saath ho, ya **sir ki chot** ke baad ho."
+      },
+      {
+        "type": "heading",
+        "text": "Aam Wajahein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Wajah",
+          "Pehchaan"
+        ],
+        "rows": [
+          [
+            "Viral beemari (sardi, flu, bukhaar)",
+            "Bukhaar, khaansi ya behti naak ke saath sir dard; bachcha theek hote hi kam"
+          ],
+          [
+            "Tension sir dard",
+            "Dono taraf patti jaisa dabaav, school, exam ya lambe din ke baad"
+          ],
+          [
+            "Migraine",
+            "Dhak-dhak dard, ji machlana, pet dard, ya andhera shaant kamra chahna; aksar maa ya pita ko bhi migraine"
+          ],
+          [
+            "Kam neend, paani ya khaana",
+            "Der raat, naashta chhodna, school mein kam paani"
+          ],
+          [
+            "Lamba screen time",
+            "Phone, tablet ya video game par ghanton ke baad sir dard"
+          ],
+          [
+            "Sinus ya aankh ki dikkat",
+            "Band naak ke saath chehre mein dard, ya board dekhne ke liye aankh sikodna (logon ki soch se kam aam)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Kya Madad Karta Hai"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Bachche ko **shaant, kam roshni wale kamre mein aaraam** karne dein; neend aksar migraine khatm kar deti hai",
+          "Khaana chhoota ho to **paani aur halka naashta** dein",
+          "**Maathe par thanda kapda** aaraam de sakta hai",
+          "Dard ki dawa ke liye **doctor se bachche ke vazan ke hisaab se sahi dawa aur dose poochhein**. Hafte mein 2 se 3 din se zyada painkiller na dein",
+          "**Niyamit neend, khaana aur paani** rakhein, aur screen kam karein, khaaskar sone se pehle"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ek Saadhi Sir Dard Diary Rakhein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Har sir dard ki **tareekh aur samay** aur **kitni der** raha",
+          "**Kis cheez se aaraam mila** aur koi di gayi dawa",
+          "Us din ki **neend, khaana aur screen time**",
+          "Doosre lakshan: **ulti, roshni chubhna, nazar mein badlaav**",
+          "Do se chaar hafte ke notes se aam taur par pattern saaf dikh jaata hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Bachchon ko migraine nahi hota.\"",
+            "Bachchon mein migraine aam hai, kabhi sir dard se zyada pet dard ke roop mein"
+          ],
+          [
+            "\"Sir dard matlab kamzor aankhein aur chashma chahiye.\"",
+            "Beemari, neend ya migraine ke mukable aankh par zor kam aam wajah hai. Aankh sikodne ya padhne mein dikkat ho to aankh ki jaanch karayein"
+          ],
+          [
+            "\"Sir dard wale har bachche ka brain scan hona chahiye.\"",
+            "Zyadatar ko nahi. Doctor khatre ke sanket aur jaanch ke aadhaar par tay karte hain"
+          ],
+          [
+            "\"Bachcha school na jaane ke liye bahaana bana raha hai.\"",
+            "Tanaav se asli sir dard ho sakta hai. Shaanti se baat karein aur pattern dekhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Sardi ke saath ya lambe din ke baad kabhi kabhi sir dard; aaraam aur khaane se behtar",
+            "Ghar par dekhbhaal aur nazar rakhein"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "Har hafte sir dard, school chhootna, baar baar dawa ki zaroorat, ya migraine jaisa pattern",
+            "Consultation book karein aur diary saath laayein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Sir dard se neend khulna ya subah ulti, har hafte badhna, bukhaar ke saath gardan akadna ya daane, confusion, kamzori, naya bhengapan ya do dikhna, chalne mein dikkat, daura, sir ki chot ke baad, ya achanak bahut tez sir dard",
+            "Aaj hi doctor ko dikhaayein ya hospital jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Bachche ki **umar aur vazan**",
+          "**Sir dard diary**: kitni baar, kitni der, kisse aaraam",
+          "**Neend, school ka tanaav aur screen time**",
+          "Parivaar mein **migraine ki history**",
+          "Koi **chot, bukhaar, ulti ya nazar mein badlaav**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Bina khatre ke sanket wale baar baar ke sir dard mein neurologist ya pediatrician se **online consultation** achha pehla kadam hai: doctor diary dekhte hain, khatre ke sanket jaanchte hain, aur zaroorat ho to ilaaj ya test ka plan banaate hain. Koi bhi khatre ka sanket ho to usi din milkar dikhaayein. (Migraine vs sir dard, tension sir dard, bachchon ka screen time, aur sir ki chot par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS, American Academy of Pediatrics (HealthyChildren.org), American Migraine Foundation) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "baby-weight-height-chart-by-month-guide",
+    "title": "Baby Weight and Height Chart by Age (0 to 5 Years): What Is Normal?",
+    "description": "WHO growth chart for boys and girls, birth to 5 years: average weight and height, the normal range, why the curve matters more than one number, and when to worry.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-11-30",
+    "readTime": "7 min",
+    "image": "📏",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Is my baby's weight okay?\" is the question parents ask most at every visit, especially when relatives start comparing. This guide gives the **WHO growth standards**, which India uses on the Mother and Child Protection card, for boys and girls from birth to 5 years. Remember: a healthy range is **wide**, and **how your child grows over time** tells far more than one weighing."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Most healthy babies **lose up to 7 to 10% of birth weight in the first days**, regain it by **about 2 weeks**, **double it by 4 to 5 months**, and **triple it by 1 year**. At **1 year**, the average is about **9.6 kg for boys and 8.9 kg for girls**, with a normal range of roughly **7 to 12 kg**. What matters most is that your child **follows their own curve**. See a pediatrician if your baby **has not regained birth weight by 2 weeks**, **stops gaining for 2 to 3 months**, or **drops across the lines** on the growth chart."
+      },
+      {
+        "type": "heading",
+        "text": "Weight Chart: Birth to 5 Years"
+      },
+      {
+        "type": "paragraph",
+        "text": "Average (median) weight, with the normal range in brackets (WHO standards, about 2nd to 98th percentile)."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Age",
+          "Boys: kg",
+          "Girls: kg"
+        ],
+        "rows": [
+          [
+            "Birth",
+            "3.3 (2.5 to 4.4)",
+            "3.2 (2.4 to 4.2)"
+          ],
+          [
+            "3 months",
+            "6.4 (5.0 to 8.0)",
+            "5.8 (4.5 to 7.5)"
+          ],
+          [
+            "6 months",
+            "7.9 (6.4 to 9.8)",
+            "7.3 (5.7 to 9.3)"
+          ],
+          [
+            "9 months",
+            "8.9 (7.1 to 11.0)",
+            "8.2 (6.5 to 10.5)"
+          ],
+          [
+            "1 year",
+            "9.6 (7.7 to 12.0)",
+            "8.9 (7.0 to 11.5)"
+          ],
+          [
+            "18 months",
+            "10.9 (8.8 to 13.7)",
+            "10.2 (8.1 to 13.2)"
+          ],
+          [
+            "2 years",
+            "12.2 (9.7 to 15.3)",
+            "11.5 (9.0 to 14.8)"
+          ],
+          [
+            "3 years",
+            "14.3 (11.3 to 18.3)",
+            "13.9 (10.8 to 18.1)"
+          ],
+          [
+            "5 years",
+            "18.3 (14.1 to 24.2)",
+            "18.2 (13.7 to 24.9)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Height (Length) Chart: Birth to 5 Years"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Age",
+          "Boys: average cm",
+          "Girls: average cm"
+        ],
+        "rows": [
+          [
+            "Birth",
+            "49.9",
+            "49.1"
+          ],
+          [
+            "3 months",
+            "61.4",
+            "59.8"
+          ],
+          [
+            "6 months",
+            "67.6",
+            "65.7"
+          ],
+          [
+            "9 months",
+            "72.0",
+            "70.1"
+          ],
+          [
+            "1 year",
+            "75.7",
+            "74.0"
+          ],
+          [
+            "18 months",
+            "82.3",
+            "80.7"
+          ],
+          [
+            "2 years",
+            "87.8",
+            "86.4"
+          ],
+          [
+            "3 years",
+            "96.1",
+            "95.1"
+          ],
+          [
+            "5 years",
+            "110.0",
+            "109.4"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "The curve matters more than the number",
+        "text": "A baby who is always around the lower line and growing steadily is usually healthy. A baby whose weight **falls from a higher line to a lower one** needs a check, even if the number is still \"in range\". Ask for your child's weight to be **plotted on the growth chart** at every visit, and keep the MCP card safe."
+      },
+      {
+        "type": "heading",
+        "text": "What Helps Healthy Growth"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Only breast milk for the first 6 months**, on demand, day and night",
+          "From **6 months**, start home-made solid foods while continuing breastfeeding",
+          "**Variety**: dal, cereals, vegetables, fruits, eggs, curd, a little ghee or oil in food",
+          "**Vaccines and deworming** on time, as advised",
+          "**Treat illnesses** like diarrhoea early, and feed more during recovery",
+          "**Sleep, play and love** matter for growth too"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A chubby baby is a healthy baby.\"",
+            "Healthy babies come in many sizes. Gaining too fast is also a concern"
+          ],
+          [
+            "\"Indian babies are naturally smaller, so the WHO chart does not apply.\"",
+            "The WHO standards were built from healthy children in several countries, including India. They apply to Indian children"
+          ],
+          [
+            "\"Formula or extra ghee will make my baby gain.\"",
+            "Breastfeeding is best. Extra ghee or sugar adds calories, not nutrition. Ask your doctor before adding formula"
+          ],
+          [
+            "\"Height is only in the genes.\"",
+            "Genes set the range, but food, illness and sleep decide where in that range a child grows"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Normal",
+            "Weight and height inside the range and following the same curve",
+            "Keep regular check-ups and feeding"
+          ],
+          [
+            "🟡 See a pediatrician soon",
+            "Birth weight not regained by 2 weeks, no gain for 2 to 3 months, dropping across chart lines, outside the range, or gaining very fast",
+            "Book a consultation and bring the MCP card"
+          ],
+          [
+            "🔴 Urgent",
+            "Baby not feeding, very sleepy or floppy, fewer than 6 wet nappies a day, sunken eyes, or weight loss with diarrhoea or vomiting",
+            "See a doctor today"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "The **MCP card** or growth records with every weight and length",
+          "**Birth weight** and whether the baby was born early",
+          "**Feeding**: breast, formula or both, how often, and solids if started",
+          "Any **illness**, diarrhoea or poor appetite",
+          "**Parents' heights**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Growth worries are well suited to an **online consultation** with a pediatrician: share the MCP card, and the doctor can plot the curve, check feeding and decide whether an in-person check or tests are needed. (See our guides on underweight children, starting solid foods, breastfeeding problems, and child growth and height.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO Child Growth Standards, Ministry of Health and Family Welfare (India) MCP card, Indian Academy of Pediatrics). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Kya mere bachche ka vazan theek hai?\" har visit par maa-baap ka sabse aam sawaal hai, khaaskar jab rishtedaar tulna karne lagte hain. Yeh guide **WHO growth standards** deti hai, jo Bharat Mother and Child Protection (MCP) card par istemaal karta hai, janm se 5 saal tak ladkon aur ladkiyon ke liye. Yaad rakhein: swasth range **chaudi** hoti hai, aur **samay ke saath bachcha kaise badhta hai** yeh ek baar ke vazan se kahin zyada batata hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "Zyadatar swasth bachche **pehle dinon mein janm ke vazan ka 7 se 10% tak kho dete hain**, **lagbhag 2 hafte mein wapas** paa lete hain, **4 se 5 mahine mein dugna** aur **1 saal mein teen guna** kar lete hain. **1 saal par** ausat lagbhag **ladkon ka 9.6 kg aur ladkiyon ka 8.9 kg** hai, normal range lagbhag **7 se 12 kg**. Sabse zaroori hai ki bachcha **apni curve par badhe**. Pediatrician ko dikhaayein agar bachche ne **2 hafte tak janm ka vazan wapas na paaya**, **2 se 3 mahine vazan na badhe**, ya growth chart par **lines se neeche gire**."
+      },
+      {
+        "type": "heading",
+        "text": "Vazan Ka Chart: Janm Se 5 Saal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ausat (median) vazan, bracket mein normal range ke saath (WHO standards, lagbhag 2nd se 98th percentile)."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Umar",
+          "Ladke: kg",
+          "Ladkiyan: kg"
+        ],
+        "rows": [
+          [
+            "Janm",
+            "3.3 (2.5 se 4.4)",
+            "3.2 (2.4 se 4.2)"
+          ],
+          [
+            "3 mahine",
+            "6.4 (5.0 se 8.0)",
+            "5.8 (4.5 se 7.5)"
+          ],
+          [
+            "6 mahine",
+            "7.9 (6.4 se 9.8)",
+            "7.3 (5.7 se 9.3)"
+          ],
+          [
+            "9 mahine",
+            "8.9 (7.1 se 11.0)",
+            "8.2 (6.5 se 10.5)"
+          ],
+          [
+            "1 saal",
+            "9.6 (7.7 se 12.0)",
+            "8.9 (7.0 se 11.5)"
+          ],
+          [
+            "18 mahine",
+            "10.9 (8.8 se 13.7)",
+            "10.2 (8.1 se 13.2)"
+          ],
+          [
+            "2 saal",
+            "12.2 (9.7 se 15.3)",
+            "11.5 (9.0 se 14.8)"
+          ],
+          [
+            "3 saal",
+            "14.3 (11.3 se 18.3)",
+            "13.9 (10.8 se 18.1)"
+          ],
+          [
+            "5 saal",
+            "18.3 (14.1 se 24.2)",
+            "18.2 (13.7 se 24.9)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lambai Ka Chart: Janm Se 5 Saal"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Umar",
+          "Ladke: ausat cm",
+          "Ladkiyan: ausat cm"
+        ],
+        "rows": [
+          [
+            "Janm",
+            "49.9",
+            "49.1"
+          ],
+          [
+            "3 mahine",
+            "61.4",
+            "59.8"
+          ],
+          [
+            "6 mahine",
+            "67.6",
+            "65.7"
+          ],
+          [
+            "9 mahine",
+            "72.0",
+            "70.1"
+          ],
+          [
+            "1 saal",
+            "75.7",
+            "74.0"
+          ],
+          [
+            "18 mahine",
+            "82.3",
+            "80.7"
+          ],
+          [
+            "2 saal",
+            "87.8",
+            "86.4"
+          ],
+          [
+            "3 saal",
+            "96.1",
+            "95.1"
+          ],
+          [
+            "5 saal",
+            "110.0",
+            "109.4"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Number se zyada curve zaroori hai",
+        "text": "Jo bachcha hamesha neeche wali line ke aas-paas ho aur lagaataar badh raha ho, woh aam taur par swasth hai. Jis bachche ka vazan **oonchi line se neechi line par gire**, uski jaanch chahiye, bhale number abhi \"range mein\" ho. Har visit par bachche ka vazan **growth chart par plot** karwaayein, aur MCP card sambhaal kar rakhein."
+      },
+      {
+        "type": "heading",
+        "text": "Swasth Badhne Mein Kya Madad Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle 6 mahine sirf maa ka doodh**, jab chahe, din aur raat",
+          "**6 mahine** se maa ka doodh jaari rakhte hue ghar ka bana thos khaana shuru karein",
+          "**Vividhta**: daal, anaaj, sabziyan, phal, anda, dahi, khaane mein thoda ghee ya tel",
+          "Salah ke anusaar **teeke aur deworming** samay par",
+          "Dast jaisi **beemariyon ka jaldi ilaaj**, aur theek hote samay zyada khilaayein",
+          "**Neend, khel aur pyaar** bhi badhne ke liye zaroori hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Gol-matol bachcha hi swasth bachcha hai.\"",
+            "Swasth bachche kai size ke hote hain. Bahut tez vazan badhna bhi chinta ki baat hai"
+          ],
+          [
+            "\"Bharatiya bachche kudrati chhote hote hain, isliye WHO chart laagu nahi.\"",
+            "WHO standards Bharat samet kai deshon ke swasth bachchon se bane hain. Yeh Bharatiya bachchon par laagu hote hain"
+          ],
+          [
+            "\"Formula ya zyada ghee se bachche ka vazan badhega.\"",
+            "Maa ka doodh sabse achha hai. Zyada ghee ya cheeni calorie deti hai, poshan nahi. Formula jodne se pehle doctor se poochhein"
+          ],
+          [
+            "\"Lambai sirf genes mein hai.\"",
+            "Genes range tay karte hain, par khaana, beemari aur neend tay karte hain ki bachcha us range mein kahan tak badhe"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Normal",
+            "Vazan aur lambai range mein aur ek hi curve par",
+            "Niyamit check-up aur khilaana jaari rakhein"
+          ],
+          [
+            "🟡 Jald pediatrician ko dikhaayein",
+            "2 hafte tak janm ka vazan wapas nahi, 2 se 3 mahine vazan nahi badha, chart ki lines se neeche girna, range se bahar, ya bahut tez vazan badhna",
+            "MCP card ke saath consultation book karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "Bachcha doodh nahi pee raha, bahut sust ya dheela, din mein 6 se kam geele nappy, dhansi aankhein, ya dast ya ulti ke saath vazan ghatna",
+            "Aaj hi doctor ko dikhaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Har vazan aur lambai ke saath **MCP card** ya growth records",
+          "**Janm ka vazan** aur kya bachcha samay se pehle paida hua",
+          "**Khilaana**: maa ka doodh, formula ya dono, kitni baar, aur shuru hua ho to thos khaana",
+          "Koi **beemari**, dast ya bhookh kam lagna",
+          "**Maa-baap ki lambai**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Badhne ki chinta pediatrician se **online consultation** ke liye bahut sahi hai: MCP card share karein, aur doctor curve plot kar sakte hain, khilaane ka tarika dekh sakte hain aur tay kar sakte hain ki milkar jaanch ya test chahiye ya nahi. (Kam vazan wale bachche, thos khaana shuru karna, stanpaan ki dikkatein, aur bachchon ki growth aur lambai par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO Child Growth Standards, Ministry of Health and Family Welfare (India) MCP card, Indian Academy of Pediatrics) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "baby-poop-colour-what-is-normal-guide",
+    "title": "Baby Poop Colours: What Is Normal and When to Worry",
+    "description": "Black, green, yellow, white or red: what your baby's poop colour means, how often babies poop, constipation or diarrhoea, and the colours that need a doctor.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-11-30",
+    "readTime": "6 min",
+    "image": "👶",
+    "content": [
+      {
+        "type": "intro",
+        "text": "New parents check every nappy, and the colours can be alarming: black, green, mustard yellow. **Most of them are completely normal** and change with age and feeding. A few colours, however, are important warning signs that need a doctor quickly. This guide tells them apart."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Black, sticky poop in the first 2 to 3 days** (meconium) is normal. Breastfed babies then pass **mustard-yellow, loose, seedy** poop; formula-fed babies pass **tan or yellow-brown, thicker** poop. **Green** is usually normal too. See a doctor **the same day** for **white, pale grey or chalky** poop (it can signal a liver problem), **red blood** or **\"red jelly\"** poop, **black poop after the first week**, or **watery poop with fewer wet nappies**."
+      },
+      {
+        "type": "heading",
+        "text": "What Each Colour Means"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Colour",
+          "Usually means",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Black, tar-like (first 2 to 3 days)",
+            "Meconium, the first poop",
+            "Normal"
+          ],
+          [
+            "Green-brown (days 3 to 5)",
+            "Changing over as milk comes in",
+            "Normal"
+          ],
+          [
+            "Mustard yellow, loose, seedy",
+            "Typical breastfed poop",
+            "Normal"
+          ],
+          [
+            "Tan, yellow-brown, pasty",
+            "Typical formula-fed poop",
+            "Normal"
+          ],
+          [
+            "Green",
+            "Fast digestion, iron drops, or a mild illness",
+            "Usually normal; watch the baby"
+          ],
+          [
+            "Brown, with food bits",
+            "Solid foods have started",
+            "Normal"
+          ],
+          [
+            "White, pale grey or chalky",
+            "Possible liver or bile duct problem",
+            "See a doctor the same day, especially with yellow eyes or skin"
+          ],
+          [
+            "Red streaks or red jelly",
+            "Blood: a small tear, an allergy, an infection, or a bowel blockage",
+            "See a doctor the same day; urgently if the baby is unwell"
+          ],
+          [
+            "Black after the first week",
+            "Possible bleeding (unless on iron drops)",
+            "See a doctor the same day"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Often Is Normal?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**First weeks**: many babies poop after most feeds, often 3 to 8 times a day",
+          "**Breastfed babies after 6 weeks**: anywhere from several times a day to **once in 5 to 7 days** can be normal, if the baby is feeding well and the poop is soft",
+          "**Formula-fed babies**: usually once or twice a day",
+          "What matters most is that the baby is **feeding well, passing urine, and comfortable**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Constipation or Diarrhoea?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Constipation**: hard, dry pellets, crying and straining with pain, or streaks of blood from a small tear",
+          "Straining and going red-faced with **soft poop is normal** in young babies",
+          "**Diarrhoea**: watery, much more often than usual, sometimes with mucus or a bad smell",
+          "**Keep breastfeeding** during diarrhoea. Ask your doctor about ORS and zinc and the right amount for your baby"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Green poop means a cold or infection.\"",
+            "Green poop is common and usually harmless"
+          ],
+          [
+            "\"A breastfed baby who has not pooped for 3 days is constipated.\"",
+            "Breastfed babies can go several days if the poop is soft when it comes"
+          ],
+          [
+            "\"Give gripe water or janam ghutti for poop problems.\"",
+            "These do not treat the cause. Do not give young babies anything other than milk without a doctor's advice"
+          ],
+          [
+            "\"Pale poop is fine if the baby looks well.\"",
+            "Pale or white poop always needs a doctor, even if the baby seems fine"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Normal",
+            "Black meconium early, then yellow, tan, green or brown poop; baby feeding and wetting nappies well",
+            "Nothing to do"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "Hard pellets with pain, poop changes that last days, or rash and fussiness with feeds",
+            "Book a consultation"
+          ],
+          [
+            "🔴 Same day or urgent",
+            "White, grey or chalky poop, red blood or red jelly poop, black poop after the first week, watery poop with fewer than 6 wet nappies, a swollen tummy, green vomit, or a very sleepy baby",
+            "See a doctor today; go to hospital if the baby is unwell"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "A **clear photo** of the nappy, in daylight if possible",
+          "Baby's **age and feeding** (breast, formula, solids)",
+          "**How often** they poop and pass urine",
+          "Any **yellow eyes or skin**, vomiting, fever or crying with feeds",
+          "Medicines or **iron drops**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A photo is very useful, so poop worries suit an **online consultation** with a pediatrician. The doctor can tell you whether it is normal and whether you need to come in. Pale poop, blood or a very unwell baby needs to be seen in person straight away. (See our guides on newborn jaundice, constipation in children, diarrhoea and vomiting in children, and starting solid foods.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS, American Academy of Pediatrics (HealthyChildren.org), Indian Academy of Pediatrics). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Naye maa-baap har nappy dekhte hain, aur rang darawne lag sakte hain: kaala, hara, sarson jaisa peela. **Inmein se zyadatar bilkul normal hain** aur umar aur khaane ke saath badalte hain. Kuch rang, lekin, zaroori khatre ke sanket hain jinmein jaldi doctor chahiye. Yeh guide dono ka fark batati hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**Pehle 2 se 3 din kaali, chipchipi potty** (meconium) normal hai. Phir maa ka doodh peene wale bachche **sarson jaisi peeli, patli, daanedaar** potty karte hain; formula wale **halki bhoori ya peeli-bhoori, gaadhi** potty karte hain. **Hari** bhi aam taur par normal hai. **Usi din** doctor ko dikhaayein agar potty **safed, halki grey ya chalk jaisi** ho (liver ki dikkat ka sanket ho sakta hai), **laal khoon** ya **\"laal jelly\"** jaisi ho, **pehle hafte ke baad kaali** ho, ya **paani jaisi potty ke saath kam geele nappy** hon."
+      },
+      {
+        "type": "heading",
+        "text": "Har Rang Ka Matlab"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rang",
+          "Aam taur par matlab",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Kaala, tar jaisa (pehle 2 se 3 din)",
+            "Meconium, pehli potty",
+            "Normal"
+          ],
+          [
+            "Hara-bhoora (din 3 se 5)",
+            "Doodh aane ke saath badlaav",
+            "Normal"
+          ],
+          [
+            "Sarson jaisa peela, patla, daanedaar",
+            "Maa ka doodh peene wale ki aam potty",
+            "Normal"
+          ],
+          [
+            "Halka bhoora, peela-bhoora, paste jaisa",
+            "Formula peene wale ki aam potty",
+            "Normal"
+          ],
+          [
+            "Hara",
+            "Tez pachan, iron ki boondein, ya halki beemari",
+            "Aam taur par normal; bachche par nazar rakhein"
+          ],
+          [
+            "Bhoora, khaane ke tukdon ke saath",
+            "Thos khaana shuru ho gaya",
+            "Normal"
+          ],
+          [
+            "Safed, halki grey ya chalk jaisi",
+            "Liver ya pitt ki nali ki dikkat ho sakti hai",
+            "Usi din doctor ko dikhaayein, khaaskar peeli aankh ya chamdi ke saath"
+          ],
+          [
+            "Laal dhaariyan ya laal jelly",
+            "Khoon: chhota chira, allergy, infection, ya aant mein rukaavat",
+            "Usi din doctor ko dikhaayein; bachcha beemar lage to turant"
+          ],
+          [
+            "Pehle hafte ke baad kaala",
+            "Bleeding ho sakti hai (iron ki boondein na le raha ho to)",
+            "Usi din doctor ko dikhaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Baar Normal Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle hafte**: kai bachche zyadatar feed ke baad potty karte hain, aksar din mein 3 se 8 baar",
+          "**6 hafte ke baad maa ka doodh peene wale**: din mein kai baar se lekar **5 se 7 din mein ek baar** tak normal ho sakta hai, agar bachcha achhe se pee raha hai aur potty naram hai",
+          "**Formula peene wale**: aam taur par din mein ek ya do baar",
+          "Sabse zaroori hai ki bachcha **achhe se pee raha ho, peshaab kar raha ho, aur aaraam mein ho**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kabz Ya Dast?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kabz**: sakht, sookhi goliyan, dard ke saath rona aur zor lagaana, ya chhote chire se khoon ki dhaariyan",
+          "Chhote bachchon mein **naram potty ke saath** zor lagaana aur laal padna **normal** hai",
+          "**Dast**: paani jaisi, aam se kahin zyada baar, kabhi mucus ya badboo ke saath",
+          "Dast mein **maa ka doodh jaari rakhein**. ORS aur zinc aur bachche ke liye sahi maatra ke baare mein doctor se poochhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Hari potty matlab sardi ya infection.\"",
+            "Hari potty aam hai aur aam taur par bekhatar hai"
+          ],
+          [
+            "\"3 din se potty nahi ki to maa ka doodh peene wale bachche ko kabz hai.\"",
+            "Maa ka doodh peene wale bachche kai din bina potty ke reh sakte hain agar potty aane par naram ho"
+          ],
+          [
+            "\"Potty ki dikkat mein gripe water ya janam ghutti do.\"",
+            "Yeh wajah ka ilaaj nahi karte. Chhote bachche ko doctor ki salah ke bina doodh ke alaava kuch na dein"
+          ],
+          [
+            "\"Bachcha theek lage to halki potty bhi theek hai.\"",
+            "Halki ya safed potty mein hamesha doctor ko dikhaayein, bhale bachcha theek lage"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Normal",
+            "Shuru mein kaala meconium, phir peeli, halki bhoori, hari ya bhoori potty; bachcha achhe se pee raha aur nappy geela kar raha hai",
+            "Kuch karne ki zaroorat nahi"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "Dard ke saath sakht goliyan, kai din tak potty mein badlaav, ya feed ke saath daane aur chidchidaapan",
+            "Consultation book karein"
+          ],
+          [
+            "🔴 Usi din ya turant",
+            "Safed, grey ya chalk jaisi potty, laal khoon ya laal jelly jaisi potty, pehle hafte ke baad kaali potty, 6 se kam geele nappy ke saath paani jaisi potty, phoola pet, hari ulti, ya bahut sust bachcha",
+            "Aaj hi doctor ko dikhaayein; bachcha beemar lage to hospital jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Nappy ki **saaf photo**, ho sake to din ki roshni mein",
+          "Bachche ki **umar aur khaana** (maa ka doodh, formula, thos khaana)",
+          "**Kitni baar** potty aur peshaab karta hai",
+          "Koi **peeli aankh ya chamdi**, ulti, bukhaar ya feed ke saath rona",
+          "Dawaayein ya **iron ki boondein**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Photo bahut kaam ki hoti hai, isliye potty ki chinta pediatrician se **online consultation** ke liye sahi hai. Doctor bata sakte hain ki yeh normal hai ya aapko aana chahiye. Halki potty, khoon ya bahut beemar bachche ko turant milkar dikhaayein. (Navjaat jaundice, bachchon mein kabz, bachchon mein dast aur ulti, aur thos khaana shuru karne par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS, American Academy of Pediatrics (HealthyChildren.org), Indian Academy of Pediatrics) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
+  },
+  {
+    "slug": "fever-after-vaccination-baby-what-to-do-guide",
+    "title": "Fever After Vaccination in Babies: What Is Normal and What to Do",
+    "description": "Mild fever, crying and a sore lump after a baby's vaccine are common. What to expect, simple care at home, common myths, and the signs that need a doctor.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-11-30",
+    "readTime": "6 min",
+    "image": "💉",
+    "content": [
+      {
+        "type": "intro",
+        "text": "After a vaccination day, many parents spend the night worried about a warm, fussy baby. **A mild fever and some crying are common** and usually settle within 1 to 2 days. They are a sign the body is responding, not that something went wrong. Knowing what is expected, and what is not, helps you care for your baby calmly and spot the rare problem early."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A **low fever, crankiness, sleepiness, and a sore, red or hard spot** where the injection was given are common in the **first 1 to 2 days**. After the **MR (measles-rubella) vaccine**, a mild fever or rash can appear **5 to 12 days later**. Keep feeding, use light clothes, and **do not rub or apply hot compresses** to the spot. Ask your doctor about **the right fever medicine and dose for your baby's weight**. See a doctor if the fever is **38°C (100.4°F) or more in a baby under 3 months**, lasts **more than 2 days**, or the baby **cries non-stop for 3 hours, has a fit, is floppy, or has trouble breathing**."
+      },
+      {
+        "type": "heading",
+        "text": "What to Expect"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "When",
+          "What is common",
+          "Usually lasts"
+        ],
+        "rows": [
+          [
+            "Within a few hours to 2 days",
+            "Low fever, irritability, sleepiness, less feeding",
+            "1 to 2 days"
+          ],
+          [
+            "Within 1 to 2 days",
+            "Redness, swelling or tenderness at the injection spot",
+            "A few days"
+          ],
+          [
+            "Weeks after",
+            "A small, painless lump under the skin at the spot",
+            "Can last a few weeks, then fades"
+          ],
+          [
+            "5 to 12 days after MR vaccine",
+            "Mild fever, sometimes a faint rash",
+            "A day or two"
+          ],
+          [
+            "2 to 6 weeks after BCG",
+            "A small bump that may form a little sore, then a scar",
+            "Heals by itself over weeks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Simple Care at Home"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Keep feeding** breast milk or the usual milk more often",
+          "Dress the baby in **light, loose clothes**; do not wrap in heavy blankets",
+          "A **cool, clean cloth** on the spot can soothe it. **Do not rub, massage or apply hot compresses**",
+          "Ask your doctor about **fever medicine and the correct dose for your baby's weight**. Do not give it before the vaccine \"just in case\"",
+          "**Bathing is fine** the same day",
+          "Wait **30 minutes at the vaccination centre** after each vaccine so any rare allergic reaction can be handled"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"No fever means the vaccine did not work.\"",
+            "Most babies who get no fever are still fully protected"
+          ],
+          [
+            "\"Fever after a vaccine means the next dose should be skipped.\"",
+            "Mild fever is not a reason to skip. Discuss any serious reaction with your doctor; do not miss doses"
+          ],
+          [
+            "\"Do not bathe the baby after a vaccine.\"",
+            "A normal bath is fine"
+          ],
+          [
+            "\"Put a hot compress or oil on the injection spot.\"",
+            "Heat and rubbing can make it more painful. A cool cloth is better"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Common",
+            "Low fever and fussiness for 1 to 2 days, a sore or hard spot, feeding a little less",
+            "Home care as above"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "Fever for more than 2 days, a spot that keeps getting bigger, hot or full of pus, or a fever appearing again days later",
+            "Book a consultation"
+          ],
+          [
+            "🔴 Urgent",
+            "Any fever of 38°C or more under 3 months of age, crying non-stop for 3 hours or more, a fit, a floppy or very sleepy baby, trouble breathing, swelling of the face or lips, or a widespread rash with the baby unwell",
+            "Go to a doctor or hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Which vaccines** were given and when (from the vaccination card)",
+          "Baby's **age and weight**",
+          "The **highest temperature** and how you measured it",
+          "**Feeding and wet nappies** since the vaccine",
+          "Any **medicine** given and its dose"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Most post-vaccine worries can be handled with an **online consultation** with a pediatrician: share the vaccination card and temperature readings, and the doctor can tell you what is expected and what is not. A baby under 3 months with fever, or any red-flag sign, needs to be seen in person straight away. (See our guides on the childhood vaccine schedule, fever in children, sore arm after a vaccine, and febrile seizures.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Ministry of Health and Family Welfare (India) Universal Immunization Programme, Indian Academy of Pediatrics, WHO, NHS). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Teeke ke din ke baad kai maa-baap garam, chidchide bachche ki chinta mein raat bitaate hain. **Halka bukhaar aur thoda rona aam hai** aur aam taur par 1 se 2 din mein theek ho jaata hai. Yeh is baat ka sanket hai ki shareer jawaab de raha hai, kuch galat nahi hua. Kya ummeed ke mutaabik hai aur kya nahi, yeh jaanne se aap shaanti se dekhbhaal kar sakte hain aur kam hone wali dikkat ko jaldi pakad sakte hain."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "**Pehle 1 se 2 din** mein **halka bukhaar, chidchidaapan, neend zyada, aur injection ki jagah dard, laali ya sakhti** aam hai. **MR (khasra-rubella) teeke** ke baad halka bukhaar ya daane **5 se 12 din baad** aa sakte hain. Doodh pilaate rahein, halke kapde pehnaayein, aur jagah par **na malein na garam sikaai karein**. Doctor se **bachche ke vazan ke hisaab se bukhaar ki sahi dawa aur dose** poochhein. Doctor ko dikhaayein agar **3 mahine se chhote bachche mein bukhaar 38°C (100.4°F) ya zyada** ho, **2 din se zyada** rahe, ya bachcha **3 ghante lagaataar roye, daura pade, dheela pade, ya saans mein takleef** ho."
+      },
+      {
+        "type": "heading",
+        "text": "Kya Ummeed Karein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kab",
+          "Kya aam hai",
+          "Aam taur par kitne din"
+        ],
+        "rows": [
+          [
+            "Kuch ghanton se 2 din mein",
+            "Halka bukhaar, chidchidaapan, neend zyada, kam doodh peena",
+            "1 se 2 din"
+          ],
+          [
+            "1 se 2 din mein",
+            "Injection ki jagah laali, soojan ya dard",
+            "Kuch din"
+          ],
+          [
+            "Hafton baad",
+            "Jagah par chamdi ke neeche chhoti, bina dard ki gaanth",
+            "Kuch hafte reh sakti hai, phir mit jaati hai"
+          ],
+          [
+            "MR teeke ke 5 se 12 din baad",
+            "Halka bukhaar, kabhi halke daane",
+            "Ek-do din"
+          ],
+          [
+            "BCG ke 2 se 6 hafte baad",
+            "Chhota ubhaar jo chhota ghaav ban sakta hai, phir nishaan",
+            "Hafton mein apne aap bhar jaata hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Aasaan Dekhbhaal"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Maa ka doodh ya roz ka doodh **zyada baar pilaate rahein**",
+          "Bachche ko **halke, dheele kapde** pehnaayein; bhaari kambal mein na lapetein",
+          "Jagah par **thanda, saaf kapda** aaraam de sakta hai. **Na malein, na maalish karein, na garam sikaai karein**",
+          "Doctor se **bukhaar ki dawa aur bachche ke vazan ke hisaab se sahi dose** poochhein. \"Ehtiyaatan\" teeke se pehle na dein",
+          "Usi din **nahlaana theek hai**",
+          "Har teeke ke baad **teekakaran kendra par 30 minute rukein** taaki koi kam hone wala allergic reaction sambhaala ja sake"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Bukhaar nahi aaya matlab teeka kaam nahi kiya.\"",
+            "Jinhe bukhaar nahi aata, unmein se zyadatar bachche bhi poori tarah surakshit hote hain"
+          ],
+          [
+            "\"Teeke ke baad bukhaar aaya to agli dose chhod do.\"",
+            "Halka bukhaar chhodne ki wajah nahi. Koi gambhir reaction ho to doctor se baat karein; dose na chhodein"
+          ],
+          [
+            "\"Teeke ke baad bachche ko na nahlaao.\"",
+            "Normal nahaana theek hai"
+          ],
+          [
+            "\"Injection ki jagah garam sikaai ya tel lagaao.\"",
+            "Garmi aur malne se dard badh sakta hai. Thanda kapda behtar hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam",
+            "1 se 2 din halka bukhaar aur chidchidaapan, jagah par dard ya sakhti, thoda kam doodh peena",
+            "Upar di gayi ghar ki dekhbhaal"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "2 din se zyada bukhaar, jagah jo badhti jaaye, garam ho ya pus bhar jaaye, ya kuch din baad phir bukhaar",
+            "Consultation book karein"
+          ],
+          [
+            "🔴 Zaroori",
+            "3 mahine se chhote bachche mein 38°C ya zyada koi bhi bukhaar, 3 ghante ya zyada lagaataar rona, daura, dheela ya bahut sust bachcha, saans mein takleef, chehre ya honthon par soojan, ya bachche ke beemar hone ke saath poore shareer par daane",
+            "Abhi doctor ya hospital jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Kaun se teeke** kab lage (teekakaran card se)",
+          "Bachche ki **umar aur vazan**",
+          "**Sabse zyada taapmaan** aur kaise naapa",
+          "Teeke ke baad se **doodh peena aur geele nappy**",
+          "Di gayi koi **dawa** aur uski dose"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Teeke ke baad ki zyadatar chintaayein pediatrician se **online consultation** mein sambhal sakti hain: teekakaran card aur taapmaan ki readings share karein, aur doctor bata sakte hain kya ummeed ke mutaabik hai aur kya nahi. Bukhaar wale 3 mahine se chhote bachche, ya koi bhi khatre ka sanket ho to turant milkar dikhaayein. (Bachchon ke teekon ka schedule, bachchon mein bukhaar, teeke ke baad baanh mein dard, aur bukhaar ke daure par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Ministry of Health and Family Welfare (India) Universal Immunization Programme, Indian Academy of Pediatrics, WHO, NHS) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
   }
 ];
