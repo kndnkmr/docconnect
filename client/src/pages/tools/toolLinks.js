@@ -50,6 +50,7 @@ export const BABY_ARTICLE_SLUGS = new Set([
 
 // Pregnancy articles that show the "Pregnant? Find your due date" card.
 export const PREGNANCY_ARTICLE_SLUGS = new Set([
+  'pregnancy-week-by-week-baby-growth-guide',
   'early-pregnancy-signs-first-trimester-care-guide',
   'pregnancy-diet-nutrition-trimester-guide',
   'pregnancy-scans-ultrasound-what-to-expect-guide',

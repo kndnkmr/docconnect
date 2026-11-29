@@ -42753,5 +42753,650 @@ export const articles = [
         "text": "Yeh trusted public health guidance (NHS, NICE fertility guideline, American College of Obstetricians and Gynecologists, WHO) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
       }
     ]
+  },
+  {
+    "slug": "pregnancy-week-by-week-baby-growth-guide",
+    "title": "Pregnancy Week by Week: How Your Baby Grows and What to Do Each Month",
+    "description": "A clear week-by-week pregnancy chart: your baby's size and growth, changes in your body, the scans and tests due in India, and warning signs that need a doctor.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-11-28",
+    "readTime": "10 min",
+    "image": "🤰",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Every pregnant woman wonders the same things: how big is my baby now, what is normal for my body this week, and which test is due next? Pregnancy lasts about **40 weeks**, counted in three parts called **trimesters**. This guide walks you through it week by week in plain words, with the **scans and check-ups recommended in India**, the medicines most women are advised to take, common myths, and the warning signs that should never wait."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Pregnancy is counted from the **first day of your last period**, so you are already \"2 weeks pregnant\" when you conceive. A full-term baby is born between **37 and 42 weeks**, most often around **40 weeks**. Key steps: **register and get your first check-up by 12 weeks**, the **NT scan at 11 to 14 weeks**, the **anomaly scan at 18 to 22 weeks**, a **sugar test (OGTT)** at the first visit and again at **24 to 28 weeks**, and **weekly visits from 36 weeks**. Go to hospital at once for **bleeding, leaking fluid, severe pain, reduced baby movements, or headache with blurred vision**."
+      },
+      {
+        "type": "heading",
+        "text": "The Three Trimesters at a Glance"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Trimester",
+          "Weeks",
+          "In short"
+        ],
+        "rows": [
+          [
+            "First",
+            "Week 1 to 13",
+            "All the baby's organs form. Nausea, tiredness and frequent urination are common"
+          ],
+          [
+            "Second",
+            "Week 14 to 27",
+            "Often the easiest months. The bump shows and you start feeling movements"
+          ],
+          [
+            "Third",
+            "Week 28 to birth",
+            "The baby gains most of its weight. Backache, heartburn and poor sleep are common"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "How the weeks are counted",
+        "text": "Your doctor counts from the **first day of your last period (LMP)**, not from the day you conceived. Your **due date is about 280 days (40 weeks) after the LMP**, and an early scan may adjust it. Only about **1 in 20 babies arrives on the exact due date**; any day from 37 to 42 weeks is normal. Use our free **Due Date Calculator** to find your week today."
+      },
+      {
+        "type": "heading",
+        "text": "Week by Week: Your Baby and You"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Week and baby's size (about)",
+          "What is happening",
+          "Good to do now"
+        ],
+        "rows": [
+          [
+            "1 to 3 · Not visible yet",
+            "Your period, ovulation around week 2, then conception and the fertilised egg travels to the womb",
+            "Folic acid every day, stop smoking and alcohol"
+          ],
+          [
+            "4 to 5 · A poppy seed",
+            "The pregnancy settles in the womb lining. A home test can turn positive around the missed period",
+            "Confirm the pregnancy, book a gynaecologist visit"
+          ],
+          [
+            "6 to 7 · A lentil (masoor dal), about 5 mm",
+            "The heart starts beating; it may be seen on an early scan. Nausea often starts",
+            "Small frequent meals, plenty of fluids"
+          ],
+          [
+            "8 to 9 · A rajma bean, about 1.6 to 2 cm",
+            "Arms, legs, fingers and the face begin to form",
+            "First check-up: blood tests, blood group, BP, weight"
+          ],
+          [
+            "10 to 11 · A strawberry, about 3 to 4 cm",
+            "All main organs are formed. The baby is now called a foetus",
+            "Plan the NT scan"
+          ],
+          [
+            "12 to 13 · A lemon (nimbu), about 6 cm",
+            "Reflexes begin. Nausea often settles. The risk of miscarriage falls",
+            "NT scan with the double marker test (11 to 14 weeks)"
+          ],
+          [
+            "14 to 16 · An apple, about 10 to 12 cm",
+            "The baby can make facial expressions and move its limbs",
+            "Start iron and calcium tablets as prescribed"
+          ],
+          [
+            "17 to 20 · A banana, about 25 cm head to heel, 300 g",
+            "Hearing develops. Many women feel the first flutters (16 to 24 weeks)",
+            "Anomaly scan (18 to 22 weeks)"
+          ],
+          [
+            "21 to 24 · A corn cob (bhutta), about 30 cm, 600 g",
+            "Regular sleep and wake cycles. The lungs begin to develop",
+            "Learn your baby's movement pattern"
+          ],
+          [
+            "25 to 28 · A brinjal, about 37 cm, 1 kg",
+            "Eyes open. The third trimester begins at 28 weeks",
+            "Sugar test (OGTT, 24 to 28 weeks). Anti-D injection if your blood group is Rh negative"
+          ],
+          [
+            "29 to 32 · A coconut, about 42 cm, 1.7 kg",
+            "The baby gains weight fast. Bones harden",
+            "Sleep on your side. Check-ups every 2 weeks"
+          ],
+          [
+            "33 to 36 · A papaya, about 47 cm, 2.5 kg",
+            "Most babies turn head down",
+            "Plan the hospital, pack a bag, keep transport ready"
+          ],
+          [
+            "37 to 40 · A small watermelon, about 50 cm, 3 kg",
+            "Full term. The lungs are ready for breathing",
+            "Weekly check-ups. Know the signs of labour"
+          ],
+          [
+            "41 to 42 · Fully grown",
+            "Past the due date",
+            "Your doctor will discuss inducing labour, usually by 41 to 42 weeks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Your Check-ups and Scans in India"
+      },
+      {
+        "type": "paragraph",
+        "text": "India's national guidelines ask for **at least 4 antenatal check-ups**, and the WHO now recommends **at least 8 contacts**. More visits are better, especially if you have high BP, diabetes, thyroid problems, twins or a past complication."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "When",
+          "What usually happens"
+        ],
+        "rows": [
+          [
+            "By 12 weeks",
+            "Register the pregnancy. Blood group and Rh, haemoglobin, sugar test, thyroid, HIV, hepatitis B, syphilis and urine tests. BP and weight"
+          ],
+          [
+            "11 to 14 weeks",
+            "NT scan (dating and early screening), often with the double marker blood test"
+          ],
+          [
+            "14 to 26 weeks",
+            "Iron and calcium tablets, Td vaccine, BP and growth checks"
+          ],
+          [
+            "18 to 22 weeks",
+            "Anomaly scan (level 2) to check the baby's organs in detail"
+          ],
+          [
+            "24 to 28 weeks",
+            "Repeat sugar test (OGTT) for pregnancy diabetes. Anti-D if Rh negative"
+          ],
+          [
+            "28 to 36 weeks",
+            "Check-ups every 2 to 4 weeks: BP, urine, baby's growth and heartbeat. Growth scan if advised"
+          ],
+          [
+            "36 weeks to birth",
+            "Weekly check-ups: baby's position, your BP, plan for delivery"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Medicines and Habits Most Women Are Advised"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Folic acid** from before pregnancy through the first 3 months, to protect the baby's brain and spine",
+          "**Iron and folic acid (IFA) tablets** and **calcium** from the second trimester, as your doctor prescribes. Take iron and calcium at different times of day",
+          "**Td vaccine** (tetanus and diphtheria), as advised at your check-ups",
+          "**Eat a little extra, not for two**: about 300 extra calories a day in the later months is enough",
+          "**Gentle activity** like walking most days, unless your doctor says otherwise",
+          "**Avoid** smoking, alcohol, raw or undercooked meat and eggs, unpasteurised milk, and any medicine not prescribed for pregnancy"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Your Questions Answered"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "How many months is 40 weeks?",
+            "About 9 months and 1 week, counted from your last period"
+          ],
+          [
+            "When will I feel the baby move?",
+            "Usually between 16 and 24 weeks. First pregnancies often feel it later"
+          ],
+          [
+            "When does the bump show?",
+            "Often around 12 to 16 weeks, earlier in a second pregnancy"
+          ],
+          [
+            "How much weight should I gain?",
+            "It depends on your weight before pregnancy. For a normal weight, about 11 to 16 kg in total is typical"
+          ],
+          [
+            "Is it safe to travel?",
+            "Usually yes in the second trimester. Ask your doctor before long trips, especially after 32 weeks"
+          ],
+          [
+            "Can I know if it is a boy or a girl?",
+            "No. Telling or finding the baby's sex is illegal in India. A healthy baby is what the scans check for"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Eat for two.\"",
+            "Your baby needs good food, not double food. Too much weight gain raises the risk of sugar problems and BP"
+          ],
+          [
+            "\"Lots of ghee makes delivery easy.\"",
+            "Ghee does not make labour easier. Use it in normal amounts as part of a balanced diet"
+          ],
+          [
+            "\"Saffron (kesar) milk makes the baby fair.\"",
+            "Skin colour comes from genes. No food changes it"
+          ],
+          [
+            "\"The shape of the bump shows a boy or a girl.\"",
+            "Bump shape depends on your body and the baby's position, not its sex"
+          ],
+          [
+            "\"Pregnant women must rest all day.\"",
+            "Most women can work and stay active. Rest is advised only for specific problems"
+          ],
+          [
+            "\"Any papaya causes miscarriage.\"",
+            "Raw or half-ripe papaya is best avoided. Ripe papaya in normal amounts is generally considered fine"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Worried Should I Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Common",
+            "Nausea, tiredness, mild backache, heartburn, constipation, frequent urination, mild swelling of the feet at night",
+            "Mention it at your next check-up"
+          ],
+          [
+            "🟡 See a doctor soon",
+            "Vomiting so much you cannot keep water down, burning or painful urine, fever, itching all over (especially palms and soles), feeling very low or anxious",
+            "Book a consultation within a day or two"
+          ],
+          [
+            "🔴 Go to hospital now",
+            "Bleeding, fluid leaking, severe or regular belly pain, fewer baby movements than usual, headache with blurred vision or sudden swelling of the face and hands, fits, or fainting",
+            "Go now or call 108. Do not wait for your next appointment"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "The **first day of your last period** and your current week",
+          "Any **scan and blood reports** so far",
+          "Your **BP and weight** readings, if you check at home",
+          "Medicines and supplements you take",
+          "Past pregnancies, miscarriages, C-sections, and any health problems such as thyroid, diabetes or high BP"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Many pregnancy questions can be answered in an **online consultation** with a gynaecologist: understanding a scan or blood report, planning your next tests, diet and medicines, or a symptom that worries you. Scans and the physical check-ups still need an in-person visit, and any red-flag sign needs a hospital straight away. Find your exact week with our free **Due Date Calculator**. (See our guides on early pregnancy signs, pregnancy scans, antenatal check-ups, baby movements, and high BP in pregnancy.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO antenatal care recommendations, Ministry of Health and Family Welfare (India) maternal health guidelines, NHS, ACOG). It does not replace an assessment by a doctor."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Har pregnant mahila yahi sochti hai: ab mera bachcha kitna bada hai, is hafte mere shareer mein kya normal hai, aur agla test kaun sa hai? Pregnancy lagbhag **40 hafte** ki hoti hai, jise teen hisson mein ginte hain, jinhe **trimester** kehte hain. Yeh guide aapko aasaan shabdon mein hafte-dar-hafte le jaati hai, **Bharat mein suggest kiye jaane wale scan aur check-up**, zyadatar mahilaon ko di jaane wali dawaayein, aam myths, aur woh khatre ke sanket jinmein kabhi intezaar nahi karna chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Seedha jawaab",
+        "text": "Pregnancy **aakhri period ke pehle din** se ginte hain, isliye garbh thehrte samay aap pehle se \"2 hafte pregnant\" hoti hain. Poore samay ka bachcha **37 se 42 hafte** ke beech paida hota hai, zyadatar **40 hafte** ke aas-paas. Zaroori kadam: **12 hafte tak registration aur pehla check-up**, **11 se 14 hafte mein NT scan**, **18 se 22 hafte mein anomaly scan**, pehli visit par aur phir **24 se 28 hafte mein sugar test (OGTT)**, aur **36 hafte se har hafte check-up**. **Bleeding, paani risna, tez dard, bachche ki harkat kam hona, ya sir dard ke saath dhundhla dikhna** ho to turant hospital jaayein."
+      },
+      {
+        "type": "heading",
+        "text": "Teen Trimester Ek Nazar Mein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Trimester",
+          "Hafte",
+          "Short mein"
+        ],
+        "rows": [
+          [
+            "Pehla",
+            "Hafta 1 se 13",
+            "Bachche ke saare ang bante hain. Ji machlana, thakaan aur baar baar peshaab aam hai"
+          ],
+          [
+            "Doosra",
+            "Hafta 14 se 27",
+            "Aksar sabse aasaan mahine. Pet dikhne lagta hai aur harkat mehsoos hone lagti hai"
+          ],
+          [
+            "Teesra",
+            "Hafta 28 se janm tak",
+            "Bachche ka zyadatar vazan badhta hai. Kamar dard, seene mein jalan aur kam neend aam hai"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Hafte kaise gine jaate hain",
+        "text": "Doctor **aakhri period ke pehle din (LMP)** se ginte hain, garbh thehrne ke din se nahi. Aapki **due date LMP ke lagbhag 280 din (40 hafte) baad** hoti hai, aur shuruaati scan ise thoda badal sakta hai. Sirf **lagbhag 20 mein se 1 bachcha theek due date par** aata hai; 37 se 42 hafte ke beech koi bhi din normal hai. Aaj aap kaun se hafte mein hain, yeh jaanne ke liye hamaara muft **Due Date Calculator** istemaal karein."
+      },
+      {
+        "type": "heading",
+        "text": "Hafte Dar Hafte: Aapka Bachcha Aur Aap"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Hafta aur bachche ka size (lagbhag)",
+          "Kya ho raha hai",
+          "Abhi kya karein"
+        ],
+        "rows": [
+          [
+            "1 se 3 · Abhi dikhta nahi",
+            "Aapka period, lagbhag 2re hafte mein ovulation, phir garbh thehrna aur fertilised anda garbhashay tak jaata hai",
+            "Roz folic acid, smoking aur sharaab band"
+          ],
+          [
+            "4 se 5 · Khaskhas ka daana",
+            "Pregnancy garbhashay ki parat mein jam jaati hai. Period chookne ke aas-paas ghar ka test positive aa sakta hai",
+            "Pregnancy confirm karein, gynaecologist se milne ka samay lein"
+          ],
+          [
+            "6 se 7 · Masoor dal ka daana, lagbhag 5 mm",
+            "Dil dhadakna shuru hota hai; shuruaati scan mein dikh sakta hai. Ji machlana aksar shuru hota hai",
+            "Thoda thoda baar baar khaana, bharpoor paani"
+          ],
+          [
+            "8 se 9 · Rajma ka daana, lagbhag 1.6 se 2 cm",
+            "Haath, pair, ungliyan aur chehra banne lagte hain",
+            "Pehla check-up: khoon ki jaanch, blood group, BP, vazan"
+          ],
+          [
+            "10 se 11 · Strawberry, lagbhag 3 se 4 cm",
+            "Saare mukhya ang ban chuke hain. Ab bachche ko foetus kehte hain",
+            "NT scan ki taiyari"
+          ],
+          [
+            "12 se 13 · Nimbu, lagbhag 6 cm",
+            "Reflex shuru hote hain. Ji machlana aksar kam hota hai. Miscarriage ka khatra ghatata hai",
+            "Double marker test ke saath NT scan (11 se 14 hafte)"
+          ],
+          [
+            "14 se 16 · Seb, lagbhag 10 se 12 cm",
+            "Bachcha chehre ke bhaav bana sakta hai aur haath-pair hilaata hai",
+            "Doctor ki salah se iron aur calcium ki goli shuru"
+          ],
+          [
+            "17 se 20 · Kela, sir se eedi tak lagbhag 25 cm, 300 g",
+            "Sunne ki shakti banti hai. Kai mahilaon ko pehli phadphadahat mehsoos hoti hai (16 se 24 hafte)",
+            "Anomaly scan (18 se 22 hafte)"
+          ],
+          [
+            "21 se 24 · Bhutta, lagbhag 30 cm, 600 g",
+            "Sone aur jaagne ka niyamit chakra. Phephde banne lagte hain",
+            "Bachche ki harkat ka pattern pehchaanein"
+          ],
+          [
+            "25 se 28 · Baingan, lagbhag 37 cm, 1 kg",
+            "Aankhein khulti hain. 28 hafte se teesra trimester shuru",
+            "Sugar test (OGTT, 24 se 28 hafte). Blood group Rh negative ho to Anti-D injection"
+          ],
+          [
+            "29 se 32 · Nariyal, lagbhag 42 cm, 1.7 kg",
+            "Bachche ka vazan tezi se badhta hai. Haddiyan mazboot hoti hain",
+            "Karvat lekar soyein. Har 2 hafte check-up"
+          ],
+          [
+            "33 se 36 · Papita, lagbhag 47 cm, 2.5 kg",
+            "Zyadatar bachche sir neeche kar lete hain",
+            "Hospital tay karein, bag pack karein, gaadi ka intezaam rakhein"
+          ],
+          [
+            "37 se 40 · Chhota tarbooz, lagbhag 50 cm, 3 kg",
+            "Poora samay. Phephde saans lene ke liye taiyaar",
+            "Har hafte check-up. Dard (labour) ke sanket jaanein"
+          ],
+          [
+            "41 se 42 · Poori tarah bada",
+            "Due date nikal gayi",
+            "Doctor aam taur par 41 se 42 hafte tak labour shuru karwaane (induction) par baat karenge"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bharat Mein Aapke Check-up Aur Scan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bharat ki rashtriya guidelines **kam se kam 4 antenatal check-up** kehti hain, aur WHO ab **kam se kam 8 baar milne** ki salah deta hai. Zyada visit behtar hain, khaaskar agar aapko high BP, diabetes, thyroid ki dikkat, judwaan bachche ya pehle koi complication raha ho."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kab",
+          "Aam taur par kya hota hai"
+        ],
+        "rows": [
+          [
+            "12 hafte tak",
+            "Pregnancy ka registration. Blood group aur Rh, haemoglobin, sugar test, thyroid, HIV, hepatitis B, syphilis aur peshaab ki jaanch. BP aur vazan"
+          ],
+          [
+            "11 se 14 hafte",
+            "NT scan (hafte pakke karna aur shuruaati screening), aksar double marker blood test ke saath"
+          ],
+          [
+            "14 se 26 hafte",
+            "Iron aur calcium ki goliyan, Td ka teeka, BP aur growth ki jaanch"
+          ],
+          [
+            "18 se 22 hafte",
+            "Anomaly scan (level 2) bachche ke angon ki vistaar se jaanch ke liye"
+          ],
+          [
+            "24 se 28 hafte",
+            "Pregnancy diabetes ke liye dobara sugar test (OGTT). Rh negative ho to Anti-D"
+          ],
+          [
+            "28 se 36 hafte",
+            "Har 2 se 4 hafte check-up: BP, peshaab, bachche ki growth aur dhadkan. Salah ho to growth scan"
+          ],
+          [
+            "36 hafte se janm tak",
+            "Har hafte check-up: bachche ki position, aapka BP, delivery ka plan"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zyadatar Mahilaon Ko Di Jaane Wali Dawaayein Aur Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Pregnancy se pehle se lekar pehle 3 mahine tak **folic acid**, bachche ke dimaag aur reedh ki suraksha ke liye",
+          "Doosre trimester se doctor ke anusaar **iron-folic acid (IFA) ki goliyan** aur **calcium**. Iron aur calcium din mein alag alag samay par lein",
+          "Check-up par salah ke anusaar **Td ka teeka** (tetanus aur diphtheria)",
+          "**Thoda zyada khaayein, do logon ka nahi**: baad ke mahinon mein roz lagbhag 300 calorie zyada kaafi hai",
+          "Doctor mana na karein to zyadatar din **halki activity** jaise tehalna",
+          "Smoking, sharaab, kachcha ya adhpaka maans aur anda, bina ubla doodh, aur pregnancy ke liye na likhi gayi koi bhi dawa **na lein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aapke Sawaalon Ke Jawaab"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Jawaab"
+        ],
+        "rows": [
+          [
+            "40 hafte kitne mahine hote hain?",
+            "Aakhri period se ginti mein lagbhag 9 mahine aur 1 hafta"
+          ],
+          [
+            "Bachche ki harkat kab mehsoos hogi?",
+            "Aam taur par 16 se 24 hafte ke beech. Pehli pregnancy mein aksar thoda der se"
+          ],
+          [
+            "Pet kab dikhne lagta hai?",
+            "Aksar 12 se 16 hafte ke aas-paas, doosri pregnancy mein pehle"
+          ],
+          [
+            "Kitna vazan badhna chahiye?",
+            "Pregnancy se pehle ke vazan par nirbhar hai. Normal vazan ho to kul milakar lagbhag 11 se 16 kg aam hai"
+          ],
+          [
+            "Kya safar karna surakshit hai?",
+            "Aam taur par doosre trimester mein haan. Lambe safar se pehle doctor se poochhein, khaaskar 32 hafte ke baad"
+          ],
+          [
+            "Kya ladka hai ya ladki, jaan sakte hain?",
+            "Nahi. Bachche ka ling batana ya pata karna Bharat mein kaanooni apraadh hai. Scan swasth bachche ki jaanch ke liye hote hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Do logon ke liye khaao.\"",
+            "Bachche ko achha khaana chahiye, dugna nahi. Zyada vazan badhne se sugar aur BP ka khatra badhta hai"
+          ],
+          [
+            "\"Zyada ghee se delivery aasaan hoti hai.\"",
+            "Ghee se labour aasaan nahi hota. Santulit khaane ke hisse ke roop mein normal maatra mein lein"
+          ],
+          [
+            "\"Kesar wala doodh bachche ko gora banata hai.\"",
+            "Rang genes se aata hai. Koi khaana ise nahi badalta"
+          ],
+          [
+            "\"Pet ke aakaar se ladka ya ladki pata chalta hai.\"",
+            "Pet ka aakaar aapke shareer aur bachche ki position par nirbhar hai, ling par nahi"
+          ],
+          [
+            "\"Pregnant mahila ko din bhar aaraam karna chahiye.\"",
+            "Zyadatar mahilaayein kaam kar sakti hain aur active reh sakti hain. Aaraam sirf khaas dikkaton mein bataaya jaata hai"
+          ],
+          [
+            "\"Koi bhi papita miscarriage karta hai.\"",
+            "Kachcha ya adhpaka papita na khaana behtar hai. Paka papita normal maatra mein aam taur par theek maana jaata hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Chinta Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhti hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam",
+            "Ji machlana, thakaan, halka kamar dard, seene mein jalan, kabz, baar baar peshaab, raat ko pairon mein halki soojan",
+            "Agle check-up mein batayein"
+          ],
+          [
+            "🟡 Jald doctor ko dikhaayein",
+            "Itni ulti ki paani bhi na ruke, peshaab mein jalan ya dard, bukhaar, poore shareer mein khujli (khaaskar hatheli aur talve), bahut udaasi ya ghabrahat",
+            "Ek-do din mein consultation book karein"
+          ],
+          [
+            "🔴 Abhi hospital jaayein",
+            "Bleeding, paani risna, tez ya baar baar pet dard, bachche ki harkat roz se kam, sir dard ke saath dhundhla dikhna ya chehre aur haathon par achanak soojan, daura, ya behoshi",
+            "Abhi jaayein ya 108 call karein. Agle appointment ka intezaar na karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consultation Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Aakhri period ka pehla din** aur aapka abhi ka hafta",
+          "Ab tak ki **scan aur khoon ki reports**",
+          "Ghar par check karti hain to **BP aur vazan** ki readings",
+          "Li ja rahi dawaayein aur supplements",
+          "Pehle ki pregnancy, miscarriage, C-section, aur thyroid, diabetes ya high BP jaisi koi dikkat"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Pregnancy ke kai sawaalon ke jawaab gynaecologist se **online consultation** mein mil sakte hain: scan ya khoon ki report samajhna, agle test ka plan, khaana aur dawaayein, ya koi lakshan jo pareshaan kar raha ho. Scan aur shareer ki jaanch ke liye phir bhi milna zaroori hai, aur koi bhi khatre ka sanket ho to seedha hospital jaayein. Apna sahi hafta hamaare muft **Due Date Calculator** se jaanein. (Shuruaati pregnancy ke sanket, pregnancy scan, antenatal check-up, bachche ki harkat, aur pregnancy mein high BP par hamaari guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO antenatal care recommendations, Ministry of Health and Family Welfare (India) maternal health guidelines, NHS, ACOG) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      }
+    ]
   }
 ];

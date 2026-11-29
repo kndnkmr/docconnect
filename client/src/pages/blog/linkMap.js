@@ -166,4 +166,7 @@ export const INTERNAL_LINKS = {
   'ovulation': 'ovulation-fertile-days-when-can-you-get-pregnant-guide',
   'fertile days': 'ovulation-fertile-days-when-can-you-get-pregnant-guide',
   'fertile window': 'ovulation-fertile-days-when-can-you-get-pregnant-guide',
+  'pregnancy week by week': 'pregnancy-week-by-week-baby-growth-guide',
+  'week by week': 'pregnancy-week-by-week-baby-growth-guide',
+  'trimesters': 'pregnancy-week-by-week-baby-growth-guide',
 };
