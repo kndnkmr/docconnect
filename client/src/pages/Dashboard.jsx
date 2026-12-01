@@ -1866,17 +1866,37 @@ function Dashboard() {
         const profileUrl = user.slug
           ? `https://www.promedicoz.in/dr/${user.slug}`
           : `https://www.promedicoz.in/doctors/${user._id}`;
-        // A ready-to-send invite in the doctor's own voice. The key benefit is
-        // framed as KEEPING patients (and reaching their family in other cities)
-        // — not "join a platform" — because that's what actually motivates both
-        // the doctor to share and the patient to book.
-        const shareMsg =
-          `Hello, this is Dr. ${user.name}. You can now consult me online on ProMedicoz — by video, phone, or in-person — ` +
-          `so you can reach me even when you can't come to the clinic. Please share this with family or friends in other cities ` +
-          `who'd like to consult me too. Book a slot here: ${profileUrl}`;
-        const copyMessage = async () => {
-          try { await navigator.clipboard.writeText(shareMsg); toast.success('Invite message copied — paste it to any patient!'); }
-          catch { window.prompt('Copy this invite message:', shareMsg); }
+        // Ready-to-send invites in the doctor's own voice. Framed around
+        // KEEPING patients and reaching their family — not "join a platform" —
+        // because that's what makes a patient actually tap and book.
+        //
+        // THREE language versions, because the message is what decides whether
+        // a Hindi-first patient responds. Hinglish is the default (most Indian
+        // patients read WhatsApp in Hinglish), with Hindi (Devanagari) and
+        // English options. The doctor picks one and it opens WhatsApp.
+        const docName = user.name;
+        const shareMsgs = {
+          hinglish:
+            `Namaste, main Dr. ${docName} bol raha/rahi hoon. Ab aap mujhse ProMedicoz par online bhi consult kar sakte hain ` +
+            `— video, phone ya clinic par. Jab aap clinic nahi aa paayein, tab bhi aap mujhse ilaaj le sakte hain. ` +
+            `Apne parivaar ya doston ko bhi bhejein jo doosre sheher mein hain aur mujhse dikhana chahte hain. ` +
+            `Yahan appointment book karein: ${profileUrl}`,
+          hindi:
+            `नमस्ते, मैं डॉ. ${docName} हूँ। अब आप मुझसे ProMedicoz पर ऑनलाइन भी परामर्श ले सकते हैं ` +
+            `— वीडियो, फ़ोन या क्लिनिक पर। जब आप क्लिनिक न आ पाएँ, तब भी आप मुझसे इलाज ले सकते हैं। ` +
+            `कृपया अपने परिवार या दोस्तों को भी भेजें जो दूसरे शहर में हैं और मुझसे दिखाना चाहते हैं। ` +
+            `यहाँ अपॉइंटमेंट बुक करें: ${profileUrl}`,
+          english:
+            `Hello, this is Dr. ${docName}. You can now consult me online on ProMedicoz — by video, phone, or in-person — ` +
+            `so you can reach me even when you can't come to the clinic. Please share this with family or friends in other cities ` +
+            `who'd like to consult me too. Book a slot here: ${profileUrl}`,
+        };
+        // Default to Hinglish (best fit for the patient base); the doctor can
+        // switch with the buttons below.
+        const shareMsg = shareMsgs.hinglish;
+        const copyMessage = async (msg = shareMsg) => {
+          try { await navigator.clipboard.writeText(msg); toast.success('Invite copied — paste it to any patient!'); }
+          catch { window.prompt('Copy this invite message:', msg); }
         };
         return (
           <CollapsibleCard icon="📣" title="Bring your own patients online">
@@ -1891,20 +1911,39 @@ function Dashboard() {
                   online and stay your patient. Share your profile with your existing patients so they, and their families
                   anywhere, can book you.
                 </p>
-                <div className="mt-3 flex flex-wrap gap-2">
+                <p className="text-xs font-medium text-green-900 mt-3 mb-1">Send on WhatsApp in the language your patients read:</p>
+                <div className="flex flex-wrap gap-2">
                   <a
-                    href={`https://wa.me/?text=${encodeURIComponent(shareMsg)}`}
+                    href={`https://wa.me/?text=${encodeURIComponent(shareMsgs.hinglish)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 bg-green-500 text-white rounded-lg text-sm font-medium hover:bg-green-600"
+                    className="px-4 py-2 bg-green-500 text-white rounded-lg text-sm font-semibold hover:bg-green-600"
                   >
-                    💬 Share on WhatsApp
+                    💬 Hinglish
                   </a>
+                  <a
+                    href={`https://wa.me/?text=${encodeURIComponent(shareMsgs.hindi)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-green-500 text-white rounded-lg text-sm font-semibold hover:bg-green-600"
+                  >
+                    💬 हिंदी
+                  </a>
+                  <a
+                    href={`https://wa.me/?text=${encodeURIComponent(shareMsgs.english)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-green-500 text-white rounded-lg text-sm font-semibold hover:bg-green-600"
+                  >
+                    💬 English
+                  </a>
+                </div>
+                <div className="mt-3 flex flex-wrap gap-2">
                   <button
-                    onClick={copyMessage}
+                    onClick={() => copyMessage(shareMsgs.hinglish)}
                     className="px-4 py-2 bg-white border border-green-500 text-green-700 rounded-lg text-sm font-medium hover:bg-green-50"
                   >
-                    ✍️ Copy invite message
+                    ✍️ Copy invite (Hinglish)
                   </button>
                   <button
                     onClick={async () => {
