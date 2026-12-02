@@ -236,6 +236,25 @@ function AdminDashboard() {
     }
   };
 
+  // Record an offline review (a real phone/in-person ProMedicoz consult the
+  // patient asked us to add). Needs the real COMPLETED appointment's id — the
+  // server verifies it, so we can never invent a review.
+  const [offlineReview, setOfflineReview] = useState({ appointmentId: '', rating: '5', comment: '' });
+  const handleAddOfflineReview = async (e) => {
+    e.preventDefault();
+    const id = offlineReview.appointmentId.trim();
+    if (!id) { toast.error('Enter the completed appointment ID'); return; }
+    if (!offlineReview.comment.trim()) { toast.error('Enter the review text the patient gave'); return; }
+    try {
+      await adminAPI.addOfflineReview({ appointmentId: id, rating: Number(offlineReview.rating), comment: offlineReview.comment.trim() });
+      toast.success('Offline review recorded');
+      setOfflineReview({ appointmentId: '', rating: '5', comment: '' });
+      fetchReviews();
+    } catch (error) {
+      toast.error(error.response?.data?.message || 'Could not record review');
+    }
+  };
+
   // Fetch stats on load
   useEffect(() => {
     fetchStats();
@@ -2070,6 +2089,47 @@ function AdminDashboard() {
       {/* === REVIEWS TAB === */}
       {activeTab === 'reviews' && (
         <div>
+          {/* Record an offline review the patient gave by phone/in person.
+              Requires the REAL completed appointment's id, so it can only be a
+              genuine ProMedicoz consult, shown with a "Shared with ProMedicoz"
+              label. Confirm the patient agreed to be shown publicly first. */}
+          <form onSubmit={handleAddOfflineReview} className="bg-white rounded-xl shadow-md p-5 mb-6 max-w-2xl">
+            <h3 className="text-lg font-semibold text-gray-800 mb-1">Add an offline review</h3>
+            <p className="text-sm text-gray-500 mb-4">
+              For a real ProMedicoz consultation where the patient gave their review by phone or in person and agreed to have it shown. Needs the patient's <strong>completed appointment ID</strong> (find it in the Appointments tab). It will appear with a "Shared with ProMedicoz" label. Only add it with the patient's consent.
+            </p>
+            <div className="space-y-3">
+              <input
+                type="text"
+                value={offlineReview.appointmentId}
+                onChange={(e) => setOfflineReview((p) => ({ ...p, appointmentId: e.target.value }))}
+                placeholder="Completed appointment ID"
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none font-mono text-sm"
+              />
+              <div className="flex items-center gap-2">
+                <label className="text-sm text-gray-600">Rating</label>
+                <select
+                  value={offlineReview.rating}
+                  onChange={(e) => setOfflineReview((p) => ({ ...p, rating: e.target.value }))}
+                  className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none"
+                >
+                  {[5, 4, 3, 2, 1].map((n) => <option key={n} value={n}>{'★'.repeat(n)} ({n})</option>)}
+                </select>
+              </div>
+              <textarea
+                value={offlineReview.comment}
+                onChange={(e) => setOfflineReview((p) => ({ ...p, comment: e.target.value }))}
+                placeholder="The review text, in the patient's own words"
+                rows={3}
+                maxLength={500}
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none text-sm"
+              />
+              <button type="submit" className="px-4 py-2 bg-primary-600 text-white rounded-lg text-sm font-medium hover:bg-primary-700">
+                Record review
+              </button>
+            </div>
+          </form>
+
           <div className="mb-4">
             <select
               value={reviewHiddenFilter}

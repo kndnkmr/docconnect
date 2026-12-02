@@ -48,6 +48,7 @@ const TXT = {
     ratingBadge: (avg, n) => `⭐ ${avg} / 5 (${n} review${n > 1 ? 's' : ''})`,
     doctorReplyLabel: "Doctor's reply", reply: 'Reply', editReply: 'Edit reply',
     replyPlaceholder: 'Write a public reply…', postReply: 'Post reply', cancel: 'Cancel',
+    offlineReview: 'Shared with ProMedicoz',
     // Availability signal shown in the header + sticky bar
     availableToday: '🟢 Available today', nextAvailable: (label) => `Next available: ${label}`,
     nextToday: (time) => `Available today at ${time}`,
@@ -74,6 +75,7 @@ const TXT = {
     patientReviews: 'मरीज़ों की समीक्षाएं', noReviews: 'अभी कोई समीक्षा नहीं। पहले परामर्श लें और रेटिंग दें!',
     ratingBadge: (avg, n) => `⭐ ${avg} / 5 (${n} समीक्षा${n > 1 ? 'एं' : ''})`,
     doctorReplyLabel: 'डॉक्टर का जवाब', reply: 'जवाब दें', editReply: 'जवाब संपादित करें',
+    offlineReview: 'ProMedicoz के साथ साझा',
     replyPlaceholder: 'सार्वजनिक जवाब लिखें…', postReply: 'जवाब पोस्ट करें', cancel: 'रद्द करें',
     availableToday: '🟢 आज उपलब्ध', nextAvailable: (label) => `अगली उपलब्धता: ${label}`,
     nextToday: (time) => `आज ${time} बजे उपलब्ध`,
@@ -736,6 +738,9 @@ function DoctorProfile({ clinicMode = false }) {
                         <span className="text-yellow-500 text-sm leading-none">{'★'.repeat(review.rating)}<span className="text-gray-300">{'★'.repeat(5 - review.rating)}</span></span>
                         {review.createdAt && (
                           <span className="text-xs text-gray-400">{new Date(review.createdAt).toLocaleDateString('en-IN', { month: 'short', year: 'numeric' })}</span>
+                        )}
+                        {review.source === 'offline' && (
+                          <span className="text-[10px] text-gray-500 bg-gray-100 border border-gray-200 rounded-full px-1.5 py-0.5" title="The patient gave this review by phone or in person and asked ProMedicoz to add it.">{t.offlineReview}</span>
                         )}
                       </div>
                     </div>

@@ -69,6 +69,26 @@ const reviewSchema = new mongoose.Schema({
   hiddenReason: {
     type: String,
     default: ''
+  },
+  // ---- How the review was collected ----
+  // 'patient'  = the patient submitted it themselves in the app (default; the
+  //              only kind the public POST /reviews endpoint creates).
+  // 'offline'  = a genuine ProMedicoz consultation the admin recorded on the
+  //              patient's behalf (patient gave the review by phone and asked
+  //              us to add it). Still tied to a REAL completed appointment and
+  //              real patient — never invented — but shown with an honest
+  //              "Shared with ProMedicoz" label so it isn't passed off as a
+  //              self-submitted app review.
+  source: {
+    type: String,
+    enum: ['patient', 'offline'],
+    default: 'patient'
+  },
+  // Which admin recorded an offline review (audit). Null for patient reviews.
+  addedByAdmin: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'User',
+    default: null
   }
 
 }, {

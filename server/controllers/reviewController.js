@@ -78,6 +78,69 @@ const createReview = async (req, res) => {
 };
 
 // ============================================
+// ADMIN: RECORD AN OFFLINE REVIEW (on a patient's behalf)
+// ============================================
+// Endpoint: POST /api/admin/reviews  (admin only)
+// Body: { appointmentId, rating, comment }
+//
+// For genuine ProMedicoz consultations where the patient gave their review by
+// phone/in person and asked us to add it. To keep every review HONEST and
+// verifiable, this still requires a REAL completed appointment: we look the
+// appointment up, take the real patient and doctor from it, and refuse if it
+// isn't completed or already has a review. The only difference from a
+// patient-submitted review is source='offline' + addedByAdmin, so the public
+// page can label it "Shared with ProMedicoz". No invented patients/appointments.
+const createOfflineReview = async (req, res) => {
+  try {
+    const { appointmentId, rating, comment } = req.body;
+    if (!appointmentId || !rating) {
+      return res.status(400).json({ message: 'Appointment ID and rating are required' });
+    }
+    const stars = Number(rating);
+    if (!Number.isInteger(stars) || stars < 1 || stars > 5) {
+      return res.status(400).json({ message: 'Rating must be between 1 and 5' });
+    }
+    if (comment !== undefined && comment !== null && typeof comment !== 'string') {
+      return res.status(400).json({ message: 'Review must be text' });
+    }
+    if (comment && comment.trim().length > MAX_REVIEW) {
+      return res.status(400).json({ message: `Review is ${comment.trim().length} characters. Keep it under ${MAX_REVIEW}.` });
+    }
+
+    const appointment = await Appointment.findById(appointmentId);
+    if (!appointment) {
+      return res.status(404).json({ message: 'Appointment not found' });
+    }
+    // Must be a genuine, finished consultation — same bar as a patient review.
+    if (appointment.status !== 'completed') {
+      return res.status(400).json({ message: 'You can only record a review for a completed appointment' });
+    }
+    const existing = await Review.findOne({ appointment: appointmentId });
+    if (existing) {
+      return res.status(400).json({ message: 'This appointment already has a review' });
+    }
+
+    const review = await Review.create({
+      patient: appointment.patient,
+      doctor: appointment.doctor,
+      appointment: appointmentId,
+      rating: stars,
+      comment: (comment || '').trim(),
+      source: 'offline',
+      addedByAdmin: req.user._id,
+    });
+
+    res.status(201).json({ message: 'Offline review recorded', review });
+  } catch (error) {
+    if (error.code === 11000) {
+      return res.status(400).json({ message: 'This appointment already has a review' });
+    }
+    console.error('Create offline review error:', error.message);
+    res.status(500).json({ message: 'Error recording review' });
+  }
+};
+
+// ============================================
 // GET REVIEWS FOR A DOCTOR - Public
 // ============================================
 // Endpoint: GET /api/reviews/doctor/:doctorId
@@ -241,4 +304,4 @@ const getAllReviews = async (req, res) => {
   }
 };
 
-module.exports = { createReview, getDoctorReviews, deleteReview, getTopReviews, replyToReview, setReviewHidden, getAllReviews };
+module.exports = { createReview, getDoctorReviews, deleteReview, getTopReviews, replyToReview, setReviewHidden, getAllReviews, createOfflineReview };

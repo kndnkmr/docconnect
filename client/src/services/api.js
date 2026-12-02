@@ -391,6 +391,10 @@ export const adminAPI = {
   // Marketing: which traffic sources bring patients who book and pay.
   getMarketing: (days) => API.get('/admin/marketing', { params: days ? { days } : {} }),
 
+  // Record an offline review on a patient's behalf (needs a real completed
+  // appointment id). data = { appointmentId, rating, comment }
+  addOfflineReview: (data) => API.post('/admin/reviews', data),
+
   // One-time: migrate legacy base64 images to Cloudinary
   migrateImages: () => API.post('/admin/migrate-images'),
 

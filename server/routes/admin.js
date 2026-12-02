@@ -23,6 +23,10 @@ router.get('/stats', getStats);
 // and pay (reads attribution stored at signup). ?days=90 by default.
 router.get('/marketing', require('../controllers/adminController').getMarketing);
 
+// POST /api/admin/reviews - record an offline review on a patient's behalf
+// (genuine ProMedicoz consult; requires a real completed appointment).
+router.post('/reviews', require('../controllers/reviewController').createOfflineReview);
+
 // GET /api/admin/users - All users (with search/filter)
 router.get('/users', getAllUsers);
 
