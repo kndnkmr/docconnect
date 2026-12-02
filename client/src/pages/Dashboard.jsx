@@ -34,6 +34,7 @@ import CallAlertsBox from '../components/CallAlertsBox';
 import { startRinging, stopRinging, unlockAudio, wantsCallAlerts, showNoShowHelp, otherAlertProblem } from '../utils/callAlarm';
 import { loadDraft, saveDraft, clearDraft, listDrafts, savedAgo, DRAFT_TTL } from '../utils/drafts';
 import { diffProfile, profileProblems, payloadFor, profileProgress, googleReviewLinkOk } from '../utils/profileAutosave';
+import { trackEvent } from '../components/Analytics';
 import { formatDoctorName } from '../utils/formatName';
 import { paymentStage, needsNewSlot, slotStartMs } from '../utils/paymentFlow';
 import { readUpiFromImage, isValidUpiId, sameUpi } from '../utils/upiQr';
@@ -222,6 +223,14 @@ const PATIENT_TXT = {
     googleMsg: 'Want to help other patients find them on Google too? It takes a minute.',
     googleConfirm: '⭐ Also rate on Google',
     googleLater: 'Maybe later',
+    // After a HAPPY rating (4-5 stars): invite the patient to tell family.
+    // Only shown to high-raters (unlike the Google ask) — word of mouth from
+    // satisfied patients is the best, free way ProMedicoz grows.
+    referTitle: '🙏 Glad it helped!',
+    referMsg: 'Know family or friends who need a doctor? Share ProMedicoz — they can consult trusted doctors from home too.',
+    referConfirm: '💬 Share with family',
+    referLater: 'No thanks',
+    referShareText: 'I consulted a verified doctor online on ProMedicoz — video, phone, or in-person, and you pay the doctor directly (no commission). If you or your family need a doctor, try it: ',
     // Incoming call overlay
     timeForConsult: (type) => `Time for your ${type === 'video' ? 'Video' : 'Audio'} Consultation`,
     incomingCall: (type) => `Incoming ${type === 'video' ? 'Video' : 'Audio'} Call`,
@@ -336,6 +345,11 @@ const PATIENT_TXT = {
     googleMsg: 'क्या आप Google पर भी रेटिंग देंगे, ताकि दूसरे मरीज़ उन्हें ढूंढ सकें? बस एक मिनट लगेगा।',
     googleConfirm: '⭐ Google पर भी रेटिंग दें',
     googleLater: 'बाद में',
+    referTitle: '🙏 अच्छा लगा कि मदद हुई!',
+    referMsg: 'परिवार या दोस्तों में किसी को डॉक्टर की ज़रूरत है? ProMedicoz शेयर करें — वे भी घर बैठे भरोसेमंद डॉक्टर से दिखा सकते हैं।',
+    referConfirm: '💬 परिवार के साथ शेयर करें',
+    referLater: 'अभी नहीं',
+    referShareText: 'मैंने ProMedicoz पर एक verified डॉक्टर से ऑनलाइन दिखाया — वीडियो, फ़ोन या क्लिनिक पर, और फीस सीधे डॉक्टर को (कोई कमीशन नहीं)। अगर आपको या आपके परिवार को डॉक्टर चाहिए तो ज़रूर देखें: ',
     timeForConsult: (type) => `आपकी ${type === 'video' ? 'वीडियो कॉल' : 'फ़ोन कॉल'} का समय हो गया`,
     incomingCall: (type) => `${type === 'video' ? 'वीडियो कॉल' : 'फ़ोन कॉल'} आ रही है`,
     startingNow: (name) => `${name} के साथ आपकी अपॉइंटमेंट अभी शुरू हो रही है।`,
@@ -461,6 +475,7 @@ function Dashboard() {
   const [rescheduleModal, setRescheduleModal] = useState({ open: false, appointment: null });
   const [rateModal, setRateModal] = useState({ open: false, id: null });
   const [googleAsk, setGoogleAsk] = useState({ open: false, link: '', name: '' }); // "Also rate on Google" after an in-app rating
+  const [referAsk, setReferAsk] = useState(false); // "Share with family" after a HAPPY (4-5 star) rating
   const [prescriptionModal, setPrescriptionModal] = useState({ open: false, id: null });
   // Doctor: visits finished but no prescription yet, and the "write it now?"
   // sheet that opens right after a call ends.
@@ -1264,8 +1279,16 @@ function Dashboard() {
       // patient whatever stars they gave (Google forbids asking only happy
       // patients). Link re-checked here before we ever open it.
       const doc = appointments.find((a) => a._id === rateModal.id)?.doctor;
+      // A happy rating (4-5 stars) is the best moment to ask the patient to
+      // tell family — word of mouth from satisfied patients is our cheapest,
+      // highest-trust growth. (Unlike the Google ask, it's fine to show this
+      // only to high-raters.) Fires after the Google ask if both apply.
+      const happy = rating >= 4;
       if (doc?.googleReviewLink && googleReviewLinkOk(doc.googleReviewLink)) {
         setGoogleAsk({ open: true, link: doc.googleReviewLink.trim(), name: formatDoctorName(doc.name) });
+        if (happy) setReferAsk(true); // shown after the Google modal is dismissed
+      } else if (happy) {
+        setReferAsk(true);
       } else {
         toast.success(pt.reviewThanks);
       }
@@ -2896,6 +2919,27 @@ function Dashboard() {
           setGoogleAsk({ open: false, link: '', name: '' });
         }}
         onCancel={() => setGoogleAsk({ open: false, link: '', name: '' })}
+      />
+
+      {/* After a HAPPY (4-5 star) rating: invite the patient to share
+          ProMedicoz with family. Only shown once the Google ask (if any) is
+          closed, so the two prompts never stack. The share link is tagged so
+          these referrals show up in the admin Marketing tab as a source. */}
+      <ConfirmModal
+        open={referAsk && !googleAsk.open}
+        title={pt.referTitle}
+        message={pt.referMsg}
+        confirmText={pt.referConfirm}
+        cancelText={pt.referLater}
+        onConfirm={() => {
+          const shareUrl = 'https://www.promedicoz.in/?utm_source=patient&utm_medium=referral&utm_campaign=rating';
+          const text = pt.referShareText + shareUrl;
+          window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+          trackEvent('patient_referral_share', { via: 'rating' });
+          setReferAsk(false);
+          toast.success(pt.reviewThanks);
+        }}
+        onCancel={() => { setReferAsk(false); toast.success(pt.reviewThanks); }}
       />
 
       {(() => {
