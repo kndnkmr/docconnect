@@ -1,0 +1,130 @@
+# ProMedicoz WhatsApp Channel — 28 ready daily tips
+
+How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
+morning, open the channel "ProMedicoz Health Tips", copy the next day's block
+(the whole thing including the link), paste, send. Done in ~20 seconds.
+
+Note: WhatsApp Channels have no free auto-scheduler, so posting is manual. The
+links are pre-tagged (?utm_source=whatsapp&utm_medium=channel) so clicks show up
+in your admin Marketing tab under "whatsapp / channel". After day 28, loop back
+to day 1 (people won't remember) or mix with the Part B posts in GROWTH_KIT.md.
+
+---
+
+Day 1
+🥛 A2 doodh zaroori nahi — regular doodh bhi utna hi healthy hai. Costly A2 ke peeche bhaagne ki zaroorat nahi. Poora sach:
+https://www.promedicoz.in/blog/milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 2
+🧪 Doodh mein milawat? Ek boond dhalaan (slope) par daalein — asli doodh dheere behta hai aur safed nishaan chhodta hai. Aur bhi ghar ke test:
+https://www.promedicoz.in/blog/food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 3
+🍳 Sarson ka tel dil ke liye kharaab hai — yeh ek myth hai. Science kya kehti hai:
+https://www.promedicoz.in/blog/best-cooking-oil-rice-grains-indian-food-mustard-oil-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 4
+🔥 Tel ko dhuaan dene tak garam mat karein — tab woh toot-ta hai aur nuksaandeh ho jaata hai. Sahi tareeka:
+https://www.promedicoz.in/blog/frying-tadka-oven-temperature-how-hot-how-long-safe-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 5
+🥦 Sabzi zyada paani mein ubaalne se aadha vitamin C nikal jaata hai — steam karein ya kam paani mein pakaayein. Kaise:
+https://www.promedicoz.in/blog/cooking-without-losing-vitamins-boil-steam-pressure-cook-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 6
+🧂 Din bhar mein 1 chhoti chammach se zyada namak BP ka khatra badhaata hai. Kitna theek hai:
+https://www.promedicoz.in/blog/salt-and-your-health-how-much-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 7
+🍬 "Healthy" kaha jaane wala brown sugar, gud aur shahad bhi sugar hi hai. Sach:
+https://www.promedicoz.in/blog/sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 8
+🤰 Pregnancy mein har hafte baby ka kya vikaas hota hai, kab kya mehsoos hota hai? Hafte-dar-hafte guide:
+https://www.promedicoz.in/blog/pregnancy-week-by-week-baby-growth-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 9
+📅 Garbhdhaaran ke liye sahi din kaunse hain? Ovulation aur fertile window aasaan bhasha mein:
+https://www.promedicoz.in/blog/ovulation-fertile-days-when-can-you-get-pregnant-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 10
+🩸 Pregnancy mein thakaan aur kamzori? Ho sakta hai khoon ki kami (anaemia). Jaanein kya karein:
+https://www.promedicoz.in/blog/anaemia-in-pregnancy-low-haemoglobin-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 11
+🍯 Shahad asli hai ya nakli? Ek chammach paani mein daalein — asli shahad turant nahi ghulta, neeche baith jaata hai. Aur test:
+https://www.promedicoz.in/blog/food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 12
+🌾 Kaun sa tel, chawal aur atta behtar? Rozana cooking ke liye simple guide:
+https://www.promedicoz.in/blog/best-cooking-oil-rice-grains-indian-food-mustard-oil-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 13
+🧒 Vaccine ke baad bachche ko bukhaar? Yeh normal hai — par kya karein aur kab doctor ko dikhaayein:
+https://www.promedicoz.in/blog/fever-after-vaccination-baby-what-to-do-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 14
+🧴 Haldi mein milawati peela rang? Thodi haldi paani mein ghol kar dekhein — asli haldi ka paani halka peela rehta hai. Aur jaanch:
+https://www.promedicoz.in/blog/food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 15
+💧 Din mein kitna paani sach mein chahiye? "8 glass" wala rule aur doosre myths:
+https://www.promedicoz.in/blog/how-much-water-hydration-myths?utm_source=whatsapp&utm_medium=channel
+
+Day 16
+🍚 Bacha hua chawal — jaldi thanda karke fridge mein rakhein aur sirf ek baar khoob garam karke khaayein. Kyun:
+https://www.promedicoz.in/blog/cooking-without-losing-vitamins-boil-steam-pressure-cook-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 17
+🫀 Heart attack ke warning signs sirf seene ke dard tak seemit nahi. Kab turant 108 call karein:
+https://www.promedicoz.in/blog/heart-attack-warning-signs?utm_source=whatsapp&utm_medium=channel
+
+Day 18
+🩺 Shugar (diabetes) ke chhipe lakshan jo log andekha kar dete hain — baar-baar peshaab, zyada pyaas, thakaan. Jaanein:
+https://www.promedicoz.in/blog/silent-signs-high-blood-sugar?utm_source=whatsapp&utm_medium=channel
+
+Day 19
+🧠 Bachche ko baar-baar sar dard? Kab normal hai aur kab chinta ki baat:
+https://www.promedicoz.in/blog/headache-in-children-causes-when-to-worry-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 20
+🍳 Frying ka tel 2-3 baar se zyada dobaara istemaal mat karein — baar-baar garam tel sehat ke liye khatarnaak. Kyun:
+https://www.promedicoz.in/blog/frying-tadka-oven-temperature-how-hot-how-long-safe-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 21
+🥗 Healthy thali kaisi ho? Aadhi plate sabzi/salad, chauthai anaaj, chauthai protein (dal/ande/paneer). Simple plan:
+https://www.promedicoz.in/blog/balanced-diet-healthy-eating-simple-plate-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 22
+👶 Aapke bachche ka wazan aur lambaai theek badh rahi hai? Month-wise chart se jaanchein:
+https://www.promedicoz.in/blog/baby-weight-height-chart-by-month-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 23
+🥛 1 saal se chhote bachche ko gaay/bhains ka doodh nahi dena chahiye — sirf maa ka doodh ya formula. Kyun:
+https://www.promedicoz.in/blog/milk-a1-vs-a2-cow-buffalo-packet-milk-myths-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 24
+🧂 Zyada namak sirf BP nahi, kidney aur dil par bhi asar daalta hai. Chhipa hua namak kahan hai:
+https://www.promedicoz.in/blog/salt-and-your-health-how-much-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 25
+🫚 Mirch powder mein itt (brick) ka rang ya laal milawat? Paani mein daalein — milawat neeche baith jaati hai. Aur test:
+https://www.promedicoz.in/blog/food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 26
+🍬 Diabetes hai to gud/shahad "safe" samajh kar zyada mat khaayein — body ke liye woh bhi sugar hai. Samjhein:
+https://www.promedicoz.in/blog/sugar-vs-jaggery-honey-sweeteners-which-is-healthier-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 27
+🤰 Pregnancy mein kam haemoglobin aam hai aur ismein ilaaj hai — iron-rich khaana aur sahi jaanch. Jaanein:
+https://www.promedicoz.in/blog/anaemia-in-pregnancy-low-haemoglobin-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 28
+💬 Koi bhi health sawaal — ghar baithe verified doctor se video/phone par baat karein, fees seedhe doctor ko, koi commission nahi:
+https://www.promedicoz.in/doctors?utm_source=whatsapp&utm_medium=channel
+
+---
+
+After day 28: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+To grow followers fast: ask your doctors and existing patients to follow the
+channel, and share the channel link on your Facebook/Instagram.
