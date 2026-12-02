@@ -2,8 +2,12 @@
 // Review Controller - Rating and reviews for doctors
 // ============================================
 
+const crypto = require('crypto');
 const Review = require('../models/Review');
 const Appointment = require('../models/Appointment');
+const User = require('../models/User');
+const { getNextSequence } = require('../models/Counter');
+const { formatIndianPhone, isValidIndianPhone } = require('../utils/formatPhone');
 
 const MAX_REVIEW = 500; // same as the Review model
 
@@ -156,11 +160,6 @@ const createOfflineReview = async (req, res) => {
 // patient consented to be shown; the appointment is explicitly marked as
 // admin-recorded in-person (completedBy 'admin', consentBy 'admin'). It reflects
 // a real event, it does not invent a consultation.
-const User = require('../models/User');
-const Appointment2 = require('../models/Appointment');
-const { getNextSequence } = require('../models/Counter');
-const { formatIndianPhone, isValidIndianPhone } = require('../utils/formatPhone');
-
 const createInPersonReview = async (req, res) => {
   try {
     const b = req.body || {};
@@ -198,8 +197,13 @@ const createInPersonReview = async (req, res) => {
         name: patientName,
         role: 'patient',
         phone: formattedPhone,
+        // A random password nobody knows — admin-created patients don't choose
+        // one here (they'd set it via the reset link if they ever log in).
+        // password is required on the User model.
+        password: crypto.randomBytes(24).toString('hex'),
         isVerified: true,
-        createdByAdmin: true,
+        // createdByAdmin stores WHICH admin (an ObjectId), not a boolean.
+        createdByAdmin: req.user._id,
         consentAcceptedAt: new Date(),
       });
       const seq = await getNextSequence('patientId');
@@ -210,7 +214,7 @@ const createInPersonReview = async (req, res) => {
     // 2) Create a COMPLETED in-person appointment recording the real visit.
     const visit = b.visitDate ? new Date(b.visitDate) : new Date();
     if (Number.isNaN(visit.getTime())) return res.status(400).json({ message: 'Visit date is not valid' });
-    const appointment = await Appointment2.create({
+    const appointment = await Appointment.create({
       patient: patient._id,
       doctor: doctor._id,
       date: visit,
