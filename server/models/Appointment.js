@@ -306,9 +306,11 @@ const appointmentSchema = new mongoose.Schema({
   // Who/what marked it complete (utils/attendance.js): the doctor, or the
   // app — 'auto-call' (the doctor joined the video/phone call) or
   // 'auto-3days' (paid visit, doctor didn't answer "Did they come?").
+  // 'admin' = a real in-person visit the admin recorded on the patient's
+  // behalf (e.g. to attach a review the patient gave by phone/WhatsApp).
   completedBy: {
     type: String,
-    enum: ['', 'doctor', 'auto-call', 'auto-3days'],
+    enum: ['', 'doctor', 'auto-call', 'auto-3days', 'admin'],
     default: ''
   },
   // Doctor said the patient didn't come (appointment is then cancelled,

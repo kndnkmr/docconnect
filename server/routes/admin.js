@@ -23,9 +23,13 @@ router.get('/stats', getStats);
 // and pay (reads attribution stored at signup). ?days=90 by default.
 router.get('/marketing', require('../controllers/adminController').getMarketing);
 
-// POST /api/admin/reviews - record an offline review on a patient's behalf
-// (genuine ProMedicoz consult; requires a real completed appointment).
+// POST /api/admin/reviews - record an offline review on an EXISTING completed
+// appointment (needs the appointment id).
 router.post('/reviews', require('../controllers/reviewController').createOfflineReview);
+// POST /api/admin/offline-review - ONE-STEP: find/create the patient, record a
+// completed in-person visit, and attach the review. For in-person visits where
+// the patient gave the review by phone/WhatsApp and can't use the app.
+router.post('/offline-review', require('../controllers/reviewController').createInPersonReview);
 
 // GET /api/admin/users - All users (with search/filter)
 router.get('/users', getAllUsers);

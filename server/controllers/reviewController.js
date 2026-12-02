@@ -141,6 +141,114 @@ const createOfflineReview = async (req, res) => {
 };
 
 // ============================================
+// ADMIN: ONE-STEP offline review for an IN-PERSON visit
+// ============================================
+// Endpoint: POST /api/admin/offline-review  (admin only)
+// Body: { patientName, phone?, doctorId, visitDate?, rating, comment, consentConfirmed }
+//
+// For a REAL in-person ProMedicoz visit where the patient gave the review by
+// phone/WhatsApp and can't operate the app. Does the whole thing in one call so
+// the admin fills a single form:
+//   1. find-or-create the patient account (by phone if given, else by name),
+//   2. create a COMPLETED in-person appointment recording that real visit,
+//   3. attach the review (source 'offline', shown as "Shared with ProMedicoz").
+// Honesty guards: requires the admin to confirm the visit happened AND the
+// patient consented to be shown; the appointment is explicitly marked as
+// admin-recorded in-person (completedBy 'admin', consentBy 'admin'). It reflects
+// a real event, it does not invent a consultation.
+const User = require('../models/User');
+const Appointment2 = require('../models/Appointment');
+const { getNextSequence } = require('../models/Counter');
+const { formatIndianPhone, isValidIndianPhone } = require('../utils/formatPhone');
+
+const createInPersonReview = async (req, res) => {
+  try {
+    const b = req.body || {};
+    const patientName = String(b.patientName || '').trim();
+    const doctorId = String(b.doctorId || '').trim();
+    const stars = Number(b.rating);
+    const comment = String(b.comment || '').trim();
+
+    if (b.consentConfirmed !== true) {
+      return res.status(400).json({ message: 'Please confirm the visit happened and the patient agreed to show the review.' });
+    }
+    if (!patientName) return res.status(400).json({ message: 'Patient name is required' });
+    if (!doctorId) return res.status(400).json({ message: 'Please choose the doctor' });
+    if (!Number.isInteger(stars) || stars < 1 || stars > 5) {
+      return res.status(400).json({ message: 'Rating must be between 1 and 5' });
+    }
+    if (!comment) return res.status(400).json({ message: 'Please enter the review text' });
+    if (comment.length > MAX_REVIEW) {
+      return res.status(400).json({ message: `Review is ${comment.length} characters. Keep it under ${MAX_REVIEW}.` });
+    }
+
+    const doctor = await User.findOne({ _id: doctorId, role: 'doctor' });
+    if (!doctor) return res.status(404).json({ message: 'Doctor not found' });
+
+    // 1) Find-or-create the patient. Prefer phone (unique identity); else by name.
+    let patient = null;
+    let formattedPhone = '';
+    if (b.phone && String(b.phone).trim()) {
+      if (!isValidIndianPhone(b.phone)) return res.status(400).json({ message: 'Enter a valid 10-digit mobile number, or leave it blank' });
+      formattedPhone = formatIndianPhone(b.phone);
+      patient = await User.findOne({ phone: formattedPhone, role: 'patient', isDeleted: { $ne: true } });
+    }
+    if (!patient) {
+      patient = await User.create({
+        name: patientName,
+        role: 'patient',
+        phone: formattedPhone,
+        isVerified: true,
+        createdByAdmin: true,
+        consentAcceptedAt: new Date(),
+      });
+      const seq = await getNextSequence('patientId');
+      patient.patientId = `PT${String(seq).padStart(6, '0')}`;
+      await patient.save({ validateBeforeSave: false });
+    }
+
+    // 2) Create a COMPLETED in-person appointment recording the real visit.
+    const visit = b.visitDate ? new Date(b.visitDate) : new Date();
+    if (Number.isNaN(visit.getTime())) return res.status(400).json({ message: 'Visit date is not valid' });
+    const appointment = await Appointment2.create({
+      patient: patient._id,
+      doctor: doctor._id,
+      date: visit,
+      timeSlot: 'In-person visit',
+      status: 'completed',
+      bookedFor: 'self',
+      reason: 'In-person consultation (recorded by ProMedicoz admin)',
+      consultationType: 'in-person',
+      consentGiven: true,
+      consentBy: 'admin',
+      bookedByAdmin: req.user._id,
+      completedAt: new Date(),
+      completedBy: 'admin',
+    });
+
+    // 3) Attach the review.
+    const review = await Review.create({
+      patient: patient._id,
+      doctor: doctor._id,
+      appointment: appointment._id,
+      rating: stars,
+      comment,
+      source: 'offline',
+      addedByAdmin: req.user._id,
+    });
+
+    res.status(201).json({
+      message: `Review recorded for Dr. ${doctor.name} from ${patient.name}.`,
+      review,
+      patient: { _id: patient._id, name: patient.name, patientId: patient.patientId },
+    });
+  } catch (error) {
+    console.error('Create in-person review error:', error.message);
+    res.status(500).json({ message: error.message || 'Error recording review' });
+  }
+};
+
+// ============================================
 // GET REVIEWS FOR A DOCTOR - Public
 // ============================================
 // Endpoint: GET /api/reviews/doctor/:doctorId
@@ -304,4 +412,4 @@ const getAllReviews = async (req, res) => {
   }
 };
 
-module.exports = { createReview, getDoctorReviews, deleteReview, getTopReviews, replyToReview, setReviewHidden, getAllReviews, createOfflineReview };
+module.exports = { createReview, getDoctorReviews, deleteReview, getTopReviews, replyToReview, setReviewHidden, getAllReviews, createOfflineReview, createInPersonReview };

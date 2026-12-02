@@ -236,19 +236,32 @@ function AdminDashboard() {
     }
   };
 
-  // Record an offline review (a real phone/in-person ProMedicoz consult the
-  // patient asked us to add). Needs the real COMPLETED appointment's id — the
-  // server verifies it, so we can never invent a review.
-  const [offlineReview, setOfflineReview] = useState({ appointmentId: '', rating: '5', comment: '' });
+  // Record a review for a REAL in-person visit, in ONE step: the admin types
+  // the patient's name, picks the doctor, and pastes the review the patient
+  // gave by phone/WhatsApp. The server finds/creates the patient, records the
+  // completed in-person visit, and attaches the review. No appointment IDs to
+  // hunt for. Honesty guard: the admin ticks a box confirming the visit
+  // happened and the patient agreed to show it.
+  const [offlineReview, setOfflineReview] = useState({ patientName: '', phone: '', doctorId: '', rating: '5', comment: '', consent: false });
+  const doctorOptions = users.filter((u) => u.role === 'doctor' && !u.isDeleted);
   const handleAddOfflineReview = async (e) => {
     e.preventDefault();
-    const id = offlineReview.appointmentId.trim();
-    if (!id) { toast.error('Enter the completed appointment ID'); return; }
-    if (!offlineReview.comment.trim()) { toast.error('Enter the review text the patient gave'); return; }
+    const r = offlineReview;
+    if (!r.patientName.trim()) { toast.error("Enter the patient's name"); return; }
+    if (!r.doctorId) { toast.error('Choose the doctor'); return; }
+    if (!r.comment.trim()) { toast.error('Enter the review text the patient gave'); return; }
+    if (!r.consent) { toast.error('Please confirm the visit happened and the patient agreed to show it'); return; }
     try {
-      await adminAPI.addOfflineReview({ appointmentId: id, rating: Number(offlineReview.rating), comment: offlineReview.comment.trim() });
-      toast.success('Offline review recorded');
-      setOfflineReview({ appointmentId: '', rating: '5', comment: '' });
+      await adminAPI.addOfflineReview({
+        patientName: r.patientName.trim(),
+        phone: r.phone.trim() || undefined,
+        doctorId: r.doctorId,
+        rating: Number(r.rating),
+        comment: r.comment.trim(),
+        consentConfirmed: true,
+      });
+      toast.success('Review recorded');
+      setOfflineReview({ patientName: '', phone: '', doctorId: '', rating: '5', comment: '', consent: false });
       fetchReviews();
     } catch (error) {
       toast.error(error.response?.data?.message || 'Could not record review');
@@ -582,7 +595,12 @@ function AdminDashboard() {
     if (activeTab === 'users') fetchUsers();
     if (activeTab === 'appointments') fetchAppointments();
     if (activeTab === 'complaints') fetchComplaints();
-    if (activeTab === 'reviews') fetchReviews();
+    if (activeTab === 'reviews') {
+      fetchReviews();
+      // The "add review" form needs the doctor list for its dropdown; load
+      // users once if we haven't already (the Users tab may not have been opened).
+      if (users.length === 0) fetchUsers();
+    }
   }, [activeTab, userRoleFilter, appointmentStatusFilter, appointmentPaymentFilter, appointmentFlagFilter, complaintStatusFilter, reviewHiddenFilter]);
 
   // Appointment search: wait for typing to pause before searching.
@@ -2089,42 +2107,66 @@ function AdminDashboard() {
       {/* === REVIEWS TAB === */}
       {activeTab === 'reviews' && (
         <div>
-          {/* Record an offline review the patient gave by phone/in person.
-              Requires the REAL completed appointment's id, so it can only be a
-              genuine ProMedicoz consult, shown with a "Shared with ProMedicoz"
-              label. Confirm the patient agreed to be shown publicly first. */}
+          {/* Record a review for a REAL in-person visit, in one step. Type the
+              patient's name, pick the doctor, paste the review they gave by
+              phone/WhatsApp. The server finds/creates the patient, logs the
+              completed visit, and attaches the review (shown with a "Shared
+              with ProMedicoz" label). Only for visits that actually happened,
+              with the patient's consent. */}
           <form onSubmit={handleAddOfflineReview} className="bg-white rounded-xl shadow-md p-5 mb-6 max-w-2xl">
-            <h3 className="text-lg font-semibold text-gray-800 mb-1">Add an offline review</h3>
+            <h3 className="text-lg font-semibold text-gray-800 mb-1">Add a patient review (in-person visit)</h3>
             <p className="text-sm text-gray-500 mb-4">
-              For a real ProMedicoz consultation where the patient gave their review by phone or in person and agreed to have it shown. Needs the patient's <strong>completed appointment ID</strong> (find it in the Appointments tab). It will appear with a "Shared with ProMedicoz" label. Only add it with the patient's consent.
+              For a real ProMedicoz visit where the patient gave their review by phone or WhatsApp and can't use the app. It appears with a "Shared with ProMedicoz" label.
             </p>
             <div className="space-y-3">
-              <input
-                type="text"
-                value={offlineReview.appointmentId}
-                onChange={(e) => setOfflineReview((p) => ({ ...p, appointmentId: e.target.value }))}
-                placeholder="Completed appointment ID"
-                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none font-mono text-sm"
-              />
-              <div className="flex items-center gap-2">
-                <label className="text-sm text-gray-600">Rating</label>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input
+                  type="text"
+                  value={offlineReview.patientName}
+                  onChange={(e) => setOfflineReview((p) => ({ ...p, patientName: e.target.value }))}
+                  placeholder="Patient name (e.g. Keshav)"
+                  className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none text-sm"
+                />
+                <input
+                  type="tel"
+                  value={offlineReview.phone}
+                  onChange={(e) => setOfflineReview((p) => ({ ...p, phone: e.target.value }))}
+                  placeholder="Patient mobile (optional, 10 digits)"
+                  className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none text-sm"
+                />
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <select
+                  value={offlineReview.doctorId}
+                  onChange={(e) => setOfflineReview((p) => ({ ...p, doctorId: e.target.value }))}
+                  className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none text-sm"
+                >
+                  <option value="">Choose the doctor…</option>
+                  {doctorOptions.map((d) => (
+                    <option key={d._id} value={d._id}>{d.name}{d.specialization ? ` — ${d.specialization}` : ''}</option>
+                  ))}
+                </select>
                 <select
                   value={offlineReview.rating}
                   onChange={(e) => setOfflineReview((p) => ({ ...p, rating: e.target.value }))}
-                  className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none"
+                  className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none text-sm"
                 >
-                  {[5, 4, 3, 2, 1].map((n) => <option key={n} value={n}>{'★'.repeat(n)} ({n})</option>)}
+                  {[5, 4, 3, 2, 1].map((n) => <option key={n} value={n}>{'★'.repeat(n)} ({n} star{n > 1 ? 's' : ''})</option>)}
                 </select>
               </div>
               <textarea
                 value={offlineReview.comment}
                 onChange={(e) => setOfflineReview((p) => ({ ...p, comment: e.target.value }))}
-                placeholder="The review text, in the patient's own words"
+                placeholder="The review, in the patient's own words"
                 rows={3}
                 maxLength={500}
                 className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 outline-none text-sm"
               />
-              <button type="submit" className="px-4 py-2 bg-primary-600 text-white rounded-lg text-sm font-medium hover:bg-primary-700">
+              <label className="flex items-start gap-2 text-sm text-gray-700">
+                <input type="checkbox" checked={offlineReview.consent} onChange={(e) => setOfflineReview((p) => ({ ...p, consent: e.target.checked }))} className="mt-0.5" />
+                <span>I confirm this visit really happened on ProMedicoz and the patient agreed to show their review publicly.</span>
+              </label>
+              <button type="submit" disabled={!offlineReview.consent} className="px-4 py-2 bg-primary-600 text-white rounded-lg text-sm font-medium hover:bg-primary-700 disabled:opacity-50 disabled:cursor-not-allowed">
                 Record review
               </button>
             </div>
