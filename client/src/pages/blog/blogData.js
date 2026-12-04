@@ -56231,5 +56231,2084 @@ export const articles = [
         "text": "Dardnaak ya anaiyamit period? Ghar baithe gynaecologist se online consult karein, ek saral plan ke liye."
       }
     ]
+  },
+  {
+    "slug": "normal-heart-rate-pulse-how-to-check-when-to-worry-guide",
+    "title": "Normal Heart Rate and Pulse: How to Check It and When to Worry",
+    "description": "What is a normal heart rate for adults, how to count your pulse correctly, what makes it high or low, and the warning signs that mean see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "💓",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many people check their pulse on a smartwatch every day and worry about a number. A heart rate of 55 or 105 can be perfectly normal for one person and a warning for another. This guide explains **what a normal heart rate is**, **how to count your pulse by hand**, **what raises or lowers it**, and **which signs mean see a doctor**. It is for adults. Children have faster normal rates."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For most adults, a **resting heart rate of 60 to 100 beats per minute** is normal. Fit and active people can be lower, even around 40, without any problem. A rate that is **often above 100 at rest** or **below 60 with dizziness or fainting** should be checked. The number alone is less important than **how you feel**. **Chest pain, fainting, severe breathlessness, or a racing or very irregular heartbeat with weakness** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "How to Count Your Pulse"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Sit quietly for 5 minutes.** Do not check right after tea, coffee, stairs or a phone call",
+          "**Find the pulse** on the inside of the wrist, below the thumb. Press gently with your **index and middle fingers**, not your thumb",
+          "**Count for 30 seconds** and multiply by 2, or for 15 seconds and multiply by 4. If the beat feels uneven, count for a full minute",
+          "**Check at the same time** on a few days, for example after waking, and note the numbers. The average is more useful than one reading"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Normal"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "Usual heart rate",
+          "Comment"
+        ],
+        "rows": [
+          [
+            "Adult at rest",
+            "60 to 100 beats a minute",
+            "The normal range for most adults"
+          ],
+          [
+            "Fit or athletic adult",
+            "Can be 40 to 60",
+            "Normal if you feel well and have no dizziness"
+          ],
+          [
+            "During sleep",
+            "Often lower than daytime",
+            "Slow readings at night are common"
+          ],
+          [
+            "Brisk walking or exercise",
+            "Rises, often to 100 to 150",
+            "Should settle within a few minutes of stopping"
+          ],
+          [
+            "Fever",
+            "Rises by roughly 8 to 10 beats for each degree Celsius",
+            "Settles when the fever comes down"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Can Make It High or Low"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Often higher",
+          "Often lower",
+          "Think about"
+        ],
+        "rows": [
+          [
+            "Tea, coffee, energy drinks, smoking",
+            "Regular exercise and good fitness",
+            "Medicines such as beta-blockers lower the rate. Some cold and asthma medicines raise it"
+          ],
+          [
+            "Anxiety, stress, poor sleep",
+            "Deep sleep and relaxation",
+            "Do not stop or change heart medicines because of a smartwatch number"
+          ],
+          [
+            "Fever, dehydration, heat",
+            "An underactive thyroid",
+            "Ask your doctor if the pattern is new"
+          ],
+          [
+            "Anaemia (low haemoglobin), overactive thyroid",
+            "Some heart rhythm problems",
+            "A blood test for haemoglobin and thyroid is simple and cheap"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Rate between 60 and 100 at rest, you feel well, or you are fit with a slow but steady rate",
+            "No action. Keep walking and check blood pressure once a year"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Resting rate often above 100 or below 50 to 60 with tiredness, frequent palpitations, an uneven pulse, or new breathlessness on stairs",
+            "See a doctor. An ECG and simple blood tests usually come first"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain or pressure, fainting, severe breathlessness, a very fast or irregular heartbeat with sweating or weakness",
+            "Call 108 or 112, or go to the nearest hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A heart rate of 55 means something is wrong.\"",
+            "Not if you feel well. Many fit people have a slow, healthy pulse"
+          ],
+          [
+            "\"Watch numbers are always correct.\"",
+            "Wrist sensors can be off during movement or with dark skin or tattoos. A hand count is a good check"
+          ],
+          [
+            "\"A fast heartbeat after a fright is a heart attack.\"",
+            "Fear, anger and caffeine speed up the heart. The pattern with chest pain and sweating is what matters"
+          ],
+          [
+            "\"Everyone should aim for the lowest possible rate.\"",
+            "A healthy rate is the one that suits you, with no symptoms"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Your resting rate** on 3 to 5 different days, and the time of day",
+          "**Symptoms** with it: dizziness, chest discomfort, breathlessness, fainting, tiredness",
+          "**Tea, coffee, energy drinks, smoking and alcohol** in a day",
+          "**Medicines and supplements** you take, including cold and asthma tablets",
+          "Any **family history** of heart disease or sudden death at a young age"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your readings and symptoms, decide whether an ECG or blood tests are needed, and tell you if you need a heart specialist. (See our guides on understanding blood pressure readings, how to use a pulse oximeter, heart safety for young gym-goers, and exercise with diabetes, BP or heart disease.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Heart Association on heart rate, Mayo Clinic, Cleveland Clinic and Mass General Brigham guidance on pulse checks). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about your pulse or palpitations? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bahut se log roz smartwatch par pulse dekhte hain aur ek number se ghabra jaate hain. 55 ya 105 ka heart rate ek vyakti ke liye bilkul normal aur doosre ke liye chetavani ho sakta hai. Is guide mein hai **normal heart rate kya hai**, **haath se pulse kaise ginein**, **kya ise badhata ya ghatata hai**, aur **kaun se lakshan matlab doctor se milein**. Yeh adults ke liye hai. Bachchon ka normal rate tez hota hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Zyadaatar adults ke liye **aaram mein heart rate 60 se 100 beat prati minute** normal hai. Fit aur active logon mein yeh kam, lagbhag 40 tak, bhi bina kisi samasya ke ho sakta hai. Jo rate **aaram mein aksar 100 se upar** ho ya **60 se neeche chakkar ya behoshi ke saath** ho, use check karwana chahiye. Sirf number se zyada zaroori hai ki **aap kaisa mehsoos kar rahe hain**. **Seene mein dard, behoshi, bahut saans phoolna, ya tez ya bahut anaiyamit dhadkan ke saath kamzori** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Pulse Kaise Ginein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**5 minute shaant baithein.** Chai, coffee, seedhi chadhne ya phone call ke turant baad na dekhein",
+          "**Pulse dhoondhein** kalai ke andar ki taraf, angoothe ke neeche. **Pehli aur beech ki ungli** se halke dabayein, angoothe se nahi",
+          "**30 second ginein** aur 2 se guna karein, ya 15 second ginein aur 4 se guna karein. Dhadkan uneven lage to poora 1 minute ginein",
+          "**Kuch din ek hi samay par** check karein, jaise uthne ke baad, aur number likhein. Ek reading se zyada average kaam ka hota hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Normal Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Aam heart rate",
+          "Tippani"
+        ],
+        "rows": [
+          [
+            "Aaram mein adult",
+            "60 se 100 beat prati minute",
+            "Zyadaatar adults ke liye normal range"
+          ],
+          [
+            "Fit ya athlete adult",
+            "40 se 60 bhi ho sakta hai",
+            "Normal hai agar aap theek hain aur chakkar nahi aate"
+          ],
+          [
+            "Neend ke dauran",
+            "Din se aksar kam",
+            "Raat ko dheeme reading aam hai"
+          ],
+          [
+            "Tez chalna ya exercise",
+            "Badhta hai, aksar 100 se 150",
+            "Rukne ke kuch minute mein theek ho jaana chahiye"
+          ],
+          [
+            "Bukhar",
+            "Har degree Celsius par lagbhag 8 se 10 beat badhta hai",
+            "Bukhar utarne par theek ho jaata hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Ise Zyada Ya Kam Kar Sakta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Aksar zyada",
+          "Aksar kam",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Chai, coffee, energy drink, dhoomrapaan",
+            "Niyamit exercise aur achhi fitness",
+            "Beta-blocker jaisi dawaiyan rate kam karti hain. Kuch cold aur asthma ki dawaiyan badhati hain"
+          ],
+          [
+            "Chinta, tanaav, kam neend",
+            "Gehri neend aur aaram",
+            "Smartwatch ke number ke karan dil ki dawai na chhodein na badlein"
+          ],
+          [
+            "Bukhar, paani ki kami, garmi",
+            "Thyroid ka kam kaam karna",
+            "Pattern naya ho to doctor se poochhein"
+          ],
+          [
+            "Khoon ki kami (kam haemoglobin), thyroid ka zyada kaam karna",
+            "Dil ki dhadkan ki kuch samasyayen",
+            "Haemoglobin aur thyroid ka blood test saral aur sasta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Aaram mein rate 60 se 100 ke beech, aap theek hain, ya fit hain aur rate dheema par sthir hai",
+            "Kuch nahi karna. Walk jaari rakhein aur saal mein ek baar BP check karwayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Aaram mein aksar 100 se upar ya 50 se 60 se neeche rate, saath mein thakaan, baar-baar dhadkan tez lagna, anaiyamit pulse, ya seedhi par nayi saans phoolna",
+            "Doctor se milein. Aam taur par pehle ECG aur saral blood test hote hain"
+          ],
+          [
+            "🔴 Turant",
+            "Seene mein dard ya dabav, behoshi, bahut saans phoolna, pasine ya kamzori ke saath bahut tez ya anaiyamit dhadkan",
+            "108 ya 112 par call karein ya abhi nazdeeki aspatal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"55 ka heart rate matlab kuch gadbad hai.\"",
+            "Agar aap theek mehsoos karte hain to nahi. Kai fit logon ka pulse dheema aur swasth hota hai"
+          ],
+          [
+            "\"Watch ke number hamesha sahi hote hain.\"",
+            "Harkat ke dauran ya gehri twacha ya tattoo par wrist sensor galat ho sakta hai. Haath se ginti achhi jaanch hai"
+          ],
+          [
+            "\"Darr ke baad tez dhadkan matlab heart attack.\"",
+            "Darr, gussa aur caffeine dil ko tez karte hain. Seene ke dard aur pasine ke saath ka pattern mayne rakhta hai"
+          ],
+          [
+            "\"Sabko sabse kam rate chahiye.\"",
+            "Swasth rate wahi hai jo aapke liye theek ho aur koi lakshan na ho"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Aapka aaram ka rate** 3 se 5 alag din par, aur din ka samay",
+          "Uske saath **lakshan**: chakkar, seene mein takleef, saans phoolna, behoshi, thakaan",
+          "Din mein **chai, coffee, energy drink, dhoomrapaan aur sharab**",
+          "**Dawaiyan aur supplements** jo aap lete hain, cold aur asthma ki goliyan bhi",
+          "Parivaar mein **dil ki beemari** ya kam umar mein achanak maut ki koi history"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki readings aur lakshan dekh sakti hai, tay kar sakti hai ki ECG ya blood test chahiye ya nahi, aur bata sakti hai ki dil ke specialist ki zaroorat hai ya nahi. (Hamare blood pressure readings samajhne, pulse oximeter, young gym karne walon ke liye dil ki suraksha, aur diabetes, BP ya dil ki beemari mein exercise par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Heart Association on heart rate, Mayo Clinic, Cleveland Clinic and Mass General Brigham guidance on pulse checks) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pulse ya dhadkan ki chinta hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "meal-timing-breakfast-late-dinner-when-to-eat-guide",
+    "title": "Meal Timing: Breakfast, Late Dinner and When to Eat (What Research Really Shows)",
+    "description": "Is breakfast really the most important meal? Does late dinner cause weight gain? What research shows about meal timing, plus a simple daily eating pattern.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🕗",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Never skip breakfast.\" \"Eat dinner like a beggar.\" \"Do not eat after 7 pm.\" Everyone has a rule about meal timing. Some are backed by research, some are not. This guide explains **what studies show about breakfast and late dinners**, **what matters more than the clock**, and **a simple pattern that suits most families**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A large review of randomised trials found **no proof that eating breakfast helps you lose weight**. People who ate it took in about 260 calories more a day and weighed about 0.4 kg more. So skipping breakfast is **not harmful for healthy adults who eat well later**. Small studies do suggest that **late, heavy dinners** raise blood sugar and hunger, so eating dinner **2 to 3 hours before sleep** and keeping it lighter is sensible. What you eat, how much, and keeping a **regular routine** matter more than any exact hour. **Children, pregnant women, people on diabetes medicines or insulin, and people with acidity or ulcers** should not skip meals without advice from their doctor."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Does breakfast help weight loss?",
+            "Trials show no weight loss benefit. Eaters took in more calories",
+            "Fairly good, though trials were short"
+          ],
+          [
+            "Does skipping breakfast slow metabolism?",
+            "No clear evidence that it does",
+            "Moderate"
+          ],
+          [
+            "Is a late, heavy dinner worse?",
+            "Small studies show higher blood sugar, more hunger and less fat burning after a late meal",
+            "Limited to moderate"
+          ],
+          [
+            "Does eating within 10 to 12 hours a day help?",
+            "Small benefits for weight and sugar in some trials, similar to eating less overall",
+            "Limited"
+          ],
+          [
+            "Does a big breakfast and light dinner help diabetes?",
+            "A few trials show better sugar, but results vary",
+            "Limited"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Simple Daily Pattern"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Meal",
+          "Suggested time",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Breakfast",
+            "Within 1 to 3 hours of waking, if you feel hungry",
+            "Protein plus fibre: eggs, dal chilla, curd with fruit, poha with peanuts or sprouts"
+          ],
+          [
+            "Lunch",
+            "Midday, the biggest meal for many people",
+            "Half a plate of vegetables, dal or protein, then roti or rice"
+          ],
+          [
+            "Evening snack",
+            "4 to 5 pm if hungry",
+            "Roasted chana, fruit, nuts or buttermilk, instead of fried snacks"
+          ],
+          [
+            "Dinner",
+            "7 to 9 pm, 2 to 3 hours before bed",
+            "Lighter than lunch: dal, vegetables, one or two rotis"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Eat Late"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Make dinner lighter and earlier on most days.** An occasional late dinner is fine",
+          "**Avoid lying down straight after eating.** A 10 to 15 minute walk helps digestion and sugar",
+          "**Skip a heavy, fried or very sweet meal** late at night. It is the type of food, not only the time, that causes trouble",
+          "**Do not snack all evening in front of the TV.** Serve a portion and stop",
+          "**If you work night shifts,** keep your main meal at the start of your shift and eat only a light snack in the early morning hours",
+          "**For acidity or reflux,** finish dinner at least 3 hours before bed and raise the head end of the bed slightly"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Not Skip Meals"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Children and teenagers",
+            "They are growing and need regular energy",
+            "Do not let them skip breakfast. A simple egg, milk or paratha with curd works"
+          ],
+          [
+            "Pregnant or breastfeeding women",
+            "Long gaps can cause weakness, nausea and low sugar",
+            "Small meals every 3 to 4 hours"
+          ],
+          [
+            "People on insulin or sugar tablets",
+            "A missed meal can cause a dangerous sugar drop",
+            "Do not fast or skip meals unless your doctor adjusts your medicine"
+          ],
+          [
+            "People with ulcers, gastritis or reflux",
+            "An empty stomach can worsen acidity",
+            "Eat small regular meals"
+          ],
+          [
+            "Anyone with a history of an eating disorder",
+            "Strict rules about timing can trigger it again",
+            "Talk to a doctor before any fasting plan"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Breakfast is the most important meal of the day.\"",
+            "A balanced day matters. Breakfast is useful if you are hungry, not a must for everyone"
+          ],
+          [
+            "\"Eating after 7 pm turns straight into fat.\"",
+            "Total calories and food type matter more. Late and heavy is the real problem"
+          ],
+          [
+            "\"Skipping meals speeds up weight loss.\"",
+            "Long gaps often lead to overeating later and low energy"
+          ],
+          [
+            "\"Fruit or juice alone is a proper breakfast.\"",
+            "It lacks protein and keeps you hungry. Add eggs, curd, nuts or sprouts"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Healthy, want a sensible routine",
+            "Use the daily pattern and adjust to your day"
+          ],
+          [
+            "🟡 See a doctor",
+            "Diabetes or BP, frequent acidity, unplanned weight change, extreme tiredness, or shakiness and sweating between meals",
+            "Book a consultation before changing your meal pattern or starting any fasting"
+          ],
+          [
+            "🔴 Urgent",
+            "Fainting, confusion or severe weakness after missing a meal, especially with diabetes medicines",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your routine, sugar, BP and medicines, and suggest a meal pattern that is safe for you. (See our guides on a healthy morning routine, intermittent fasting, a balanced plate, and acidity and heartburn.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (BMJ 2019 systematic review of breakfast trials, studies of late eating and time-restricted eating (PubMed), ICMR-NIN Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure what eating pattern suits your health? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Breakfast kabhi mat chhodo.\" \"Raat ka khaana bhikhari ki tarah karo.\" \"7 baje ke baad mat khao.\" Har kisi ke paas khaane ke samay ka koi niyam hai. Kuch research par tiki hain, kuch nahi. Is guide mein hai **breakfast aur der raat ke khaane par studies kya kehti hain**, **ghadi se zyada kya mayne rakhta hai**, aur **ek saral pattern jo zyadaatar parivaaron ko suit kare**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Randomised trials ke ek bade review mein **breakfast se wazan ghatne ka koi saboot nahi** mila. Jo log breakfast khaate the unhone roz lagbhag 260 calorie zyada li aur unka wazan lagbhag 0.4 kg zyada tha. Isliye swasth adults jo baad mein achha khaate hain unke liye **breakfast chhodna nuksaandeh nahi hai**. Chhoti studies batati hain ki **der raat ka bhaari khaana** blood sugar aur bhookh badhata hai, isliye dinner **sone se 2 se 3 ghante pehle** aur halka rakhna samajhdaari hai. Kya khaate hain, kitna khaate hain aur **niyamit routine** kisi bhi ek ghante se zyada mayne rakhte hain. **Bachche, pregnant mahilayein, insulin ya sugar ki dawai lene wale, aur acidity ya ulcer wale log** doctor ki salah ke bina meals na chhodein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Kya breakfast se wazan ghatta hai?",
+            "Trials mein wazan ghatne ka faayda nahi mila. Khaane walon ne zyada calorie li",
+            "Kaafi achha, par trials chhote the"
+          ],
+          [
+            "Kya breakfast chhodne se metabolism dheema hota hai?",
+            "Aisa koi saaf saboot nahi",
+            "Madhyam"
+          ],
+          [
+            "Kya der raat ka bhaari khaana zyada kharaab hai?",
+            "Chhoti studies mein der se khaane ke baad zyada blood sugar, zyada bhookh aur kam fat jalna dikha",
+            "Seemit se madhyam"
+          ],
+          [
+            "Kya din mein 10 se 12 ghante ke andar khaana madad karta hai?",
+            "Kuch trials mein wazan aur sugar mein chhote faayde, kam khaane jaise",
+            "Seemit"
+          ],
+          [
+            "Kya bada breakfast aur halka dinner diabetes mein madad karta hai?",
+            "Kuch trials mein behtar sugar, par nateeje alag-alag",
+            "Seemit"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Roz Ka Ek Saral Pattern"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Meal",
+          "Sujhaaya samay",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Breakfast",
+            "Uthne ke 1 se 3 ghante ke andar, agar bhookh ho",
+            "Protein aur fibre: ande, dal chilla, dahi aur phal, moongfali ya ankurit anaaj ke saath poha"
+          ],
+          [
+            "Lunch",
+            "Dopahar, kai logon ke liye din ka sabse bada khaana",
+            "Aadhi thali sabzi, dal ya protein, phir roti ya chawal"
+          ],
+          [
+            "Shaam ka snack",
+            "Bhookh ho to 4 se 5 baje",
+            "Bhuna chana, phal, dry fruits ya chaas, tali cheezon ki jagah"
+          ],
+          [
+            "Dinner",
+            "7 se 9 baje, sone se 2 se 3 ghante pehle",
+            "Lunch se halka: dal, sabzi, ek ya do roti"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Der Se Khaate Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Zyadaatar din dinner halka aur jaldi rakhein.** Kabhi-kabhi der se khaana theek hai",
+          "**Khaane ke turant baad let na jayein.** 10 se 15 minute ki walk hazme aur sugar mein madad karti hai",
+          "**Raat ko bhaari, tala hua ya bahut meetha khaana chhodein.** Samasya sirf samay se nahi, khaane ki kism se bhi hoti hai",
+          "**TV ke saamne shaam bhar snacking na karein.** Ek portion parosein aur ruk jayein",
+          "**Night shift hai to** apna mukhya khaana shift ki shuruaat mein lein aur subah ke ghanton mein sirf halka snack",
+          "**Acidity ya reflux ho to** dinner sone se kam se kam 3 ghante pehle khatam karein aur bistar ka sir wala hissa thoda uncha rakhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Meals Nahi Chhodne Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samooh",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Bachche aur teenagers",
+            "Woh badh rahe hain aur niyamit urja chahiye",
+            "Breakfast na chhodne dein. Ek ande, doodh ya dahi ke saath paratha kaam karta hai"
+          ],
+          [
+            "Pregnant ya doodh pilati mahilayein",
+            "Lambe gap se kamzori, ji machlana aur low sugar ho sakta hai",
+            "Har 3 se 4 ghante mein chhote meals"
+          ],
+          [
+            "Insulin ya sugar ki goli lene wale",
+            "Meal chhootne se sugar khatarnak roop se gir sakta hai",
+            "Doctor dawai na badle to roza ya meal skip na karein"
+          ],
+          [
+            "Ulcer, gastritis ya reflux wale log",
+            "Khaali pet acidity badha sakta hai",
+            "Chhote niyamit meals khaayein"
+          ],
+          [
+            "Jinhe kabhi eating disorder raha ho",
+            "Samay ke sakht niyam use phir se shuru kar sakte hain",
+            "Kisi bhi fasting plan se pehle doctor se baat karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Breakfast din ka sabse zaroori meal hai.\"",
+            "Poora santulit din mayne rakhta hai. Bhookh ho to breakfast kaam ka hai, sabke liye zaroori nahi"
+          ],
+          [
+            "\"7 baje ke baad khaana seedha charbi banta hai.\"",
+            "Kul calorie aur khaane ki kism zyada mayne rakhti hai. Der se aur bhaari khaana asli samasya hai"
+          ],
+          [
+            "\"Meals chhodne se wazan jaldi ghatta hai.\"",
+            "Lambe gap se aksar baad mein zyada khaana aur kam energy hoti hai"
+          ],
+          [
+            "\"Sirf phal ya juice poora breakfast hai.\"",
+            "Ismein protein nahi hota aur bhookh lagti rehti hai. Ande, dahi, dry fruits ya ankurit anaaj jodein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Swasth hain aur samajhdaar routine chahiye",
+            "Roz ka pattern apnayein aur apne din ke hisaab se badlein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Diabetes ya BP, baar-baar acidity, bina kaaran wazan badalna, bahut thakaan, ya meals ke beech kaampna aur pasina",
+            "Meal pattern badalne ya fasting shuru karne se pehle consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Meal chhootne ke baad behoshi, uljhan ya bahut kamzori, khaaskar diabetes ki dawaiyon ke saath",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki routine, sugar, BP aur dawaiyan dekh sakti hai, aur aisa meal pattern suggest kar sakti hai jo aapke liye surakshit ho. (Hamare healthy morning routine, intermittent fasting, santulit thali, aur acidity aur heartburn par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (BMJ 2019 systematic review of breakfast trials, studies of late eating and time-restricted eating (PubMed), ICMR-NIN Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pata nahi aapke liye kaun sa khaane ka pattern theek hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "home-remedies-haldi-tulsi-ginger-giloy-what-works-and-what-is-risky-guide",
+    "title": "Home Remedies: Haldi, Tulsi, Ginger and Giloy (What Works, What Is Hype and What Is Risky)",
+    "description": "Which home remedies are safe and useful, which are just hype, and which can harm? Honest facts on haldi, tulsi, ginger, honey, steam and giloy, plus red flags.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🌿",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Haldi doodh, tulsi kadha, adrak chai, giloy juice, steam: many of us grew up with these, and they are among the most searched health topics in India. Some are comforting and safe. A few have real, though modest, evidence. One or two can actually harm. This guide gives an **honest, practical view of common home remedies**, and tells you **when a remedy is not enough**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Kitchen amounts of **haldi, ginger, tulsi and honey** in food and drinks are generally safe and can soothe a sore throat or cough, but they **do not cure infections, diabetes, BP or thyroid problems**. **Giloy (guduchi)** has been linked in Indian studies to **liver injury**, including after COVID-19 when many people took it as an \"immunity booster\", so do not take it daily or for long without a doctor. **Honey must never be given to a baby under 1 year.** **Steam inhalation** is not proven to treat colds and can cause scald burns, especially in children. A remedy is not enough for **fever beyond 3 days, breathlessness, blood in cough or stool, severe pain, or a child who is drowsy or not drinking**."
+      },
+      {
+        "type": "heading",
+        "text": "What the Evidence Shows"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Remedy",
+          "What studies show",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "Haldi (turmeric) in food or milk",
+            "Kitchen turmeric has little curcumin and is poorly absorbed. Benefits seen in trials used concentrated extracts. Food amounts are safe",
+            "Safe in food. Not a medicine"
+          ],
+          [
+            "Ginger",
+            "Some evidence that it eases nausea, including in pregnancy, at modest doses",
+            "Useful for nausea. Do not overdo it"
+          ],
+          [
+            "Tulsi",
+            "Small human studies only. No proof it prevents infections",
+            "Safe as tea, benefits unproven"
+          ],
+          [
+            "Honey",
+            "Soothes cough in children over 1 year, a little better than nothing",
+            "Helpful for cough. Never under 1 year"
+          ],
+          [
+            "Warm salt-water gargle",
+            "Can ease a sore throat for a short time",
+            "Safe and helpful"
+          ],
+          [
+            "Steam inhalation",
+            "No proof it treats colds or infections. Scald burns are well documented",
+            "Not recommended"
+          ],
+          [
+            "Giloy (guduchi)",
+            "Multiple Indian case series link it to liver inflammation and jaundice",
+            "Risky. Avoid unsupervised use"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Giloy: Why the Caution"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Reports from India** describe people who took giloy for weeks or months and developed jaundice and liver inflammation, some severe",
+          "**Higher risk** has been described in people who already have liver or autoimmune disease, and when giloy is mixed with other herbal products",
+          "**Natural does not mean harmless.** Herbal products are not tested like medicines, and the dose in a \"juice\" or capsule varies",
+          "**Stop and see a doctor** if you develop yellow eyes or skin, dark urine, itching, severe tiredness, or pain in the upper right belly",
+          "**Pregnancy, children, and people on diabetes medicine** should not take it without medical advice"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Remedies That Are Reasonable"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "For",
+          "What you can do",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Sore throat",
+            "Warm water, warm salt-water gargle, rest",
+            "See a doctor if it lasts more than a week or you cannot swallow"
+          ],
+          [
+            "Cough and cold",
+            "Fluids, rest, a spoon of honey in warm water (age over 1 year)",
+            "Antibiotics do not help viral colds"
+          ],
+          [
+            "Mild nausea",
+            "Small sips of ginger tea, a little at a time",
+            "Ask your doctor in pregnancy"
+          ],
+          [
+            "Blocked nose",
+            "Saline nose drops or a warm bath",
+            "Avoid putting oils or herbs in the nose"
+          ],
+          [
+            "Mild acidity",
+            "Smaller meals, buttermilk, avoid lying down after eating",
+            "See a doctor if it is frequent"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safety Rules"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Never replace prescribed medicine** for diabetes, BP, thyroid, asthma or epilepsy with a home remedy",
+          "**Tell your doctor** about every herb and supplement you take. Some change the effect of blood thinners and diabetes tablets",
+          "**Do not give honey to babies under 1 year.** It can cause infant botulism",
+          "**Keep kadha and herbal drinks moderate.** Very strong, hot or frequent amounts can cause acidity and mouth sores",
+          "**Avoid pouring oil, garlic or herbs into the ear or nose,** and avoid hot steam for children",
+          "**Buy supplements from a reliable source** and stop any product that makes you feel unwell"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Giloy and kadha boost immunity, so take them daily.\"",
+            "There is no proof, and giloy has been linked to liver injury"
+          ],
+          [
+            "\"Haldi doodh cures infection and pain.\"",
+            "It is a comforting drink, not a treatment"
+          ],
+          [
+            "\"Steam kills the virus in the throat.\"",
+            "Steam does not reach or kill it. It can burn the skin and airways"
+          ],
+          [
+            "\"Ayurvedic or herbal means no side effects.\"",
+            "Herbs have active chemicals. Some cause liver or kidney harm, or interact with medicines"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild",
+            "A mild cold, sore throat or upset stomach for 1 to 2 days",
+            "Rest, fluids and simple remedies are fine"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Fever beyond 3 days, cough beyond 2 weeks, symptoms that keep coming back, long-term use of any herbal product, or you are pregnant or on regular medicines",
+            "See a doctor. Bring the products you use"
+          ],
+          [
+            "🔴 Urgent",
+            "Trouble breathing, chest pain, blood in cough or stool, yellow eyes or skin, a baby with fever, or a child who is drowsy or not drinking",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can tell you whether a remedy is safe with your medicines, check whether symptoms need tests, and advise when a remedy is not enough. (See our guides on boosting immunity naturally, common health myths, cough that will not go away, and Indian wellness habits.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Case series and Indian multicentre study of Tinospora cordifolia (giloy) liver injury (PubMed Central), NIH LiverTox and NCCIH on turmeric and ginger, WHO advice on honey for cough). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Taking herbal products or not sure a remedy is safe? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Haldi doodh, tulsi kadha, adrak chai, giloy juice, steam: hum mein se bahut log inhe dekhte hue bade hue hain, aur yeh India mein sabse zyada khoje jaane wale health topics mein se hain. Kuch aaramdayak aur surakshit hain. Kuch ke paas asli, par chhote, saboot hain. Ek-do sach mein nuksaan kar sakte hain. Is guide mein **aam gharelu nuskhon par imaandaar aur vyavaharik nazariya** hai, aur yeh bhi ki **kab nuskha kaafi nahi hota**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Khaane aur drinks mein **haldi, adrak, tulsi aur shahad** ki rasoi jitni matra aam taur par surakshit hai aur gale ya khaansi mein aaram de sakti hai, par yeh **infection, diabetes, BP ya thyroid ko theek nahi karti**. **Giloy (guduchi)** ko Indian studies mein **liver ki chot** se joda gaya hai, COVID-19 ke baad bhi jab bahut se log ise \"immunity booster\" maan kar lete the, isliye ise roz ya lambe samay tak doctor ke bina na lein. **Shahad 1 saal se chhote bachche ko kabhi nahi dena chahiye.** **Bhaap lena** sardi theek karta hai yeh saabit nahi hai aur khaaskar bachchon mein jalne ka khatra hai. Nuskha kaafi nahi hota jab **3 din se zyada bukhar, saans phoolna, khaansi ya potty mein khoon, tez dard, ya bachcha sust hai ya kuch pi nahi raha**."
+      },
+      {
+        "type": "heading",
+        "text": "Saboot Kya Kehte Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nuskha",
+          "Studies kya dikhati hain",
+          "Nateeja"
+        ],
+        "rows": [
+          [
+            "Khaane ya doodh mein haldi",
+            "Rasoi ki haldi mein curcumin kam hota hai aur kam absorb hota hai. Trials ke faayde concentrated extract se the. Khaane ki matra surakshit hai",
+            "Khaane mein surakshit. Dawai nahi"
+          ],
+          [
+            "Adrak",
+            "Kam matra mein ji machlana, pregnancy mein bhi, kam karne ke kuch saboot hain",
+            "Ji machlane mein kaam ka. Zyada na lein"
+          ],
+          [
+            "Tulsi",
+            "Sirf chhoti human studies. Infection rokne ka saboot nahi",
+            "Chai ke roop mein surakshit, faayda saabit nahi"
+          ],
+          [
+            "Shahad",
+            "1 saal se bade bachchon mein khaansi mein thoda aaram, kuch na karne se thoda behtar",
+            "Khaansi mein madadgaar. 1 saal se chhote ko kabhi nahi"
+          ],
+          [
+            "Garam namak ke paani ke gargle",
+            "Kuch der ke liye gale ke dard mein aaram de sakte hain",
+            "Surakshit aur madadgaar"
+          ],
+          [
+            "Bhaap (steam) lena",
+            "Sardi ya infection theek karne ka koi saboot nahi. Jalne ke maamle kaafi darj hain",
+            "Salah nahi di jaati"
+          ],
+          [
+            "Giloy (guduchi)",
+            "Kai Indian case series ise liver ki sujan aur peelia se jodte hain",
+            "Risky. Bina nigrani ke na lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Giloy: Savdhaani Kyun"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**India ki reports** un logon ko batati hain jinhone hafton ya mahino giloy li aur unhe peelia aur liver ki sujan hui, kuch mein gambhir",
+          "**Zyada khatra** unmein bataya gaya hai jinhe pehle se liver ya autoimmune beemari hai, aur jab giloy doosre herbal products ke saath li jaaye",
+          "**Prakritik ka matlab nirdosh nahi.** Herbal products dawaiyon ki tarah test nahi hote, aur \"juice\" ya capsule mein matra alag-alag hoti hai",
+          "**Rukein aur doctor se milein** agar aankhein ya twacha peeli ho, peshab gehra ho, khujli ho, bahut thakaan ho, ya pet ke upari daayein hisse mein dard ho",
+          "**Pregnancy, bachche, aur diabetes ki dawai lene wale** medical salah ke bina na lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaun Se Nuskhe Theek Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kis ke liye",
+          "Kya kar sakte hain",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Gale ka dard",
+            "Garam paani, garam namak ke paani ke gargle, aaram",
+            "Ek hafte se zyada ho ya nigalna mushkil ho to doctor se milein"
+          ],
+          [
+            "Khaansi aur sardi",
+            "Fluids, aaram, garam paani mein ek chammach shahad (1 saal se bade ke liye)",
+            "Antibiotic viral sardi mein madad nahi karti"
+          ],
+          [
+            "Halka ji machlana",
+            "Adrak ki chai ke chhote ghoont, thoda-thoda",
+            "Pregnancy mein doctor se poochhein"
+          ],
+          [
+            "Band naak",
+            "Saline nose drops ya garam paani se nahaana",
+            "Naak mein tel ya jadi-booti na daalein"
+          ],
+          [
+            "Halki acidity",
+            "Chhote meals, chaas, khaane ke baad let na jayein",
+            "Baar-baar ho to doctor se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Suraksha Ke Niyam"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Likhi hui dawai kabhi na badlein** diabetes, BP, thyroid, asthma ya mirgi mein gharelu nuskhe se",
+          "**Doctor ko batayein** har jadi-booti aur supplement ke bare mein. Kuch blood thinner aur diabetes ki goliyon ka asar badal dete hain",
+          "**1 saal se chhote bachche ko shahad na dein.** Isse infant botulism ho sakta hai",
+          "**Kadha aur herbal drinks kam matra mein rakhein.** Bahut tez, garam ya baar-baar peene se acidity aur munh ke chhaale ho sakte hain",
+          "**Kaan ya naak mein tel, lahsun ya jadi-booti na daalein,** aur bachchon ko tez garam bhaap na dein",
+          "**Supplements bharose ki jagah se lein** aur jo bhi cheez aapko bimaar kare use band kar dein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Giloy aur kadha immunity badhate hain, roz lo.\"",
+            "Iska koi saboot nahi, aur giloy ko liver ki chot se joda gaya hai"
+          ],
+          [
+            "\"Haldi doodh infection aur dard theek karta hai.\"",
+            "Yeh aaram dene wala drink hai, ilaaj nahi"
+          ],
+          [
+            "\"Bhaap gale ke virus ko maar deti hai.\"",
+            "Bhaap wahan tak nahi pahunchti aur virus ko nahi maarti. Yeh twacha aur saans ki nali ko jala sakti hai"
+          ],
+          [
+            "\"Ayurvedic ya herbal ka matlab koi side effect nahi.\"",
+            "Jadi-bootiyon mein sakriya rasayan hote hain. Kuch liver ya kidney ko nuksaan karte hain ya dawaiyon se takraate hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka",
+            "1 se 2 din ki halki sardi, gale ka dard ya pet kharab",
+            "Aaram, fluids aur saral nuskhe theek hain"
+          ],
+          [
+            "🟡 Consultation lein",
+            "3 din se zyada bukhar, 2 hafte se zyada khaansi, baar-baar lautne wale lakshan, kisi herbal product ka lamba istemaal, ya aap pregnant hain ya niyamit dawai par hain",
+            "Doctor se milein. Jo products lete hain saath le jayein"
+          ],
+          [
+            "🔴 Turant",
+            "Saans lene mein takleef, seene mein dard, khaansi ya potty mein khoon, aankhein ya twacha peeli, bukhar wala chhota baby, ya sust ya kuch na pee raha bachcha",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** bata sakti hai ki koi nuskha aapki dawaiyon ke saath surakshit hai ya nahi, dekh sakti hai ki lakshanon ko test chahiye ya nahi, aur salah de sakti hai ki nuskha kab kaafi nahi hai. (Hamare immunity naturally badhane, aam health myths, na jaane wali khaansi, aur Indian wellness aadaton par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Case series and Indian multicentre study of Tinospora cordifolia (giloy) liver injury (PubMed Central), NIH LiverTox and NCCIH on turmeric and ginger, WHO advice on honey for cough) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Herbal products le rahe hain ya pata nahi nuskha surakshit hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "artificial-sweeteners-diet-drinks-energy-drinks-what-to-know-guide",
+    "title": "Artificial Sweeteners, Diet Drinks and Energy Drinks: What You Should Know",
+    "description": "Are sugar-free sweeteners and diet colas safe? What WHO says, aspartame facts, energy drink risks, and healthier drinks to choose, with who should avoid them.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🥤",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Sugar-free tablets in tea, diet cola, \"zero sugar\" drinks and energy cans are everywhere, and many people switch to them thinking they are the healthy choice. The truth is more mixed. This guide explains **what WHO and other experts say**, **what is known about aspartame**, **the real risks of energy drinks**, and **what to drink instead**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "In 2023 the **WHO advised against using non-sugar sweeteners to control weight or lower the risk of diseases** such as diabetes and heart disease, because long-term studies show **no clear benefit**. This advice does not apply to people who already have diabetes, who should ask their doctor. Aspartame was classed as **\"possibly carcinogenic\"** by the cancer agency IARC, but the food safety experts kept the daily safe limit unchanged, so **normal use is considered within safe limits**. **Energy drinks** are different: they combine **a lot of caffeine and sugar** and are **not advised for children, teenagers, pregnant women, or anyone with BP, heart rhythm problems, anxiety or poor sleep**. **Palpitations, chest pain, fainting or severe vomiting** after an energy drink needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What we know",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Do sweeteners help weight loss?",
+            "Short trials show small loss when they replace sugary drinks, but long-term studies show no clear benefit",
+            "Moderate"
+          ],
+          [
+            "Do they cause cancer?",
+            "Aspartame is \"possibly carcinogenic\" (the lowest warning level), based on limited evidence. Safe daily limits were not changed",
+            "Limited evidence"
+          ],
+          [
+            "Are they better than sugar in diabetes?",
+            "A sugar-free drink does not raise blood sugar directly. Long-term effects on health are still unclear",
+            "Limited"
+          ],
+          [
+            "Do they cause cravings for sweet food?",
+            "Some studies suggest they keep the taste for sweetness high. Results are mixed",
+            "Limited"
+          ],
+          [
+            "Are energy drinks harmful?",
+            "High caffeine can cause racing heart, anxiety and poor sleep. Mixing with alcohol is especially risky",
+            "Good"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Sweeteners in India"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Found in",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Aspartame",
+            "Sugar-free tablets, diet colas, sugar-free gum",
+            "People with PKU (phenylketonuria) must avoid it. It is stated on the label"
+          ],
+          [
+            "Sucralose and acesulfame K",
+            "Zero-sugar drinks, protein bars, packaged desserts",
+            "Heat stable, so also used in baked goods"
+          ],
+          [
+            "Stevia",
+            "Table sweeteners and some drinks",
+            "Natural source, but often blended with other sweeteners"
+          ],
+          [
+            "Sugar alcohols (sorbitol, maltitol, xylitol)",
+            "\"Sugar-free\" mithai, chocolates, gum",
+            "They still have some calories and can cause gas and loose stools"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Energy Drinks: The Real Issues"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Caffeine and sugar together.** A can can give a quick lift followed by a crash, plus a large amount of sugar unless it is sugar-free",
+          "**Heart effects.** Racing heart, palpitations and a rise in BP, especially with several cans or on an empty stomach",
+          "**Sleep and anxiety.** Caffeine stays in the body for hours and can ruin sleep and raise anxiety",
+          "**Never mix with alcohol.** The stimulant hides how drunk you are, which leads to overdrinking and accidents",
+          "**Not for exercise hydration.** Water, or water with a pinch of salt and sugar, is better",
+          "**Children and teenagers** should avoid them. Healthy adults should keep all caffeine (tea, coffee, cola, energy drinks) to about 400 mg a day, and about 200 mg in pregnancy"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Better Drinks"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Instead of",
+          "Try",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Sweet cola and packaged juice",
+            "Nimbu paani with a little salt and less sugar, or buttermilk",
+            "Fewer sugars, and buttermilk also gives protein"
+          ],
+          [
+            "Diet cola every day",
+            "Plain water, jeera or mint water, or soda with lemon",
+            "Trains the taste to need less sweetness"
+          ],
+          [
+            "Energy drink for tiredness",
+            "A short nap, a walk, a fruit and a proper meal",
+            "Tiredness often needs sleep, food and fluids, not caffeine"
+          ],
+          [
+            "Sugar in tea, many times a day",
+            "Cut one spoon at a time over a few weeks",
+            "The taste adjusts. Sweeteners are not a must"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Careful"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "People with PKU",
+            "Aspartame contains phenylalanine",
+            "Avoid aspartame products"
+          ],
+          [
+            "Pregnant and breastfeeding women",
+            "Caffeine limits are lower",
+            "No energy drinks. Ask your doctor about sweeteners"
+          ],
+          [
+            "High BP, heart rhythm problems, anxiety, insomnia",
+            "Caffeine can make these worse",
+            "Avoid energy drinks"
+          ],
+          [
+            "People with diabetes",
+            "Sugar-free drinks are better for sugar than sugary ones, but plain water is best",
+            "Discuss with your doctor"
+          ],
+          [
+            "Children and teenagers",
+            "Caffeine and sweet-taste habits start early",
+            "Offer water, milk or buttermilk"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "An occasional sugar-free drink and no symptoms",
+            "Fine. Make water your main drink"
+          ],
+          [
+            "🟡 See a doctor",
+            "Several energy drinks a day, palpitations, trouble sleeping, high BP, diabetes, or you cannot cut down on sweet drinks",
+            "Book a consultation"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fainting, a very fast heartbeat, severe vomiting or confusion after an energy drink or alcohol mix",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your drinks, BP and sugar, and suggest a realistic plan. (See our guides on hidden sugar, caffeine, coffee and tea, sugar vs jaggery and honey, and healthy weight loss.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO guideline on non-sugar sweeteners (2023), IARC and JECFA statement on aspartame (2023), FSSAI note on non-sugar sweeteners, EFSA caffeine opinion). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Trying to cut sugar or worried about energy drinks? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Chai mein sugar-free goli, diet cola, \"zero sugar\" drinks aur energy cans har jagah hain, aur bahut se log inhe healthy vikalp maan kar apnaate hain. Sach zyada mila-jula hai. Is guide mein hai **WHO aur doosre visheshagya kya kehte hain**, **aspartame ke bare mein kya pata hai**, **energy drinks ke asli khatre**, aur **iski jagah kya piyein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "2023 mein **WHO ne salah di ki wazan control karne ya diabetes aur dil ki beemari ka khatra kam karne ke liye non-sugar sweetener ka istemaal na karein**, kyunki lambe samay ki studies mein **koi saaf faayda nahi** mila. Yeh salah un logon par lagu nahi hoti jinhe pehle se diabetes hai, unhe doctor se poochhna chahiye. Cancer agency IARC ne aspartame ko **\"possibly carcinogenic\"** shreni mein rakha, par khaadya suraksha visheshagyon ne roz ki surakshit seema nahi badli, isliye **saamanya istemaal surakshit seema ke andar maana jaata hai**. **Energy drinks** alag hain: inmein **bahut caffeine aur sugar** hoti hai aur yeh **bachchon, teenagers, pregnant mahilaon, ya BP, dil ki dhadkan ki samasya, chinta ya kharab neend wale logon ke liye theek nahi**. Energy drink ke baad **dhadkan tez, seene mein dard, behoshi ya tez ulti** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Humein kya pata hai",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Kya sweetener se wazan ghatta hai?",
+            "Chhote trials mein meethe drinks ki jagah lene par thoda wazan ghata, par lambi studies mein koi saaf faayda nahi",
+            "Madhyam"
+          ],
+          [
+            "Kya yeh cancer karte hain?",
+            "Aspartame \"possibly carcinogenic\" (sabse halki chetavani) hai, seemit saboot ke aadhaar par. Roz ki surakshit seema nahi badli",
+            "Seemit saboot"
+          ],
+          [
+            "Kya diabetes mein sugar se behtar hain?",
+            "Sugar-free drink seedha blood sugar nahi badhata. Lambe samay ka asar abhi saaf nahi",
+            "Seemit"
+          ],
+          [
+            "Kya yeh meethe ki craving badhate hain?",
+            "Kuch studies kehti hain ki meethe swaad ki aadat bani rehti hai. Nateeje mile-jule",
+            "Seemit"
+          ],
+          [
+            "Kya energy drinks nuksaandeh hain?",
+            "Zyada caffeine se dhadkan tez, chinta aur kharab neend ho sakti hai. Sharab ke saath milana khaas taur par risky",
+            "Achha"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "India Mein Aam Sweetener"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kism",
+          "Kahan milta hai",
+          "Jaanne layak"
+        ],
+        "rows": [
+          [
+            "Aspartame",
+            "Sugar-free goliyan, diet cola, sugar-free gum",
+            "PKU (phenylketonuria) wale ise na lein. Label par likha hota hai"
+          ],
+          [
+            "Sucralose aur acesulfame K",
+            "Zero-sugar drinks, protein bar, packaged dessert",
+            "Garmi mein tikte hain, isliye baked cheezon mein bhi"
+          ],
+          [
+            "Stevia",
+            "Table sweetener aur kuch drinks",
+            "Prakritik strot, par aksar doosre sweetener ke saath mila hota hai"
+          ],
+          [
+            "Sugar alcohol (sorbitol, maltitol, xylitol)",
+            "\"Sugar-free\" mithai, chocolate, gum",
+            "Inmein bhi thodi calorie hoti hai aur gas aur patle dast ho sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Energy Drinks: Asli Samasyayen"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Caffeine aur sugar saath.** Ek can se turant josh phir thakaan aati hai, aur agar sugar-free na ho to bahut sugar bhi",
+          "**Dil par asar.** Dhadkan tez, palpitation aur BP mein badhat, khaaskar kai can ya khaali pet",
+          "**Neend aur chinta.** Caffeine ghanton sharir mein rehti hai, neend bigaad sakti hai aur chinta badha sakti hai",
+          "**Sharab ke saath kabhi nahi.** Stimulant se pata nahi chalta kitna nasha hai, jisse zyada pee lete hain aur durghatnayein hoti hain",
+          "**Exercise mein hydration ke liye nahi.** Paani, ya chutki bhar namak aur sugar wala paani behtar hai",
+          "**Bachche aur teenagers** ise na lein. Swasth adults sabhi caffeine (chai, coffee, cola, energy drink) ko roz lagbhag 400 mg tak rakhein, aur pregnancy mein lagbhag 200 mg"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Behtar Drinks"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Iski jagah",
+          "Yeh try karein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Meethi cola aur packaged juice",
+            "Thodi namak aur kam cheeni wala nimbu paani, ya chaas",
+            "Cheeni kam, aur chaas se protein bhi milta hai"
+          ],
+          [
+            "Roz diet cola",
+            "Saada paani, jeera ya pudina paani, ya nimbu wali soda",
+            "Swaad ko kam meethe ke liye sikhata hai"
+          ],
+          [
+            "Thakaan mein energy drink",
+            "Chhoti jhapki, walk, ek phal aur poora khaana",
+            "Thakaan ko aksar neend, khaana aur fluids chahiye, caffeine nahi"
+          ],
+          [
+            "Din mein kai baar chai mein cheeni",
+            "Kuch hafton mein ek-ek chammach kam karein",
+            "Swaad dheere-dheere badal jaata hai. Sweetener zaroori nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Savdhaan Rehna Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samooh",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "PKU wale log",
+            "Aspartame mein phenylalanine hota hai",
+            "Aspartame wale products se bachein"
+          ],
+          [
+            "Pregnant aur doodh pilati mahilayein",
+            "Caffeine ki seema kam hai",
+            "Energy drink nahi. Sweetener ke bare mein doctor se poochhein"
+          ],
+          [
+            "High BP, dhadkan ki samasya, chinta, anidra",
+            "Caffeine inhe bigaad sakti hai",
+            "Energy drink se bachein"
+          ],
+          [
+            "Diabetes ke log",
+            "Sugar-free drink meethe drink se sugar ke liye behtar hai, par saada paani sabse achha",
+            "Doctor se baat karein"
+          ],
+          [
+            "Bachche aur teenagers",
+            "Caffeine aur meethe ki aadat jaldi shuru hoti hai",
+            "Paani, doodh ya chaas dein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Kabhi-kabhi sugar-free drink aur koi lakshan nahi",
+            "Theek hai. Paani ko apna mukhya drink banayein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Din mein kai energy drink, dhadkan tez, neend mein dikkat, high BP, diabetes, ya meethe drinks kam nahi kar paate",
+            "Consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Energy drink ya sharab ke mel ke baad seene mein dard, behoshi, bahut tez dhadkan, tez ulti ya uljhan",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke drinks, BP aur sugar dekh sakti hai aur ek vyavaharik plan suggest kar sakti hai. (Hamare chhupi hui cheeni, caffeine, coffee aur chai, cheeni vs gud aur shahad, aur healthy wazan ghatane par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO guideline on non-sugar sweeteners (2023), IARC and JECFA statement on aspartame (2023), FSSAI note on non-sugar sweeteners, EFSA caffeine opinion) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Cheeni kam karna chahte hain ya energy drink ki chinta hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "fruit-vs-fruit-juice-how-much-best-time-fruit-and-diabetes-guide",
+    "title": "Fruit vs Fruit Juice: How Much, Best Time to Eat and Fruit with Diabetes",
+    "description": "How much fruit a day is right, is whole fruit better than juice, is there a best time to eat fruit, and which fruits are safe in diabetes? A clear, honest guide.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🍎",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Fruit has sugar, so avoid it.\" \"Eat fruit only on an empty stomach.\" \"Fresh juice is healthier than the fruit.\" These ideas are everywhere, and they confuse people with diabetes and without. This guide explains **how much fruit you need**, **why whole fruit beats juice**, **whether timing matters**, and **how to enjoy fruit with diabetes**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "WHO advises at least **400 g of fruit and vegetables a day**, about **5 portions**. A portion of fruit is **one medium fruit** (an apple, orange or small banana) or about **a small bowl (100 g) of cut fruit**. In large studies of Americans, people who ate more **whole fruit** had a slightly lower risk of type 2 diabetes, while more **fruit juice** was linked to a slightly higher risk, though a later review found the juice link was not certain. **There is no proven \"best time\"** to eat fruit. People with **diabetes can eat fruit**, in portions, spread through the day, and should skip juice. **Fruit with diabetes medicines does not need to be avoided**, but check your own sugar readings to see how each fruit affects you."
+      },
+      {
+        "type": "heading",
+        "text": "Whole Fruit vs Juice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Whole fruit",
+          "Fruit juice"
+        ],
+        "rows": [
+          [
+            "Fibre",
+            "Yes, slows sugar absorption and keeps you full",
+            "Little or none, even in fresh juice"
+          ],
+          [
+            "Quantity of sugar",
+            "One orange is about one orange",
+            "A glass is 3 to 4 oranges, so sugar goes in fast"
+          ],
+          [
+            "Feeling of fullness",
+            "Good, chewing takes time",
+            "Poor, and you can drink a lot"
+          ],
+          [
+            "WHO view",
+            "Counts towards your 5 a day",
+            "Sugar in juice counts as \"free sugar\" to limit"
+          ],
+          [
+            "Packaged juice",
+            "Not applicable",
+            "Often has added sugar and little real fruit"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Is There a Best Time to Eat Fruit?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**No study shows** that fruit must be eaten only on an empty stomach, or never after meals",
+          "**Eat when it suits you:** mid-morning or as an evening snack, in place of fried or packaged snacks",
+          "**With acidity or reflux,** citrus fruit on an empty stomach may bother you. Eat it with food if so",
+          "**For sugar control,** fruit with nuts, curd or a meal raises sugar more slowly than fruit on its own",
+          "**At night,** a small fruit is fine for most people. A large bowl or a sweet fruit shake just before sleep is not a good idea"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Fruit and Diabetes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Fruit",
+          "How to take it",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Guava, papaya, apple, pear, orange or mosambi, jamun, berries",
+            "One small portion at a time, 1 to 2 times a day",
+            "Easier on blood sugar, still count the portion"
+          ],
+          [
+            "Watermelon, muskmelon",
+            "A small bowl",
+            "High water content. Do not eat large amounts at once"
+          ],
+          [
+            "Banana, mango, chikoo, grapes, litchi, custard apple",
+            "Half to one small portion, not every day",
+            "Higher in sugar. Pair with a meal or nuts"
+          ],
+          [
+            "Dried fruit, dates, raisins",
+            "A small handful at most",
+            "Sugar is concentrated"
+          ],
+          [
+            "Juice, smoothies, milkshakes with sugar or ice cream",
+            "Best avoided",
+            "These are sugary drinks, not fruit"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Simple Fruit Habits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aim for a variety** of colours through the week",
+          "**Keep fruit visible** at home and in your bag, so it replaces biscuits and namkeen",
+          "**Wash fruit** well under running water. Calcium carbide is banned for ripening in India",
+          "**Eat the skin** where it is edible (apple, pear, guava) for extra fibre",
+          "**Make juice an occasional treat** and pick a small glass without added sugar",
+          "**Kidney disease:** some fruits are high in potassium, so ask your doctor which are safe for you"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Fruit sugar is as bad as sugar in sweets.\"",
+            "Fruit comes with fibre, water and nutrients. Sweets do not"
+          ],
+          [
+            "\"People with diabetes must avoid all fruit.\"",
+            "Most can eat fruit in portions. Juice is the problem"
+          ],
+          [
+            "\"Fresh juice is a health drink.\"",
+            "It has the sugar of several fruits and little fibre"
+          ],
+          [
+            "\"Fruit after meals turns into fat or poison.\"",
+            "There is no evidence for this. It is a food myth"
+          ],
+          [
+            "\"Cutting out fruit helps weight loss.\"",
+            "Fruit usually replaces higher-calorie snacks and helps fullness"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Healthy, want to eat well",
+            "Aim for 2 to 3 portions of fruit and plenty of vegetables a day"
+          ],
+          [
+            "🟡 See a doctor",
+            "Diabetes or prediabetes, kidney disease, frequent acidity, or sugar readings that jump after fruit",
+            "Book a consultation for a personal plan"
+          ],
+          [
+            "🔴 Urgent",
+            "Very high sugar with vomiting, drowsiness or fast breathing, or swelling of the lips and throat after eating a fruit",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your sugar readings, weight and medicines, and give you a fruit plan that fits. (See our guides on a balanced plate, hidden sugar, diabetes diet, sugar vs jaggery and honey, and prediabetes.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO healthy diet fact sheet (400 g of fruit and vegetables), BMJ 2013 cohort studies on fruit and type 2 diabetes, 2025 systematic review of fruit juice and diabetes (PubMed)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Have diabetes and unsure which fruits suit you? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Phal mein cheeni hoti hai, isliye mat khao.\" \"Phal sirf khaali pet khao.\" \"Taaza juice phal se zyada healthy hai.\" Yeh baatein har jagah hain, aur diabetes wale aur bina diabetes wale dono ko uljhaati hain. Is guide mein hai **kitna phal chahiye**, **poora phal juice se behtar kyun hai**, **kya samay mayne rakhta hai**, aur **diabetes mein phal ka maza kaise lein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "WHO roz kam se kam **400 g phal aur sabzi**, lagbhag **5 portion** ki salah deta hai. Phal ka ek portion **ek madhyam phal** (seb, santra ya chhota kela) ya lagbhag **ek chhoti katori (100 g) kata hua phal** hai. Amrika mein bade adhyayanon mein jo log zyada **poora phal** khaate the unhe type 2 diabetes ka khatra thoda kam tha, jabki zyada **phal ka juice** thoda zyada khatre se juda tha, haalaanki baad ke review mein juice ka sambandh pakka nahi mila. Phal khaane ka **koi saabit \"sabse achha samay\" nahi hai**. **Diabetes wale log phal kha sakte hain**, portion mein, din bhar mein baant kar, aur juice se bachein. **Diabetes ki dawai ke saath phal se bachne ki zaroorat nahi**, par apni sugar reading se dekhein ki har phal ka asar kaisa hai."
+      },
+      {
+        "type": "heading",
+        "text": "Poora Phal Vs Juice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Poora phal",
+          "Phal ka juice"
+        ],
+        "rows": [
+          [
+            "Fibre",
+            "Haan, sugar ka absorb dheema karta hai aur pet bhara rakhta hai",
+            "Kam ya nahi, taaza juice mein bhi"
+          ],
+          [
+            "Sugar ki matra",
+            "Ek santra matlab ek santra",
+            "Ek glass mein 3 se 4 santre, to sugar jaldi jaati hai"
+          ],
+          [
+            "Pet bharne ka ehsaas",
+            "Achha, chabane mein samay lagta hai",
+            "Kam, aur aap bahut pi sakte hain"
+          ],
+          [
+            "WHO ka nazariya",
+            "Aapke 5 a day mein ginti",
+            "Juice ki sugar \"free sugar\" mani jaati hai jise seemit karna hai"
+          ],
+          [
+            "Packaged juice",
+            "Lagu nahi",
+            "Aksar ismein upar se cheeni aur asli phal kam hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Phal Khaane Ka Koi Sabse Achha Samay Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Koi study nahi dikhati** ki phal sirf khaali pet khana hai, ya khaane ke baad kabhi nahi",
+          "**Jab suit kare tab khaayein:** subah ke beech mein ya shaam ke snack ke roop mein, tale ya packaged snacks ki jagah",
+          "**Acidity ya reflux mein** khaali pet khatte phal pareshan kar sakte hain. Aisa ho to khaane ke saath lein",
+          "**Sugar control ke liye** dry fruits, dahi ya meal ke saath phal akele phal se sugar ko dheere badhata hai",
+          "**Raat ko** zyadaatar logon ke liye ek chhota phal theek hai. Sone se thik pehle bada katora ya meetha fruit shake achha nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Phal Aur Diabetes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Phal",
+          "Kaise lein",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Amrood, papita, seb, nashpati, santra ya mosambi, jamun, berries",
+            "Ek baar mein ek chhota portion, din mein 1 se 2 baar",
+            "Blood sugar par halke, phir bhi portion ginein"
+          ],
+          [
+            "Tarbooj, kharbooja",
+            "Ek chhoti katori",
+            "Paani zyada hota hai. Ek saath zyada na khaayein"
+          ],
+          [
+            "Kela, aam, chikoo, angoor, litchi, sharifa",
+            "Aadha se ek chhota portion, roz nahi",
+            "Sugar zyada hoti hai. Meal ya dry fruits ke saath lein"
+          ],
+          [
+            "Sookhe phal, khajoor, kishmish",
+            "Zyada se zyada ek chhoti mutthi",
+            "Sugar gaadhi hoti hai"
+          ],
+          [
+            "Juice, smoothie, cheeni ya ice cream wale milkshake",
+            "Bachna behtar",
+            "Yeh meethe drinks hain, phal nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Phal Ki Saral Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Hafte bhar alag-alag rang** ke phal lein",
+          "**Phal nazar ke saamne rakhein** ghar par aur bag mein, taaki woh biscuit aur namkeen ki jagah le",
+          "**Phal ko behte paani mein achhi tarah dhoyein.** India mein calcium carbide se pakaana pratibandhit hai",
+          "**Jahan chhilka khaane layak hai** (seb, nashpati, amrood) use khaayein, zyada fibre ke liye",
+          "**Juice ko kabhi-kabhi ka treat banayein** aur bina upar se cheeni ka chhota glass chunein",
+          "**Kidney ki beemari mein** kuch phal potassium mein zyada hote hain, isliye doctor se poochhein kaun se aapke liye theek hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Phal ki cheeni mithai ki cheeni jitni kharab hai.\"",
+            "Phal ke saath fibre, paani aur poshan milte hain. Mithai ke saath nahi"
+          ],
+          [
+            "\"Diabetes wale sab phal chhod dein.\"",
+            "Zyadaatar log portion mein phal kha sakte hain. Samasya juice hai"
+          ],
+          [
+            "\"Taaza juice health drink hai.\"",
+            "Ismein kai phalon ki cheeni aur kam fibre hota hai"
+          ],
+          [
+            "\"Khaane ke baad phal charbi ya zeher ban jaata hai.\"",
+            "Iska koi saboot nahi. Yeh khaane ka myth hai"
+          ],
+          [
+            "\"Phal chhodne se wazan ghatta hai.\"",
+            "Phal aksar zyada calorie wale snacks ki jagah leta hai aur pet bharta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Swasth hain aur achha khaana chahte hain",
+            "Roz 2 se 3 portion phal aur bahut sari sabzi ka lakshya rakhein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Diabetes ya prediabetes, kidney ki beemari, baar-baar acidity, ya phal ke baad sugar reading bahut badhna",
+            "Apne liye plan ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Bahut zyada sugar ke saath ulti, sustee ya tez saans, ya koi phal khaane ke baad hont aur gale mein sujan",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki sugar readings, wazan aur dawaiyan dekh sakti hai, aur aisa phal plan de sakti hai jo aapke liye theek ho. (Hamare santulit thali, chhupi hui cheeni, diabetes diet, cheeni vs gud aur shahad, aur prediabetes par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO healthy diet fact sheet (400 g of fruit and vegetables), BMJ 2013 cohort studies on fruit and type 2 diabetes, 2025 systematic review of fruit juice and diabetes (PubMed)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Diabetes hai aur pata nahi kaun se phal suit karte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];

@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 45 ready daily tips
+# ProMedicoz WhatsApp Channel — 50 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -181,7 +181,22 @@ https://www.promedicoz.in/tools/protein-water-check/hi?utm_source=whatsapp&utm_m
 Day 45
 🥗 Protein ke liye powder zaroori nahi. Dal, doodh, dahi, ande, paneer aur soya se zyadaatar zaroorat poori ho jaati hai. Poori guide:
 https://www.promedicoz.in/blog/protein-how-much-do-you-need-guide?utm_source=whatsapp&utm_medium=channel
+Day 46
+💓 Aapka normal heart rate kitna hona chahiye? 60 se 100 normal hai, par kab chinta karein aur pulse haath se kaise ginein:
+https://www.promedicoz.in/blog/normal-heart-rate-pulse-how-to-check-when-to-worry-guide?utm_source=whatsapp&utm_medium=channel
+Day 47
+🕗 Breakfast chhodna nuksaandeh hai? Der raat ka khaana kitna kharaab? Research kya kehti hai aur ek saral roz ka pattern:
+https://www.promedicoz.in/blog/meal-timing-breakfast-late-dinner-when-to-eat-guide?utm_source=whatsapp&utm_medium=channel
+Day 48
+🌿 Haldi, adrak, tulsi theek hain, par giloy ko liver ki chot se joda gaya hai. Gharelu nuskhon mein kya kaam ka, kya hype aur kya risky:
+https://www.promedicoz.in/blog/home-remedies-haldi-tulsi-ginger-giloy-what-works-and-what-is-risky-guide?utm_source=whatsapp&utm_medium=channel
+Day 49
+🥤 Diet cola aur sugar-free goli kitni safe? WHO ne kya kaha aur energy drink se kinhe door rehna chahiye:
+https://www.promedicoz.in/blog/artificial-sweeteners-diet-drinks-energy-drinks-what-to-know-guide?utm_source=whatsapp&utm_medium=channel
+Day 50
+🍎 Phal ya juice? Diabetes mein phal kha sakte hain? Kitna aur kab khaayein, poori guide:
+https://www.promedicoz.in/blog/fruit-vs-fruit-juice-how-much-best-time-fruit-and-diabetes-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 45: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 50: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

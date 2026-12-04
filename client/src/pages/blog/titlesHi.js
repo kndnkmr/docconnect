@@ -460,4 +460,9 @@ export const titlesHi = {
   "surya-namaskar-how-to-do-benefits-who-should-avoid-guide": "Surya Namaskar: Kaise Karein, Sach Mein Kya Faayda Aur Kise Nahi Karna Chahiye",
   "yoga-nidra-and-meditation-for-stress-and-sleep-how-to-start-guide": "Stress Aur Neend Ke Liye Yoga Nidra Aur Dhyan: Kaise Shuru Karein Aur Kya Ummeed Rakhein",
   "yoga-for-period-pain-and-pcos-what-helps-and-what-to-avoid-guide": "Period Ke Dard Aur PCOS Ke Liye Yoga: Kya Madad Karta Hai, Kya Hype Hai Aur Doctor Se Kab Milein",
+  "normal-heart-rate-pulse-how-to-check-when-to-worry-guide": "Normal Heart Rate Aur Pulse: Kaise Check Karein Aur Kab Chinta Karein",
+  "meal-timing-breakfast-late-dinner-when-to-eat-guide": "Khaane Ka Samay: Breakfast, Der Raat Ka Khaana Aur Kab Khaayein (Research Kya Kehti Hai)",
+  "home-remedies-haldi-tulsi-ginger-giloy-what-works-and-what-is-risky-guide": "Gharelu Nuskhe: Haldi, Tulsi, Adrak Aur Giloy (Kya Kaam Karta Hai, Kya Hype Hai Aur Kya Risky Hai)",
+  "artificial-sweeteners-diet-drinks-energy-drinks-what-to-know-guide": "Artificial Sweetener, Diet Drink Aur Energy Drink: Aapko Kya Jaanna Chahiye",
+  "fruit-vs-fruit-juice-how-much-best-time-fruit-and-diabetes-guide": "Phal Vs Phal Ka Juice: Kitna Khaayein, Kab Khaayein Aur Diabetes Mein Phal",
 };
