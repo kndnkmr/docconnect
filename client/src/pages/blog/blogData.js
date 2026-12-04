@@ -51348,5 +51348,1735 @@ export const articles = [
         "text": "Patle, thake hue hain ya wazan nahi badh raha? Ghar baithe general physician se online consult karein, kaaran dhoondhne aur surakshit plan ke liye."
       }
     ]
+  },
+  {
+    "slug": "yoga-and-pranayama-for-beginners-benefits-safety-guide",
+    "title": "Yoga and Pranayama for Beginners: What Helps, What Is Hype, and How to Stay Safe",
+    "description": "What research says about yoga for BP, back pain and stress, a simple beginner routine, and which breathing exercises need care with BP, heart disease or pregnancy.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-06",
+    "readTime": "8 min",
+    "image": "🧘",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Yoga is part of our culture, and today it is also one of the most studied forms of exercise. People start it for the back, for the mind, for blood pressure or just to feel lighter. But between videos, claims and \"miracle\" breathing techniques, it is easy to get confused or even hurt. This guide explains **what the research really shows**, gives a **gentle beginner routine**, and tells you **who should be careful**, especially with forceful breathing like kapalbhati."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Reviews of clinical trials show that regular yoga can **modestly lower blood pressure**, **ease chronic low back pain** and **reduce stress and low mood a little**. Slow breathing (pranayama) such as **anulom-vilom and bhramari** also showed benefit for BP in several trials. Yoga is a **helpful addition, not a replacement for medicines**. Start with **10 to 15 minutes**, move slowly, never force a pose, and **breathe normally**. If you have **high BP that is not controlled, heart disease, a hernia, glaucoma, a recent surgery or you are pregnant**, skip vigorous breathing (kapalbhati, bhastrika) and strong holds unless your doctor agrees."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says (Honestly)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Goal",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Blood pressure",
+            "Yoga and slow breathing lower BP by a small to moderate amount in people with high or borderline BP",
+            "Fairly good, but the effect is modest"
+          ],
+          [
+            "Chronic low back pain",
+            "Regular yoga reduces pain and improves movement compared with no treatment",
+            "Fairly good"
+          ],
+          [
+            "Stress, anxiety, low mood",
+            "Small to moderate improvement in stress and mild depression symptoms",
+            "Moderate. It is not a treatment for a severe condition"
+          ],
+          [
+            "Flexibility and balance",
+            "Improves, especially in older adults",
+            "Good"
+          ],
+          [
+            "Weight loss",
+            "Burns fewer calories than brisk walking, but helps awareness and can support other habits",
+            "Limited"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Gentle 15-Minute Beginner Routine"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Start (2 minutes):** sit comfortably, close your eyes, and breathe normally. Notice the breath going in and out",
+          "**Neck and shoulder rolls (2 minutes):** slow circles, 5 each way",
+          "**Cat-cow (2 minutes):** on hands and knees, round your back as you breathe out, then lift your chest as you breathe in",
+          "**Child's pose (1 minute):** sit back on your heels, rest your forehead down, and relax your back",
+          "**Standing forward fold, knees bent (2 minutes):** hands towards the floor, only as far as is comfortable",
+          "**Bridge pose (2 minutes):** lie on your back, lift the hips, hold for a few breaths, and lower slowly",
+          "**Final rest, shavasana (3 minutes):** lie flat, let the body go heavy, and breathe slowly"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Breathing Exercises: What Is Gentle and What Needs Care"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Technique",
+          "What it is",
+          "Who should be careful"
+        ],
+        "rows": [
+          [
+            "Slow deep breathing",
+            "Breathe in for 4, out for 6, relaxed",
+            "Almost everyone can try it"
+          ],
+          [
+            "Anulom-vilom (alternate nostril)",
+            "Gentle breathing through alternate nostrils, no holding",
+            "Keep it gentle; do not hold the breath if you have heart disease or high BP"
+          ],
+          [
+            "Bhramari (humming bee)",
+            "Hum softly as you breathe out",
+            "Generally gentle; stop if it causes dizziness or ear pain"
+          ],
+          [
+            "Kapalbhati, bhastrika (forceful breathing)",
+            "Rapid, forceful exhales",
+            "Avoid with high BP, heart disease, hernia, glaucoma, recent surgery, pregnancy, or if you feel dizzy"
+          ],
+          [
+            "Breath holding (kumbhak)",
+            "Holding the breath for a long time",
+            "Avoid unless your doctor agrees and you have a trained teacher"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Habits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Learn from a trained teacher** at first, in person or from a trusted source, not from a random clip",
+          "**Practise on an empty stomach** (2 to 3 hours after a meal) on a non-slip mat",
+          "**Never force a pose.** Mild stretch is fine, sharp pain is a signal to stop",
+          "**Keep your knees and lower back safe:** bend the knees in forward folds, and do not twist hard",
+          "**Skip head-down poses** like headstand or shoulder stand if you have high BP, glaucoma, neck problems or heavy periods",
+          "**Drink water and rest** between poses, and stop if you feel dizzy",
+          "**Be regular, not extreme:** 15 minutes most days beats one hard hour a week"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yoga alone can cure diabetes or BP, so I can stop medicines.\"",
+            "Yoga helps, but it does not replace medicines. Never stop your tablets without your doctor"
+          ],
+          [
+            "\"Kapalbhati is good for everyone.\"",
+            "Forceful breathing can raise BP and cause dizziness. Several groups should avoid it"
+          ],
+          [
+            "\"You must be flexible to do yoga.\"",
+            "Yoga is how you become flexible. Start where you are"
+          ],
+          [
+            "\"Yoga is not real exercise.\"",
+            "It builds strength, balance and flexibility, but add walking for heart fitness"
+          ],
+          [
+            "\"No pain, no gain.\"",
+            "Pain means stop. Yoga should feel like a stretch and calm, not hurt"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Check With a Doctor First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most adults",
+            "Healthy, or well-controlled BP and sugar",
+            "Start the gentle routine and build up slowly"
+          ],
+          [
+            "🟡 Ask a doctor first",
+            "High BP not under control, heart disease, glaucoma, hernia, recent surgery, back or neck injury, severe osteoporosis, or pregnancy",
+            "Book a consultation to choose safe poses and breathing"
+          ],
+          [
+            "🔴 Stop and get help",
+            "Chest pain, severe breathlessness, fainting, sudden severe headache, or a sharp pain that does not settle",
+            "Stop. Call 108 for chest pain or fainting, or see a doctor the same day"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **age**, and any **BP, sugar, heart, eye or bone problems**",
+          "Your **medicines**, and your recent **BP readings**",
+          "Any **back, neck, knee or shoulder pain**, and where",
+          "Whether you are **pregnant** or had a **recent surgery**",
+          "Your **goal**, such as BP, back pain, stress or sleep"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can tell you whether yoga and breathing exercises are safe for you, review your BP and sugar, and suggest a simple routine alongside your treatment. (See our guides on walking, strength training at home, better sleep, and the free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Systematic reviews and meta-analyses of yoga for hypertension and chronic low back pain (PubMed/PMC), WHO physical activity guidelines 2020). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want to start yoga but have BP, a heart condition or pain? Consult a general physician online from home for a safe plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Yoga hamaari sanskriti ka hissa hai, aur aaj yeh sabse zyada padhi gayi exercise mein se ek bhi hai. Log ise kamar, mann, blood pressure ke liye ya bas halka mehsoos karne ke liye shuru karte hain. Par videos, daavon aur \"chamatkari\" breathing techniques ke beech uljhan ya chot lag jaana aasaan hai. Yeh guide batati hai ki **research sach mein kya dikhati hai**, ek **halka beginner routine** deti hai, aur **kise savdhaan rehna chahiye**, khaaskar kapalbhati jaisi zor ki saans waali techniques se."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "Clinical trials ke reviews dikhate hain ki niyamit yoga **blood pressure thoda kam kar sakta hai**, **purani kamar dard mein aaram de sakta hai** aur **tanav aur udaasi thodi kam kar sakta hai**. **Anulom-vilom aur bhramari** jaise dheemi saans (pranayam) ne bhi kai trials mein BP mein faayda dikhaya. Yoga **madadgaar hai, dawaiyon ki jagah nahi**. **10 se 15 minute** se shuru karein, dheere chalein, kisi pose ko zabardasti na karein, aur **saamanya saans lein**. **Control mein na rehne wala high BP, dil ki beemari, hernia, glaucoma, haal ki surgery ya pregnancy** ho to jab tak doctor haan na kahe, zor ki saans (kapalbhati, bhastrika) aur tez holds chhod dein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai (Eemaandaari Se)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshya",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Blood pressure",
+            "Yoga aur dheemi saans high ya borderline BP wale logon mein BP thoda se madhyam maatra mein ghataate hain",
+            "Kaafi achha, par asar halka hai"
+          ],
+          [
+            "Purani kamar dard",
+            "Niyamit yoga se bina ilaaj ke mukaable dard kam hota hai aur harkat behtar hoti hai",
+            "Kaafi achha"
+          ],
+          [
+            "Tanav, ghabrahat, udaasi",
+            "Tanav aur halke depression ke lakshanon mein chhota se madhyam sudhaar",
+            "Madhyam. Gambhir samasya ka ilaaj nahi"
+          ],
+          [
+            "Lachak aur santulan",
+            "Sudhaarta hai, khaaskar bujurgon mein",
+            "Achha"
+          ],
+          [
+            "Wazan ghatana",
+            "Tez walk se kam calorie jalata hai, par jaagrukta badhata hai aur doosri aadatein sambhalne mein madad karta hai",
+            "Seemit"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Halka 15 Minute Ka Beginner Routine"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Shuruaat (2 minute):** aaram se baithein, aankhein band karein aur saamanya saans lein. Saans ke andar-bahar jaane ko dekhein",
+          "**Gardan aur kandhe ghumana (2 minute):** dheere gol, har taraf 5 baar",
+          "**Cat-cow (2 minute):** haath aur ghutno par, saans chhodte hue peeth gol karein, saans lete hue seena upar uthayein",
+          "**Child's pose (1 minute):** edi par baithein, maatha neeche rakhein aur peeth ko dheela chhodein",
+          "**Khade hokar aage jhukna, ghutne mude hue (2 minute):** haath zameen ki taraf, utna hi jitna aaram se ho",
+          "**Bridge pose (2 minute):** peeth ke bal let kar kulhe uthayein, kuch saans rokein aur dheere neeche aayein",
+          "**Aakhri aaram, shavasana (3 minute):** seedhe let jaayein, sharir ko bhaari hone dein aur dheere saans lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Saans Ki Exercise: Kaun Si Halki Hai Aur Kis Par Dhyaan Dein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Technique",
+          "Yeh kya hai",
+          "Kise savdhaan rehna chahiye"
+        ],
+        "rows": [
+          [
+            "Dheemi gehri saans",
+            "4 tak andar, 6 tak bahar, aaram se",
+            "Lagbhag sab koshish kar sakte hain"
+          ],
+          [
+            "Anulom-vilom (baari-baari nathune)",
+            "Baari-baari nathuno se halki saans, bina rokein",
+            "Halka rakhein; dil ki beemari ya high BP mein saans na rokein"
+          ],
+          [
+            "Bhramari (bhanwre ki goonj)",
+            "Saans chhodte hue dheere gunagunayein",
+            "Aam taur par halki; chakkar ya kaan mein dard ho to ruk jaayein"
+          ],
+          [
+            "Kapalbhati, bhastrika (zor ki saans)",
+            "Tez, zordaar saans chhodna",
+            "High BP, dil ki beemari, hernia, glaucoma, haal ki surgery, pregnancy ya chakkar aane par na karein"
+          ],
+          [
+            "Saans rokna (kumbhak)",
+            "Lambe samay tak saans rokna",
+            "Jab tak doctor haan na kahe aur prashikshit guru na ho, na karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Shuru mein prashikshit teacher se seekhein**, saamne ya bharosemand source se, kisi bhi clip se nahi",
+          "**Khaali pet karein** (khaane ke 2 se 3 ghante baad) aur phisalan-rodhi mat par",
+          "**Kisi pose ko zabardasti na karein.** Halka khinchaav theek hai, tez dard ruk jaane ka sanket hai",
+          "**Ghutne aur kamar ko surakshit rakhein:** aage jhukte waqt ghutne modein, aur zor se na ghumein",
+          "**Sir neeche waale pose** jaise sheershasana ya sarvangasana high BP, glaucoma, gardan ki samasya ya zyada periods mein chhod dein",
+          "**Paani peeyein aur beech mein aaram karein**, aur chakkar aaye to ruk jaayein",
+          "**Niyamit rahein, zyada nahi:** roz 15 minute, hafte mein ek ghante ki mushkil mehnat se behtar hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Sirf yoga se diabetes ya BP theek ho jaata hai, dawai band kar sakte hain.\"",
+            "Yoga madad karta hai par dawai ki jagah nahi leta. Doctor se poochhe bina goliyan kabhi band na karein"
+          ],
+          [
+            "\"Kapalbhati sabke liye achhi hai.\"",
+            "Zor ki saans BP badha sakti hai aur chakkar la sakti hai. Kai logon ko ise nahi karna chahiye"
+          ],
+          [
+            "\"Yoga ke liye lachila hona zaroori hai.\"",
+            "Yoga se hi lachak aati hai. Jahan hain wahin se shuru karein"
+          ],
+          [
+            "\"Yoga asli exercise nahi hai.\"",
+            "Yeh taakat, santulan aur lachak banata hai, par dil ki fitness ke liye walk bhi jodein"
+          ],
+          [
+            "\"Dard nahi to faayda nahi.\"",
+            "Dard matlab ruk jaayein. Yoga mein khinchaav aur shaanti mehsoos honi chahiye, dard nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Pehle Kab Poochhein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar adults",
+            "Swasth, ya BP aur sugar achhe se control mein",
+            "Halka routine shuru karein aur dheere badhaayein"
+          ],
+          [
+            "🟡 Pehle doctor se poochhein",
+            "Control mein na rehne wala high BP, dil ki beemari, glaucoma, hernia, haal ki surgery, kamar ya gardan ki chot, gambhir osteoporosis, ya pregnancy",
+            "Surakshit pose aur saans chunne ke liye consultation lein"
+          ],
+          [
+            "🔴 Ruk jaayein aur madad lein",
+            "Seene mein dard, bahut saans phoolna, behoshi, achanak tez sir dard, ya tez dard jo na ruke",
+            "Ruk jaayein. Seene ke dard ya behoshi mein 108 call karein, ya usi din doctor se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapki **umar**, aur koi **BP, sugar, dil, aankh ya haddi ki samasya**",
+          "Aapki **dawaiyan**, aur haal ke **BP readings**",
+          "Koi **kamar, gardan, ghutne ya kandhe ka dard**, aur kahan",
+          "Aap **pregnant** hain ya **haal ki surgery** hui hai",
+          "Aapka **lakshya**, jaise BP, kamar dard, tanav ya neend"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** bata sakti hai ki yoga aur saans ki exercise aapke liye surakshit hain ya nahi, aapka BP aur sugar dekh sakti hai, aur aapke ilaaj ke saath ek saral routine suggest kar sakti hai. (Hamaare guide dekhein: walk, ghar par strength training, behtar neend, aur free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Yoga par systematic reviews aur meta-analyses, high BP aur purani kamar dard ke liye (PubMed/PMC), WHO physical activity guidelines 2020) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Yoga shuru karna chahte hain par BP, dil ki samasya ya dard hai? Ghar baithe general physician se online consult karein, surakshit plan ke liye."
+      }
+    ]
+  },
+  {
+    "slug": "exercise-with-diabetes-high-bp-heart-disease-safe-guide",
+    "title": "Exercise With Diabetes, High BP or Heart Disease: How to Do It Safely",
+    "description": "Exercise is medicine for sugar, BP and heart, but it needs care. How much, what type, sugar safety, warning signs to stop, and when to see a doctor first.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-06",
+    "readTime": "9 min",
+    "image": "🚶",
+    "content": [
+      {
+        "type": "intro",
+        "text": "If you have **diabetes, high blood pressure or a heart condition**, you may hear two opposite things: \"you must exercise\" and \"be careful, you could get hurt\". Both are true. Regular movement is one of the best treatments for all three, and it works alongside your medicines. But the way you start matters. This guide explains **how much to do, what kind, how to stay safe with your sugar and BP, and the warning signs that mean stop**, in simple language."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For most adults with **type 2 diabetes or high BP**, guidelines advise about **150 minutes a week of moderate exercise** (like brisk walking), plus **strength exercises 2 or 3 days a week**, and not leaving more than 2 days in a row without activity. Regular aerobic exercise can lower the **HbA1c by about 0.5 to 0.7 points** and help BP. **Start slowly**, **check with your doctor first if you have a heart problem, uncontrolled BP, are over 50 and new to exercise, or have diabetes for many years**, **carry a fast sugar** if you take insulin or sugar-lowering tablets, and **stop at once for chest pain, severe breathlessness, dizziness, fainting or a sugar crash**."
+      },
+      {
+        "type": "heading",
+        "text": "How Exercise Helps Each Condition"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "What exercise does",
+          "A realistic target"
+        ],
+        "rows": [
+          [
+            "Type 2 diabetes",
+            "Muscles use sugar better, so sugar and HbA1c fall, and the body responds better to insulin",
+            "Brisk walk 30 minutes, 5 days a week, plus strength 2 or 3 days"
+          ],
+          [
+            "High blood pressure",
+            "Regular aerobic exercise lowers BP and strengthens the heart",
+            "Brisk walk, cycling or swimming, 30 minutes on most days"
+          ],
+          [
+            "Heart disease",
+            "Supervised, graded exercise improves stamina and reduces future problems",
+            "Only on your cardiologist or doctor's advice, often starting in cardiac rehab"
+          ],
+          [
+            "Pre-diabetes",
+            "Can delay or prevent diabetes, especially with weight loss",
+            "Same as diabetes, and aim for slow weight loss"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Kind of Exercise"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aerobic (heart and lungs):** brisk walking, cycling, swimming, dancing. You should be able to talk but not sing",
+          "**Strength (muscle):** body-weight moves, light dumbbells or bands, 2 or 3 days a week, 8 to 12 repeats. Muscle uses sugar, so it helps diabetes",
+          "**Balance and flexibility:** gentle stretching or yoga, especially with age or nerve problems",
+          "**Break up sitting:** a 3 to 5 minute walk every hour or so can help sugar after meals",
+          "**After a meal:** a 10 to 15 minute walk can lower the post-meal sugar rise"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Staying Safe"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Diabetes and sugar crashes:** if you take **insulin or sulfonylurea tablets**, exercise can drop your sugar too low. Know the signs: shaking, sweating, hunger, confusion, a pounding heart",
+          "**If you feel low:** stop, take a fast sugar (glucose tablets, about 3 to 4 teaspoons of sugar or half a glass of juice), and recheck in 15 minutes. Carry it with you",
+          "**Ask your doctor** whether your medicine doses need changing when you start exercising, and when to check your sugar",
+          "**Feet:** wear well-fitting shoes with socks, and check your feet daily for blisters and cuts. Nerve damage can hide pain",
+          "**BP:** do not hold your breath or strain hard when lifting, as it can spike BP. Breathe out as you push",
+          "**Heat and water:** drink water, avoid exercising in peak midday heat, and stop if you feel dizzy",
+          "**Warm up and cool down** for 5 minutes each. Never stop suddenly after hard exercise",
+          "**Be careful on a very high sugar day:** if your sugar is very high and you feel unwell, skip exercise and call your doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs: Stop and Act"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sign",
+          "What it could mean",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Chest pain, pressure or tightness",
+            "The heart may not be getting enough blood",
+            "Stop. Sit down. If it does not settle in a few minutes, call 108"
+          ],
+          [
+            "Severe breathlessness or fainting",
+            "Heart, lung or BP problem",
+            "Stop and sit or lie down. Call 108 if it does not pass"
+          ],
+          [
+            "Shaking, sweating, confusion",
+            "Low blood sugar",
+            "Take fast sugar, rest, recheck in 15 minutes"
+          ],
+          [
+            "Pain, pressure or heaviness in the jaw, arm or back",
+            "Can be a heart warning, especially in diabetes",
+            "Stop and get medical help, as diabetes can hide chest pain"
+          ],
+          [
+            "Sudden severe headache or blurred vision",
+            "BP may be very high",
+            "Stop, rest, check BP, and see a doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"With diabetes or BP I should rest, not exercise.\"",
+            "Rest is not safer. Regular, sensible exercise is part of treatment"
+          ],
+          [
+            "\"Walking is enough; strength training is bad for the heart.\"",
+            "Light to moderate strength work is safe for most and helps sugar. Avoid very heavy lifting and straining without a doctor's okay"
+          ],
+          [
+            "\"I exercised, so I can eat sweets.\"",
+            "Exercise helps but cannot cancel a high-sugar diet. Both matter"
+          ],
+          [
+            "\"If I feel fine, I do not need a check-up.\"",
+            "Diabetes can hide heart disease. Get a check-up before starting hard exercise"
+          ],
+          [
+            "\"Exercise works instantly.\"",
+            "Sugar may improve in days, but BP and fitness take weeks. Be steady"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Diabetes or BP under control, no heart symptoms",
+            "Start slowly with walking and build up over weeks"
+          ],
+          [
+            "🟡 Check first",
+            "Any heart problem or chest symptoms, BP not under control, diabetes for many years or with eye, kidney or foot problems, over 50 and new to exercise, or you take insulin",
+            "Book a consultation for a safe plan and medicine advice"
+          ],
+          [
+            "🔴 Not now",
+            "Chest pain at rest or with little effort, fainting, very high BP readings, very high sugar with illness, or new severe breathlessness",
+            "Do not exercise. Get medical help today, and call 108 if severe"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **diagnoses**, how long you have had them, and your **medicines and doses**",
+          "Recent **sugar, HbA1c, BP and cholesterol** readings",
+          "Any **chest pain, breathlessness, dizziness, leg pain on walking or numb feet**",
+          "Your **current activity**, such as how far you walk daily",
+          "Your **goal**, such as lower sugar, lower BP, weight loss or more stamina"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your sugar, BP and heart risk, tell you if your medicine doses need adjusting, and plan a safe exercise routine. (See our guides on walking, strength training at home, the diabetes diet, and the free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ACSM and ADA exercise guidance for type 2 diabetes, WHO physical activity guidelines 2020, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Have diabetes, BP or a heart condition and want to start exercising safely? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Agar aapko **diabetes, high blood pressure ya dil ki koi samasya** hai, to aapne do ulti baatein suni hongi: \"exercise zaroor karo\" aur \"savdhaan raho, chot lag sakti hai\". Dono sahi hain. Niyamit harkat teeno ke liye sabse achhe ilaajon mein se ek hai, aur yeh aapki dawaiyon ke saath kaam karti hai. Par shuru kaise karte hain, yeh maayne rakhta hai. Yeh guide saral bhasha mein batati hai ki **kitna karein, kaun si karein, sugar aur BP ke saath surakshit kaise rahein, aur kaun se lakshan ruk jaane ka sanket hain**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "**Type 2 diabetes ya high BP** wale zyadaatar adults ke liye guidelines hafte mein lagbhag **150 minute ki madhyam exercise** (jaise tez walk) salah deti hain, saath mein **hafte mein 2 ya 3 din strength exercise**, aur lagaataar 2 din se zyada bina activity ke na rahein. Niyamit aerobic exercise **HbA1c ko lagbhag 0.5 se 0.7 point** tak kam kar sakti hai aur BP mein bhi madad karti hai. **Dheere shuru karein**, **dil ki samasya, control mein na rehne wala BP, 50 se upar aur exercise mein naye, ya bahut saalon se diabetes ho to pehle doctor se poochhein**, **insulin ya sugar kam karne waali goliyan lete hain to tez sugar saath rakhein**, aur **seene mein dard, bahut saans phoolna, chakkar, behoshi ya sugar girne par turant ruk jaayein**."
+      },
+      {
+        "type": "heading",
+        "text": "Exercise Har Samasya Mein Kaise Madad Karti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samasya",
+          "Exercise kya karti hai",
+          "Vyaavhaarik lakshya"
+        ],
+        "rows": [
+          [
+            "Type 2 diabetes",
+            "Masal sugar behtar istemaal karti hain, isliye sugar aur HbA1c girte hain, aur sharir insulin ko behtar jawaab deta hai",
+            "Tez walk 30 minute, hafte mein 5 din, saath mein 2 ya 3 din strength"
+          ],
+          [
+            "High blood pressure",
+            "Niyamit aerobic exercise BP kam karti hai aur dil ko majboot karti hai",
+            "Tez walk, cycling ya tairaki, zyadaatar din 30 minute"
+          ],
+          [
+            "Dil ki beemari",
+            "Nigraani mein, dheere-dheere badhne waali exercise stamina badhati hai aur aage ki samasyaayein ghataati hai",
+            "Sirf aapke cardiologist ya doctor ki salah par, aksar cardiac rehab se shuru"
+          ],
+          [
+            "Pre-diabetes",
+            "Diabetes ko taal ya rok sakti hai, khaaskar wazan ghatne ke saath",
+            "Diabetes jaisa hi, aur dheere wazan ghataane ka lakshya"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaun Si Exercise"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aerobic (dil aur phephde):** tez walk, cycling, tairaki, naach. Aap baat kar saken par gaana na gaa saken",
+          "**Strength (masal):** sharir ke wazan wali moves, halke dumbbell ya band, hafte mein 2 ya 3 din, 8 se 12 baar. Masal sugar istemaal karti hai, isliye diabetes mein madad karti hai",
+          "**Santulan aur lachak:** halka stretch ya yoga, khaaskar umar ya nason ki samasya mein",
+          "**Baithna todein:** har ghante ya usi ke aas-paas 3 se 5 minute ki walk khaane ke baad sugar mein madad kar sakti hai",
+          "**Khaane ke baad:** 10 se 15 minute ki walk khaane ke baad sugar ke uchhaal ko kam kar sakti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Rehna"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Diabetes aur sugar girna:** agar aap **insulin ya sulfonylurea goliyan** lete hain, to exercise se sugar bahut kam ho sakti hai. Lakshan jaanein: kaampna, paseena, bhookh, uljhan, tez dhadkan",
+          "**Kam lage to:** ruk jaayein, tez sugar lein (glucose goliyan, lagbhag 3 se 4 chammach cheeni ya aadha glass juice), aur 15 minute baad dobaara jaanchein. Ise saath rakhein",
+          "**Doctor se poochhein** ki exercise shuru karne par dawai ki matra badalni hai ya nahi, aur sugar kab jaanchni hai",
+          "**Pair:** achhe se fit hone waale joote moze ke saath pahnein, aur roz chhaale aur kat ke liye pair dekhein. Nason ki kharabi dard chhupa sakti hai",
+          "**BP:** uthate waqt saans na rokein ya zor na lagayein, isse BP achanak badh sakta hai. Dhakelte waqt saans bahar chhodein",
+          "**Garmi aur paani:** paani peeyein, tez dopahar ki garmi mein exercise na karein, aur chakkar aaye to ruk jaayein",
+          "**Warm-up aur cool-down** 5-5 minute karein. Tez exercise ke baad achanak na rukein",
+          "**Bahut zyada sugar waale din savdhaan:** agar sugar bahut zyada ho aur tabiyat theek na lage to exercise chhod kar doctor ko phone karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chetavani Ke Lakshan: Ruk Kar Kadam Uthayein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshan",
+          "Iska matlab kya ho sakta hai",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Seene mein dard, dabaav ya jakdan",
+            "Dil ko shayad kaafi khoon nahi mil raha",
+            "Ruk jaayein. Baith jaayein. Kuch minute mein na ruke to 108 call karein"
+          ],
+          [
+            "Bahut saans phoolna ya behoshi",
+            "Dil, phephde ya BP ki samasya",
+            "Ruk kar baith ya let jaayein. Na ruke to 108 call karein"
+          ],
+          [
+            "Kaampna, paseena, uljhan",
+            "Kam blood sugar",
+            "Tez sugar lein, aaram karein, 15 minute baad jaanchein"
+          ],
+          [
+            "Jabde, haath ya peeth mein dard, dabaav ya bhaaripan",
+            "Dil ki chetavani ho sakti hai, khaaskar diabetes mein",
+            "Ruk jaayein aur medical madad lein, kyunki diabetes seene ka dard chhupa sakta hai"
+          ],
+          [
+            "Achanak tez sir dard ya dhundhla dikhna",
+            "BP bahut zyada ho sakta hai",
+            "Ruk jaayein, aaram karein, BP jaanchein, aur doctor se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Diabetes ya BP mein aaram karna chahiye, exercise nahi.\"",
+            "Aaram zyada surakshit nahi. Niyamit, samajhdaari wali exercise ilaaj ka hissa hai"
+          ],
+          [
+            "\"Walk kaafi hai; strength training dil ke liye kharaab hai.\"",
+            "Halki se madhyam strength zyadaatar logon ke liye surakshit hai aur sugar mein madad karti hai. Bahut bhaari wazan aur zor doctor ki haan ke bina na lagayein"
+          ],
+          [
+            "\"Maine exercise ki, ab mithai kha sakta hoon.\"",
+            "Exercise madad karti hai par zyada meethe khaane ko kaat nahi sakti. Dono zaroori hain"
+          ],
+          [
+            "\"Main theek mehsoos karta hoon, check-up ki zaroorat nahi.\"",
+            "Diabetes dil ki beemari chhupa sakta hai. Tez exercise shuru karne se pehle check-up karwayein"
+          ],
+          [
+            "\"Exercise ka asar turant hota hai.\"",
+            "Sugar kuch dinon mein sudhar sakti hai, par BP aur fitness mein hafte lagte hain. Tikke rahein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Pehle Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Diabetes ya BP control mein, dil ke koi lakshan nahi",
+            "Walk se dheere shuru karein aur hafton mein badhaayein"
+          ],
+          [
+            "🟡 Pehle jaanch karwayein",
+            "Dil ki koi samasya ya seene ke lakshan, control mein na rehne wala BP, bahut saalon ka diabetes ya aankh, kidney ya pair ki samasya ke saath, 50 se upar aur exercise mein naye, ya insulin lete hain",
+            "Surakshit plan aur dawai ki salah ke liye consultation lein"
+          ],
+          [
+            "🔴 Abhi nahi",
+            "Aaram mein ya bahut kam mehnat mein seene ka dard, behoshi, bahut zyada BP readings, beemari ke saath bahut zyada sugar, ya nayi gambhir saans ki taklif",
+            "Exercise na karein. Aaj hi medical madad lein, gambhir ho to 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapke **diagnosis**, kitne samay se hain, aur aapki **dawaiyan aur matra**",
+          "Haal ke **sugar, HbA1c, BP aur cholesterol** readings",
+          "Koi **seene ka dard, saans phoolna, chakkar, chalne par pair mein dard ya sunn pair**",
+          "Aapki **abhi ki activity**, jaise roz kitna chalte hain",
+          "Aapka **lakshya**, jaise kam sugar, kam BP, wazan ghatana ya zyada stamina"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka sugar, BP aur dil ka khatra dekh sakti hai, bata sakti hai ki dawai ki matra badalni hai ya nahi, aur surakshit exercise routine bana sakti hai. (Hamaare guide dekhein: walk, ghar par strength training, diabetes diet, aur free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Type 2 diabetes ke liye ACSM aur ADA exercise guidance, WHO physical activity guidelines 2020, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Diabetes, BP ya dil ki samasya hai aur surakshit tareeke se exercise shuru karna chahte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "exercise-during-pregnancy-safe-workouts-warning-signs-guide",
+    "title": "Exercise in Pregnancy: What Is Safe, What to Avoid and When to Stop",
+    "description": "Can you exercise in pregnancy? Yes, for most women. Safe activities by trimester, what to avoid, the talk test, pelvic floor exercises and warning signs to stop.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-06",
+    "readTime": "8 min",
+    "image": "🤰",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many families in India tell a pregnant woman to **rest, not lift, not walk too much**. The advice comes from love, but it is often outdated. For most healthy women with a normal pregnancy, **regular, gentle exercise is safe and good** for mother and baby. It can ease back pain, constipation and tiredness, help sleep and mood, and may lower the risk of some pregnancy problems. This guide explains **what is safe, what to avoid, how hard to push, and the warning signs that mean stop**, using advice from ACOG, the leading obstetrics body."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "If you are healthy and your pregnancy is normal, it is **safe to continue or start regular exercise**. ACOG advises about **150 minutes a week of moderate activity**, spread over most days, such as **walking, swimming, prenatal yoga, light strength work and pelvic floor exercises**. Use the **talk test**: you should be able to hold a conversation. **Avoid** contact or fall-risk sports, hot yoga and saunas, and lying flat for long if it makes you dizzy. **Stop and call your doctor** for vaginal bleeding, fluid leaking, regular painful tightening, chest pain, severe dizziness, headache, calf pain or swelling, or if the baby moves less. **Always check with your gynaecologist first**, because some conditions need rest."
+      },
+      {
+        "type": "heading",
+        "text": "Why Exercise Helps in Pregnancy"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Less back pain, constipation and swelling**, and easier movement as the belly grows",
+          "**Better sleep, energy and mood**, and a lower chance of low mood",
+          "**Healthy weight gain** and better sugar control, which may lower the risk of gestational diabetes",
+          "**Stronger body for labour and recovery**, especially strong legs, back and pelvic floor",
+          "**Exercise does not increase the risk of miscarriage, low birth weight or early delivery** in a normal pregnancy"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Activities"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Activity",
+          "Why it works",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Walking",
+            "Easy, free and gentle on joints",
+            "Start with 15 to 20 minutes, build to 30. Wear supportive shoes"
+          ],
+          [
+            "Swimming or water walking",
+            "Water supports your weight, great for backache and swollen feet",
+            "Avoid very hot pools and slippery edges"
+          ],
+          [
+            "Prenatal yoga and stretching",
+            "Eases tension and improves flexibility",
+            "Skip hot yoga, deep twists and poses lying flat on your belly"
+          ],
+          [
+            "Light strength work",
+            "Keeps legs, back and arms strong for carrying and labour",
+            "Light weights, slow moves, breathe out as you push"
+          ],
+          [
+            "Pelvic floor exercises",
+            "Helps control bladder and recovery after delivery",
+            "Squeeze as if stopping urine, hold 5 seconds, relax, repeat 10 times, a few times a day"
+          ],
+          [
+            "Stationary cycling",
+            "Steady and safe for balance",
+            "Keep an easy pace"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Avoid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Contact or fall-risk sports:** football, basketball, gymnastics, horse riding, skiing and vigorous racquet sports",
+          "**Hot yoga, saunas and exercising in very hot, humid weather**, as overheating is not good for the baby",
+          "**Scuba diving**, and sudden activity at high altitude if you are not used to it",
+          "**Heavy lifting and holding your breath** while straining",
+          "**Lying flat on your back for long** later in pregnancy if you feel dizzy or breathless. Lie on your side or use a pillow wedge",
+          "**Exercising when ill, very tired, or hungry.** Eat a snack and drink water first"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Hard Should You Push?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Use the talk test.** You should be able to talk in full sentences while exercising. If you cannot, slow down",
+          "**Moderate, not exhausting.** Do not aim for a record or a heavy sweat",
+          "**Warm up and cool down** for 5 minutes each",
+          "**Drink water** before, during and after, and wear loose, breathable clothes",
+          "**Change as the bump grows.** Your balance shifts, so move more slowly and avoid sudden twists",
+          "**If you were very active before pregnancy,** you can usually continue, but check the intensity with your doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Stop and Call Your Doctor If"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sign",
+          "What it could mean",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Vaginal bleeding",
+            "Could be a problem with the pregnancy",
+            "Stop and call your gynaecologist right away"
+          ],
+          [
+            "Fluid leaking from the vagina",
+            "Waters may have broken",
+            "Stop and call your doctor or go to the hospital"
+          ],
+          [
+            "Regular, painful contractions or tightening",
+            "Possible preterm labour",
+            "Stop, rest, drink water, and call if it continues"
+          ],
+          [
+            "Chest pain, severe breathlessness before exertion, or fainting",
+            "Heart or lung concern",
+            "Stop. Call 108 for chest pain or fainting"
+          ],
+          [
+            "Severe headache, blurred vision or sudden swelling of face or hands",
+            "Could be high BP (pre-eclampsia)",
+            "Stop and see a doctor the same day"
+          ],
+          [
+            "Pain or swelling in one calf",
+            "Possible blood clot in the leg",
+            "Stop and get urgent medical help"
+          ],
+          [
+            "Baby moving less than usual",
+            "A possible sign the baby needs checking",
+            "Stop and call your doctor or go to the hospital"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A pregnant woman should rest all the time.\"",
+            "Unless your doctor advises rest, regular gentle exercise is good for you and the baby"
+          ],
+          [
+            "\"Walking a lot can cause miscarriage.\"",
+            "In a normal pregnancy, exercise does not raise the risk of miscarriage"
+          ],
+          [
+            "\"Lifting your arms can wrap the cord around the baby.\"",
+            "This is a myth. Normal arm movements cannot do this"
+          ],
+          [
+            "\"Exercise is only for women who were fit before.\"",
+            "You can start gently, with the okay of your doctor"
+          ],
+          [
+            "\"If I do not exercise, I will still be fine.\"",
+            "You may be, but gentle activity helps back pain, sleep, sugar and recovery"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When You Need Your Doctor's Okay First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Healthy, normal pregnancy, no warning signs",
+            "Start gently, with your gynaecologist's okay, and build slowly"
+          ],
+          [
+            "🟡 Talk to your doctor first",
+            "High BP, diabetes, heart or lung disease, anaemia, twins, a history of miscarriage or early labour, a weak cervix, or low-lying placenta",
+            "Book a consultation. Some of these need limits or complete rest"
+          ],
+          [
+            "🔴 Do not exercise now",
+            "Bleeding, leaking fluid, pre-eclampsia, a placenta covering the opening, or early labour signs",
+            "Rest and see your gynaecologist today"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **weeks of pregnancy** and **due date**",
+          "Any **BP, sugar, thyroid, anaemia or heart problems**, and your medicines",
+          "Any **bleeding, pain, swelling or past pregnancy problems**",
+          "What **exercise you did before pregnancy** and what you do now",
+          "Your **goals and worries**, such as back pain, weight or labour"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a gynaecologist can check whether exercise is safe for your pregnancy, suggest activities for your stage, and answer your worries. (See our guides on pregnancy week by week, the pregnancy diet, common pregnancy discomforts, and the pregnancy due date calculator.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ACOG guidance on exercise during pregnancy, WHO physical activity guidelines 2020, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Pregnant and unsure what exercise is safe? Consult a gynaecologist online from home for personal advice."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bharat mein kai parivaar garbhwati mahila ko **aaram karne, kuch na uthane aur zyada na chalne** ki salah dete hain. Salah pyaar se aati hai, par aksar purani hoti hai. Zyadaatar swasth mahilaon mein, saamanya pregnancy ke saath, **niyamit, halki exercise surakshit aur achhi hai**, maa aur bachche dono ke liye. Yeh kamar dard, kabz aur thakaan kam kar sakti hai, neend aur mood mein madad karti hai, aur pregnancy ki kuch samasyaon ka khatra ghata sakti hai. Yeh guide batati hai ki **kya surakshit hai, kya na karein, kitna zor lagayein, aur kaun se lakshan ruk jaane ka sanket hain**, ACOG, prasooti vigyan ki pramukh sanstha, ki salah par aadhaarit."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "Agar aap swasth hain aur pregnancy saamanya hai, to **niyamit exercise jaari rakhna ya shuru karna surakshit hai**. ACOG hafte mein lagbhag **150 minute ki madhyam activity** salah deta hai, zyadaatar dinon mein baant kar, jaise **walk, tairaki, prenatal yoga, halki strength aur pelvic floor exercise**. **Baat karne ki jaanch** istemaal karein: aap baat-cheet kar saken. **Bachein**: contact ya girne ke khatre waale khel, hot yoga aur sauna, aur lambe samay tak seedha lete rehna agar chakkar aaye. **Ruk jaayein aur doctor ko call karein** yoni se khoon, paani ka rissna, niyamit dardnaak kasaav, seene mein dard, tez chakkar, sir dard, pindli mein dard ya soojan ke liye, ya agar bachcha kam hilta ho. **Pehle apne gynaecologist se zaroor poochhein**, kyunki kuch halaaton mein aaram chahiye."
+      },
+      {
+        "type": "heading",
+        "text": "Pregnancy Mein Exercise Kyun Madad Karti Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kam kamar dard, kabz aur soojan**, aur pet badhne par aasaan harkat",
+          "**Behtar neend, energy aur mood**, aur udaasi ka kam khatra",
+          "**Healthy wazan badhna** aur behtar sugar control, jisse gestational diabetes ka khatra kam ho sakta hai",
+          "**Prasav aur recovery ke liye majboot sharir**, khaaskar majboot pair, peeth aur pelvic floor",
+          "**Saamanya pregnancy mein exercise se miscarriage, kam wazan ya jaldi prasav ka khatra nahi badhta**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Activities"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Activity",
+          "Kyun kaam karti hai",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Walk",
+            "Aasaan, muft aur jodon par halki",
+            "15 se 20 minute se shuru karein, 30 tak badhaayein. Sahara dene waale joote pahnein"
+          ],
+          [
+            "Tairaki ya paani mein chalna",
+            "Paani aapka wazan sambhalta hai, kamar dard aur sujhe pairon ke liye behtar",
+            "Bahut garam pool aur phisalan waale kinaaron se bachein"
+          ],
+          [
+            "Prenatal yoga aur stretching",
+            "Tanav kam karta hai aur lachak badhata hai",
+            "Hot yoga, gehre ghumaav aur pet ke bal let kar waale pose chhod dein"
+          ],
+          [
+            "Halki strength",
+            "Uthane aur prasav ke liye pair, peeth aur haath majboot rakhta hai",
+            "Halka wazan, dheere moves, dhakelte waqt saans bahar chhodein"
+          ],
+          [
+            "Pelvic floor exercise",
+            "Peshaab par kaabu aur delivery ke baad recovery mein madad",
+            "Aise sikodein jaise peshaab rok rahi hon, 5 second rokein, dheela chhodein, 10 baar, din mein kai baar"
+          ],
+          [
+            "Stationary cycling",
+            "Sthir aur santulan ke liye surakshit",
+            "Aaram ki raftaar rakhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Na Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Contact ya girne ke khatre waale khel:** football, basketball, gymnastics, ghudsawari, skiing aur tez racquet khel",
+          "**Hot yoga, sauna aur bahut garam, umas waale mausam mein exercise**, kyunki bahut garmi bachche ke liye achhi nahi",
+          "**Scuba diving**, aur unchaayi par achanak activity agar aapko aadat nahi",
+          "**Bhaari wazan uthana aur zor lagate waqt saans rokna**",
+          "**Peeth ke bal der tak seedha lete rehna** pregnancy mein baad mein, agar chakkar ya saans phoole. Karvat lein ya takiye se sahara lein",
+          "**Beemar, bahut thake ya bhookhe hone par exercise.** Pehle snack aur paani lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitna Zor Lagayein?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Baat karne ki jaanch lein.** Exercise karte waqt aap poore vaakya bol saken. Na bol saken to dheere karein",
+          "**Madhyam, thakaane waali nahi.** Record ya bahut paseena ka lakshya na rakhein",
+          "**Warm-up aur cool-down** 5-5 minute karein",
+          "**Pehle, dauraan aur baad mein paani** peeyein, aur dheele, saans lene wale kapde pahnein",
+          "**Pet badhne ke saath badlaav karein.** Aapka santulan badalta hai, isliye dheere chalein aur achanak ghumaav se bachein",
+          "**Agar pregnancy se pehle bahut active theen,** aap aam taur par jaari rakh sakti hain, par zor ki maatra doctor se poochhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ruk Jaayein Aur Doctor Ko Call Karein Agar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshan",
+          "Iska matlab kya ho sakta hai",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Yoni se khoon",
+            "Pregnancy mein samasya ho sakti hai",
+            "Ruk jaayein aur turant apne gynaecologist ko call karein"
+          ],
+          [
+            "Yoni se paani ka rissna",
+            "Paani ki thaili phat sakti hai",
+            "Ruk jaayein aur doctor ko call karein ya aspataal jaayein"
+          ],
+          [
+            "Niyamit, dardnaak kasaav ya sikudan",
+            "Samay se pehle prasav ki sambhaavna",
+            "Ruk jaayein, aaram karein, paani peeyein, aur jaari rahe to call karein"
+          ],
+          [
+            "Seene mein dard, mehnat se pehle bahut saans phoolna, ya behoshi",
+            "Dil ya phephde ki chinta",
+            "Ruk jaayein. Seene ke dard ya behoshi mein 108 call karein"
+          ],
+          [
+            "Tez sir dard, dhundhla dikhna ya chehre ya haathon mein achanak soojan",
+            "High BP (pre-eclampsia) ho sakta hai",
+            "Ruk jaayein aur usi din doctor se milein"
+          ],
+          [
+            "Ek pindli mein dard ya soojan",
+            "Pair mein khoon ka thakka ho sakta hai",
+            "Ruk jaayein aur turant medical madad lein"
+          ],
+          [
+            "Bachcha hamesha se kam hil raha",
+            "Bachche ki jaanch ki zaroorat ka sanket ho sakta hai",
+            "Ruk jaayein aur doctor ko call karein ya aspataal jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Garbhwati mahila ko hamesha aaram karna chahiye.\"",
+            "Jab tak doctor aaram ki salah na de, niyamit halki exercise aapke aur bachche ke liye achhi hai"
+          ],
+          [
+            "\"Zyada chalne se miscarriage ho sakta hai.\"",
+            "Saamanya pregnancy mein exercise se miscarriage ka khatra nahi badhta"
+          ],
+          [
+            "\"Haath upar karne se naal bachche ke gale mein lipat jaati hai.\"",
+            "Yeh sirf bhram hai. Haathon ki saamanya harkat se aisa nahi hota"
+          ],
+          [
+            "\"Exercise sirf unke liye hai jo pehle fit theen.\"",
+            "Doctor ki haan ke saath aap halke se shuru kar sakti hain"
+          ],
+          [
+            "\"Exercise na karun to bhi theek rahungi.\"",
+            "Ho sakta hai, par halki activity kamar dard, neend, sugar aur recovery mein madad karti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kab Pehle Doctor Ki Haan Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Swasth, saamanya pregnancy, koi chetavani ke lakshan nahi",
+            "Gynaecologist ki haan ke saath halke se shuru karein aur dheere badhaayein"
+          ],
+          [
+            "🟡 Pehle doctor se baat karein",
+            "High BP, diabetes, dil ya phephde ki beemari, anaemia, judwa bachche, pehle miscarriage ya jaldi prasav ka itihaas, kamzor cervix, ya low-lying placenta",
+            "Consultation lein. Inmein se kuch mein seema ya poora aaram chahiye"
+          ],
+          [
+            "🔴 Abhi exercise na karein",
+            "Khoon, paani ka rissna, pre-eclampsia, placenta ka munh dhakna, ya jaldi prasav ke lakshan",
+            "Aaram karein aur aaj hi apne gynaecologist se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapke **pregnancy ke hafte** aur **due date**",
+          "Koi **BP, sugar, thyroid, anaemia ya dil ki samasya**, aur aapki dawaiyan",
+          "Koi **khoon, dard, soojan ya pichhli pregnancy ki samasya**",
+          "Pregnancy se pehle aap **kaun si exercise** karti theen aur ab kya karti hain",
+          "Aapke **lakshya aur chintayein**, jaise kamar dard, wazan ya prasav"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gynaecologist se chhoti **online consultation** bata sakti hai ki aapki pregnancy ke liye exercise surakshit hai ya nahi, aapke charan ke hisaab se activities suggest kar sakti hai, aur aapki chintaon ka jawaab de sakti hai. (Hamaare guide dekhein: pregnancy hafte-dar-hafte, pregnancy diet, pregnancy ki aam takleefein, aur pregnancy due date calculator.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ACOG ki pregnancy mein exercise par salah, WHO physical activity guidelines 2020, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pregnant hain aur pakka nahi ki kaun si exercise surakshit hai? Ghar baithe gynaecologist se online consult karein, apni jaanch ke saath salah ke liye."
+      }
+    ]
+  },
+  {
+    "slug": "children-physical-activity-how-much-play-screen-time-by-age-guide",
+    "title": "How Much Should Children Move? Play, Exercise and Screen Time by Age",
+    "description": "How much activity and screen time do children need by age? WHO advice from babies to teens, easy ways to get kids moving in India, and when to see a paediatrician.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-12-06",
+    "readTime": "7 min",
+    "image": "🏃",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Today many children go from school to tuition to a screen, with very little time to run, climb or play. Parents worry about grades, but **movement is just as important for a growing child**: it builds strong bones and muscles, a healthy weight, good sleep, a calmer mind and better focus in class. This guide gives the **simple WHO targets by age**, easy ways to get children moving in an Indian home or colony, and the signs that mean you should talk to a paediatrician."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "WHO advises that children and teens **aged 5 to 17** get an average of **60 minutes a day of moderate to vigorous activity**, with **strengthening activities for muscles and bones on at least 3 days a week**. **Toddlers and preschoolers (1 to 4 years)** need about **3 hours of any activity** spread through the day. **Babies** need floor play and **tummy time** every day. Screens: **none under 1 year**, **none advised at 1**, and **no more than 1 hour a day for ages 2 to 4**, less is better. For all ages, **limit recreational screen time**, keep **screens out of meals and bedtime**, and **play with your child**, because children copy what parents do."
+      },
+      {
+        "type": "heading",
+        "text": "How Much by Age (WHO)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Age",
+          "Activity",
+          "Screen time"
+        ],
+        "rows": [
+          [
+            "Under 1 year",
+            "Several short sessions of floor play each day, and tummy time (at least 30 minutes in total, while awake, for babies not yet crawling)",
+            "None"
+          ],
+          [
+            "1 to 2 years",
+            "At least 3 hours of any kind of activity, spread across the day",
+            "None advised at 1. No more than 1 hour at 2, and less is better"
+          ],
+          [
+            "3 to 4 years",
+            "At least 3 hours of activity, with at least 1 hour of energetic play (running, jumping, climbing)",
+            "No more than 1 hour, less is better"
+          ],
+          [
+            "5 to 17 years",
+            "An average of 60 minutes a day of moderate to vigorous activity, with muscle and bone strengthening on 3 or more days a week",
+            "Limit recreational screen time as much as you can"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Movement Matters for Children"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Strong bones and muscles** during the years when the skeleton is being built",
+          "**Healthy weight.** Active children are less likely to become overweight",
+          "**Better sleep and mood**, and less stress and worry",
+          "**Better focus and learning.** Active children often concentrate better in class",
+          "**Coordination and confidence**, and friends made through play",
+          "**Healthy habits that last** into adult life, lowering the later risk of diabetes and heart disease"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Easy Ways to Get Children Moving in India"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Outdoor play every day,** in the evening when it is cooler. Gully cricket, kho-kho, kabaddi, hide and seek, skipping rope",
+          "**Walk or cycle to school or the shop** when it is safe. Always use a helmet for cycling",
+          "**Use the stairs,** and make chores a game, like carrying light bags or helping in the garden",
+          "**Dance and music** at home. Many children love this more than formal exercise",
+          "**Family time that moves:** a weekend walk, park visit, swim or badminton game together",
+          "**Join a team or class** the child enjoys, whether it is sport, dance, yoga or martial arts",
+          "**Protect play time.** Keep an hour for playing outside even in exam season, because it helps study"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Managing Screen Time"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Set simple rules** and keep them the same for everyone in the house",
+          "**No screens during meals** and **none in the hour before bed**. Keep phones and TV out of the bedroom",
+          "**Choose quality:** shared, educational content is better than endless short videos",
+          "**Watch together** with younger children and talk about what you see",
+          "**Be the example.** If parents are always on the phone, children will follow",
+          "**Replace, do not just ban.** Offer something fun to do instead"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Studying is more important than playing.\"",
+            "Active children often study better. Play helps focus, sleep and mood"
+          ],
+          [
+            "\"A thin child does not need exercise.\"",
+            "Every child needs movement for bones, heart, mood and sleep, whatever the weight"
+          ],
+          [
+            "\"Children get enough exercise at school.\"",
+            "Many schools have little or no real physical activity. Check how much your child really gets"
+          ],
+          [
+            "\"Educational apps count as good screen time without limits.\"",
+            "Even good content takes the place of play and sleep. Limits still matter"
+          ],
+          [
+            "\"Strength exercise stunts a child's growth.\"",
+            "Play-based strengthening, like climbing and body-weight games, is safe and good. Heavy gym lifting needs expert guidance"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Paediatrician"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Normal",
+            "Active, enjoys play, grows well, sleeps well",
+            "Keep encouraging play and limit screens"
+          ],
+          [
+            "🟡 See a paediatrician",
+            "Gets very tired or breathless easily, avoids all activity, complains of leg or joint pain or limps, is gaining weight quickly, or a young child is late to roll, sit, crawl or walk",
+            "Book a consultation to check growth, weight and development"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fainting or a blue tinge to lips during activity, severe breathlessness, or an injury with a deformed limb or head injury",
+            "Stop activity and get medical help now. Call 108 if serious"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your child's **age, height and weight**, and how they have grown",
+          "**What they do in a normal day:** school, play, screens, sleep",
+          "Any **tiredness, breathlessness, pain or frequent illness** with activity",
+          "For young children, the **milestones** reached: rolling, sitting, crawling, walking",
+          "Your **worries**, such as screen use, weight or low interest in play"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a paediatrician can check your child's growth and development, advise on activity and screen time for their age, and look for causes if your child tires easily or avoids play. (See our guides on healthy weight in children, baby growth charts, baby sleep, and digital wellbeing and screen time.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO guidelines on physical activity, sedentary behaviour and sleep for children under 5 (2019), WHO guidelines on physical activity and sedentary behaviour (2020)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about your child's activity, weight or screen time? Consult a paediatrician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aaj kai bachche school se tuition aur phir screen tak jaate hain, aur daudne, chadhne ya khelne ka bahut kam samay milta hai. Maata-pita number ki chinta karte hain, par **badhte bachche ke liye harkat utni hi zaroori hai**: yeh majboot haddi aur masal, healthy wazan, achhi neend, shaant mann aur class mein behtar dhyaan banaati hai. Yeh guide umar ke hisaab se **saral WHO lakshya** deti hai, bharatiya ghar ya colony mein bachchon ko harkat mein laane ke aasaan tareeke, aur woh sanket jab paediatrician se baat karni chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "WHO salah deta hai ki **5 se 17 saal** ke bachche aur kishor roz **ausat 60 minute madhyam se tez activity** karein, aur **hafte mein kam se kam 3 din masal aur haddi ko majboot karne wali activity**. **Chhote bachche aur preschooler (1 se 4 saal)** ko poore din mein baant kar lagbhag **3 ghante kisi bhi tarah ki activity** chahiye. **Shishuon** ko roz zameen par khel aur **tummy time** chahiye. Screen: **1 saal se kam mein bilkul nahi**, **1 saal mein salah nahi**, aur **2 se 4 saal mein din mein 1 ghante se zyada nahi**, kam behtar hai. Sabhi umar mein **manoranjan wala screen time seemit karein**, **khaane aur sone ke samay screen na rakhein**, aur **bachche ke saath khelein**, kyunki bachche wahi karte hain jo maata-pita karte hain."
+      },
+      {
+        "type": "heading",
+        "text": "Umar Ke Hisaab Se Kitna (WHO)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Umar",
+          "Activity",
+          "Screen time"
+        ],
+        "rows": [
+          [
+            "1 saal se kam",
+            "Roz zameen par khel ke kai chhote satra, aur tummy time (jaagte mein kul kam se kam 30 minute, un shishuon ke liye jo abhi ghutno ke bal nahi chalte)",
+            "Bilkul nahi"
+          ],
+          [
+            "1 se 2 saal",
+            "Poore din mein baant kar kam se kam 3 ghante kisi bhi tarah ki activity",
+            "1 saal mein salah nahi. 2 saal mein 1 ghante se zyada nahi, kam behtar hai"
+          ],
+          [
+            "3 se 4 saal",
+            "Kam se kam 3 ghante activity, jismein kam se kam 1 ghanta tez khel (daudna, koodna, chadhna)",
+            "1 ghante se zyada nahi, kam behtar hai"
+          ],
+          [
+            "5 se 17 saal",
+            "Roz ausat 60 minute madhyam se tez activity, aur hafte mein 3 ya zyada din masal aur haddi ko majboot karna",
+            "Manoranjan wala screen time jitna ho sake seemit karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bachchon Ke Liye Harkat Kyun Zaroori Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Majboot haddi aur masal** un saalon mein jab dhaancha ban raha hota hai",
+          "**Healthy wazan.** Active bachche kam motape ke shikaar hote hain",
+          "**Behtar neend aur mood**, aur kam tanav aur chinta",
+          "**Behtar dhyaan aur seekhna.** Active bachche aksar class mein behtar dhyaan lagate hain",
+          "**Taalmel aur aatmavishwas**, aur khel se bane dost",
+          "**Aisi aadatein jo umar bhar rehti hain**, jisse aage chalkar diabetes aur dil ki beemari ka khatra kam hota hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bharat Mein Bachchon Ko Harkat Mein Laane Ke Aasaan Tareeke"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Roz bahar khelna,** shaam ko jab thanda ho. Gully cricket, kho-kho, kabaddi, chhupan-chhupai, rassi koodna",
+          "**School ya dukaan paidal ya cycle se jaayein** jab surakshit ho. Cycle ke liye hamesha helmet pahnein",
+          "**Seedhiyaan istemaal karein,** aur kaam ko khel banayein, jaise halke bag uthana ya bagiche mein madad",
+          "**Ghar par naach aur sangeet.** Kai bachche ise formal exercise se zyada pasand karte hain",
+          "**Harkat wala parivaar samay:** hafte ke ant mein saath mein walk, park, tairaki ya badminton",
+          "**Aisi team ya class se judein** jo bachche ko pasand ho, chahe khel ho, naach, yoga ya martial arts",
+          "**Khel ka samay bachayein.** Exam ke samay bhi bahar khelne ka ek ghanta rakhein, kyunki isse padhai mein madad milti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Screen Time Sambhalna"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Saral niyam banayein** aur ghar mein sabke liye ek jaise rakhein",
+          "**Khaane ke samay screen nahi** aur **sone se pehle ek ghante mein nahi**. Phone aur TV ko bedroom se bahar rakhein",
+          "**Gunvatta chunein:** saath mein dekha jaane waala, seekhne wala content anginat chhoti videos se behtar hai",
+          "**Chhote bachchon ke saath dekhein** aur jo dekha uske bare mein baat karein",
+          "**Misaal banein.** Agar maata-pita hamesha phone par rahenge, to bachche bhi waise hi karenge",
+          "**Sirf roken nahi, badlein.** Karne ke liye kuch mazedaar dein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Padhai khel se zyada zaroori hai.\"",
+            "Active bachche aksar behtar padhte hain. Khel dhyaan, neend aur mood mein madad karta hai"
+          ],
+          [
+            "\"Patle bachche ko exercise ki zaroorat nahi.\"",
+            "Har bachche ko haddi, dil, mood aur neend ke liye harkat chahiye, wazan chahe jo ho"
+          ],
+          [
+            "\"Bachche school mein kaafi exercise kar lete hain.\"",
+            "Kai schools mein asli physical activity bahut kam ya nahi hoti. Dekhein aapka bachcha sach mein kitna karta hai"
+          ],
+          [
+            "\"Educational app bina seema ke achha screen time hai.\"",
+            "Achha content bhi khel aur neend ki jagah le leta hai. Seema phir bhi zaroori hai"
+          ],
+          [
+            "\"Strength exercise se bachche ka kad ruk jaata hai.\"",
+            "Khel par aadhaarit strengthening, jaise chadhna aur sharir ke wazan wale khel, surakshit aur achhe hain. Gym ka bhaari wazan visheshagya ki salah se hi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Paediatrician Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Saamanya",
+            "Active, khel pasand, achhi badhat, achhi neend",
+            "Khel ko badhaava dein aur screen seemit rakhein"
+          ],
+          [
+            "🟡 Paediatrician se milein",
+            "Jaldi bahut thak jaata ya saans phoolti hai, har activity se bachta hai, pair ya jod ke dard ki shikayat ya langda ke chalta hai, tezi se wazan badh raha hai, ya chhota bachcha palatne, baithne, ghutno ke bal chalne ya chalne mein der kar raha hai",
+            "Badhat, wazan aur vikaas ki jaanch ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Activity ke dauraan seene mein dard, behoshi ya honth neele padna, bahut saans phoolna, ya chot jisme haath-pair tedha ho ya sir mein chot",
+            "Activity band karein aur abhi medical madad lein. Gambhir ho to 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapke bachche ki **umar, height aur wazan**, aur kaise badha",
+          "**Ek aam din mein woh kya karta hai:** school, khel, screen, neend",
+          "Activity ke saath koi **thakaan, saans phoolna, dard ya baar-baar beemari**",
+          "Chhote bachchon ke liye, **milestone** jo haasil kiye: palatna, baithna, ghutno ke bal chalna, chalna",
+          "Aapki **chintayein**, jaise screen ka istemaal, wazan ya khel mein kam ruchi"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Paediatrician se chhoti **online consultation** aapke bachche ki badhat aur vikaas jaanch sakti hai, umar ke hisaab se activity aur screen time par salah de sakti hai, aur agar bachcha jaldi thak jaata ya khel se bachta hai to kaaran dhoondh sakti hai. (Hamaare guide dekhein: bachchon mein healthy wazan, baby growth chart, baby neend, aur digital wellbeing aur screen time.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (5 saal se chhote bachchon ke liye physical activity, baithe rehne aur neend par WHO guidelines (2019), physical activity aur sedentary behaviour par WHO guidelines (2020)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Bachche ki activity, wazan ya screen time ki chinta hai? Ghar baithe paediatrician se online consult karein."
+      }
+    ]
   }
 ];

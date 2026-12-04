@@ -449,4 +449,8 @@ export const titlesHi = {
   "strength-training-for-beginners-muscle-health-at-home-guide": "Strength Training Shuru Karein: Masal Kyun Zaroori Hain Aur Ghar Par Kaise Karein",
   "poor-sleep-and-weight-gain-why-short-sleep-makes-you-hungrier-guide": "Kam Neend Aur Wazan Badhna: Kam Sone Se Zyada Bhookh Kyun Lagti Hai",
   "underweight-adults-low-bmi-how-to-gain-weight-healthily-guide": "Adult Mein Kam Wazan: Kyun Hota Hai Aur Healthy Tareeke Se Wazan Kaise Badhayein",
+  "yoga-and-pranayama-for-beginners-benefits-safety-guide": "Yoga Aur Pranayam Shuru Karein: Kya Madad Karta Hai, Kya Hype Hai Aur Surakshit Kaise Rahein",
+  "exercise-with-diabetes-high-bp-heart-disease-safe-guide": "Diabetes, High BP Ya Dil Ki Beemari Mein Exercise: Surakshit Tareeka",
+  "exercise-during-pregnancy-safe-workouts-warning-signs-guide": "Pregnancy Mein Exercise: Kya Surakshit Hai, Kya Na Karein Aur Kab Rukein",
+  "children-physical-activity-how-much-play-screen-time-by-age-guide": "Bachchon Ko Kitna Khelna Chahiye: Umar Ke Hisaab Se Khel, Exercise Aur Screen Time",
 };

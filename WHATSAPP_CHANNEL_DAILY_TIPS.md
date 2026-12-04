@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 32 ready daily tips
+# ProMedicoz WhatsApp Channel — 36 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -139,8 +139,24 @@ Day 32
 🥜 Khaate ho par wazan nahi badhta? Kam wazan ke kaaran aur healthy tareeke se wazan badhaane ka surakshit plan (tonic ya steroid nahi):
 https://www.promedicoz.in/blog/underweight-adults-low-bmi-how-to-gain-weight-healthily-guide?utm_source=whatsapp&utm_medium=channel
 
+Day 33
+🧘 Yoga se BP aur kamar dard mein thoda faayda hota hai, par kapalbhati sabke liye nahi. Kise savdhaan rehna hai aur halka 15 minute ka routine:
+https://www.promedicoz.in/blog/yoga-and-pranayama-for-beginners-benefits-safety-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 34
+🚶 Diabetes, BP ya dil ki beemari mein exercise zaroor karein, par surakshit tareeke se. Kitna, kaun si, aur kab rukna hai:
+https://www.promedicoz.in/blog/exercise-with-diabetes-high-bp-heart-disease-safe-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 35
+🤰 Pregnancy mein exercise surakshit hai (zyadaatar mahilaon ke liye). Kaun si karein, kya na karein, aur kab turant rukna hai:
+https://www.promedicoz.in/blog/exercise-during-pregnancy-safe-workouts-warning-signs-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 36
+🏃 Bachchon ko roz kitna khelna chahiye aur screen kitni? Umar ke hisaab se WHO ki salah:
+https://www.promedicoz.in/blog/children-physical-activity-how-much-play-screen-time-by-age-guide?utm_source=whatsapp&utm_medium=channel
+
 ---
 
-After day 32: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 36: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

@@ -47,6 +47,7 @@ export const WEIGHT_ARTICLE_SLUGS = new Set([
   'strength-training-for-beginners-muscle-health-at-home-guide',
   'poor-sleep-and-weight-gain-why-short-sleep-makes-you-hungrier-guide',
   'underweight-adults-low-bmi-how-to-gain-weight-healthily-guide',
+  'exercise-with-diabetes-high-bp-heart-disease-safe-guide',
 ]);
 export const VACCINE_PATH = '/tools/vaccination-schedule';
 export const vaccinePath = (lang) => (lang === 'hi' ? `${VACCINE_PATH}/hi` : VACCINE_PATH);
