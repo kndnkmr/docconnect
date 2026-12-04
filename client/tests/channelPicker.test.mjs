@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { pickNext, buildText, usedOf, searchArticles, seedItems, hasEnglish, newestFirst, tipKey, articleKey, asArticleItem } from '../src/pages/admin/channelPicker.js';
 import { TIPS } from '../src/pages/admin/whatsappTips.js';
-import { articleMeta } from '../src/pages/blog/blogMeta.js';
+import { articles as articleMeta } from '../src/pages/blog/blogData.js';
 const tips = [
   { day: 1, text: 'Tip one', path: '/blog/a', slug: 'a' },
   { day: 2, text: 'Tip two (tool)', path: '/tools/x', slug: '' },
