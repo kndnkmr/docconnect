@@ -470,4 +470,9 @@ export const titlesHi = {
   "cold-shower-hot-bath-bathing-habits-what-is-healthy-guide": "Thande Paani Se Nahaana, Garam Paani Aur Roz Ka Snan: Kya Sach Mein Healthy Hai",
   "probiotics-curd-dahi-do-you-need-probiotic-supplements-guide": "Probiotic, Dahi Aur Gut Health: Kya Aapko Probiotic Supplement Chahiye?",
   "night-shift-work-health-sleep-eating-staying-healthy-guide": "Night Shift Ka Kaam: Neend, Dil Aur Sehat Ko Kaise Surakshit Rakhein",
+  "paracetamol-dolo-crocin-safe-dose-liver-common-mistakes-guide": "Paracetamol (Dolo, Crocin): Surakshit Matra, Liver Ka Khatra Aur Aam Galtiyan",
+  "painkillers-ibuprofen-diclofenac-nsaids-risks-safe-use-guide": "Dard Ki Dawaiyan (Ibuprofen, Diclofenac, Aspirin): Khatre Aur Surakshit Istemaal",
+  "acidity-tablets-ppi-pantoprazole-omeprazole-long-term-use-guide": "Acidity Ki Goliyan (Pantoprazole, Omeprazole): Kya Lambe Samay Tak Lena Surakshit Hai?",
+  "best-time-to-exercise-empty-stomach-water-during-workout-guide": "Exercise Ka Sabse Achha Samay: Subah Ya Shaam, Khaali Pet Aur Workout Ke Dauran Paani",
+  "hookah-shisha-waterpipe-smoking-health-risks-myths-guide": "Hookah (Shisha): Sehat Ke Khatre, Myth Aur Yeh Surakshit Kash Kyun Nahi Hai",
 };

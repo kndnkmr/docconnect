@@ -60373,5 +60373,2058 @@ export const articles = [
         "text": "Raat mein kaam karte hain aur hamesha thake rehte hain? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "paracetamol-dolo-crocin-safe-dose-liver-common-mistakes-guide",
+    "title": "Paracetamol (Dolo, Crocin): Safe Dose, Liver Risk and Common Mistakes",
+    "description": "Safe adult paracetamol dose, the gap between doses, hidden paracetamol in cold medicines, liver risk with alcohol, and when fever needs a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Paracetamol, sold as Dolo, Crocin, Calpol and many other names, is the most used medicine in Indian homes. It is safe when used correctly, and it is also one of the commonest causes of **serious liver injury** when taken wrongly. This guide explains **the safe adult dose**, **hidden paracetamol in other medicines**, **who needs extra care**, and **when a fever needs a doctor, not another tablet**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For an adult over 50 kg, the usual dose is **500 mg to 1 g every 4 to 6 hours**, and the total must **never go above 4 g in 24 hours**. With a 650 mg tablet, that means **no more than 6 tablets in a day**, and many doctors advise staying lower. **Lower limits apply** if you weigh 50 kg or less, drink alcohol regularly, have liver disease, are malnourished or elderly, so ask your doctor. Many **cold, flu and pain products already contain paracetamol**, so check labels to avoid double dosing. An overdose can cause liver damage **even if you feel fine at first**. **Taking more than the maximum, or a child or adult who has swallowed too many tablets, needs a hospital now.** For a **child, the dose depends on weight**, so use only the dose your doctor or the label gives for that weight."
+      },
+      {
+        "type": "heading",
+        "text": "The Safe Way to Use It"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Point",
+          "What to do",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Dose for most adults",
+            "500 mg to 1 g at a time",
+            "More does not work better, only harms the liver"
+          ],
+          [
+            "Gap between doses",
+            "At least 4 to 6 hours",
+            "Gives the liver time to clear the last dose"
+          ],
+          [
+            "Daily maximum",
+            "4 g in 24 hours. Lower if you are under 50 kg or at risk",
+            "Tablets: eight 500 mg or six 650 mg tablets is the ceiling"
+          ],
+          [
+            "How long",
+            "Fever: a few days. Pain: up to a few days",
+            "If you need it longer, find out why"
+          ],
+          [
+            "With or without food",
+            "Either is fine",
+            "It does not usually upset the stomach"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hidden Paracetamol"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Cold and flu tablets and syrups** (read the ingredient list on each pack)",
+          "**Combined painkillers** such as ibuprofen plus paracetamol tablets",
+          "**Prescription pain and fever medicines** that list paracetamol or acetaminophen",
+          "**Count everything** you take in the day, not just the tablet named Dolo or Crocin",
+          "**Write down the time** of each dose if several people are looking after a sick person",
+          "**Do not use two paracetamol brands together,** because they are the same medicine"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Needs Extra Care"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Regular alcohol drinkers",
+            "Alcohol makes liver injury from paracetamol more likely",
+            "Use a lower dose and ask a doctor"
+          ],
+          [
+            "Liver disease or hepatitis",
+            "The liver clears paracetamol more slowly",
+            "Use only on a doctor's advice"
+          ],
+          [
+            "Weight 50 kg or less, malnourished, elderly",
+            "Smaller body and fewer liver reserves",
+            "Use a lower daily total"
+          ],
+          [
+            "Long fasting or poor eating",
+            "Low reserves of a protective substance in the liver",
+            "Eat and drink while unwell"
+          ],
+          [
+            "Children",
+            "Dose depends on weight and age",
+            "Use the weight-based dose from your doctor or the label, and never an adult tablet"
+          ],
+          [
+            "Pregnancy",
+            "Often the preferred pain and fever medicine",
+            "Use the lowest dose for the shortest time and ask your doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When Fever Needs More Than Paracetamol"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fever beyond 3 days** or fever that returns",
+          "**Dengue, malaria or typhoid season:** do not self-treat for long. Paracetamol is the usual medicine for pain and fever in suspected dengue, but get tested and avoid ibuprofen or aspirin",
+          "**Fever with rash, stiff neck, severe headache, breathlessness or confusion**",
+          "**A baby under 3 months with any fever**",
+          "**Fever in someone with weak immunity,** heart or kidney disease",
+          "**Tablets alone do not treat the cause.** They only bring the temperature down"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Paracetamol is totally safe, so extra is fine.\"",
+            "Too much damages the liver, sometimes silently for 1 to 2 days"
+          ],
+          [
+            "\"If fever returns, take another tablet straight away.\"",
+            "Wait for the full gap. If it keeps returning, see a doctor"
+          ],
+          [
+            "\"Dolo and Crocin are different medicines.\"",
+            "Both are paracetamol. They are the same drug"
+          ],
+          [
+            "\"I feel fine after taking extra, so no harm.\"",
+            "Liver damage from an overdose can appear a day or two later"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Mild fever or pain for a day or two, using the correct dose",
+            "Rest, fluids and paracetamol within the daily limit"
+          ],
+          [
+            "🟡 See a doctor",
+            "Fever beyond 3 days, needing paracetamol every day, liver disease, regular alcohol, pregnancy, or you are unsure about the dose",
+            "Book a consultation"
+          ],
+          [
+            "🔴 Urgent",
+            "More than the daily maximum taken, accidental swallowing by a child, yellow eyes or skin, dark urine, vomiting, or severe belly pain after taking it",
+            "Go to a hospital emergency now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your fever or pain, tell you the right dose for your weight and health, and decide whether tests are needed. (See our guides on taking medicines safely at home, generic vs branded medicines, dengue, and using antibiotics wisely.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS and hospital pharmacy paracetamol dosing guidance, MSF clinical guidelines, NCBI dosing tables, reviews of paracetamol hepatotoxicity (PubMed)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure of the right dose or the fever will not settle? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Paracetamol, jo Dolo, Crocin, Calpol aur kai naamon se bikta hai, Indian gharon mein sabse zyada istemaal hone wali dawai hai. Sahi tareeke se lene par yeh surakshit hai, aur galat tareeke se lene par yeh **liver ki gambhir chot** ke sabse aam kaaranon mein se ek hai. Is guide mein hai **adults ke liye surakshit matra**, **doosri dawaiyon mein chhupa paracetamol**, **kise zyada savdhani chahiye**, aur **kab bukhar ko doctor chahiye, ek aur goli nahi**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "50 kg se zyada wazan wale adult ke liye aam matra **500 mg se 1 g har 4 se 6 ghante** hai, aur kul matra **24 ghante mein 4 g se kabhi zyada nahi** honi chahiye. 650 mg ki goli mein iska matlab hai **ek din mein 6 se zyada goliyan nahi**, aur kai doctor isse kam rakhne ko kehte hain. Agar aapka wazan **50 kg ya usse kam hai, niyamit sharab peete hain, liver ki beemari hai, kuposhan ya bujurg hain** to **kam seema lagu hoti hai**, doctor se poochhein. Bahut si **sardi, flu aur dard ki dawaiyon mein pehle se paracetamol hota hai**, isliye label dekhein taaki do baar na len. Overdose se **shuru mein theek lagne par bhi** liver ko nuksaan ho sakta hai. **Maximum se zyada li gayi ho, ya bachche ya adult ne bahut goliyan nigal li hon to turant aspataal jayein.** **Bachche ke liye matra wazan par nirbhar karti hai**, isliye sirf wahi matra dein jo doctor ya label us wazan ke liye batata hai."
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Tareeke Se Kaise Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Baat",
+          "Kya karein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Zyadaatar adults ke liye matra",
+            "Ek baar mein 500 mg se 1 g",
+            "Zyada lene se behtar kaam nahi karti, sirf liver ko nuksaan hota hai"
+          ],
+          [
+            "Do matra ke beech gap",
+            "Kam se kam 4 se 6 ghante",
+            "Liver ko pichhli matra saaf karne ka samay milta hai"
+          ],
+          [
+            "Roz ki seema",
+            "24 ghante mein 4 g. 50 kg se kam ya jokhim hone par kam",
+            "Goli mein: 500 mg ki aath ya 650 mg ki chhe goliyan upar ki seema hai"
+          ],
+          [
+            "Kitne din",
+            "Bukhar: kuch din. Dard: kuch din tak",
+            "Zyada din zaroorat ho to wajah dhoondhein"
+          ],
+          [
+            "Khaane ke saath ya bina",
+            "Dono theek hain",
+            "Aam taur par pet kharab nahi karti"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chhupa Hua Paracetamol"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sardi aur flu ki goli aur syrup** (har pack par ingredient list dekhein)",
+          "**Mili hui dard ki dawaiyan** jaise ibuprofen aur paracetamol ki goliyan",
+          "**Doctor ki likhi dard aur bukhar ki dawaiyan** jinmein paracetamol ya acetaminophen likha ho",
+          "**Din bhar ka sab ginein,** sirf Dolo ya Crocin naam ki goli nahi",
+          "**Har matra ka samay likhein** agar kai log bimaar vyakti ki dekhbhal kar rahe hon",
+          "**Do alag brand ka paracetamol saath na lein,** kyunki woh ek hi dawai hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Zyada Savdhani Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samooh",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Niyamit sharab peene wale",
+            "Sharab paracetamol se liver ki chot ki sambhavna badhati hai",
+            "Kam matra lein aur doctor se poochhein"
+          ],
+          [
+            "Liver ki beemari ya hepatitis",
+            "Liver paracetamol ko dheere saaf karta hai",
+            "Sirf doctor ki salah par lein"
+          ],
+          [
+            "50 kg ya kam wazan, kuposhan, bujurg",
+            "Chhota sharir aur liver ka kam bhandar",
+            "Roz ka kul kam rakhein"
+          ],
+          [
+            "Lambe samay tak bhookhe rehna ya kam khaana",
+            "Liver mein surakshak padarth ka bhandar kam hota hai",
+            "Bimaari mein khaayein aur piyein"
+          ],
+          [
+            "Bachche",
+            "Matra wazan aur umar par nirbhar",
+            "Doctor ya label ki wazan wali matra dein, adult goli kabhi nahi"
+          ],
+          [
+            "Pregnancy",
+            "Dard aur bukhar ke liye aksar pasandeeda dawai",
+            "Sabse kam matra, sabse kam samay ke liye aur doctor se poochhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kab Bukhar Ko Paracetamol Se Zyada Chahiye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**3 din se zyada bukhar** ya bukhar jo lautta rahe",
+          "**Dengue, malaria ya typhoid ka mausam:** lambe samay tak khud ilaaj na karein. Dengue ke shak mein dard aur bukhar ke liye aam taur par paracetamol hi dawai hai, par jaanch karwayein aur ibuprofen ya aspirin se bachein",
+          "**Bukhar ke saath daane, gardan akdi, tez sir dard, saans phoolna ya uljhan**",
+          "**3 mahine se chhote baby ko koi bhi bukhar**",
+          "**Kamzor immunity,** dil ya kidney ki beemari wale ko bukhar",
+          "**Goliyan akeli wajah ka ilaaj nahi karti.** Woh sirf taapmaan kam karti hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Paracetamol bilkul surakshit hai, zyada bhi chalegi.\"",
+            "Zyada se liver ko nuksaan hota hai, kabhi-kabhi 1 se 2 din chupchap"
+          ],
+          [
+            "\"Bukhar lautey to turant ek aur goli lo.\"",
+            "Poore gap ka intezaar karein. Baar-baar lautey to doctor se milein"
+          ],
+          [
+            "\"Dolo aur Crocin alag dawaiyan hain.\"",
+            "Dono paracetamol hain. Yeh ek hi dawai hai"
+          ],
+          [
+            "\"Zyada lene ke baad theek lag raha hai to koi nuksaan nahi.\"",
+            "Overdose se liver ki chot ek-do din baad dikh sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Ek-do din ka halka bukhar ya dard, sahi matra le rahe hain",
+            "Aaram, fluids aur roz ki seema ke andar paracetamol"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "3 din se zyada bukhar, roz paracetamol ki zaroorat, liver ki beemari, niyamit sharab, pregnancy, ya matra ke bare mein pata nahi",
+            "Consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Roz ki seema se zyada li, bachche ne galti se nigal li, peeli aankhein ya twacha, gehra peshab, ulti, ya lene ke baad tez pet dard",
+            "Abhi aspataal ke emergency mein jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka bukhar ya dard dekh sakti hai, aapke wazan aur sehat ke hisaab se sahi matra bata sakti hai, aur tay kar sakti hai ki test chahiye ya nahi. (Hamare ghar par dawaiyan surakshit tareeke se lene, generic vs branded dawaiyan, dengue, aur antibiotic samajhdaari se lene par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS and hospital pharmacy paracetamol dosing guidance, MSF clinical guidelines, NCBI dosing tables, reviews of paracetamol hepatotoxicity (PubMed)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Sahi matra ka pata nahi ya bukhar theek nahi ho raha? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "painkillers-ibuprofen-diclofenac-nsaids-risks-safe-use-guide",
+    "title": "Painkillers (Ibuprofen, Diclofenac, Aspirin): Risks and How to Use Them Safely",
+    "description": "Combiflam, ibuprofen and diclofenac can harm the stomach, kidneys, BP and heart. Who should avoid them, why dengue is a special case, and safer ways to ease pain.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🩹",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many of us pop a pain tablet for a headache, back pain, period cramps or a swollen knee without a second thought. The most common ones, **ibuprofen, diclofenac, naproxen, aspirin and combinations like Combiflam**, belong to a family called **NSAIDs**. They work well, but they are not harmless. This guide explains **what NSAIDs can do to the body**, **who should avoid them**, **why they must be avoided in dengue**, and **safer ways to manage pain**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "NSAIDs can cause **stomach ulcers and bleeding, kidney injury, a rise in BP, and a higher risk of heart attack and stroke**, especially at high doses or with long use. The stomach bleeding risk is **highest in the first week** of use. Use **the lowest dose for the shortest time**, with food, and do not combine two NSAIDs. **Avoid them if you have a stomach ulcer, kidney disease, heart disease, uncontrolled BP, or are in the last 3 months of pregnancy**, unless your doctor says otherwise. **In dengue or suspected dengue, do not take ibuprofen, diclofenac or aspirin,** because they raise the risk of bleeding. **Black stools, vomiting blood, severe belly pain, passing much less urine, or chest pain** after taking a painkiller needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "What NSAIDs Can Do"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Organ",
+          "Possible problem",
+          "Who is at higher risk"
+        ],
+        "rows": [
+          [
+            "Stomach and gut",
+            "Gastritis, ulcers, bleeding",
+            "Older people, past ulcer, alcohol, steroids, blood thinners, long use"
+          ],
+          [
+            "Kidneys",
+            "Reduced kidney function, fluid retention",
+            "Kidney disease, diabetes, dehydration, older people, diuretics"
+          ],
+          [
+            "Blood pressure",
+            "Can raise BP and blunt BP medicines",
+            "Anyone with high BP"
+          ],
+          [
+            "Heart and brain",
+            "Higher risk of heart attack and stroke, even in the first weeks",
+            "Heart disease, diabetes, high doses"
+          ],
+          [
+            "Asthma",
+            "Can trigger wheeze in some people",
+            "People whose asthma is worsened by aspirin"
+          ],
+          [
+            "Pregnancy",
+            "Late use can affect the baby's heart and kidneys",
+            "Avoid in the last 3 months, and use only on advice earlier"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Dengue Rule"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**In dengue, platelets fall and bleeding risk goes up.** NSAIDs make bleeding more likely",
+          "**Use paracetamol for fever and body pain** within the daily limit, and get a blood test if fever lasts more than 2 to 3 days in dengue season",
+          "**Several Indian health authorities have warned** chemists against selling these medicines over the counter during dengue outbreaks",
+          "**Avoid aspirin in children and teenagers with fever,** because of a rare serious illness called Reye syndrome",
+          "**Watch for warning signs:** bleeding gums, black stools, severe belly pain, repeated vomiting, drowsiness. Go to hospital at once"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Using an NSAID Safely, When You Truly Need One"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check you can take it:** no ulcer, kidney disease, heart disease, uncontrolled BP, pregnancy or dengue",
+          "**Take the lowest dose with food or milk,** and drink water",
+          "**Use it for the shortest time,** usually a few days, and not for weeks without advice",
+          "**Do not combine two NSAIDs** (for example Combiflam with diclofenac), and avoid alcohol",
+          "**Tell your doctor** if you take blood thinners, steroids, BP medicines or diuretics, because they interact",
+          "**Stop and seek help** for black stools, vomiting, swelling of the feet, or very little urine"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safer Ways to Ease Pain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pain",
+          "Try first",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Muscle or joint pain",
+            "Rest, heat or cold pack, gentle movement, physiotherapy",
+            "A diclofenac gel on the skin gives less drug to the body than a tablet"
+          ],
+          [
+            "Headache",
+            "Water, sleep, a dark quiet room, paracetamol within the limit",
+            "Frequent use can cause rebound headaches"
+          ],
+          [
+            "Period pain",
+            "A hot pack, light exercise, and an NSAID only if you can take it",
+            "Heavy or very painful periods need a doctor"
+          ],
+          [
+            "Back or knee pain",
+            "Activity, physiotherapy, weight care",
+            "Long-term tablets are not a fix"
+          ],
+          [
+            "Toothache",
+            "See a dentist soon",
+            "A painkiller only buys time"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A strong painkiller is the quickest cure.\"",
+            "It hides the pain. The cause still needs treatment"
+          ],
+          [
+            "\"Taking it with food makes it fully safe.\"",
+            "Food helps the stomach a little, but kidney and heart risks remain"
+          ],
+          [
+            "\"Gels and sprays are risk free.\"",
+            "They are safer than tablets, but heavy use over large areas can still be absorbed"
+          ],
+          [
+            "\"Painkillers I buy without a prescription cannot be harmful.\"",
+            "They are the drugs behind many stomach bleeds and kidney problems"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Healthy adult with an occasional mild pain",
+            "Non-drug measures first, a short NSAID course only if you can take it"
+          ],
+          [
+            "🟡 See a doctor",
+            "Pain lasting more than a week, needing tablets daily, kidney, heart, stomach or BP problems, pregnancy, or taking blood thinners or steroids",
+            "Book a consultation. The cause needs checking"
+          ],
+          [
+            "🔴 Urgent",
+            "Black stools, vomiting blood, severe belly pain, chest pain, swelling or very little urine, or bleeding in suspected dengue",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can find the cause of your pain, check whether an NSAID is safe for you, and suggest alternatives. (See our guides on paracetamol, back pain, knee pain, dengue, and taking medicines safely.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (US FDA and DailyMed NSAID safety labelling, Asia-Pacific recommendations on NSAIDs in hypertension, cardiovascular, renal and GI disease (PubMed), dengue advisories on NSAIDs). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Taking painkillers often or have BP, kidney or stomach problems? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Hum mein se bahut se log sir dard, kamar dard, period ke dard ya sujhe ghutne ke liye bina soche dard ki goli kha lete hain. Sabse aam, **ibuprofen, diclofenac, naproxen, aspirin aur Combiflam jaisi milaavat**, **NSAID** naam ke parivaar se hain. Yeh achhi tarah kaam karti hain, par nirdosh nahi. Is guide mein hai **NSAID sharir par kya kar sakti hain**, **kise inse bachna chahiye**, **dengue mein inse kyun bachna chahiye**, aur **dard sambhalne ke surakshit tareeke**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "NSAID **pet ke ulcer aur khoon behna, kidney ko chot, BP badhna, aur dil ke daure aur stroke ka zyada khatra** la sakti hain, khaaskar zyada matra ya lambe istemaal se. Pet se khoon behne ka khatra **istemaal ke pehle hafte mein sabse zyada** hota hai. **Sabse kam matra sabse kam samay ke liye** lein, khaane ke saath, aur do NSAID ek saath na lein. **Pet ka ulcer, kidney ki beemari, dil ki beemari, anyantrit BP ho ya pregnancy ke aakhri 3 mahine hon to inse bachein**, jab tak doctor aur kuch na kahe. **Dengue ya dengue ke shak mein ibuprofen, diclofenac ya aspirin na lein,** kyunki inse khoon behne ka khatra badhta hai. Dard ki dawai ke baad **kaali potty, khoon ki ulti, tez pet dard, peshab bahut kam aana ya seene mein dard** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "NSAID Kya Kar Sakti Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Ang",
+          "Sambhavit samasya",
+          "Kise zyada khatra"
+        ],
+        "rows": [
+          [
+            "Pet aur aant",
+            "Gastritis, ulcer, khoon behna",
+            "Bujurg, pehle ulcer, sharab, steroid, blood thinner, lamba istemaal"
+          ],
+          [
+            "Kidney",
+            "Kidney ka kaam kam hona, paani rukna",
+            "Kidney ki beemari, diabetes, paani ki kami, bujurg, diuretic"
+          ],
+          [
+            "Blood pressure",
+            "BP badha sakti hain aur BP ki dawai ka asar kam kar sakti hain",
+            "High BP wale sab"
+          ],
+          [
+            "Dil aur dimaag",
+            "Dil ke daure aur stroke ka zyada khatra, pehle hafton mein bhi",
+            "Dil ki beemari, diabetes, zyada matra"
+          ],
+          [
+            "Asthma",
+            "Kuch logon mein seeti la sakti hain",
+            "Jinka asthma aspirin se badhta hai"
+          ],
+          [
+            "Pregnancy",
+            "Der se istemaal baby ke dil aur kidney ko prabhavit kar sakta hai",
+            "Aakhri 3 mahine mein na lein, pehle sirf salah par"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Dengue Ka Niyam"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dengue mein platelet girte hain aur khoon behne ka khatra badhta hai.** NSAID se khoon behne ki sambhavna badhti hai",
+          "**Bukhar aur badan dard ke liye paracetamol** roz ki seema ke andar lein, aur dengue ke mausam mein bukhar 2 se 3 din se zyada ho to blood test karwayein",
+          "**Kai Indian swasthya adhikariyon ne** dengue ke prakop mein chemists ko yeh dawaiyan bina parchi bechne se chetavani di hai",
+          "**Bukhar mein bachchon aur teenagers ko aspirin na dein,** kyunki Reye syndrome naam ki dulabh gambhir beemari hoti hai",
+          "**Chetavani ke sanket dekhein:** masoodon se khoon, kaali potty, tez pet dard, baar-baar ulti, sustee. Turant aspataal jayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zaroorat Ho To NSAID Surakshit Tareeke Se"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Dekhein ki aap le sakte hain:** ulcer, kidney ya dil ki beemari, anyantrit BP, pregnancy ya dengue nahi",
+          "**Khaane ya doodh ke saath sabse kam matra lein** aur paani piyein",
+          "**Sabse kam samay ke liye lein,** aam taur par kuch din, aur salah ke bina hafton tak nahi",
+          "**Do NSAID saath na lein** (jaise Combiflam ke saath diclofenac), aur sharab se bachein",
+          "**Doctor ko batayein** agar aap blood thinner, steroid, BP ki dawai ya diuretic lete hain, kyunki inka asar takrata hai",
+          "**Rukein aur madad lein** kaali potty, ulti, pairon mein sujan, ya bahut kam peshab hone par"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Dard Sambhalne Ke Surakshit Tareeke"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Dard",
+          "Pehle yeh aazmayein",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Masal ya jodon ka dard",
+            "Aaram, garam ya thanda sek, halki harkat, physiotherapy",
+            "Twacha par diclofenac gel goli se kam dawai sharir mein pahunchata hai"
+          ],
+          [
+            "Sir dard",
+            "Paani, neend, andhera shaant kamra, seema ke andar paracetamol",
+            "Baar-baar istemaal se rebound sir dard ho sakta hai"
+          ],
+          [
+            "Period ka dard",
+            "Garam sek, halki exercise, aur NSAID sirf agar aap le sakte hain",
+            "Zyada ya bahut dardnaak period mein doctor se milein"
+          ],
+          [
+            "Kamar ya ghutne ka dard",
+            "Activity, physiotherapy, wazan ki dekhbhal",
+            "Lambe samay ki goliyan ilaaj nahi hain"
+          ],
+          [
+            "Daant dard",
+            "Jaldi dentist ko dikhayein",
+            "Dard ki goli bas samay deti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Tez dard ki goli sabse jaldi ilaaj hai.\"",
+            "Yeh dard chhupati hai. Wajah ka ilaaj abhi bhi chahiye"
+          ],
+          [
+            "\"Khaane ke saath lene se poori tarah surakshit.\"",
+            "Khaane se pet ko thodi madad milti hai, par kidney aur dil ke khatre rehte hain"
+          ],
+          [
+            "\"Gel aur spray mein koi jokhim nahi.\"",
+            "Yeh goliyon se surakshit hain, par badi jagah par zyada istemaal se bhi sharir mein jaa sakte hain"
+          ],
+          [
+            "\"Bina parchi ki dard ki dawai nuksaan nahi kar sakti.\"",
+            "Pet se khoon behne aur kidney ki kai samasyaon ke peeche yahi dawaiyan hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Swasth adult ko kabhi-kabhi halka dard",
+            "Pehle bina dawai ke upay, NSAID ka chhota course sirf agar aap le sakte hain"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Ek hafte se zyada dard, roz goliyon ki zaroorat, kidney, dil, pet ya BP ki samasya, pregnancy, ya blood thinner ya steroid le rahe hain",
+            "Consultation lein. Wajah ki jaanch zaroori hai"
+          ],
+          [
+            "🔴 Turant",
+            "Kaali potty, khoon ki ulti, tez pet dard, seene mein dard, sujan ya bahut kam peshab, ya dengue ke shak mein khoon behna",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke dard ki wajah dhoondh sakti hai, dekh sakti hai ki NSAID aapke liye surakshit hai ya nahi, aur vikalp suggest kar sakti hai. (Hamare paracetamol, kamar dard, ghutne ke dard, dengue, aur dawaiyan surakshit tareeke se lene par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (US FDA and DailyMed NSAID safety labelling, Asia-Pacific recommendations on NSAIDs in hypertension, cardiovascular, renal and GI disease (PubMed), dengue advisories on NSAIDs) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Dard ki dawai aksar lete hain ya BP, kidney, pet ki samasya hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "acidity-tablets-ppi-pantoprazole-omeprazole-long-term-use-guide",
+    "title": "Acidity Tablets (Pantoprazole, Omeprazole): Are They Safe for Long-Term Use?",
+    "description": "Pantoprazole and omeprazole explained: when you truly need them, how to take them, long-term concerns, how to stop safely, and warning signs not to ignore.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Gas ki goli\" such as pantoprazole, omeprazole, esomeprazole and rabeprazole are among the most prescribed and most bought medicines in India. Many people take them for months or years without a clear plan. These medicines belong to a group called **proton pump inhibitors (PPIs)**. This guide explains **when they are truly needed**, **how to take them**, **what worries researchers about long-term use**, **how to stop safely**, and **the warning signs that mean you need tests, not another tablet**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "PPIs are **very effective** for reflux with oesophagus damage, stomach and duodenal ulcers, H. pylori treatment, and for protecting the stomach in people on certain painkillers or blood thinners. For **mild or occasional acidity**, lifestyle changes and short courses are often enough. Long-term use has been **linked in observational studies** to low vitamin B12 and magnesium, bone fractures, some infections and kidney problems. These links show an **association, not proven cause**, but doctors advise using the **lowest dose for the shortest time that works** and reviewing it regularly. **Do not stop a long course suddenly**, since acidity can rebound, so ask your doctor how to taper. **Trouble swallowing, vomiting blood, black stools, weight loss without trying, repeated vomiting or anaemia** needs a doctor and tests now."
+      },
+      {
+        "type": "heading",
+        "text": "When PPIs Are Truly Needed"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "Role of PPI",
+          "Usual length"
+        ],
+        "rows": [
+          [
+            "Reflux with inflamed or damaged food pipe",
+            "Heals the damage and prevents it returning",
+            "Weeks, then often long-term at the lowest dose"
+          ],
+          [
+            "Stomach or duodenal ulcer",
+            "Heals the ulcer",
+            "4 to 8 weeks"
+          ],
+          [
+            "H. pylori infection",
+            "Part of a combination treatment",
+            "About 2 weeks"
+          ],
+          [
+            "High risk of bleeding while on aspirin, NSAIDs or blood thinners",
+            "Protects the stomach lining",
+            "As long as the risk stays"
+          ],
+          [
+            "Mild heartburn or occasional acidity",
+            "Short course may help",
+            "2 to 4 weeks, then review"
+          ],
+          [
+            "Bloating or \"gas\" without reflux",
+            "Often not helpful",
+            "Look for the real cause"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Take Them"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Take it once daily, 30 to 60 minutes before breakfast,** on an empty stomach. That is when it works best",
+          "**Swallow the tablet whole,** do not crush it",
+          "**Do not take extra tablets** when acidity flares. Use lifestyle steps or ask your doctor",
+          "**Note the reason and the date** you started, and the review date your doctor suggests",
+          "**Do not keep a strip \"just in case\" for years.** Ask whether you still need it"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Worries Doctors About Long-Term Use"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Concern",
+          "What research shows",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Low vitamin B12 and magnesium",
+            "Seen more with long use. Low magnesium can cause cramps and rhythm problems",
+            "Blood tests once a year if you take it long-term"
+          ],
+          [
+            "Bone fractures",
+            "Observational link, mainly with high doses over years",
+            "Keep calcium, vitamin D and activity good"
+          ],
+          [
+            "Gut infections and pneumonia",
+            "Less stomach acid may let some germs survive",
+            "Use only when needed"
+          ],
+          [
+            "Kidney problems",
+            "Observational link. Cause not proven",
+            "Check kidney function as advised"
+          ],
+          [
+            "Acid rebound on stopping",
+            "Symptoms can return worse for a few weeks",
+            "Taper slowly with advice, do not stop abruptly"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Reduce Acidity Without More Tablets"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat smaller meals** and avoid lying down for 2 to 3 hours after eating",
+          "**Raise the head end of the bed** by about 15 cm if night reflux troubles you",
+          "**Cut the triggers you notice:** very spicy or oily food, large late dinners, tobacco, alcohol, and too much tea, coffee or cola",
+          "**Lose a little weight** if overweight. Belly fat pushes acid up",
+          "**Do not take painkillers like ibuprofen or diclofenac** on an empty stomach, and avoid them if you can",
+          "**Manage stress and sleep.** Both affect acidity"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Stop Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Talk to your doctor first.** Check that you no longer have a strong reason to take it",
+          "**Step down slowly:** a lower dose, or a tablet every second day, for a few weeks",
+          "**Use short-term helpers** for flare-ups, such as an antacid or another type of acid reducer, as your doctor advises",
+          "**Keep the lifestyle changes** going so symptoms do not bounce back",
+          "**Come back** if alarm symptoms or frequent flares appear"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Acidity tablets are harmless, so I can take them for life.\"",
+            "They are safe for many people but need a reason and regular review"
+          ],
+          [
+            "\"A PPI will cure the cause of my acidity.\"",
+            "It reduces acid. Lifestyle and the underlying cause still need care"
+          ],
+          [
+            "\"If I stop, my acidity will always get worse.\"",
+            "A short rebound is common, but most people settle with a slow taper"
+          ],
+          [
+            "\"Burning in the chest is always acidity.\"",
+            "Heart pain can feel like acidity. Chest pain with sweating or breathlessness needs urgent care"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Occasional acidity, linked to a heavy meal",
+            "Smaller meals, avoid lying down after eating, short antacid use"
+          ],
+          [
+            "🟡 See a doctor",
+            "Acidity more than twice a week, taking a PPI for more than 8 weeks without review, over 45 with new symptoms, or you want to stop a long course",
+            "Book a consultation. Tests may include blood tests or an endoscopy"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain with sweating, vomiting blood, black stools, trouble swallowing, severe belly pain, or sudden unexplained weight loss",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review why you started the tablet, whether you still need it, and how to taper, and can arrange tests if alarm signs are present. (See our guides on acidity and heartburn, GERD, gastritis, bloating, and endoscopy.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Gastroenterological Association best practice advice on long-term PPI use and de-prescribing (2017, 2022), systematic reviews of PPI adverse effects (PubMed)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Taking acidity tablets for months? Consult a general physician online from home to review them."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Gas ki goli\" jaise pantoprazole, omeprazole, esomeprazole aur rabeprazole India mein sabse zyada likhi aur kharidi jaane wali dawaiyon mein hain. Bahut se log inhe bina saaf plan ke mahino ya saalon tak lete hain. Yeh dawaiyan **proton pump inhibitors (PPI)** naam ke samooh ki hain. Is guide mein hai **inki sach mein kab zaroorat hai**, **kaise lein**, **lambe istemaal par shodhkartaon ko kya chinta hai**, **surakshit tareeke se kaise rokein**, aur **kaun se sanket matlab test chahiye, ek aur goli nahi**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "PPI **bahut asardaar** hain un reflux mein jismein khaane ki nali ko chot ho, pet aur duodenum ke ulcer, H. pylori ke ilaaj, aur kuch dard ki dawaiyon ya blood thinner par chal rahe logon ke pet ki suraksha ke liye. **Halki ya kabhi-kabhi ki acidity** mein aam taur par jeevanshaili ke badlav aur chhote course kaafi hote hain. Lambe istemaal ko **observational studies mein** vitamin B12 aur magnesium ki kami, haddi toot-ne, kuch infection aur kidney ki samasyaon se joda gaya hai. Yeh **sambandh dikhate hain, saabit kaaran nahi**, par doctor **jo kaam kare woh sabse kam matra sabse kam samay ke liye** aur niyamit samiksha ki salah dete hain. **Lamba course achanak na rokein**, kyunki acidity wapas badh sakti hai, isliye doctor se poochhein ki dheere-dheere kaise kam karein. **Nigalne mein dikkat, khoon ki ulti, kaali potty, bina koshish wazan ghatna, baar-baar ulti ya khoon ki kami** ho to abhi doctor se milein aur jaanch karwayein."
+      },
+      {
+        "type": "heading",
+        "text": "PPI Ki Sach Mein Kab Zaroorat Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "PPI ki bhoomika",
+          "Aam avadhi"
+        ],
+        "rows": [
+          [
+            "Khaane ki nali ki sujan ya chot wala reflux",
+            "Chot bharta hai aur wapas aane se rokta hai",
+            "Hafte, phir aksar sabse kam matra par lambe samay tak"
+          ],
+          [
+            "Pet ya duodenum ka ulcer",
+            "Ulcer bharta hai",
+            "4 se 8 hafte"
+          ],
+          [
+            "H. pylori infection",
+            "Milaa-jula ilaaj ka hissa",
+            "Lagbhag 2 hafte"
+          ],
+          [
+            "Aspirin, NSAID ya blood thinner par khoon behne ka zyada khatra",
+            "Pet ki parat ki raksha karta hai",
+            "Jab tak khatra rahe"
+          ],
+          [
+            "Halki jalan ya kabhi-kabhi acidity",
+            "Chhota course madad kar sakta hai",
+            "2 se 4 hafte, phir samiksha"
+          ],
+          [
+            "Reflux ke bina pet phoolna ya \"gas\"",
+            "Aksar madadgaar nahi",
+            "Asli wajah dhoondhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Din mein ek baar, breakfast se 30 se 60 minute pehle,** khaali pet lein. Tabhi yeh sabse achha kaam karti hai",
+          "**Goli poori nigalein,** kuchlein nahi",
+          "**Acidity badhne par extra goli na lein.** Jeevanshaili ke upay karein ya doctor se poochhein",
+          "**Shuru karne ka kaaran aur tareekh** likhein, aur doctor ki batayi samiksha ki tareekh",
+          "**Saalon \"kabhi kaam aaye\" strip na rakhein.** Poochhein ki kya ab bhi zaroorat hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lambe Istemaal Par Doctor Ko Kya Chinta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Chinta",
+          "Research kya dikhati hai",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Vitamin B12 aur magnesium ki kami",
+            "Lambe istemaal mein zyada dikhti hai. Magnesium ki kami se jakdan aur dhadkan ki samasya ho sakti hai",
+            "Lambe samay tak lene par saal mein ek baar blood test"
+          ],
+          [
+            "Haddi toot-na",
+            "Observational sambandh, zyadaatar saalon tak zyada matra mein",
+            "Calcium, vitamin D aur activity achhi rakhein"
+          ],
+          [
+            "Pet ke infection aur nimoniya",
+            "Kam pet ka acid kuch kitanuon ko bachne de sakta hai",
+            "Sirf zaroorat par lein"
+          ],
+          [
+            "Kidney ki samasya",
+            "Observational sambandh. Kaaran saabit nahi",
+            "Salah ke anusar kidney function check karwayein"
+          ],
+          [
+            "Rukne par acid wapas badhna",
+            "Lakshan kuch hafton ke liye zyada ho sakte hain",
+            "Salah se dheere kam karein, achanak na rokein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zyada Goliyon Ke Bina Acidity Kam Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chhote meals khaayein** aur khaane ke baad 2 se 3 ghante let na jayein",
+          "**Bistar ka sir wala hissa** lagbhag 15 cm uncha rakhein agar raat ko reflux pareshan karta hai",
+          "**Jo trigger aapko dikhein unhe kam karein:** bahut teekha ya tela khaana, der raat ka bada khaana, tambaku, sharab, aur zyada chai, coffee ya cola",
+          "**Thoda wazan kam karein** agar zyada hai. Pet ki charbi acid ko upar dhakelti hai",
+          "**Ibuprofen ya diclofenac jaisi dard ki goliyan** khaali pet na lein, aur ho sake to unse bachein",
+          "**Tanaav aur neend sambhalein.** Dono acidity ko prabhavit karte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Tareeke Se Kaise Rokein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pehle doctor se baat karein.** Dekhein ki ab aapke paas lene ka mazboot kaaran nahi bacha",
+          "**Dheere kam karein:** kam matra, ya kuch hafton tak ek din chhod kar ek goli",
+          "**Bhadakne par chhote samay ke madadgaar** jaise antacid ya doosri tarah ki acid kam karne wali dawai, doctor ki salah par",
+          "**Jeevanshaili ke badlav jaari rakhein** taaki lakshan wapas na aayein",
+          "**Wapas aayein** agar chetavani ke lakshan ya baar-baar bhadakna dikhe"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Acidity ki goliyan nirdosh hain, umr bhar le sakte hain.\"",
+            "Kai logon ke liye surakshit hain par kaaran aur niyamit samiksha chahiye"
+          ],
+          [
+            "\"PPI se meri acidity ki wajah theek ho jayegi.\"",
+            "Yeh acid kam karti hai. Jeevanshaili aur asli wajah par abhi bhi dhyan chahiye"
+          ],
+          [
+            "\"Rok diya to acidity hamesha badh jayegi.\"",
+            "Kuch samay ka rebound aam hai, par zyadaatar log dheere kam karne par theek ho jaate hain"
+          ],
+          [
+            "\"Seene mein jalan hamesha acidity hoti hai.\"",
+            "Dil ka dard acidity jaisa lag sakta hai. Pasine ya saans phoolne ke saath seene ka dard turant dekhbhal maangta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Kabhi-kabhi acidity, bhaari khaane se judi",
+            "Chhote meals, khaane ke baad na letna, antacid ka chhota istemaal"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Hafte mein do baar se zyada acidity, bina samiksha ke 8 hafte se zyada PPI, 45 se upar ke naye lakshan, ya lamba course rokna chahte hain",
+            "Consultation lein. Jaanch mein blood test ya endoscopy ho sakti hai"
+          ],
+          [
+            "🔴 Turant",
+            "Pasine ke saath seene ka dard, khoon ki ulti, kaali potty, nigalne mein dikkat, tez pet dard, ya achanak bina wajah wazan ghatna",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** dekh sakti hai ki aapne goli kyun shuru ki, ab zaroorat hai ya nahi, aur dheere kam kaise karein, aur chetavani ke sanket hon to jaanch arrange kar sakti hai. (Hamare acidity aur heartburn, GERD, gastritis, pet phoolna, aur endoscopy par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Gastroenterological Association best practice advice on long-term PPI use and de-prescribing (2017, 2022), systematic reviews of PPI adverse effects (PubMed)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Mahino se acidity ki goliyan le rahe hain? Ghar baithe general physician se online consult karein aur samiksha karwayein."
+      }
+    ]
+  },
+  {
+    "slug": "best-time-to-exercise-empty-stomach-water-during-workout-guide",
+    "title": "Best Time to Exercise: Morning or Evening, Empty Stomach and Water During a Workout",
+    "description": "Is morning or evening better for exercise? Can you work out on an empty stomach? How much water to drink, and tips for Indian heat and polluted winter air.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "⏰",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Exercise only in the morning.\" \"Never work out on an empty stomach.\" \"Drink water every few minutes.\" These rules are repeated everywhere, and some are only half true. This guide explains **what research says about the best time of day**, **whether fasted exercise is safe**, **what to eat before and after**, **how much to drink**, and **how to adjust for heat, pollution and sleep**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "The **best time to exercise is the time you will keep doing regularly.** Laboratory studies show strength and speed peak in the **late afternoon and early evening**, while morning workouts are often **easier to keep up**. Evening exercise does not harm sleep for most people, except **very hard exercise that ends within about an hour of bedtime**. **Light to moderate exercise on an empty stomach is fine for most healthy people**, but **people on insulin or diabetes tablets, pregnant women, and anyone who feels dizzy** should eat first. For water, **drink to thirst** and check that your urine is pale. **Overdrinking during long exercise can lower blood sodium and be dangerous.** **Chest pain, fainting, confusion, or stopping sweating in the heat** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Morning vs Evening"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Morning",
+          "Evening"
+        ],
+        "rows": [
+          [
+            "Strength and speed",
+            "Slightly lower, since the body is still warming up",
+            "Often at its best, late afternoon to early evening"
+          ],
+          [
+            "Habit",
+            "Easier to protect from work and family demands",
+            "Can be pushed aside by a busy day"
+          ],
+          [
+            "Sleep",
+            "No effect on sleep",
+            "Fine for most. Very hard sessions near bedtime may delay sleep"
+          ],
+          [
+            "Heat and pollution",
+            "Cooler in summer. Winter smog can be worst early",
+            "Hot in summer. Smog may ease in the afternoon in winter"
+          ],
+          [
+            "Appetite",
+            "Can reduce hunger a little for some",
+            "May help relax after work"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Exercising on an Empty Stomach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "Is it okay?",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Healthy adult, walk or light to moderate session",
+            "Yes, for most people",
+            "Have water. Eat after"
+          ],
+          [
+            "Hard or long session (over an hour)",
+            "Better to eat something light first",
+            "A banana or a few dates 30 to 60 minutes before"
+          ],
+          [
+            "Diabetes on insulin or sugar tablets",
+            "Risk of low sugar",
+            "Check sugar and eat as your doctor advises"
+          ],
+          [
+            "Pregnancy, breastfeeding",
+            "Needs regular fuel",
+            "Eat a small snack first"
+          ],
+          [
+            "Low BP, anaemia, frequent dizziness",
+            "May feel faint",
+            "Eat a little and go gently"
+          ],
+          [
+            "Weight loss as the goal",
+            "No proven advantage over a fed workout",
+            "Do whichever you can keep up"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Eat Around a Workout"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Before (1 to 3 hours):** a light meal with carbohydrate and a little protein, such as poha, a banana with curd, or toast with an egg",
+          "**Within 30 to 60 minutes before:** only a small snack, like a banana or a few dates",
+          "**After (within 1 to 2 hours):** a proper meal with protein and carbohydrate, such as dal and rice or roti, eggs, paneer or curd",
+          "**Avoid heavy, oily food** right before a workout, which causes cramps and acidity",
+          "**You do not need powders or sports drinks** for a normal 30 to 60 minute session"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Water to Drink"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Start hydrated.** Drink a glass or two of water in the 1 to 2 hours before",
+          "**Drink to thirst** during exercise, in small sips. Do not force large amounts",
+          "**Check your urine.** Pale yellow is good. Dark yellow means drink more later",
+          "**For sessions over an hour, or heavy sweating,** add salt and some sugar, such as ORS, lemon water with a pinch of salt, or coconut water",
+          "**After exercise,** replace fluid with water or buttermilk and a proper meal",
+          "**Never drink far more than thirst** in a long run or event. It can lower sodium and cause headache, nausea and confusion"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Adjusting for India"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "What to do",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Hot, humid summer",
+            "Exercise early morning or after sunset, lighter and shorter. Wear light clothes",
+            "Heat illness is a real risk"
+          ],
+          [
+            "Winter smog and high AQI",
+            "Check the AQI. On bad days walk indoors or use a mask outdoors and keep intensity low",
+            "Hard exercise in polluted air takes more of it into the lungs"
+          ],
+          [
+            "Monsoon",
+            "Choose indoor or covered spaces. Watch slippery ground",
+            "Falls and infections"
+          ],
+          [
+            "Fasting days or Ramzan",
+            "Light exercise at a time you can drink and eat, and avoid hard sessions while fasting",
+            "Dehydration and low sugar risk"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Only morning exercise counts.\"",
+            "Any time counts. Regularity matters most"
+          ],
+          [
+            "\"Exercise at night keeps you awake.\"",
+            "Moderate evening exercise is fine for most. Very hard exercise close to bed may delay sleep"
+          ],
+          [
+            "\"Fasted exercise burns much more fat.\"",
+            "Over weeks the difference in fat loss is small"
+          ],
+          [
+            "\"Drink as much water as you can while exercising.\"",
+            "Drink to thirst. Overdrinking can be harmful"
+          ],
+          [
+            "\"Sweating a lot means a better workout.\"",
+            "Sweat shows heat and fluid loss, not fat burned"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Healthy adult starting or continuing exercise",
+            "Pick a time you can repeat. Eat lightly if needed and drink to thirst"
+          ],
+          [
+            "🟡 See a doctor",
+            "Diabetes, BP or heart disease, dizziness or breathlessness on exercise, or a long break from exercise after 40",
+            "Book a consultation before hard training"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fainting, severe breathlessness, confusion, vomiting with headache, or no sweating in heat",
+            "Stop and get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your BP, sugar and heart risk and help you plan safe exercise. (See our guides on exercise for beginners, walking, exercise with diabetes or BP, running, warm-up, and how much water you need.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Systematic reviews of morning versus evening exercise and sleep (PubMed), NATA position statement on fluid replacement, 2017 update on exercise-associated hyponatraemia, WHO physical activity guidelines 2020). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Planning to start exercise with diabetes, BP or after a long break? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Exercise sirf subah karo.\" \"Khaali pet kabhi workout mat karo.\" \"Har kuch minute mein paani piyo.\" Yeh niyam har jagah dohraye jaate hain, aur kuch aadhe sach hain. Is guide mein hai **din ke sabse achhe samay par research kya kehti hai**, **kya khaali pet exercise surakshit hai**, **pehle aur baad mein kya khaayein**, **kitna paani piyein**, aur **garmi, pradushan aur neend ke hisaab se kaise badlein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Exercise ka sabse achha samay wahi hai jab aap use niyamit kar sakein.** Laboratory studies batati hain ki taakat aur raftaar **der dopahar aur shuruaati shaam** mein sabse achhi hoti hai, jabki subah ke workout aksar **jaari rakhna aasaan** hote hain. Shaam ki exercise zyadaatar logon ki neend nahi bigaadti, sirf **bahut tez exercise jo sone ke lagbhag ek ghante ke andar khatam ho** us mein dikkat ho sakti hai. **Halki se madhyam exercise khaali pet zyadaatar swasth logon ke liye theek hai**, par **insulin ya sugar ki goli lene wale, pregnant mahilayein, aur jinhe chakkar aate hain** pehle kuch khaayein. Paani ke liye **pyaas ke hisaab se piyein** aur dekhein ki peshab halka peela ho. **Lambi exercise mein zyada paani peene se khoon mein sodium kam ho sakta hai aur yeh khatarnak hai.** **Seene mein dard, behoshi, uljhan, ya garmi mein pasina band hona** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Subah Vs Shaam"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Subah",
+          "Shaam"
+        ],
+        "rows": [
+          [
+            "Taakat aur raftaar",
+            "Thodi kam, kyunki sharir abhi garam ho raha hota hai",
+            "Aksar sabse achhi, der dopahar se shuruaati shaam"
+          ],
+          [
+            "Aadat",
+            "Kaam aur parivaar ki maangon se bachana aasaan",
+            "Vyast din mein aage khisak sakti hai"
+          ],
+          [
+            "Neend",
+            "Neend par koi asar nahi",
+            "Zyadaatar ke liye theek. Sone ke paas bahut tez session neend deri kar sakta hai"
+          ],
+          [
+            "Garmi aur pradushan",
+            "Garmi mein thanda. Sardi ke smog mein shuruat sabse kharab ho sakti hai",
+            "Garmi mein garam. Sardi mein dopahar mein smog kam ho sakta hai"
+          ],
+          [
+            "Bhookh",
+            "Kuch logon mein bhookh thodi kam hoti hai",
+            "Kaam ke baad aaram dene mein madad kar sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Khaali Pet Exercise"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Kya theek hai?",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Swasth adult, walk ya halka se madhyam session",
+            "Haan, zyadaatar ke liye",
+            "Paani lein. Baad mein khaayein"
+          ],
+          [
+            "Tez ya lamba session (ek ghante se zyada)",
+            "Pehle kuch halka khana behtar",
+            "30 se 60 minute pehle ek kela ya kuch khajoor"
+          ],
+          [
+            "Insulin ya sugar ki goli par diabetes",
+            "Low sugar ka khatra",
+            "Sugar check karein aur doctor ki salah se khaayein"
+          ],
+          [
+            "Pregnancy, doodh pilana",
+            "Niyamit urja chahiye",
+            "Pehle chhota snack khaayein"
+          ],
+          [
+            "Low BP, khoon ki kami, baar-baar chakkar",
+            "Chakkar aa sakta hai",
+            "Thoda khaayein aur dheere karein"
+          ],
+          [
+            "Wazan ghatana lakshya",
+            "Khaaye hue workout se behtar hone ka saboot nahi",
+            "Jo aap jaari rakh sakein wahi karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Workout Ke Aas-Paas Kya Khaayein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle (1 se 3 ghante):** carbohydrate aur thode protein wala halka khaana, jaise poha, dahi ke saath kela, ya ande ke saath toast",
+          "**30 se 60 minute pehle:** sirf chhota snack, jaise kela ya kuch khajoor",
+          "**Baad mein (1 se 2 ghante ke andar):** protein aur carbohydrate wala poora khaana, jaise dal-chawal ya roti, ande, paneer ya dahi",
+          "**Workout se thik pehle bhaari, tela khaana na khaayein,** isse jakdan aur acidity hoti hai",
+          "**Saamanya 30 se 60 minute ke session ke liye** powder ya sports drink ki zaroorat nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitna Paani Piyein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Hydrated shuru karein.** Pehle ke 1 se 2 ghante mein ek-do glass paani piyein",
+          "**Exercise ke dauran pyaas ke hisaab se** chhote ghoont mein piyein. Zabardasti zyada na piyein",
+          "**Peshab dekhein.** Halka peela achha hai. Gehra peela matlab baad mein zyada piyein",
+          "**Ek ghante se lambe session ya bahut pasine mein** namak aur thodi cheeni jodein, jaise ORS, chutki bhar namak wala nimbu paani, ya nariyal paani",
+          "**Exercise ke baad** paani ya chaas aur poora khaana lein",
+          "**Lambi daud ya event mein pyaas se bahut zyada kabhi na piyein.** Isse sodium kam hoke sir dard, ji machlana aur uljhan ho sakti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "India Ke Hisaab Se Badlav"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Kya karein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Garam, umas bhari garmi",
+            "Subah jaldi ya suryaast ke baad, halka aur chhota karein. Halke kapde pahnein",
+            "Garmi se bimaari ka asli khatra hai"
+          ],
+          [
+            "Sardi ka smog aur ooncha AQI",
+            "AQI dekhein. Kharab din ghar ke andar walk karein ya bahar mask lagayein aur tezi kam rakhein",
+            "Pradushit hawa mein tez exercise se zyada hawa phephdon mein jaati hai"
+          ],
+          [
+            "Barsaat",
+            "Ghar ke andar ya dhake hue sthaan chunein. Phisalan se savdhaan",
+            "Girna aur infection"
+          ],
+          [
+            "Vrat ya Ramzan",
+            "Aise samay halki exercise karein jab paani aur khaana mil sake, aur vrat mein tez session se bachein",
+            "Paani ki kami aur low sugar ka khatra"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Sirf subah ki exercise ginti hai.\"",
+            "Kisi bhi samay ki ginti hai. Niyamitata sabse zyada mayne rakhti hai"
+          ],
+          [
+            "\"Raat ki exercise jagaye rakhti hai.\"",
+            "Halki se madhyam shaam ki exercise zyadaatar ke liye theek hai. Sone ke paas bahut tez exercise neend deri kar sakti hai"
+          ],
+          [
+            "\"Khaali pet exercise se bahut zyada charbi jalti hai.\"",
+            "Hafton mein charbi ghatne mein antar chhota hota hai"
+          ],
+          [
+            "\"Exercise mein jitna ho sake paani piyo.\"",
+            "Pyaas ke hisaab se piyein. Zyada peena nuksaandeh ho sakta hai"
+          ],
+          [
+            "\"Zyada pasina matlab behtar workout.\"",
+            "Pasina garmi aur paani ka nuksaan dikhata hai, jali charbi nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Swasth adult jo exercise shuru ya jaari rakh raha hai",
+            "Aisa samay chunein jo dohra sakein. Zaroorat ho to halka khaayein aur pyaas par piyein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Diabetes, BP ya dil ki beemari, exercise mein chakkar ya saans phoolna, ya 40 ke baad lambe gap ke baad exercise",
+            "Tez training se pehle consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Seene mein dard, behoshi, bahut saans phoolna, uljhan, sir dard ke saath ulti, ya garmi mein pasina band hona",
+            "Rukein aur abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka BP, sugar aur dil ka khatra dekh sakti hai aur surakshit exercise plan mein madad kar sakti hai. (Hamare beginners ke exercise, walking, diabetes ya BP mein exercise, running, warm-up, aur kitna paani chahiye par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Systematic reviews of morning versus evening exercise and sleep (PubMed), NATA position statement on fluid replacement, 2017 update on exercise-associated hyponatraemia, WHO physical activity guidelines 2020) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Diabetes, BP ke saath ya lambe gap ke baad exercise shuru karna chahte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "hookah-shisha-waterpipe-smoking-health-risks-myths-guide",
+    "title": "Hookah (Shisha): Health Risks, Myths and Why It Is Not a Safer Smoke",
+    "description": "Is hookah safer than cigarettes? What a session really delivers, the myths about water and flavours, risks of sharing a pipe, and free help to quit tobacco.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "6 min",
+    "image": "🚬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Hookah, also called shisha or waterpipe, is often seen as a \"social\" or \"milder\" way to smoke, especially among young people at cafes and parties. The sweet smell and the water in the pipe make it feel safe. It is **not safe**. This guide explains **what a hookah session really delivers**, **the common myths**, **extra risks from sharing a pipe**, and **how to get help to quit**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A single hookah session can mean **100 to 200 times the volume of smoke** taken in with one cigarette, because sessions last 20 to 80 minutes. The smoke contains the same harmful substances as cigarette smoke, including **nicotine, tar, cancer-causing chemicals and carbon monoxide**, and the **charcoal used to heat the tobacco adds more carbon monoxide**. **Water does not filter out the toxins.** Hookah causes **nicotine addiction, lung and heart harm, and raises the risk of cancers**. **Sharing a mouthpiece can spread infections** such as cold sores, TB and hepatitis. **Headache, dizziness, nausea or fainting after a session** can mean carbon monoxide poisoning and needs fresh air and medical help now. **Free help to quit: call 1800 112 356.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is in Hookah Smoke"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Substance",
+          "Effect",
+          "Comment"
+        ],
+        "rows": [
+          [
+            "Nicotine",
+            "Addiction, higher heart rate and BP",
+            "Hookah users can become dependent"
+          ],
+          [
+            "Carbon monoxide",
+            "Reduces oxygen in the blood, can cause poisoning",
+            "Levels are often higher than from cigarettes because of the burning charcoal"
+          ],
+          [
+            "Tar and cancer-causing chemicals",
+            "Lung, mouth, throat and other cancers",
+            "Present in the smoke even when flavoured"
+          ],
+          [
+            "Heavy metals",
+            "Harmful to lungs and body",
+            "Come from charcoal and the tobacco"
+          ],
+          [
+            "Flavour chemicals",
+            "Can irritate the lungs",
+            "Sweet taste does not make it safe"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myths and Facts"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"The water filters out the harmful stuff.\"",
+            "Water cools the smoke so it is easier to inhale deeply. It does not remove the toxins"
+          ],
+          [
+            "\"Herbal or tobacco-free shisha is safe.\"",
+            "Burning anything makes smoke, tar and carbon monoxide. Many \"herbal\" products still contain tobacco or nicotine"
+          ],
+          [
+            "\"Occasional hookah at parties does no harm.\"",
+            "One session delivers a large dose of smoke. Regular use leads to dependence"
+          ],
+          [
+            "\"Fruit flavours make it a mild habit.\"",
+            "Flavours make it easier to start and keep going"
+          ],
+          [
+            "\"It is not as bad as cigarettes.\"",
+            "It harms the lungs and heart in similar ways, and can be worse for carbon monoxide"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Extra Risks of Hookah"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sharing the mouthpiece** can spread cold sores (herpes), tuberculosis, hepatitis and other infections",
+          "**Carbon monoxide poisoning,** especially in closed rooms, with symptoms of headache, dizziness, nausea and fainting",
+          "**Burns** from hot charcoal",
+          "**Second-hand smoke** harms children, pregnant women and people with asthma around you",
+          "**Pregnancy:** harms the baby's growth and lungs",
+          "**Legal point:** smoking in public places is restricted under India's tobacco law (COTPA), and several states restrict or ban hookah bars"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Quit"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Decide on a date** in the next week or two, and tell a friend or family member",
+          "**Call 1800 112 356** (the National Tobacco Quitline) or give a missed call to 011-22901701 for support",
+          "**Avoid the setting.** Skip hookah cafes and the friends who are going for a session for the first weeks",
+          "**Ask a doctor about nicotine gum, patches or tablets** if you feel strong cravings",
+          "**Replace the habit:** a walk, chewing sugar-free gum, or a cold drink in place of the session",
+          "**A slip is not a failure.** Restart the next day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Thinking of quitting",
+            "You use hookah and want to stop",
+            "Call 1800 112 356 and set your quit date"
+          ],
+          [
+            "🟡 See a doctor",
+            "Cough, wheeze or breathlessness, using hookah weekly or more, pregnancy, asthma, or you cannot cut down",
+            "Book a consultation for a quit plan and lung check"
+          ],
+          [
+            "🔴 Urgent",
+            "Headache with dizziness or fainting after a session, severe breathlessness, chest pain, or coughing blood",
+            "Get fresh air and medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your breathing, help you make a quit plan, and suggest medicines if needed. (See our guides on e-cigarettes and vaping, what happens when you quit smoking, quitting chewing tobacco, and lung health.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO factsheets on waterpipe tobacco smoking, systematic review of inhaled toxicants from waterpipe and cigarette smoking (PubMed), National Tobacco Control Programme India). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want to stop hookah or smoking? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Hookah, jise shisha ya waterpipe bhi kehte hain, ko aksar \"samajik\" ya \"halka\" kash maana jaata hai, khaaskar cafe aur parties mein yuvaon ke beech. Meethi khushboo aur pipe ka paani ise surakshit jaisa dikhate hain. Yeh **surakshit nahi hai**. Is guide mein hai **ek hookah session asal mein kya deta hai**, **aam myth**, **pipe baantne ke extra khatre**, aur **chhodne ke liye madad kaise paayein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Ek hookah session mein ek cigarette ke muqable **100 se 200 guna dhuen ki matra** andar ja sakti hai, kyunki session 20 se 80 minute chalte hain. Dhuen mein cigarette ke dhuen jaise hi nuksaandeh padarth hote hain, jaise **nicotine, tar, cancer karne wale rasayan aur carbon monoxide**, aur tambaku ko garam karne wala **koyla aur carbon monoxide jodta hai**. **Paani zehar ko nahi chhanta.** Hookah se **nicotine ki lat, phephde aur dil ko nuksaan, aur cancer ka khatra badhta hai**. **Mouthpiece baantne se infection fail sakte hain** jaise cold sore, TB aur hepatitis. Session ke baad **sir dard, chakkar, ji machlana ya behoshi** carbon monoxide poisoning ka sanket ho sakta hai aur taazi hawa aur turant medical madad chahiye. **Chhodne ke liye muft madad: 1800 112 356 par call karein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Hookah Ke Dhuen Mein Kya Hota Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Padarth",
+          "Asar",
+          "Tippani"
+        ],
+        "rows": [
+          [
+            "Nicotine",
+            "Lat, dhadkan aur BP badhna",
+            "Hookah peene wale nirbhar ho sakte hain"
+          ],
+          [
+            "Carbon monoxide",
+            "Khoon mein oxygen kam karta hai, poisoning ho sakti hai",
+            "Jalte koyle ke karan aksar cigarette se zyada hota hai"
+          ],
+          [
+            "Tar aur cancer karne wale rasayan",
+            "Phephde, munh, gale aur doosre cancer",
+            "Flavoured hone par bhi dhuen mein maujood"
+          ],
+          [
+            "Bhaari dhaatuyein",
+            "Phephdon aur sharir ke liye nuksaandeh",
+            "Koyle aur tambaku se aati hain"
+          ],
+          [
+            "Flavour ke rasayan",
+            "Phephdon ko chidha sakte hain",
+            "Meetha swaad ise surakshit nahi banata"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Aur Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Paani nuksaandeh cheezein chhaan deta hai.\"",
+            "Paani dhuen ko thanda karta hai taaki gehri saans lena aasaan ho. Woh zehar nahi hatata"
+          ],
+          [
+            "\"Herbal ya bina tambaku wali shisha surakshit hai.\"",
+            "Kuch bhi jalane se dhuaan, tar aur carbon monoxide banta hai. Kai \"herbal\" products mein bhi tambaku ya nicotine hota hai"
+          ],
+          [
+            "\"Parties mein kabhi-kabhi hookah se koi nuksaan nahi.\"",
+            "Ek session mein dhuen ki badi matra jaati hai. Niyamit istemaal se nirbharta hoti hai"
+          ],
+          [
+            "\"Fruit flavour se yeh halki aadat hai.\"",
+            "Flavour shuru karna aur jaari rakhna aasaan banate hain"
+          ],
+          [
+            "\"Yeh cigarette jitna kharab nahi.\"",
+            "Yeh phephdon aur dil ko milte-julte tareeke se nuksaan pahunchata hai, aur carbon monoxide mein zyada kharab ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hookah Ke Extra Khatre"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Mouthpiece baantne se** cold sore (herpes), TB, hepatitis aur doosre infection fail sakte hain",
+          "**Carbon monoxide poisoning,** khaaskar band kamre mein, jiske lakshan sir dard, chakkar, ji machlana aur behoshi hain",
+          "**Garam koyle se jalna**",
+          "**Doosron ka dhuaan** aapke aas-paas ke bachchon, pregnant mahilaon aur asthma wale logon ko nuksaan pahunchata hai",
+          "**Pregnancy mein:** baby ki badhat aur phephdon ko nuksaan",
+          "**Kanooni baat:** India ke tambaku kanoon (COTPA) ke tahat saarvajanik jagahon par smoking seemit hai, aur kai rajya hookah bar ko seemit ya pratibandhit karte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaise Chhodein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Agle ek-do hafte mein ek tareekh tay karein** aur dost ya parivaar ko batayein",
+          "**1800 112 356** (National Tobacco Quitline) par call karein ya madad ke liye 011-22901701 par missed call dein",
+          "**Mahaul se bachein.** Pehle kuch hafton hookah cafe aur session par jaane wale doston se door rahein",
+          "**Nicotine gum, patch ya goliyon ke bare mein doctor se poochhein** agar tez craving ho",
+          "**Aadat badlein:** session ki jagah walk, sugar-free gum chabana, ya thanda drink",
+          "**Ek phisalna haar nahi.** Agle din phir shuru karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Chhodne ka soch rahe hain",
+            "Aap hookah peete hain aur rukna chahte hain",
+            "1800 112 356 par call karein aur quit date tay karein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Khaansi, seeti ya saans phoolna, hafte mein ek baar ya zyada hookah, pregnancy, asthma, ya kam nahi kar paa rahe",
+            "Quit plan aur phephde ki jaanch ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Session ke baad sir dard ke saath chakkar ya behoshi, bahut saans phoolna, seene mein dard, ya khoon ki khaansi",
+            "Taazi hawa mein jayein aur abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki saans dekh sakti hai, quit plan banane mein madad kar sakti hai, aur zaroorat par dawai suggest kar sakti hai. (Hamare e-cigarette aur vaping, smoking chhodne par sharir mein kya hota hai, tambaku chabana chhodne, aur phephdon ki sehat par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO factsheets on waterpipe tobacco smoking, systematic review of inhaled toxicants from waterpipe and cigarette smoking (PubMed), National Tobacco Control Programme India) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Hookah ya smoking chhodna chahte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];

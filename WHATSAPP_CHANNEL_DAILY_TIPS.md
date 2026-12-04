@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 55 ready daily tips
+# ProMedicoz WhatsApp Channel — 60 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -211,7 +211,22 @@ https://www.promedicoz.in/blog/probiotics-curd-dahi-do-you-need-probiotic-supple
 Day 55
 🌙 Night shift karte hain? Neend, khaana aur sehat sambhalne ke saral tareeke:
 https://www.promedicoz.in/blog/night-shift-work-health-sleep-eating-staying-healthy-guide?utm_source=whatsapp&utm_medium=channel
+Day 56
+💊 Dolo ya Crocin kitni lein? Adult ke liye roz ki seema aur kab liver ko khatra hota hai. Aam galtiyan:
+https://www.promedicoz.in/blog/paracetamol-dolo-crocin-safe-dose-liver-common-mistakes-guide?utm_source=whatsapp&utm_medium=channel
+Day 57
+🩹 Combiflam, ibuprofen aur diclofenac nuksaan bhi kar sakte hain. Dengue mein inhe kabhi na lein. Surakshit istemaal:
+https://www.promedicoz.in/blog/painkillers-ibuprofen-diclofenac-nsaids-risks-safe-use-guide?utm_source=whatsapp&utm_medium=channel
+Day 58
+💊 Pantoprazole ya omeprazole mahino se le rahe hain? Kab zaroori hai aur kaise surakshit tareeke se kam karein:
+https://www.promedicoz.in/blog/acidity-tablets-ppi-pantoprazole-omeprazole-long-term-use-guide?utm_source=whatsapp&utm_medium=channel
+Day 59
+⏰ Exercise subah ya shaam? Khaali pet theek hai? Workout mein kitna paani? Research kya kehti hai:
+https://www.promedicoz.in/blog/best-time-to-exercise-empty-stomach-water-during-workout-guide?utm_source=whatsapp&utm_medium=channel
+Day 60
+🚬 Hookah cigarette se halki nahi hoti. Ek session mein 100 se 200 guna dhuaan. Chhodne ke liye muft helpline 1800 112 356:
+https://www.promedicoz.in/blog/hookah-shisha-waterpipe-smoking-health-risks-myths-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 55: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 60: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.
