@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 50 ready daily tips
+# ProMedicoz WhatsApp Channel — 55 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -196,7 +196,22 @@ https://www.promedicoz.in/blog/artificial-sweeteners-diet-drinks-energy-drinks-w
 Day 50
 🍎 Phal ya juice? Diabetes mein phal kha sakte hain? Kitna aur kab khaayein, poori guide:
 https://www.promedicoz.in/blog/fruit-vs-fruit-juice-how-much-best-time-fruit-and-diabetes-guide?utm_source=whatsapp&utm_medium=channel
+Day 51
+🚭 Vape ya e-cigarette surakshit nahi hai, aur India mein gair-kanooni bhi. Chhodne ke liye muft helpline 1800 112 356. Poori guide:
+https://www.promedicoz.in/blog/e-cigarettes-vaping-india-ban-health-risks-quitting-guide?utm_source=whatsapp&utm_medium=channel
+Day 52
+🏋 Creatine theek hai, par steroid aur fat burner kabhi nahi. Gym supplement mein kya surakshit aur kya risky:
+https://www.promedicoz.in/blog/gym-supplements-creatine-pre-workout-steroids-what-is-safe-guide?utm_source=whatsapp&utm_medium=channel
+Day 53
+🚿 Thande paani se nahaana immunity badhata hai? Raat ko garam paani se nahaane se neend? Sach kya hai:
+https://www.promedicoz.in/blog/cold-shower-hot-bath-bathing-habits-what-is-healthy-guide?utm_source=whatsapp&utm_medium=channel
+Day 54
+🥣 Kya aapko probiotic capsule chahiye ya dahi kaafi hai? Research kya kehti hai:
+https://www.promedicoz.in/blog/probiotics-curd-dahi-do-you-need-probiotic-supplements-guide?utm_source=whatsapp&utm_medium=channel
+Day 55
+🌙 Night shift karte hain? Neend, khaana aur sehat sambhalne ke saral tareeke:
+https://www.promedicoz.in/blog/night-shift-work-health-sleep-eating-staying-healthy-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 50: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 55: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

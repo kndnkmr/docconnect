@@ -465,4 +465,9 @@ export const titlesHi = {
   "home-remedies-haldi-tulsi-ginger-giloy-what-works-and-what-is-risky-guide": "Gharelu Nuskhe: Haldi, Tulsi, Adrak Aur Giloy (Kya Kaam Karta Hai, Kya Hype Hai Aur Kya Risky Hai)",
   "artificial-sweeteners-diet-drinks-energy-drinks-what-to-know-guide": "Artificial Sweetener, Diet Drink Aur Energy Drink: Aapko Kya Jaanna Chahiye",
   "fruit-vs-fruit-juice-how-much-best-time-fruit-and-diabetes-guide": "Phal Vs Phal Ka Juice: Kitna Khaayein, Kab Khaayein Aur Diabetes Mein Phal",
+  "e-cigarettes-vaping-india-ban-health-risks-quitting-guide": "E-Cigarette Aur Vaping India Mein: Pratibandh, Sehat Ke Khatre Aur Kaise Chhodein",
+  "gym-supplements-creatine-pre-workout-steroids-what-is-safe-guide": "Gym Supplement: Creatine, Pre-Workout Aur Steroid (Kya Surakshit Hai Aur Kya Nahi)",
+  "cold-shower-hot-bath-bathing-habits-what-is-healthy-guide": "Thande Paani Se Nahaana, Garam Paani Aur Roz Ka Snan: Kya Sach Mein Healthy Hai",
+  "probiotics-curd-dahi-do-you-need-probiotic-supplements-guide": "Probiotic, Dahi Aur Gut Health: Kya Aapko Probiotic Supplement Chahiye?",
+  "night-shift-work-health-sleep-eating-staying-healthy-guide": "Night Shift Ka Kaam: Neend, Dil Aur Sehat Ko Kaise Surakshit Rakhein",
 };

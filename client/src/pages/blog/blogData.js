@@ -58310,5 +58310,2068 @@ export const articles = [
         "text": "Diabetes hai aur pata nahi kaun se phal suit karte hain? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "e-cigarettes-vaping-india-ban-health-risks-quitting-guide",
+    "title": "E-Cigarettes and Vaping in India: The Ban, the Health Risks and How to Quit",
+    "description": "Is vaping safer than smoking? India's 2019 e-cigarette ban, lung and nicotine risks, what research says about quitting, and free help to stop smoking or vaping.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🚭",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Vapes and e-cigarettes are sold as \"cleaner\" or \"harmless\", and many young people try them for the flavours. But in India they are **illegal**, and the health picture is far from harmless. This guide explains **what the Indian law says**, **what vaping does to the body**, **what research shows about quitting smoking with e-cigarettes**, and **how to get free help to quit**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Under the **Prohibition of Electronic Cigarettes Act, 2019**, producing, importing, selling, advertising and storing e-cigarettes is a crime in India. Penalties for sale and similar acts are **up to 1 year in jail or a fine up to ₹1 lakh or both**, and more for repeat offences. Vaping is **not safe**. It delivers **nicotine, which is addictive**, and some devices have caused serious lung injury (EVALI). For adult smokers elsewhere, trials show nicotine e-cigarettes can help some people quit smoking, but they are **not approved as a quit aid in India**, and **non-smokers and young people should never start**. **Quitting help is free: call 1800 112 356.** **Breathlessness, chest pain, coughing blood, or severe vomiting and fever after vaping** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "What the Indian Law Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Act",
+          "Penalty",
+          "Comment"
+        ],
+        "rows": [
+          [
+            "Making, importing, exporting, selling, advertising",
+            "Up to 1 year in jail or fine up to ₹1 lakh or both",
+            "Repeat offence: up to 3 years and ₹5 lakh"
+          ],
+          [
+            "Storing e-cigarettes",
+            "Up to 6 months in jail or fine up to ₹50,000 or both",
+            "This applies even if they are for personal use"
+          ],
+          [
+            "Online sale or \"imported\" vapes",
+            "Also covered by the ban",
+            "Products from unknown sellers can be fake or unsafe"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Vaping Does to the Body"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nicotine addiction.** Some vape liquids contain as much nicotine as a pack of cigarettes. Young brains are especially sensitive to it",
+          "**Lungs.** Cough, wheeze and breathlessness are common. A serious illness called **EVALI** (e-cigarette or vaping product use-associated lung injury) has put many people in hospital, mostly linked to illegal liquids containing vitamin E acetate",
+          "**Heart and BP.** Nicotine raises heart rate and blood pressure",
+          "**Unknown long-term effects.** Vapes are new, so risks over 20 or 30 years are not yet known",
+          "**Dual use.** Many people end up both vaping and smoking, which keeps the harm going",
+          "**Burns and explosions.** Faulty batteries have caused injuries",
+          "**Not for pregnancy.** Nicotine harms the baby's brain and lungs"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Is Vaping Safer Than Smoking?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Less toxic than cigarette smoke?",
+            "Vapour usually has fewer harmful chemicals than smoke, but is not free of them",
+            "Moderate"
+          ],
+          [
+            "Do nicotine e-cigarettes help adults quit smoking?",
+            "A Cochrane review found they probably help more people quit than nicotine patches or gum in adults who smoke",
+            "Moderate"
+          ],
+          [
+            "Is this a reason to start vaping?",
+            "No. The benefit is only for adults who already smoke and switch completely. Vapes are not approved in India",
+            "Strong"
+          ],
+          [
+            "Do they lead teenagers to smoke?",
+            "Studies link youth vaping with later smoking",
+            "Moderate"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Quit Smoking or Vaping"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pick a quit date** in the next 1 to 2 weeks and tell family or a friend",
+          "**Call the free helpline 1800 112 356** (the National Tobacco Quitline) or give a missed call to 011-22901701 for counselling support",
+          "**Ask a doctor about quit medicines.** Nicotine gum, patches and some tablets double the chance of success compared with willpower alone",
+          "**Remove triggers:** throw away all devices, pods and liquid, and avoid the places and habits linked with your use",
+          "**Plan for cravings.** They last a few minutes. Drink water, chew sugar-free gum, walk or do deep breathing",
+          "**A slip is not a failure.** Restart the plan the next day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Vaping is just water vapour.\"",
+            "It contains nicotine, flavour chemicals and other substances"
+          ],
+          [
+            "\"Vapes are safe because they are legal elsewhere.\"",
+            "They are illegal in India, and even where legal they are not risk-free"
+          ],
+          [
+            "\"It is not addictive without tobacco.\"",
+            "Nicotine alone is highly addictive"
+          ],
+          [
+            "\"Flavoured vapes are for adults.\"",
+            "Flavours attract teenagers, which is why many countries restrict them"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Thinking about quitting",
+            "Use nicotine and want to stop",
+            "Call 1800 112 356 and plan your quit date"
+          ],
+          [
+            "🟡 See a doctor",
+            "Cough or wheeze that is not settling, breathlessness on stairs, chest tightness, pregnancy, teenage use, or you tried quitting and failed",
+            "Book a consultation for a quit plan and medicines"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe breathlessness, chest pain, coughing blood, or fever with vomiting and shortness of breath after vaping",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can assess your cough and breathing, suggest quit medicines, and keep you on track. (See our guides on what happens to your body when you quit smoking, quitting chewing tobacco, and understanding lung health.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Prohibition of Electronic Cigarettes Act 2019 (Government of India), National Tobacco Control Programme, Cochrane review on e-cigarettes for smoking cessation, CDC on EVALI). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want to quit smoking or vaping? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Vape aur e-cigarette ko \"saaf\" ya \"nirdosh\" bata kar bechha jaata hai, aur kai yuva flavour ke liye inhe try karte hain. Par India mein yeh **gair-kanooni** hain, aur sehat ki tasveer nirdosh se bahut door hai. Is guide mein hai **Indian kanoon kya kehta hai**, **vaping sharir par kya karti hai**, **e-cigarette se smoking chhodne par research kya kehti hai**, aur **chhodne ke liye muft madad kaise paayein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Prohibition of Electronic Cigarettes Act, 2019** ke tahat India mein e-cigarette banana, import karna, bechna, vigyapan dena aur rakhna apraadh hai. Bechne jaise kaamon par saza **1 saal tak jail ya ₹1 lakh tak jurmana ya dono** hai, aur dobara karne par zyada. Vaping **surakshit nahi hai**. Ismein **nicotine** hoti hai jo **lat lagati hai**, aur kuch devices se phephdon ko gambhir chot (EVALI) hui hai. Doosre deshon mein adult smokers ke liye trials batate hain ki nicotine e-cigarette kuch logon ko smoking chhodne mein madad kar sakti hai, par India mein **ise quit aid ke roop mein manyata nahi hai**, aur **jo smoke nahi karte aur yuva kabhi shuru na karein**. **Chhodne ki madad muft hai: 1800 112 356 par call karein.** Vaping ke baad **saans phoolna, seene mein dard, khoon ki khaansi, ya tez ulti aur bukhar** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Indian Kanoon Kya Kehta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaam",
+          "Saza",
+          "Tippani"
+        ],
+        "rows": [
+          [
+            "Banana, import, export, bechna, vigyapan",
+            "1 saal tak jail ya ₹1 lakh tak jurmana ya dono",
+            "Dobara apraadh: 3 saal tak aur ₹5 lakh"
+          ],
+          [
+            "E-cigarette rakhna (storage)",
+            "6 mahine tak jail ya ₹50,000 tak jurmana ya dono",
+            "Yeh nijee istemaal ke liye rakhne par bhi lagu hai"
+          ],
+          [
+            "Online bikri ya \"imported\" vapes",
+            "Yeh bhi pratibandh mein aate hain",
+            "Anjaan sellers ke products nakli ya asurakshit ho sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Vaping Sharir Par Kya Karti Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nicotine ki lat.** Kuch vape liquids mein cigarette ke ek packet jitni nicotine hoti hai. Yuva dimaag iske liye khaas taur par sanvedanshil hota hai",
+          "**Phephde.** Khaansi, seeti aur saans phoolna aam hai. **EVALI** (e-cigarette ya vaping se phephdon ki chot) naam ki gambhir beemari ne kai logon ko aspataal pahunchaya hai, zyadaatar vitamin E acetate wale gair-kanooni liquid se jude",
+          "**Dil aur BP.** Nicotine dhadkan aur blood pressure badhati hai",
+          "**Lambe samay ka asar anjaan.** Vape naye hain, isliye 20 ya 30 saal ke khatre abhi pata nahi",
+          "**Dual use.** Bahut se log vape aur smoke dono karne lagte hain, jisse nuksaan jaari rehta hai",
+          "**Jalna aur dhamaake.** Kharab battery se chotein hui hain",
+          "**Pregnancy mein nahi.** Nicotine bachche ke dimaag aur phephdon ko nuksaan pahunchati hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Vaping Smoking Se Surakshit Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Cigarette ke dhuen se kam zehreeli?",
+            "Vapour mein aam taur par dhuen se kam harmful rasayan hote hain, par woh bilkul nahi hote",
+            "Madhyam"
+          ],
+          [
+            "Kya nicotine e-cigarette adults ko smoking chhodne mein madad karti hai?",
+            "Cochrane review mein paaya gaya ki smoke karne wale adults mein yeh nicotine patch ya gum se zyada logon ko chhodne mein madad karti hai",
+            "Madhyam"
+          ],
+          [
+            "Kya yeh vaping shuru karne ki wajah hai?",
+            "Nahi. Faayda sirf un adults ke liye hai jo pehle se smoke karte hain aur poori tarah badal jaate hain. India mein vape ko manyata nahi hai",
+            "Mazboot"
+          ],
+          [
+            "Kya yeh teenagers ko smoking ki taraf le jaati hai?",
+            "Studies yuva vaping ko baad ki smoking se jodti hain",
+            "Madhyam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Smoking Ya Vaping Kaise Chhodein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Agle 1 se 2 hafte mein ek quit date chunein** aur parivaar ya dost ko batayein",
+          "**Muft helpline 1800 112 356** (National Tobacco Quitline) par call karein ya counselling ke liye 011-22901701 par missed call dein",
+          "**Doctor se quit dawai ke bare mein poochhein.** Nicotine gum, patch aur kuch goliyan sirf iccha-shakti se chhodne ke muqable safalta ka mauka dugna kar deti hain",
+          "**Trigger hataein:** saare devices, pods aur liquid phenk dein, aur woh jagah aur aadatein chhodein jo isse judi hain",
+          "**Craving ki taiyari karein.** Yeh kuch minute rehti hai. Paani piyein, sugar-free gum chabayein, walk karein ya gehri saans lein",
+          "**Ek phisalna haar nahi.** Agle din phir se plan shuru karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Vaping sirf paani ki bhaap hai.\"",
+            "Ismein nicotine, flavour ke rasayan aur doosre padarth hote hain"
+          ],
+          [
+            "\"Vape surakshit hai kyunki doosre deshon mein kanooni hai.\"",
+            "India mein yeh gair-kanooni hai, aur jahan kanooni hai wahan bhi jokhim se mukt nahi"
+          ],
+          [
+            "\"Tambaku ke bina lat nahi lagti.\"",
+            "Akeli nicotine bahut lat lagati hai"
+          ],
+          [
+            "\"Flavoured vape adults ke liye hain.\"",
+            "Flavour teenagers ko khinchte hain, isliye kai desh inhe seemit karte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Chhodne ka soch rahe hain",
+            "Nicotine lete hain aur rukna chahte hain",
+            "1800 112 356 par call karein aur quit date tay karein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Khaansi ya seeti jo theek nahi ho rahi, seedhi par saans phoolna, seene mein jakdan, pregnancy, teenage istemaal, ya chhodne ki koshish mein fail hue",
+            "Quit plan aur dawai ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Bahut saans phoolna, seene mein dard, khoon ki khaansi, ya vaping ke baad bukhar ke saath ulti aur saans ki takleef",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki khaansi aur saans dekh sakti hai, quit dawai suggest kar sakti hai, aur aapko sahi raste par rakh sakti hai. (Hamare smoking chhodne par sharir mein kya hota hai, tambaku chabana chhodne, aur phephdon ki sehat par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Prohibition of Electronic Cigarettes Act 2019 (Government of India), National Tobacco Control Programme, Cochrane review on e-cigarettes for smoking cessation, CDC on EVALI) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Smoking ya vaping chhodna chahte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "gym-supplements-creatine-pre-workout-steroids-what-is-safe-guide",
+    "title": "Gym Supplements: Creatine, Pre-Workout and Steroids (What Is Safe and What Is Not)",
+    "description": "Creatine, pre-workout, fat burners and steroids explained honestly: what has evidence, the real risks, who should avoid them, and warning signs to act on.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🏋",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many young people start gym supplements within weeks of joining a gym. The shelves are full of powders, pre-workouts and \"fat burners\", and some trainers push injections and tablets that are far more dangerous. This guide explains **which supplements have real evidence**, **which carry risk**, **why steroids are never a shortcut**, and **who should avoid them**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Creatine monohydrate** is the one supplement with strong evidence for strength. In healthy adults, **3 to 5 g a day** is considered safe in the long term, and it does **not** harm healthy kidneys. **Pre-workout and fat-burner products** are mostly high doses of caffeine, and some brands contain **undeclared or banned ingredients**. **Anabolic steroids** and similar injections or tablets can damage the **heart, liver, fertility and mind**, and gym-bought ones are often fake. The ICMR-NIN guidelines advise against regular **protein powders**, since normal food covers needs for most people. **Chest pain, fainting, yellow eyes, a very fast heartbeat, or severe mood changes** needs a doctor now."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Product",
+          "What studies show",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "Creatine monohydrate",
+            "Improves strength and lean mass with training. Safe in healthy people at 3 to 5 g a day",
+            "Evidence-based. Not for kidney disease"
+          ],
+          [
+            "Whey or protein powder",
+            "Helps only if food falls short. Food-based protein is as good",
+            "Not needed for most"
+          ],
+          [
+            "Pre-workout",
+            "Works mainly through caffeine. Doses vary widely and can cause palpitations and poor sleep",
+            "Limit or avoid"
+          ],
+          [
+            "Fat burners",
+            "Little proof they help. Reports of heart and liver problems",
+            "Avoid"
+          ],
+          [
+            "BCAA, \"mass gainers\", testosterone boosters",
+            "Little added benefit over a normal diet. Boosters have weak evidence",
+            "Not worth the money"
+          ],
+          [
+            "Anabolic steroids",
+            "Raise muscle quickly but harm several organs",
+            "Dangerous. Avoid"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Creatine: The Honest Facts"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dose:** 3 to 5 g a day, taken any time. No need for a \"loading\" phase or large doses",
+          "**What it does:** helps muscles do a little more work, so strength and size improve over weeks of training",
+          "**Common effects:** a small rise in body weight from water in the muscles. Some people feel mild stomach upset",
+          "**Kidneys:** studies in healthy people show no kidney damage. It can raise a blood test called creatinine, which can mislead a doctor, so mention it before tests",
+          "**Avoid or ask first:** kidney disease, diabetes with kidney problems, high BP, pregnancy, breastfeeding, and under 18",
+          "**Drink enough water** and buy a single-ingredient creatine monohydrate from a trusted brand"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Steroids and \"Cycles\": Why They Are Never Worth It"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Body part",
+          "What can happen",
+          "Is it reversible?"
+        ],
+        "rows": [
+          [
+            "Heart and BP",
+            "High BP, thick heart muscle, abnormal cholesterol, heart attack or rhythm problems, even in young people",
+            "Sometimes not"
+          ],
+          [
+            "Liver",
+            "Jaundice and liver damage, mostly with tablets",
+            "Often partly"
+          ],
+          [
+            "Hormones and fertility",
+            "Small testicles, low sperm count, breast tissue growth in men. Voice change and hair growth in women",
+            "May take months or be permanent"
+          ],
+          [
+            "Skin and hair",
+            "Severe acne, early hair loss",
+            "Partly"
+          ],
+          [
+            "Mind",
+            "Mood swings, aggression, anxiety, depression, dependence",
+            "Often improves after stopping"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Steroids are prescription medicines.** Selling or using them without a prescription is unsafe and illegal",
+          "**Gym-sold vials and tablets** are often fake, contaminated or wrongly labelled",
+          "**Stopping suddenly** after a cycle can cause crashes in mood and energy",
+          "**If you already use them,** do not stop alone. See a doctor for a safe plan and blood tests"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Pick a Supplement Safely"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Food first.** Eggs, dal, milk, curd, paneer, soya and sprouts cover most needs. See our guide on protein for how much you need",
+          "**Read the label.** A product should list every ingredient and amount, and carry a valid FSSAI licence number",
+          "**Avoid \"proprietary blends\"** that hide doses, and anything promising fast results",
+          "**Be careful with online and unmarked tubs.** Fake and contaminated products are common",
+          "**Start with one product at a time,** so you can tell what causes a problem",
+          "**Talk to a doctor first** if you have BP, heart, kidney, liver or thyroid problems, or take regular medicines"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"You need protein shakes to build muscle.\"",
+            "Training, enough food and sleep build muscle. Powder is just convenient"
+          ],
+          [
+            "\"Creatine is a steroid.\"",
+            "It is not. It is a natural compound found in meat and made by the body"
+          ],
+          [
+            "\"Steroids are fine for a short cycle.\"",
+            "Harm to the heart, hormones and mind can happen in short cycles"
+          ],
+          [
+            "\"If a supplement is sold openly it must be safe.\"",
+            "Many are poorly tested, and some contain banned drugs"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "A healthy adult considering creatine and eating well",
+            "3 to 5 g a day of plain creatine monohydrate is reasonable"
+          ],
+          [
+            "🟡 See a doctor",
+            "BP, kidney, liver or heart problems, any steroid or \"cycle\" use, palpitations, new acne or hair loss, mood changes, or low sex drive",
+            "Book a consultation. Bring the product labels"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fainting, a very fast or irregular heartbeat, yellow eyes or skin, severe headache, or thoughts of self-harm",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your BP, sugar, kidney and liver tests, review your supplements, and help you train safely. (See our guides on protein needs, strength training, heart safety for young gym-goers, and caffeine.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (International Society of Sports Nutrition position stand on creatine, ICMR-NIN Dietary Guidelines for Indians 2024, PubMed reviews on anabolic steroid effects). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Using or planning supplements for the gym? Consult a general physician online from home first."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bahut se yuva gym join karne ke kuch hi hafton mein supplement shuru kar dete hain. Dukanon mein powder, pre-workout aur \"fat burner\" bhare hain, aur kuch trainer injection aur goliyan bhi bechte hain jo kahin zyada khatarnak hain. Is guide mein hai **kaun se supplement ke paas asli saboot hain**, **kin mein jokhim hai**, **steroid kabhi shortcut kyun nahi**, aur **kise inse bachna chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Creatine monohydrate** akela supplement hai jiske paas taakat badhane ke mazboot saboot hain. Swasth adults mein **roz 3 se 5 g** lambe samay ke liye surakshit mani jaati hai, aur yeh swasth kidney ko **nuksaan nahi** pahunchati. **Pre-workout aur fat-burner** products zyadaatar caffeine ki badi matra hain, aur kuch brands mein **chhupi ya pratibandhit cheezein** milti hain. **Anabolic steroid** aur milte-julte injection ya goliyan **dil, liver, prajnan kshamta aur mann** ko nuksaan pahunchati hain, aur gym mein mile hue aksar nakli hote hain. ICMR-NIN guidelines niyamit **protein powder** ke khilaaf salah deti hain, kyunki zyadaatar logon ki zaroorat saadhaaran khaane se poori ho jaati hai. **Seene mein dard, behoshi, peeli aankhein, bahut tez dhadkan, ya bahut mood badlav** ho to abhi doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Product",
+          "Studies kya dikhati hain",
+          "Nateeja"
+        ],
+        "rows": [
+          [
+            "Creatine monohydrate",
+            "Training ke saath taakat aur masal badhati hai. Swasth logon mein roz 3 se 5 g par surakshit",
+            "Saboot-aadharit. Kidney ki beemari mein nahi"
+          ],
+          [
+            "Whey ya protein powder",
+            "Tabhi madad karta hai jab khaana kam pade. Khaane ka protein utna hi achha",
+            "Zyadaatar ke liye zaroori nahi"
+          ],
+          [
+            "Pre-workout",
+            "Mukhya taur par caffeine se kaam karta hai. Matra bahut alag-alag aur dhadkan tez aur kharab neend kar sakti hai",
+            "Kam karein ya bachein"
+          ],
+          [
+            "Fat burner",
+            "Kaam karne ka saboot kam. Dil aur liver ki samasyaon ki reports",
+            "Bachein"
+          ],
+          [
+            "BCAA, \"mass gainer\", testosterone booster",
+            "Saadhaaran khaane se zyada faayda kam. Booster ke saboot kamzor",
+            "Paise ke laayak nahi"
+          ],
+          [
+            "Anabolic steroid",
+            "Masal jaldi badhate hain par kai ang kharab karte hain",
+            "Khatarnak. Bachein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Creatine: Imaandaar Baatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Matra:** roz 3 se 5 g, kisi bhi samay. \"Loading\" ya badi matra ki zaroorat nahi",
+          "**Kya karti hai:** masalon ko thoda zyada kaam karne mein madad karti hai, isliye hafton ki training mein taakat aur size badhta hai",
+          "**Aam asar:** masalon mein paani se wazan thoda badhna. Kuch logon ko halka pet kharab",
+          "**Kidney:** swasth logon ki studies mein kidney ko nuksaan nahi dikha. Yeh creatinine blood test badha sakti hai jisse doctor ko bhram ho sakta hai, isliye test se pehle bata dein",
+          "**Na lein ya pehle poochhein:** kidney ki beemari, kidney ki samasya wala diabetes, high BP, pregnancy, doodh pilana, aur 18 se kam umar",
+          "**Kaafi paani piyein** aur bharose ke brand ka sirf creatine monohydrate wala product lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Steroid Aur \"Cycle\": Kabhi Faayde Ka Sauda Kyun Nahi"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Ang",
+          "Kya ho sakta hai",
+          "Kya theek ho jaata hai?"
+        ],
+        "rows": [
+          [
+            "Dil aur BP",
+            "High BP, dil ki masal moti hona, kharab cholesterol, heart attack ya dhadkan ki samasya, kam umar mein bhi",
+            "Kabhi nahi"
+          ],
+          [
+            "Liver",
+            "Peelia aur liver ki chot, zyadaatar goliyon se",
+            "Aksar aanshik"
+          ],
+          [
+            "Hormone aur prajnan",
+            "Chhote testicles, kam sperm, purushon mein stan ka vikas. Mahilaon mein aawaz badalna aur baal ugna",
+            "Mahine lag sakte hain ya sthayi ho sakta hai"
+          ],
+          [
+            "Twacha aur baal",
+            "Gambhir muhaase, jaldi baal jhadna",
+            "Aanshik"
+          ],
+          [
+            "Mann",
+            "Mood swings, gussa, chinta, udaasi, nirbharta",
+            "Rukne ke baad aksar behtar hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Steroid doctor ki parchi wali dawaiyan hain.** Parchi ke bina bechna ya lena asurakshit aur gair-kanooni hai",
+          "**Gym mein bikne wali vial aur goliyan** aksar nakli, milawati ya galat label wali hoti hain",
+          "**Cycle ke baad achanak rukne** se mood aur energy gir sakti hai",
+          "**Agar aap pehle se le rahe hain,** akele na rukein. Surakshit plan aur blood test ke liye doctor se milein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Supplement Surakshit Tareeke Se Kaise Chunein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle khaana.** Ande, dal, doodh, dahi, paneer, soya aur ankurit anaaj zyadaatar zaroorat poori karte hain. Kitna protein chahiye ke liye hamari protein guide dekhein",
+          "**Label padhein.** Product mein har cheez aur uski matra likhi ho aur valid FSSAI license number ho",
+          "**\"Proprietary blend\" se bachein** jo matra chhupate hain, aur tez nateeje ka vaada karne wali cheezon se",
+          "**Online aur bina marks ke dabbon se savdhaan.** Nakli aur milawati products aam hain",
+          "**Ek samay mein ek hi product shuru karein,** taaki pata chale ki samasya kis se hui",
+          "**Pehle doctor se baat karein** agar BP, dil, kidney, liver ya thyroid ki samasya hai, ya niyamit dawai leti hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Masal banane ke liye protein shake chahiye.\"",
+            "Training, kaafi khaana aur neend masal banate hain. Powder bas suvidha hai"
+          ],
+          [
+            "\"Creatine ek steroid hai.\"",
+            "Aisa nahi hai. Yeh ek prakritik rasayan hai jo maans mein hota hai aur sharir bhi banata hai"
+          ],
+          [
+            "\"Chhota cycle steroid ka theek hai.\"",
+            "Chhote cycle mein bhi dil, hormone aur mann ko nuksaan ho sakta hai"
+          ],
+          [
+            "\"Jo supplement khule aam bikta hai woh surakshit hoga.\"",
+            "Kai kam jaanche hote hain, aur kuch mein pratibandhit dawaiyan milti hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Swasth adult jo creatine soch raha hai aur achha khaata hai",
+            "Roz 3 se 5 g saada creatine monohydrate samajhdaar hai"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "BP, kidney, liver ya dil ki samasya, koi bhi steroid ya \"cycle\" ka istemaal, dhadkan tez, naye muhaase ya baal jhadna, mood badlav, ya kam sex drive",
+            "Consultation lein. Product ke label saath le jayein"
+          ],
+          [
+            "🔴 Turant",
+            "Seene mein dard, behoshi, bahut tez ya anaiyamit dhadkan, peeli aankhein ya twacha, tez sir dard, ya khud ko nuksaan ke vichaar",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka BP, sugar, kidney aur liver test dekh sakti hai, aapke supplement ki samiksha kar sakti hai, aur surakshit training mein madad kar sakti hai. (Hamare protein ki zaroorat, strength training, young gym karne walon ke liye dil ki suraksha, aur caffeine par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (International Society of Sports Nutrition position stand on creatine, ICMR-NIN Dietary Guidelines for Indians 2024, PubMed reviews on anabolic steroid effects) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Gym ke liye supplement le rahe hain ya soch rahe hain? Pehle ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "cold-shower-hot-bath-bathing-habits-what-is-healthy-guide",
+    "title": "Cold Shower, Hot Bath and Daily Bathing: What Is Actually Healthy",
+    "description": "Do cold showers boost immunity and mood? Is a warm bath at night good for sleep? Water temperature, bathing time, skin care and who should avoid cold water.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🚿",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Cold showers are praised online for immunity, mood and fat loss, while grandparents swear by a hot bath after work. So which is right? This guide explains **what research shows about cold and warm water**, **the best bathing time and temperature**, **skin care for daily bathing**, and **who should avoid cold water**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For most healthy people, **a lukewarm to comfortably warm bath or shower for 5 to 10 minutes** is fine and good for the skin. A Dutch trial found that ending a normal shower with **30 to 90 seconds of cold water** for a month cut **sickness absence from work by about 29 percent**, but the **number of days people were actually ill did not change**, so cold showers are not a proven immunity booster. A **warm bath or shower 1 to 2 hours before bed** was linked to falling asleep faster and better sleep in a review of studies. **Very hot water dries and damages skin.** **Cold water can be risky for people with heart disease, high BP, or a history of fainting.** **Chest pain, fainting or severe breathlessness** in cold water needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Do cold showers prevent illness?",
+            "A large trial found fewer sick days taken at work, but not fewer illness days",
+            "Limited"
+          ],
+          [
+            "Do they improve mood or energy?",
+            "Some people feel more alert. Evidence is mostly small and short-term",
+            "Low"
+          ],
+          [
+            "Do they burn fat?",
+            "Any extra calories burned are tiny and not a weight-loss tool",
+            "Limited"
+          ],
+          [
+            "Does a warm bath help sleep?",
+            "A warm bath or shower about 1 to 2 hours before bed helped people fall asleep faster",
+            "Moderate"
+          ],
+          [
+            "Is a hot bath good for aching muscles?",
+            "Warmth relaxes muscles and joints and feels better",
+            "Good for comfort"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Best Water Temperature and Time"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Goal",
+          "Water",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Everyday bath",
+            "Lukewarm to comfortably warm",
+            "5 to 10 minutes. You should never feel scalded"
+          ],
+          [
+            "Dry or itchy skin, eczema",
+            "Lukewarm, not hot",
+            "Pat dry and apply moisturiser within 3 minutes"
+          ],
+          [
+            "Better sleep",
+            "Warm bath or shower",
+            "1 to 2 hours before bed, not just before lying down"
+          ],
+          [
+            "After a workout or hot day",
+            "Cool or lukewarm",
+            "Cool down first if you are very hot, then rinse"
+          ],
+          [
+            "Cold exposure for fun",
+            "Cool, then cold for 30 to 60 seconds at the end",
+            "Start gentle, and stop if you feel dizzy"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Healthy Bathing Habits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Once a day is enough** for most people. In very hot, humid weather or after sweating, twice is fine",
+          "**Use soap only where needed:** underarms, groin, feet. Skip harsh soaps on dry skin",
+          "**Do not scrub hard** or use very hot water. Both dry the skin and damage its barrier",
+          "**Dry between the toes and in skin folds** to prevent fungal infections",
+          "**Moisturise after bathing,** especially in winter",
+          "**Do not bathe straight after a heavy meal.** Wait about an hour if you feel heavy or sleepy",
+          "**Never pour cold water suddenly on the head** after heavy sweating or exercise if you have heart or BP problems"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Careful With Cold Water"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Heart disease, uncontrolled high BP, rhythm problems",
+            "Cold shock can raise heart rate and BP suddenly",
+            "Avoid cold showers and ice baths. Ask your doctor"
+          ],
+          [
+            "History of fainting or seizures",
+            "Cold and shock can trigger a fall",
+            "Use lukewarm water and sit down if needed"
+          ],
+          [
+            "Older adults",
+            "Slower reactions and risk of falls and low body temperature",
+            "Warm water, non-slip mat and a stool"
+          ],
+          [
+            "Babies and young children",
+            "They lose heat quickly",
+            "Lukewarm water in a warm room"
+          ],
+          [
+            "Pregnant women",
+            "Very hot baths can raise body temperature too much",
+            "Warm, not hot"
+          ],
+          [
+            "Asthma or cold-triggered allergy",
+            "Cold can trigger wheeze or hives",
+            "Use warm water"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A cold shower cures a cold or fever.\"",
+            "It does not. Cold water on a fever can cause shivering and make you feel worse"
+          ],
+          [
+            "\"Bathing at night causes colds.\"",
+            "A cold and a bath are not linked. Dry your hair and stay warm if you feel chilly"
+          ],
+          [
+            "\"The hotter the water, the cleaner you are.\"",
+            "Hot water only dries the skin. Soap and gentle rubbing clean"
+          ],
+          [
+            "\"Ice baths are good for everyone.\"",
+            "They can be risky for the heart and give little benefit for most people"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Healthy and want a comfortable routine",
+            "Use lukewarm to warm water. Add a short cool finish only if you enjoy it"
+          ],
+          [
+            "🟡 See a doctor",
+            "Itchy, dry or cracked skin after bathing, frequent rashes, dizziness in cold water, or BP or heart problems and you want to try cold exposure",
+            "Book a consultation before trying cold exposure"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fainting, severe breathlessness, or confusion in cold water, or blistering burns from hot water",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help with BP, heart safety and skin that suffers after bathing. (See our guides on dry itchy skin in winter, a healthy bedtime routine, why you wake up tired, and better sleep.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Randomised trial of cold showering and sickness absence (PLOS ONE 2016), meta-analysis of warm baths or showers before bed and sleep (Sleep Medicine Reviews 2019), systematic review of cold-water immersion (PLOS ONE 2025)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Skin trouble after bathing or heart and BP concerns? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Online thande paani se nahaane ko immunity, mood aur charbi ghatane ke liye saraha jaata hai, jabki dada-dadi kaam ke baad garam paani se nahaane ko behtar maante hain. To kaun sahi hai? Is guide mein hai **thande aur garam paani par research kya kehti hai**, **nahaane ka sabse achha samay aur temperature**, **roz nahaane par twacha ki dekhbhal**, aur **kise thande paani se bachna chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Zyadaatar swasth logon ke liye **5 se 10 minute ka halka garam se aaramdayak garam paani** theek hai aur twacha ke liye achha hai. Dutch trial mein paaya gaya ki ek mahine tak saamanya nahaane ke ant mein **30 se 90 second thanda paani** daalne se **kaam se beemari ki chhutti lagbhag 29 pratishat kam hui**, par **log asal mein kitne din bimaar rahe woh nahi badla**, isliye thanda snan immunity booster saabit nahi hai. Studies ke ek review mein **sone se 1 se 2 ghante pehle garam paani se nahaana** jaldi neend aane aur behtar neend se juda mila. **Bahut garam paani twacha ko sukhata aur bigaadta hai.** **Dil ki beemari, high BP ya behoshi ki history wale logon ke liye thanda paani risky ho sakta hai.** Thande paani mein **seene mein dard, behoshi ya bahut saans phoolna** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Kya thande paani se nahaane se beemari rukti hai?",
+            "Bade trial mein kaam par kam beemari chhutti li gayi, par beemari ke din kam nahi hue",
+            "Seemit"
+          ],
+          [
+            "Kya mood ya energy behtar hoti hai?",
+            "Kuch logon ko zyada chaukanna lagta hai. Saboot zyadaatar chhote aur kam samay ke hain",
+            "Kam"
+          ],
+          [
+            "Kya charbi jalti hai?",
+            "Jo calorie zyada jalti hai woh bahut kam hai, wazan ghatane ka tareeka nahi",
+            "Seemit"
+          ],
+          [
+            "Kya garam paani se nahaana neend mein madad karta hai?",
+            "Sone se lagbhag 1 se 2 ghante pehle garam paani se nahaane se log jaldi so paaye",
+            "Madhyam"
+          ],
+          [
+            "Kya garam paani dukhte masalon ke liye achha hai?",
+            "Garmi masal aur jodon ko dheela karti hai aur aaram deti hai",
+            "Aaram ke liye achha"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Paani Ka Sabse Achha Temperature Aur Samay"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshya",
+          "Paani",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Roz ka snan",
+            "Halka garam se aaramdayak garam",
+            "5 se 10 minute. Kabhi jalne jaisa nahi lagna chahiye"
+          ],
+          [
+            "Sookhi ya khujli twacha, eczema",
+            "Halka garam, garam nahi",
+            "Thapthapa kar sukhayein aur 3 minute ke andar moisturiser lagayein"
+          ],
+          [
+            "Behtar neend",
+            "Garam paani se nahaana",
+            "Sone se 1 se 2 ghante pehle, lete hi nahi"
+          ],
+          [
+            "Workout ke baad ya garam din",
+            "Thanda ya halka garam",
+            "Bahut garmi ho to pehle thande ho jayein phir nahayein"
+          ],
+          [
+            "Shauk ke liye thanda paani",
+            "Thanda, phir ant mein 30 se 60 second ke liye bahut thanda",
+            "Dheere shuru karein aur chakkar aaye to rukein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Nahaane Ki Swasth Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Zyadaatar logon ke liye din mein ek baar kaafi hai.** Bahut garam, umas bhare mausam mein ya pasine ke baad do baar theek hai",
+          "**Sabun sirf zaroorat ki jagah par:** bagal, jaanghon ke jod, pair. Sookhi twacha par tez sabun na lagayein",
+          "**Zor se na ragadein** aur bahut garam paani na lein. Dono twacha ko sukhate hain aur uski suraksha parat bigaadte hain",
+          "**Ungliyon ke beech aur twacha ki talhon ko sukhayein** taaki fungal infection se bachein",
+          "**Nahaane ke baad moisturiser lagayein,** khaaskar sardi mein",
+          "**Bhaari khaane ke turant baad na nahayein.** Bhaari ya sust lage to lagbhag ek ghanta rukein",
+          "**Dil ya BP ki samasya ho to** bahut pasine ya exercise ke baad achanak sir par thanda paani na daalein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Thande Paani Se Kise Savdhaan Rehna Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samooh",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Dil ki beemari, anyantrit high BP, dhadkan ki samasya",
+            "Thanda jhatka dhadkan aur BP achanak badha sakta hai",
+            "Thande shower aur ice bath se bachein. Doctor se poochhein"
+          ],
+          [
+            "Behoshi ya daure ki history",
+            "Thanda aur jhatka girne ka karan ban sakta hai",
+            "Halka garam paani lein aur zaroorat ho to baith jayein"
+          ],
+          [
+            "Bujurg",
+            "Dheemi pratikriya, girne aur sharir ka taapmaan kam hone ka khatra",
+            "Garam paani, na phisalne wali mat aur stool"
+          ],
+          [
+            "Naye janme aur chhote bachche",
+            "Unka sharir jaldi garmi kho deta hai",
+            "Garam kamre mein halka garam paani"
+          ],
+          [
+            "Pregnant mahilayein",
+            "Bahut garam paani sharir ka taapmaan zyada badha sakta hai",
+            "Garam, tez garam nahi"
+          ],
+          [
+            "Asthma ya thande se hone wali allergy",
+            "Thanda seeti ya hives la sakta hai",
+            "Garam paani use karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thande paani se nahaane se sardi ya bukhar theek hota hai.\"",
+            "Aisa nahi hota. Bukhar mein thanda paani kaampna la sakta hai aur aap ko aur kharaab lagega"
+          ],
+          [
+            "\"Raat ko nahaane se sardi hoti hai.\"",
+            "Sardi aur nahaane ka koi sambandh nahi. Thand lage to baal sukha lein aur garam rahein"
+          ],
+          [
+            "\"Jitna garam paani, utne saaf.\"",
+            "Garam paani sirf twacha sukhata hai. Sabun aur halka malna saaf karte hain"
+          ],
+          [
+            "\"Ice bath sabke liye achha hai.\"",
+            "Yeh dil ke liye risky ho sakta hai aur zyadaatar ko kam faayda deta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Swasth hain aur aaramdayak routine chahiye",
+            "Halka garam se garam paani lein. Pasand ho to ant mein chhota thanda finish jodein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Nahaane ke baad khujli, sookhi ya fati twacha, baar-baar daane, thande paani mein chakkar, ya BP ya dil ki samasya ke saath thanda snan aazmana chahte hain",
+            "Thanda snan aazmaane se pehle consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Thande paani mein seene mein dard, behoshi, bahut saans phoolna ya uljhan, ya garam paani se chhaale wale jalne",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** BP, dil ki suraksha, aur nahaane ke baad kharaab hone wali twacha mein madad kar sakti hai. (Hamare sardi mein sookhi khujli twacha, healthy bedtime routine, subah thake hue kyun uthte hain, aur behtar neend par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Randomised trial of cold showering and sickness absence (PLOS ONE 2016), meta-analysis of warm baths or showers before bed and sleep (Sleep Medicine Reviews 2019), systematic review of cold-water immersion (PLOS ONE 2025)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Nahaane ke baad twacha ki samasya ya dil aur BP ki chinta? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "probiotics-curd-dahi-do-you-need-probiotic-supplements-guide",
+    "title": "Probiotics, Curd and Gut Health: Do You Need Probiotic Supplements?",
+    "description": "Is curd a probiotic? Do probiotic capsules and drinks work? When they help, when they do not, who should avoid them, and simple ways to feed your gut.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🥣",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Probiotic capsules, \"gut health\" drinks and yoghurts are everywhere. At the same time, every Indian kitchen already has dahi and buttermilk. So do you need a probiotic supplement, or is curd enough? This guide explains **what probiotics are**, **when research shows they help**, **when they do not**, **who should avoid them**, and **simple food habits that feed your gut**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Probiotics are **live bacteria or yeast** that may help in **specific situations**, but benefits depend on the **exact strain**, and for most healthy people **there is no proven reason to take supplements**. The American Gastroenterological Association (AGA) does **not recommend probiotics for most digestive conditions**, and only found benefit in a few situations, such as **preventing infection with C. difficile in people on antibiotics** and certain **premature babies**. **Home-set curd and buttermilk** are healthy foods with live cultures, but the strains vary. People with **weak immunity, a central line, a recent major surgery or a severe illness** should **not** take probiotics without a doctor. **Fever, severe belly pain, blood in stool or severe diarrhoea** needs a doctor now."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Preventing diarrhoea while on antibiotics",
+            "Some strains reduce the risk, but strain and dose matter",
+            "Moderate"
+          ],
+          [
+            "Irritable bowel syndrome (IBS)",
+            "Mixed results. A trial of a specific product may be reasonable under a doctor",
+            "Low"
+          ],
+          [
+            "Acute infectious diarrhoea in children",
+            "Not recommended by the AGA. ORS and fluids are the treatment",
+            "Moderate"
+          ],
+          [
+            "Constipation and bloating",
+            "Small benefits in some studies, mostly from particular strains",
+            "Low"
+          ],
+          [
+            "General \"immunity\" or \"gut cleansing\" in healthy people",
+            "No good evidence",
+            "Weak"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Curd, Buttermilk and Fermented Foods"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "What it gives",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Home-set dahi",
+            "Live lactic acid bacteria, protein and calcium",
+            "Fresh, not too sour, and not heated. A spoon of old curd starts the next batch"
+          ],
+          [
+            "Chaas or buttermilk",
+            "Fluid, some live bacteria, and protein",
+            "A good drink with meals. Go easy on salt"
+          ],
+          [
+            "Idli, dosa batter, dhokla",
+            "Fermented foods, though cooking kills most bacteria",
+            "Still healthy, but not a probiotic dose"
+          ],
+          [
+            "Kanji, pickles in brine",
+            "Traditional fermented foods",
+            "Salty. Limit if you have BP"
+          ],
+          [
+            "Flavoured yoghurt drinks",
+            "Often a lot of sugar",
+            "Check the label. Plain curd is better"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Feeding Your Gut With Food"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fibre is the real fuel.** Dal, vegetables, fruit, whole grains, oats, millets and sprouts feed the bacteria you already have",
+          "**Eat different plants through the week.** Variety helps the gut community stay diverse",
+          "**A bowl of curd or glass of buttermilk** a day suits most people who tolerate dairy",
+          "**Cut down on sugary and ultra-processed food,** which gut bacteria do not like",
+          "**Move, sleep well and manage stress.** All three affect digestion",
+          "**Do not take antibiotics without need.** They are the biggest disruptor of gut bacteria"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Still Want a Probiotic Supplement"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ask a doctor first,** especially for a child, in pregnancy, or with any chronic illness",
+          "**Look for the strain name** (for example, a genus, species and strain code), not just \"contains probiotics\"",
+          "**Check the dose** (CFU) and the expiry date, and the storage instructions",
+          "**Try one product for 4 weeks** for one clear goal, and stop if there is no benefit",
+          "**Expect gas or bloating** in the first days. Stop if it is severe",
+          "**Avoid it** with weak immunity, a central line, severe illness, or after major surgery unless your doctor agrees"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Everyone needs a probiotic for good digestion.\"",
+            "Healthy people with a normal diet usually do not"
+          ],
+          [
+            "\"All yoghurt is a probiotic.\"",
+            "It depends on the cultures and whether they survive. Many are mainly sugar"
+          ],
+          [
+            "\"A probiotic cleans toxins from your gut.\"",
+            "There is no such \"detox\". The liver and kidneys do that work"
+          ],
+          [
+            "\"More billions of bacteria means better.\"",
+            "Strain and condition matter more than the number"
+          ],
+          [
+            "\"Curd at night causes colds.\"",
+            "There is no evidence of this. Choose what suits your digestion"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Healthy, occasional bloating or loose stools",
+            "Eat more fibre, curd or buttermilk, drink water and sleep well"
+          ],
+          [
+            "🟡 See a doctor",
+            "Stomach problems for more than 2 weeks, unplanned weight loss, a change in bowel habit after 40, persistent bloating, diarrhoea after antibiotics, or a long-term illness",
+            "Book a consultation. Tests may be needed"
+          ],
+          [
+            "🔴 Urgent",
+            "Blood in stool, black stools, severe belly pain, high fever, dehydration, or a baby or elderly person with severe diarrhoea",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your symptoms, advise whether any test or supplement is useful, and avoid unneeded spending. (See our guides on gut health, bloating and gas, constipation, and antibiotics.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Gastroenterological Association guideline on probiotics in gastrointestinal disorders (2020), systematic reviews on probiotics and antibiotic-associated diarrhoea (PubMed), ICMR-NIN Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Bloating or stomach trouble that keeps coming back? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Probiotic capsule, \"gut health\" drinks aur yoghurt har jagah hain. Saath hi har Indian rasoi mein pehle se dahi aur chaas hai. To kya aapko probiotic supplement chahiye, ya dahi kaafi hai? Is guide mein hai **probiotic kya hote hain**, **research kab madad dikhati hai**, **kab nahi**, **kise inse bachna chahiye**, aur **saral khaan-paan ki aadatein jo gut ko poshan deti hain**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Probiotic **jeevit bacteria ya yeast** hote hain jo **khaas sthitiyon** mein madad kar sakte hain, par faayda **sahi strain** par nirbhar karta hai, aur zyadaatar swasth logon ke liye **supplement lene ka koi saabit kaaran nahi hai**. American Gastroenterological Association (AGA) **zyadaatar pachan ki samasyaon ke liye probiotic ki salah nahi deta**, aur sirf kuch sthitiyon mein faayda paaya, jaise **antibiotic lene wale logon mein C. difficile infection rokna** aur kuch **samay se pehle janme bachche**. **Ghar ki jamayi dahi aur chaas** jeevit cultures wale healthy khaane hain, par strain alag-alag hote hain. **Kamzor immunity, central line, haal ki badi surgery ya gambhir beemari** wale log doctor ke bina probiotic **na lein**. **Bukhar, tez pet dard, potty mein khoon ya tez dast** ho to abhi doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Antibiotic ke dauran dast rokna",
+            "Kuch strain khatra kam karte hain, par strain aur matra mayne rakhti hai",
+            "Madhyam"
+          ],
+          [
+            "Irritable bowel syndrome (IBS)",
+            "Mile-jule nateeje. Doctor ki nigrani mein kisi khaas product ka trial theek ho sakta hai",
+            "Kam"
+          ],
+          [
+            "Bachchon mein achanak infection wala dast",
+            "AGA salah nahi deta. ORS aur fluids hi ilaaj hain",
+            "Madhyam"
+          ],
+          [
+            "Kabz aur pet phoolna",
+            "Kuch studies mein chhote faayde, zyadaatar khaas strain se",
+            "Kam"
+          ],
+          [
+            "Swasth logon mein aam \"immunity\" ya \"pet ki safai\"",
+            "Koi achha saboot nahi",
+            "Kamzor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Dahi, Chaas Aur Fermented Khaana"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khaana",
+          "Kya deta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Ghar ki jamayi dahi",
+            "Jeevit lactic acid bacteria, protein aur calcium",
+            "Taaza, bahut khatti nahi, aur garam kiye bina. Purani dahi ka ek chammach agla batch jamata hai"
+          ],
+          [
+            "Chaas",
+            "Fluid, kuch jeevit bacteria aur protein",
+            "Khaane ke saath achha drink. Namak kam rakhein"
+          ],
+          [
+            "Idli, dosa batter, dhokla",
+            "Fermented khaana, par pakane se zyadaatar bacteria mar jaate hain",
+            "Phir bhi healthy, par probiotic ki khuraak nahi"
+          ],
+          [
+            "Kanji, namak mein dale achaar",
+            "Paramparik fermented khaana",
+            "Namkeen. BP ho to seemit karein"
+          ],
+          [
+            "Flavoured yoghurt drink",
+            "Aksar bahut cheeni",
+            "Label dekhein. Saadi dahi behtar"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Khaane Se Gut Ko Poshan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fibre asli eendhan hai.** Dal, sabzi, phal, sabut anaaj, oats, millets aur ankurit anaaj un bacteria ko poshan dete hain jo pehle se aapke andar hain",
+          "**Hafte bhar alag-alag paudhon se bane khaane khaayein.** Vividhta gut ke samudaay ko vividh rakhti hai",
+          "**Roz ek katori dahi ya ek glass chaas** zyadaatar un logon ke liye theek hai jo doodh ke utpaad pachate hain",
+          "**Meethe aur ultra-processed khaane kam karein,** jo gut bacteria ko pasand nahi",
+          "**Chalein-phirein, achhi neend lein aur tanaav sambhalein.** Teeno pachan ko prabhavit karte hain",
+          "**Bina zaroorat antibiotic na lein.** Gut bacteria ko sabse zyada yahi bigaadte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Phir Bhi Probiotic Supplement Chahiye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle doctor se poochhein,** khaaskar bachche ke liye, pregnancy mein, ya kisi lambi beemari mein",
+          "**Strain ka naam dekhein** (jaise genus, species aur strain code), sirf \"probiotic hai\" nahi",
+          "**Matra (CFU)**, expiry date aur rakhne ke niyam dekhein",
+          "**Ek product 4 hafte aazmayein** ek saaf lakshya ke liye, aur faayda na ho to rok dein",
+          "**Pehle kuch din gas ya pet phoolna** ho sakta hai. Tez ho to rokein",
+          "**Na lein** kamzor immunity, central line, gambhir beemari, ya badi surgery ke baad jab tak doctor haan na kahe"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Achhe pachan ke liye sabko probiotic chahiye.\"",
+            "Saamanya khaane wale swasth logon ko aam taur par nahi chahiye"
+          ],
+          [
+            "\"Har yoghurt probiotic hai.\"",
+            "Yeh cultures aur unke bachne par nirbhar karta hai. Kai mein mukhya taur par cheeni hoti hai"
+          ],
+          [
+            "\"Probiotic gut se zehar saaf karta hai.\"",
+            "Aisa koi \"detox\" nahi hota. Yeh kaam liver aur kidney karte hain"
+          ],
+          [
+            "\"Jitne zyada arab bacteria, utna behtar.\"",
+            "Strain aur sthiti sankhya se zyada mayne rakhte hain"
+          ],
+          [
+            "\"Raat ko dahi se sardi hoti hai.\"",
+            "Iska koi saboot nahi. Wahi chunein jo aapke pachan ko suit kare"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Swasth, kabhi-kabhi pet phoolna ya patle dast",
+            "Zyada fibre, dahi ya chaas lein, paani piyein aur achhi neend lein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "2 hafte se zyada pet ki samasya, bina kaaran wazan ghatna, 40 ke baad potty ki aadat mein badlav, lagatar pet phoolna, antibiotic ke baad dast, ya lambi beemari",
+            "Consultation lein. Test ki zaroorat ho sakti hai"
+          ],
+          [
+            "🔴 Turant",
+            "Potty mein khoon, kaali potty, tez pet dard, tez bukhar, paani ki kami, ya baby ya bujurg ko tez dast",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke lakshan dekh sakti hai, bata sakti hai ki koi test ya supplement kaam ka hai ya nahi, aur bekaar kharch se bacha sakti hai. (Hamare gut health, pet phoolna aur gas, kabz, aur antibiotic par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Gastroenterological Association guideline on probiotics in gastrointestinal disorders (2020), systematic reviews on probiotics and antibiotic-associated diarrhoea (PubMed), ICMR-NIN Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pet phoolna ya pet ki samasya baar-baar ho rahi hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "night-shift-work-health-sleep-eating-staying-healthy-guide",
+    "title": "Night Shift Work: How to Protect Your Sleep, Heart and Health",
+    "description": "Working nights? What research says about shift work and health, how to sleep during the day, when to eat, caffeine tips and warning signs to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🌙",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Nurses, call-centre staff, security guards, drivers, factory workers and many others work nights. Your body clock is built for daytime activity and night sleep, so night work is a real strain. The good news is that **small, steady habits reduce the harm**. This guide explains **what research shows**, **how to sleep well after a night shift**, **when and what to eat**, **how to use caffeine and light**, and **which health checks to keep**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Long-term night shift work is linked with **poor sleep, tiredness, weight gain, higher risk of diabetes and heart disease, low mood and accidents**. In 2019 the cancer agency IARC classed night shift work as **\"probably carcinogenic\"** based on limited evidence, mostly for breast, prostate and bowel cancer, so it is a reason to look after yourself, not to panic. To protect your health: **keep a fixed sleep time** even on off days, make your bedroom **dark, cool and quiet**, **limit caffeine to the first half of your shift**, **eat your main meal before the shift and only light snacks at night**, and **get a yearly check of BP, sugar, cholesterol and weight**. **Falling asleep while driving, chest pain, severe mood lows or thoughts of self-harm** needs help now."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Does night work harm sleep?",
+            "Yes. Daytime sleep is usually shorter and lighter, and many workers have long-term sleep problems",
+            "Strong"
+          ],
+          [
+            "Does it raise the risk of diabetes and weight gain?",
+            "Yes, in many studies, probably through poor sleep and irregular meals",
+            "Moderate"
+          ],
+          [
+            "Does it raise heart disease risk?",
+            "Studies show a modest rise in risk with long years of shift work",
+            "Moderate"
+          ],
+          [
+            "Does it raise cancer risk?",
+            "IARC says probably carcinogenic, on limited human evidence",
+            "Limited"
+          ],
+          [
+            "Can healthy habits reduce the harm?",
+            "Fixed sleep routine, light control and meal timing help in trials and practice",
+            "Moderate"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Sleep After a Night Shift"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Reduce morning light on the way home.** Wear sunglasses so your body does not think the day has started",
+          "**Go to bed soon after getting home,** at about the same time every day, even on days off if you can",
+          "**Make the room dark.** Use blackout curtains or an eye mask, and keep it cool with a fan or cooler",
+          "**Cut noise.** Use earplugs, switch the phone to silent, and tell the family your sleep hours",
+          "**Keep caffeine and heavy meals out** of the last 4 to 6 hours before sleep, and take a warm shower before bed",
+          "**If you wake early,** lie down quietly for a while. A short second nap of 20 to 30 minutes before the next shift can help"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Eating on Night Shift"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "When",
+          "What to eat",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Before the shift",
+            "A proper meal: dal, roti or rice, vegetables, curd",
+            "This is your main meal. Do not skip it"
+          ],
+          [
+            "Middle of the shift",
+            "Light food: fruit, a handful of nuts, roasted chana, sprouts, buttermilk",
+            "Small portions so you do not feel heavy or sleepy"
+          ],
+          [
+            "Under 3 to 4 hours before sleep",
+            "A small light snack only, like a banana or glass of milk",
+            "A heavy, oily meal wrecks sleep"
+          ],
+          [
+            "Drinks",
+            "Water through the shift. Tea or coffee only early in the shift",
+            "Limit energy drinks and sugary drinks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Staying Alert Safely"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Use caffeine early.** One or two cups in the first half of your shift, then stop",
+          "**Use bright light at work** and keep the workplace well lit in the first part of the night, then lower it near the end",
+          "**Move every hour.** A short walk or stretch beats another cup of tea",
+          "**Short nap before the shift** (20 to 30 minutes) can lower tiredness",
+          "**Do not drive if drowsy.** Rest or take a cab, and avoid long drives straight after a night shift",
+          "**Do not use sleeping pills or alcohol** to fall asleep. They harm sleep quality and can be dangerous"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Health Checks Worth Keeping"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Check",
+          "How often",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Blood pressure",
+            "Every 6 to 12 months",
+            "Night work raises the chance of high BP"
+          ],
+          [
+            "Blood sugar and HbA1c",
+            "Once a year",
+            "Higher risk of diabetes"
+          ],
+          [
+            "Cholesterol and weight or waist",
+            "Once a year",
+            "Heart and metabolic risk"
+          ],
+          [
+            "Mood, sleep and stress review",
+            "When you notice a change",
+            "Low mood and burnout are common"
+          ],
+          [
+            "Vitamin D and haemoglobin",
+            "If tired, or as advised",
+            "Low sunlight exposure is common"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Tired but sleeping 6 to 7 hours in total, no other symptoms",
+            "Keep the routine above and yearly checks"
+          ],
+          [
+            "🟡 See a doctor",
+            "Sleeping less than 5 to 6 hours for weeks, falling asleep at work, frequent acidity, weight gain, high BP or sugar, low mood or irritability, or a long-term plan to keep doing nights",
+            "Book a consultation for a plan and tests"
+          ],
+          [
+            "🔴 Urgent",
+            "Falling asleep while driving, chest pain, severe breathlessness, thoughts of self-harm, or confusion",
+            "Get medical help now. For distress call Tele-MANAS 14416"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your BP and sugar, look at your sleep pattern, and make a plan that fits your shift roster. (See our guides on better sleep, stress and burnout, a healthy bedtime routine, and meal timing.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (IARC Monographs Volume 124 on night shift work (2019), reviews of shift work and cardiometabolic health (PubMed), sleep medicine guidance on shift work disorder). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Work nights and always tired? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Nurse, call-centre staff, security guard, driver, factory worker aur kai doosre log raat mein kaam karte hain. Sharir ki ghadi din mein activity aur raat mein neend ke liye bani hai, isliye night kaam sach mein bojh hai. Achhi baat yeh hai ki **chhoti, sthir aadatein nuksaan kam karti hain**. Is guide mein hai **research kya kehti hai**, **night shift ke baad achhi neend kaise lein**, **kab aur kya khaayein**, **caffeine aur roshni ka istemaal kaise karein**, aur **kaun si health jaanch karwani chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Lambe samay tak night shift kaam **kharab neend, thakaan, wazan badhna, diabetes aur dil ki beemari ka zyada khatra, udaas mann aur durghatnaon** se juda hai. 2019 mein cancer agency IARC ne seemit saboot ke aadhaar par, zyadaatar breast, prostate aur aant ke cancer ke liye, night shift kaam ko **\"probably carcinogenic\"** shreni mein rakha, isliye yeh apna khayal rakhne ki wajah hai, ghabrane ki nahi. Sehat bachane ke liye: **sone ka samay tay rakhein** chhutti ke din bhi, bedroom **andhera, thanda aur shaant** banayein, **caffeine shift ke pehle aadhe hisse tak seemit rakhein**, **mukhya khaana shift se pehle khaayein aur raat mein sirf halke snack**, aur **saal mein ek baar BP, sugar, cholesterol aur wazan check karwayein**. **Gaadi chalate hue neend aana, seene mein dard, gehri udaasi ya khud ko nuksaan ke vichaar** ho to abhi madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Kya night kaam neend ko nuksaan pahunchata hai?",
+            "Haan. Din ki neend aam taur par chhoti aur halki hoti hai, aur kai kaamgaaron ko lambe samay ki neend ki samasya hoti hai",
+            "Mazboot"
+          ],
+          [
+            "Kya diabetes aur wazan badhne ka khatra badhta hai?",
+            "Haan, kai studies mein, shayad kharab neend aur anaiyamit khaane ke karan",
+            "Madhyam"
+          ],
+          [
+            "Kya dil ki beemari ka khatra badhta hai?",
+            "Shift kaam ke lambe saalon mein khatra thoda badhta dikhta hai",
+            "Madhyam"
+          ],
+          [
+            "Kya cancer ka khatra badhta hai?",
+            "IARC ke anusar probably carcinogenic, seemit human saboot par",
+            "Seemit"
+          ],
+          [
+            "Kya swasth aadatein nuksaan kam kar sakti hain?",
+            "Tay neend ki routine, roshni ka niyantran aur khaane ka samay madad karte hain",
+            "Madhyam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Night Shift Ke Baad Neend Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ghar jaate samay subah ki roshni kam karein.** Dhoop ka chashma pahnein taaki sharir ko din shuru hua na lage",
+          "**Ghar aate hi jaldi so jayein,** roz lagbhag ek hi samay par, ho sake to chhutti ke din bhi",
+          "**Kamra andhera rakhein.** Blackout parde ya eye mask lagayein aur pankhe ya cooler se thanda rakhein",
+          "**Shor kam karein.** Earplug lagayein, phone silent karein aur parivaar ko apni neend ka samay batayein",
+          "**Sone se pehle ke aakhri 4 se 6 ghante** caffeine aur bhaari khaane se bachein, aur sone se pehle garam paani se nahayein",
+          "**Jaldi aankh khule to** shaanti se thodi der let jayein. Agli shift se pehle 20 se 30 minute ki doosri chhoti neend madad kar sakti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Night Shift Mein Khaana"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kab",
+          "Kya khaayein",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Shift se pehle",
+            "Poora khaana: dal, roti ya chawal, sabzi, dahi",
+            "Yeh aapka mukhya khaana hai. Ise na chhodein"
+          ],
+          [
+            "Shift ke beech",
+            "Halka khaana: phal, ek mutthi dry fruits, bhuna chana, ankurit anaaj, chaas",
+            "Chhote portion taaki bhaari ya sust na lage"
+          ],
+          [
+            "Sone se 3 se 4 ghante se kam pehle",
+            "Sirf ek chhota halka snack, jaise kela ya ek glass doodh",
+            "Bhaari, tala khaana neend bigaadta hai"
+          ],
+          [
+            "Drinks",
+            "Shift mein paani. Chai ya coffee sirf shuru mein",
+            "Energy drink aur meethe drinks seemit karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Tareeke Se Chaukanna Rehna"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Caffeine jaldi lein.** Shift ke pehle aadhe hisse mein ek ya do cup, phir band",
+          "**Kaam par tez roshni rakhein** raat ke shuruaati hisse mein, phir ant ke paas kam karein",
+          "**Har ghante harkat karein.** Ek chhoti walk ya stretch ek aur cup chai se behtar hai",
+          "**Shift se pehle chhoti jhapki** (20 se 30 minute) thakaan kam kar sakti hai",
+          "**Neend mein gaadi na chalayein.** Aaram karein ya cab lein, aur night shift ke turant baad lambi drive se bachein",
+          "**Neend ke liye neend ki goli ya sharab na lein.** Yeh neend ki quality bigaadte hain aur khatarnak ho sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaun Si Health Jaanch Karwate Rahein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Jaanch",
+          "Kitni baar",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Blood pressure",
+            "Har 6 se 12 mahine",
+            "Night kaam se high BP ka mauka badhta hai"
+          ],
+          [
+            "Blood sugar aur HbA1c",
+            "Saal mein ek baar",
+            "Diabetes ka zyada khatra"
+          ],
+          [
+            "Cholesterol aur wazan ya kamar",
+            "Saal mein ek baar",
+            "Dil aur metabolic khatra"
+          ],
+          [
+            "Mood, neend aur tanaav ki samiksha",
+            "Jab badlav lage",
+            "Udaasi aur burnout aam hain"
+          ],
+          [
+            "Vitamin D aur haemoglobin",
+            "Thakaan ho ya salah par",
+            "Dhoop kam milna aam hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Thake hain par kul 6 se 7 ghante so rahe hain, aur koi lakshan nahi",
+            "Upar ki routine aur saalana jaanch jaari rakhein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Hafton se 5 se 6 ghante se kam neend, kaam par neend aana, baar-baar acidity, wazan badhna, high BP ya sugar, udaas mann ya chidchidapan, ya lambe samay tak night shift jaari rakhne ka plan",
+            "Plan aur jaanch ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Gaadi chalate hue neend aana, seene mein dard, bahut saans phoolna, khud ko nuksaan ke vichaar, ya uljhan",
+            "Abhi medical madad lein. Pareshani mein Tele-MANAS 14416 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka BP aur sugar dekh sakti hai, neend ka pattern dekh sakti hai, aur aapki shift roster ke hisaab se plan bana sakti hai. (Hamare behtar neend, stress aur burnout, healthy bedtime routine, aur khaane ke samay par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (IARC Monographs Volume 124 on night shift work (2019), reviews of shift work and cardiometabolic health (PubMed), sleep medicine guidance on shift work disorder) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Raat mein kaam karte hain aur hamesha thake rehte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];
