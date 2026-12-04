@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 77 ready daily tips
+# ProMedicoz WhatsApp Channel — 82 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -277,7 +277,22 @@ https://www.promedicoz.in/blog/metformin-side-effects-how-to-take-vitamin-b12-si
 Day 77
 🦋 Thyronorm kab aur kaise lein? Chai aur calcium se gap kyun zaroori hai. Thyroid ki goli ki aam galtiyan:
 https://www.promedicoz.in/blog/thyroid-tablet-levothyroxine-thyronorm-how-to-take-timing-mistakes-guide?utm_source=whatsapp&utm_medium=channel
+Day 78
+😴 Neend ki goli ya melatonin? Kaun si kaam karti hai, nirbharta ka khatra aur surakshit tareeke se kaise chhodein:
+https://www.promedicoz.in/blog/sleeping-pills-melatonin-sleep-aids-safe-use-dependence-guide?utm_source=whatsapp&utm_medium=channel
+Day 79
+💧 Eye drops sahi se kaise daalein? Steroid aur laali wali drops kyun khatarnak hain aur bottle kitne din chalti hai:
+https://www.promedicoz.in/blog/eye-drops-safe-use-steroid-redness-drops-contamination-guide?utm_source=whatsapp&utm_medium=channel
+Day 80
+🔍 Til ya mole kab khatarnak hai? ABCDE sanket, aur talve, hatheli aur nakhun par skin cancer ke sanket:
+https://www.promedicoz.in/blog/moles-skin-cancer-warning-signs-abcde-when-to-see-doctor-guide?utm_source=whatsapp&utm_medium=channel
+Day 81
+🦷 Akal daadh mein dard ya sujan? Kab nikalwani chahiye, nikalne ke baad kya karein aur dry socket kya hai:
+https://www.promedicoz.in/blog/wisdom-tooth-pain-swelling-removal-recovery-dry-socket-guide?utm_source=whatsapp&utm_medium=channel
+Day 82
+🫙 Nicotine pouch, snuff aur khaini kitne surakshit? Chhodne ke liye muft helpline 1800 112 356:
+https://www.promedicoz.in/blog/nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 77: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 82: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

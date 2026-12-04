@@ -69761,5 +69761,2208 @@ export const articles = [
         "text": "Thyroid ki goli lene par bhi TSH theek nahi ho raha? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "sleeping-pills-melatonin-sleep-aids-safe-use-dependence-guide",
+    "title": "Sleeping Pills, Melatonin and Sleep Aids: What Works, Risks and How to Stop",
+    "description": "Sleeping tablets, melatonin and antihistamine sleep aids compared: how well they work, dependence and falls, why CBT-I is first choice, and how to stop safely.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "😴",
+    "content": [
+      {
+        "type": "intro",
+        "text": "When sleep goes wrong for weeks, it is tempting to ask a chemist for \"a sleeping tablet\", or to buy melatonin online. Some of these medicines help for a short time, but others cause **dependence, falls, memory problems and next-day drowsiness**. This guide explains **the main types of sleep aids**, **how well they work**, **their risks**, **what works better in the long run**, and **how to stop safely**. It is not a substitute for medical advice."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For long-term insomnia, doctors recommend **cognitive behavioural therapy for insomnia (CBT-I)** and good sleep habits first, because the effect lasts after treatment ends. **Sleeping tablets** (benzodiazepines such as alprazolam or clonazepam, and \"Z-drugs\" such as zolpidem) are meant for **short use, usually a few weeks at most**, and can cause **dependence, confusion, falls and accidents**, especially in older adults. **Melatonin** is a hormone that has **modest benefit**, mainly for **jet lag, shift work and delayed sleep timing**, and evidence for chronic insomnia is weak. **Antihistamine \"sleep\" tablets and cold medicines** cause drowsiness the next day. **Never combine sleeping tablets with alcohol.** **Do not stop long-used sleeping tablets suddenly.** **Slow breathing, extreme drowsiness, confusion, or thoughts of self-harm** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Types of Sleep Aids"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Examples",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Benzo tablets",
+            "Alprazolam, clonazepam, lorazepam, diazepam",
+            "Fast, but cause tolerance, dependence, falls and memory problems. Short-term use only"
+          ],
+          [
+            "Z-drugs",
+            "Zolpidem, zopiclone",
+            "Similar risks, including sleep-walking and sleep-driving"
+          ],
+          [
+            "Melatonin",
+            "Melatonin tablets, ramelteon",
+            "Helps shift the body clock. Small effect on falling asleep"
+          ],
+          [
+            "Sedating allergy tablets",
+            "Doxylamine, promethazine, hydroxyzine",
+            "Next-day fog, dry mouth, confusion in older adults. Tolerance builds quickly"
+          ],
+          [
+            "Some antidepressants",
+            "Low-dose trazodone, mirtazapine, amitriptyline",
+            "Prescribed by doctors when needed. Side effects vary"
+          ],
+          [
+            "Herbal and \"natural\" products",
+            "Valerian, ashwagandha, chamomile",
+            "Evidence is weak or mixed. Quality varies"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Works Better Long-Term"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**CBT-I** teaches you how to reset sleep timing, reduce worry in bed and break habits that keep you awake. It works as well as tablets and lasts longer, and some digital and telehealth programmes exist",
+          "**A fixed wake-up time** every day, even after a bad night, is the strongest anchor",
+          "**Morning light and daily activity,** with no long daytime naps",
+          "**Limit caffeine** after midday, and avoid alcohol close to bedtime",
+          "**A wind-down routine** without phones or screens for the last hour",
+          "**A cool, dark, quiet bedroom,** and bed used only for sleep",
+          "**If you cannot sleep after about 20 minutes,** get up, do something calm, and return when sleepy",
+          "**Treat the cause:** sleep apnoea, restless legs, thyroid, pain, anxiety, depression and some medicines can all disturb sleep"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Melatonin: Honest Facts"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What it does:** signals night to the body clock. It is not a sedative",
+          "**Where it helps:** jet lag, shift work, and people who naturally fall asleep very late",
+          "**For chronic insomnia,** trials show a small benefit at most, and one major guideline advises against routine use",
+          "**Typical use:** low doses (such as 0.5 to 3 mg) taken a couple of hours before the target bedtime. More is not better",
+          "**Side effects:** headache, morning grogginess, vivid dreams",
+          "**Be careful in:** pregnancy, breastfeeding, epilepsy and autoimmune disease, and with blood thinners. Ask your doctor",
+          "**Products vary:** supplements are not tested like medicines, and the dose on the label may not match the pack"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Risks of Sleeping Tablets"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Risk",
+          "Who is most affected",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Dependence and tolerance",
+            "Anyone using nightly for weeks",
+            "Use for the shortest time. Do not raise the dose"
+          ],
+          [
+            "Falls and fractures",
+            "Older adults",
+            "Avoid where possible. Use only on a doctor's advice"
+          ],
+          [
+            "Memory problems and confusion",
+            "Older adults, long-term users",
+            "Review the medicine regularly"
+          ],
+          [
+            "Next-day drowsiness and accidents",
+            "Drivers and machine workers",
+            "Do not drive after a dose"
+          ],
+          [
+            "Dangerous breathing slowdown",
+            "Mixed with alcohol, opioids or other sedatives, and sleep apnoea",
+            "Never mix. Tell your doctor of any other tablets"
+          ],
+          [
+            "Rebound insomnia and withdrawal",
+            "Stopping suddenly after long use",
+            "Taper slowly under medical advice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Stop Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Talk to your doctor first.** Never stop a long-used sleeping tablet suddenly, because withdrawal can cause severe anxiety, shaking and even seizures",
+          "**Cut the dose slowly,** in small steps over weeks to months, as your doctor advises",
+          "**Add CBT-I and sleep habits** while tapering, so you have another way to sleep",
+          "**Expect a few poor nights** at first. They usually pass",
+          "**Do not swap for another sedative** or an antihistamine without advice",
+          "**Return to your doctor** if sleep or anxiety worsens, or withdrawal symptoms appear"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Melatonin is natural, so I can take any amount.\"",
+            "It is a hormone. Dose and timing matter, and more is not better"
+          ],
+          [
+            "\"A sleeping tablet is the quickest fix, so I will take it every night.\"",
+            "Tolerance and dependence build up. Habits and CBT-I are safer"
+          ],
+          [
+            "\"Alcohol helps me sleep.\"",
+            "It makes sleep lighter and broken in the second half of the night"
+          ],
+          [
+            "\"I am addicted only if I take large doses.\"",
+            "Dependence can develop on normal doses taken nightly for weeks"
+          ],
+          [
+            "\"Sleeping tablets are for old age.\"",
+            "Older adults are in fact at the highest risk from them"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "A few bad nights from stress or travel",
+            "Sleep habits, daylight, and patience. Melatonin for jet lag if needed"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Poor sleep for more than a month, daytime sleepiness, loud snoring or breathing pauses, restless legs, low mood or anxiety, using sleeping tablets for more than 2 to 4 weeks, or wanting to stop them",
+            "See a doctor. Tests and CBT-I help"
+          ],
+          [
+            "🔴 Urgent",
+            "Very slow breathing, extreme drowsiness, confusion after tablets, a mix with alcohol, or thoughts of self-harm",
+            "Get medical help now. For distress call Tele-MANAS 14416"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your sleep pattern and medicines, check for causes like apnoea or thyroid problems, and help you reduce sleeping tablets safely. (See our guides on better sleep, sleep and weight, why you wake up tired, stress and burnout, and yoga nidra for sleep.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Academy of Sleep Medicine pharmacologic treatment guideline for chronic insomnia, meta-analyses of melatonin (PubMed), American College of Physicians guidance on CBT-I as first-line treatment). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Poor sleep or relying on sleeping tablets? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jab hafton tak neend kharab ho, to chemist se \"neend ki goli\" maangna ya online melatonin kharidna lubhaata hai. In mein se kuch dawaiyan kuch samay ke liye madad karti hain, par doosri **nirbharta, girna, yaaddasht ki samasya aur agle din sustee** la sakti hain. Is guide mein hai **neend ki dawaiyon ke mukhya prakar**, **kitna kaam karti hain**, **unke jokhim**, **lambe samay mein kya behtar hai**, aur **surakshit tareeke se kaise chhodein**. Yeh medical salah ki jagah nahi hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Lambe samay ki anidra ke liye doctor pehle **cognitive behavioural therapy for insomnia (CBT-I)** aur achhi neend ki aadatein sujhate hain, kyunki ilaaj ke baad bhi iska asar rehta hai. **Neend ki goliyan** (alprazolam ya clonazepam jaise benzodiazepine, aur zolpidem jaise \"Z-drug\") **chhote samay ke liye, aam taur par zyada se zyada kuch hafte** ke liye hain, aur **nirbharta, uljhan, girna aur durghatnayein** la sakti hain, khaaskar bujurgon mein. **Melatonin** ek hormone hai jiska **mamooli faayda** hai, mukhya taur par **jet lag, shift work aur der se sone ki aadat** mein, aur lambi anidra ke saboot kamzor hain. **Antihistamine \"neend\" ki goliyan aur cold ki dawaiyan** agle din sustee laati hain. **Neend ki goliyan kabhi sharab ke saath na lein.** **Lambe samay se li gayi neend ki goli achanak na rokein.** **Dheemi saans, bahut sustee, uljhan, ya khud ko nuksaan ke vichaar** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Neend Ki Dawaiyon Ke Prakar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Udaharan",
+          "Jaanne layak"
+        ],
+        "rows": [
+          [
+            "Benzo goliyan",
+            "Alprazolam, clonazepam, lorazepam, diazepam",
+            "Tez, par tolerance, nirbharta, girna aur yaaddasht ki samasya. Sirf chhote samay ke liye"
+          ],
+          [
+            "Z-drug",
+            "Zolpidem, zopiclone",
+            "Milte-julte jokhim, neend mein chalna aur gaadi chalana bhi"
+          ],
+          [
+            "Melatonin",
+            "Melatonin goliyan, ramelteon",
+            "Sharir ki ghadi badalne mein madad. Neend aane par chhota asar"
+          ],
+          [
+            "Sust karne wali allergy goliyan",
+            "Doxylamine, promethazine, hydroxyzine",
+            "Agle din dhundh, munh sookhna, bujurgon mein uljhan. Tolerance jaldi banti hai"
+          ],
+          [
+            "Kuch antidepressant",
+            "Kam matra trazodone, mirtazapine, amitriptyline",
+            "Zaroorat par doctor likhte hain. Side effect alag-alag"
+          ],
+          [
+            "Herbal aur \"prakritik\" products",
+            "Valerian, ashwagandha, chamomile",
+            "Saboot kamzor ya mile-jule. Gunvatta alag-alag"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lambe Samay Mein Kya Behtar Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**CBT-I** sikhata hai neend ka samay kaise dobara tay karein, bistar mein chinta kaise kam karein aur jagaye rakhne wali aadatein kaise todein. Yeh goliyon jitna hi kaam karta hai aur zyada tikta hai, aur kuch digital aur telehealth programme upalabdh hain",
+          "**Roz uthne ka tay samay,** kharab raat ke baad bhi, sabse mazboot sahara hai",
+          "**Subah ki roshni aur din ki activity,** din mein lambi jhapki nahi",
+          "**Dopahar ke baad caffeine seemit karein,** aur sone ke paas sharab se bachein",
+          "**Sone se pehle ek ghante** phone aur screen ke bina wind-down routine",
+          "**Thanda, andhera, shaant kamra,** aur bistar sirf neend ke liye",
+          "**20 minute baad bhi neend na aaye to** uth kar kuch shaant karein aur neend aane par lautein",
+          "**Kaaran ka ilaaj karein:** sleep apnoea, restless legs, thyroid, dard, chinta, udaasi aur kuch dawaiyan sab neend bigaad sakti hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Melatonin: Imaandaar Baatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kya karti hai:** sharir ki ghadi ko raat ka sanket deti hai. Yeh sust karne wali dawai nahi hai",
+          "**Kahan madad karti hai:** jet lag, shift work, aur jo log swabhavik roop se bahut der se sote hain",
+          "**Lambi anidra mein** trials mein zyada se zyada chhota faayda dikhta hai, aur ek mukhya guideline niyamit istemaal ke khilaaf salah deti hai",
+          "**Aam istemaal:** kam matra (jaise 0.5 se 3 mg) lakshit sone ke samay se kuch ghante pehle. Zyada behtar nahi",
+          "**Side effect:** sir dard, subah sustee, saaf sapne",
+          "**In mein savdhaan rahein:** pregnancy, doodh pilana, mirgi aur autoimmune beemari, aur blood thinner ke saath. Doctor se poochhein",
+          "**Products alag hote hain:** supplement dawaiyon ki tarah test nahi hote, aur label ki matra pack se na mile"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Neend Ki Goliyon Ke Jokhim"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Jokhim",
+          "Kise zyada asar",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Nirbharta aur tolerance",
+            "Hafton roz raat ko lene wale",
+            "Sabse kam samay ke liye lein. Matra na badhayein"
+          ],
+          [
+            "Girna aur haddi tootna",
+            "Bujurg",
+            "Ho sake to bachein. Sirf doctor ki salah par"
+          ],
+          [
+            "Yaaddasht ki samasya aur uljhan",
+            "Bujurg, lambe samay ke istemaalkarta",
+            "Dawai ki niyamit samiksha karein"
+          ],
+          [
+            "Agle din sustee aur durghatnayein",
+            "Driver aur machine par kaam karne wale",
+            "Dose ke baad gaadi na chalayein"
+          ],
+          [
+            "Khatarnak dheemi saans",
+            "Sharab, opioid ya doosre sust karne wale ke saath, aur sleep apnoea mein",
+            "Kabhi na milayein. Doctor ko saari goliyan batayein"
+          ],
+          [
+            "Rebound anidra aur withdrawal",
+            "Lambe istemaal ke baad achanak rokna",
+            "Medical salah se dheere kam karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Tareeke Se Kaise Rokein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pehle doctor se baat karein.** Lambe samay se li gayi neend ki goli achanak na rokein, kyunki withdrawal se tez chinta, kaampna aur daure bhi pad sakte hain",
+          "**Matra dheere kam karein,** chhote kadmon mein hafton se mahino mein, doctor ki salah ke anusar",
+          "**CBT-I aur neend ki aadatein jodein** kam karte samay, taaki sone ka doosra tareeka ho",
+          "**Shuru mein kuch kharab raatein** aayengi. Woh aam taur par nikal jaati hain",
+          "**Doosri sust karne wali dawai ya antihistamine** salah ke bina na badlein",
+          "**Doctor ke paas wapas jayein** agar neend ya chinta badhe, ya withdrawal ke lakshan dikhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Melatonin prakritik hai, isliye kitni bhi le sakte hain.\"",
+            "Yeh ek hormone hai. Matra aur samay mayne rakhte hain, aur zyada behtar nahi"
+          ],
+          [
+            "\"Neend ki goli sabse tez upay hai, roz le lunga.\"",
+            "Tolerance aur nirbharta banti hai. Aadatein aur CBT-I zyada surakshit hain"
+          ],
+          [
+            "\"Sharab se mujhe neend aati hai.\"",
+            "Yeh raat ke doosre hisse mein neend ko halka aur toota hua banati hai"
+          ],
+          [
+            "\"Nirbharta tab hoti hai jab badi matra lein.\"",
+            "Hafton roz li gayi saamanya matra par bhi nirbharta ban sakti hai"
+          ],
+          [
+            "\"Neend ki goliyan budhape ke liye hain.\"",
+            "Asal mein bujurgon ko inse sabse zyada jokhim hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Tanaav ya safar se kuch kharab raatein",
+            "Neend ki aadatein, din ki roshni, aur dhairya. Zaroorat ho to jet lag ke liye melatonin"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Ek mahine se zyada kharab neend, din mein sustee, zor ke kharrate ya saans rukna, restless legs, udaas mann ya chinta, 2 se 4 hafte se zyada neend ki goliyan, ya unhe chhodna chahte hain",
+            "Doctor se milein. Jaanch aur CBT-I madad karte hain"
+          ],
+          [
+            "🔴 Turant",
+            "Bahut dheemi saans, bahut sustee, goliyon ke baad uljhan, sharab ke saath mel, ya khud ko nuksaan ke vichaar",
+            "Abhi medical madad lein. Pareshani mein Tele-MANAS 14416 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki neend ka pattern aur dawaiyan dekh sakti hai, apnoea ya thyroid jaise kaaran check kar sakti hai, aur neend ki goliyan surakshit tareeke se kam karne mein madad kar sakti hai. (Hamare behtar neend, neend aur wazan, subah thake kyun uthte hain, tanaav aur burnout, aur neend ke liye yoga nidra par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Academy of Sleep Medicine pharmacologic treatment guideline for chronic insomnia, meta-analyses of melatonin (PubMed), American College of Physicians guidance on CBT-I as first-line treatment) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Kharab neend ya neend ki goliyon par nirbhar hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "eye-drops-safe-use-steroid-redness-drops-contamination-guide",
+    "title": "Eye Drops: Safe Use, Steroid and Redness Drops, and How to Avoid Infection",
+    "description": "How to use eye drops correctly, why steroid and redness-relief drops are risky, how long a bottle lasts, and warning signs that need urgent eye care.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "💧",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Red, itchy or tired eyes send many people straight to the chemist for drops. Most drops are safe when used correctly, but some, especially **steroid drops and \"whitening\" or redness drops**, can **damage the eye** if used without advice. This guide explains **how to put drops in properly**, **which drops to avoid**, **how to keep a bottle clean**, and **the warning signs that need an eye doctor the same day**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For **dry or tired eyes**, plain **lubricating drops** are safe, and a **preservative-free** type is better if you use them more than 4 times a day. **Never use steroid eye drops without an eye doctor's advice.** They can raise eye pressure (**glaucoma**), cause **cataract**, and make **infections such as herpes or fungus much worse**. **Redness-relief drops** can cause rebound redness and are not a cure. **Antibiotic drops do not help viral red eye**, which is the commonest kind. Wash your hands, **do not touch the bottle tip to the eye**, never share drops, and **discard a multi-dose bottle about 4 weeks after opening** unless the label says otherwise. **Eye pain, falling vision, sensitivity to light, a red eye after an injury, or a red painful eye in a contact lens wearer** needs an eye doctor today."
+      },
+      {
+        "type": "heading",
+        "text": "How to Put In Eye Drops"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Wash your hands** with soap and water, and remove contact lenses unless the label says you may keep them in",
+          "**Tilt your head back** and pull the lower lid down gently to make a small pocket",
+          "**Hold the bottle above the eye** without letting the tip touch the eye, lid or lashes",
+          "**Squeeze one drop only.** The eye holds only one drop, and extra just runs out",
+          "**Close the eye gently for 1 to 2 minutes** and press lightly on the inner corner by the nose to stop the drop draining away",
+          "**Wait 5 minutes** before a second type of drop, and use ointments last",
+          "**Wipe the extra liquid,** recap the bottle straight away, and do not rinse the tip"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Types of Eye Drops"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Used for",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Lubricating (artificial tears)",
+            "Dry, tired, gritty eyes",
+            "Safe for most. Preservative-free for frequent use"
+          ],
+          [
+            "Antihistamine or anti-allergy",
+            "Itchy, watery allergic eyes",
+            "Help allergy. Some are over the counter"
+          ],
+          [
+            "Antibiotic",
+            "Bacterial infection, usually with sticky yellow discharge",
+            "Not for viral red eye. Use only as prescribed"
+          ],
+          [
+            "Steroid",
+            "Certain eye inflammations, after surgery",
+            "Only by an eye doctor. Risk of glaucoma, cataract and worse infection"
+          ],
+          [
+            "Redness-relief (\"whitening\")",
+            "Cosmetic redness",
+            "Rebound redness. Not for daily use"
+          ],
+          [
+            "Glaucoma drops",
+            "Lower eye pressure",
+            "Must be used regularly for life, as advised"
+          ],
+          [
+            "Dilating drops",
+            "Eye examinations",
+            "Blur vision and cause light sensitivity for hours"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Keep Your Drops Safe"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Check the date and the label,** and discard any bottle that is cloudy, changed in colour or has a broken seal",
+          "**Throw away multi-dose bottles about 4 weeks after opening,** even if there is liquid left, unless the packaging says otherwise",
+          "**Single-use vials** are for one use only. Discard them after one session",
+          "**Never share drops** with family, even for the same symptoms",
+          "**Do not use old drops** left over from an earlier infection",
+          "**Buy from a licensed pharmacy,** and avoid unlabelled or loose-sold drops",
+          "**Contaminated artificial tears** have caused serious infections in several countries, so use only products from reliable brands"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Which Red Eye Needs a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "What you notice",
+          "Possible cause",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Red, watery, gritty, both eyes, with a cold",
+            "Viral conjunctivitis",
+            "Cool compresses, clean hands, lubricating drops. It usually clears in 1 to 2 weeks"
+          ],
+          [
+            "Sticky yellow discharge, lids stuck on waking",
+            "Bacterial conjunctivitis",
+            "See a doctor. Antibiotic drops may help"
+          ],
+          [
+            "Itchy, watery, with sneezing",
+            "Allergy",
+            "Cold compress, antihistamine drops, avoid rubbing"
+          ],
+          [
+            "Dry, tired, burning, worse on screens",
+            "Dry eye",
+            "Lubricating drops, regular screen breaks"
+          ],
+          [
+            "Pain, blurred vision, light sensitivity, a halo or very red eye",
+            "Serious eye problem such as corneal ulcer, glaucoma or inflammation",
+            "See an eye doctor today"
+          ],
+          [
+            "Red eye after injury, chemical splash or a metal chip",
+            "Eye injury",
+            "Rinse with clean water for 15 minutes for a splash and go to hospital"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Antibiotic drops work for every red eye.\"",
+            "Most red eyes are viral or allergic. Antibiotics do not help"
+          ],
+          [
+            "\"Whitening drops make my eyes healthier.\"",
+            "They only shrink vessels for a while, and the redness rebounds"
+          ],
+          [
+            "\"Drops that worked for my friend will work for me.\"",
+            "The same red eye can have very different causes"
+          ],
+          [
+            "\"A steroid drop is a strong painkiller for the eye.\"",
+            "It can hide an infection while it spreads, and damage the eye"
+          ],
+          [
+            "\"Using more drops works faster.\"",
+            "One drop is enough. Extra only spills out"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Mild gritty or tired eyes from screens or dust",
+            "Lubricating drops, breaks every 20 minutes, and clean hands"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Red eyes lasting more than 1 week, frequent need for drops, allergy that keeps returning, or a child with red eyes and discharge",
+            "See a doctor, or an eye doctor if it does not settle"
+          ],
+          [
+            "🔴 Urgent",
+            "Eye pain, falling vision, strong light sensitivity, an injury or chemical splash, a red painful eye with contact lenses, or a foreign body",
+            "See an eye doctor or go to hospital the same day"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help work out whether your eye problem is mild, advise safe drops, and tell you when you need an eye specialist. (See our guides on red eye and conjunctivitis, dry and tired eyes from screens, eye care habits, cataract, and eye floaters.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Academy of Ophthalmology patient guidance on eye drops and red eye, NHS guidance on conjunctivitis, public health reports of contaminated artificial tears). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Red or painful eye and unsure which drops to use? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Laal, khujli wali ya thaki aankhein bahut se logon ko seedha chemist ke paas drops ke liye le jaati hain. Zyadaatar drops sahi tareeke se lene par surakshit hain, par kuch, khaaskar **steroid drops aur \"safedi\" ya laali hatane wali drops**, bina salah ke lene par **aankh ko nuksaan** pahunchaa sakti hain. Is guide mein hai **eye drops sahi tareeke se kaise daalein**, **kin drops se bachein**, **bottle ko saaf kaise rakhein**, aur **kaun se sanket matlab usi din eye doctor**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Sookhi ya thaki aankhon** ke liye saade **lubricating drops** surakshit hain, aur din mein 4 baar se zyada lene par **preservative-free** wali behtar hai. **Eye doctor ki salah ke bina steroid eye drops kabhi na lein.** Yeh aankh ka dabav (**glaucoma**) badha sakti hain, **motiyabind** la sakti hain, aur **herpes ya fungus jaise infection ko bahut zyada bigaad** sakti hain. **Laali hatane wali drops** se laali wapas aa sakti hai aur yeh ilaaj nahi hain. **Antibiotic drops viral laal aankh mein madad nahi karti**, jo sabse aam kism hai. Haath dhoyein, **bottle ki nok aankh se na chhuyein**, drops kabhi baantein nahi, aur **multi-dose bottle kholne ke lagbhag 4 hafte baad phenk dein** jab tak label kuch aur na kahe. **Aankh mein dard, nazar kam hona, roshni se takleef, chot ke baad laal aankh, ya lens pahnne wale ki dardnaak laal aankh** ho to aaj hi eye doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Eye Drops Kaise Daalein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Sabun aur paani se haath dhoyein,** aur contact lens utaar dein jab tak label na kahe ki lagakar rakh sakte hain",
+          "**Sir peeche jhukayein** aur neeche ki palak ko dheere kheenchkar chhoti jeb banayein",
+          "**Bottle ko aankh ke upar pakdein** aur nok ko aankh, palak ya palakon se chhune na dein",
+          "**Sirf ek boond nichodein.** Aankh mein sirf ek boond tikti hai, baaki beh jaati hai",
+          "**Aankh dheere se 1 se 2 minute band rakhein** aur naak ke paas andar ke kone par halka dabayein taaki boond beh na jaye",
+          "**Doosri kism ki drop se pehle 5 minute ruko,** aur ointment aakhir mein lagayein",
+          "**Extra liquid poochhein,** bottle ka dhakkan turant lagayein, aur nok ko dhoyein nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Eye Drops Ke Prakar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Kis liye",
+          "Jaanne layak"
+        ],
+        "rows": [
+          [
+            "Lubricating (artificial tears)",
+            "Sookhi, thaki, kirkiri aankhein",
+            "Zyadaatar ke liye surakshit. Baar-baar ke liye preservative-free"
+          ],
+          [
+            "Antihistamine ya anti-allergy",
+            "Khujli wali, paani wali allergic aankhein",
+            "Allergy mein madad. Kuch bina parchi ke milti hain"
+          ],
+          [
+            "Antibiotic",
+            "Bacterial infection, aam taur par chipchipe peele discharge ke saath",
+            "Viral laal aankh mein nahi. Sirf likhi hui tarah lein"
+          ],
+          [
+            "Steroid",
+            "Aankh ki kuch sujan, surgery ke baad",
+            "Sirf eye doctor se. Glaucoma, motiyabind aur bigdate infection ka jokhim"
+          ],
+          [
+            "Laali hatane wali (\"safedi\")",
+            "Dikhawati laali",
+            "Laali wapas aati hai. Roz ke liye nahi"
+          ],
+          [
+            "Glaucoma drops",
+            "Aankh ka dabav kam karti hain",
+            "Salah ke anusar umr bhar niyamit lagani hoti hain"
+          ],
+          [
+            "Pupil failane wali drops",
+            "Aankh ki jaanch",
+            "Kuch ghante dhundhla dikhna aur roshni se takleef"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Drops Ko Surakshit Rakhein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tareekh aur label dekhein,** aur gadli, rang badli ya toote seal wali bottle phenk dein",
+          "**Multi-dose bottle kholne ke lagbhag 4 hafte baad phenk dein,** chaahe liquid bacha ho, jab tak packaging kuch aur na kahe",
+          "**Single-use vial** sirf ek baar ke liye hain. Ek session ke baad phenk dein",
+          "**Drops kabhi na baantein** parivaar ke saath, ek hi lakshan ke liye bhi",
+          "**Purani bachi hui drops** pehle ke infection se na lagayein",
+          "**Licensed pharmacy se kharidein,** aur bina label ya khule bikne wali drops se bachein",
+          "**Milawati artificial tears** ne kai deshon mein gambhir infection kiye hain, isliye sirf bharose ke brand ke products lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaun Si Laal Aankh Mein Doctor Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Aap kya dekhte hain",
+          "Sambhavit kaaran",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Laal, paani wali, kirkiri, dono aankhein, sardi ke saath",
+            "Viral conjunctivitis",
+            "Thandi sek, saaf haath, lubricating drops. Aam taur par 1 se 2 hafte mein theek"
+          ],
+          [
+            "Chipchipa peela discharge, uthne par palkein chipki",
+            "Bacterial conjunctivitis",
+            "Doctor se milein. Antibiotic drops madad kar sakti hain"
+          ],
+          [
+            "Khujli, paani, chheenkon ke saath",
+            "Allergy",
+            "Thandi sek, antihistamine drops, ragdein nahi"
+          ],
+          [
+            "Sookhi, thaki, jalan, screen par zyada",
+            "Dry eye",
+            "Lubricating drops, niyamit screen break"
+          ],
+          [
+            "Dard, dhundhli nazar, roshni se takleef, halo ya bahut laal aankh",
+            "Gambhir aankh ki samasya jaise cornea ka ulcer, glaucoma ya sujan",
+            "Aaj hi eye doctor se milein"
+          ],
+          [
+            "Chot, rasayan ke chhinte ya dhaatu ke tukde ke baad laal aankh",
+            "Aankh ki chot",
+            "Chhinte par 15 minute saaf paani se dhoyein aur aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Antibiotic drops har laal aankh mein kaam karti hain.\"",
+            "Zyadaatar laal aankhein viral ya allergic hoti hain. Antibiotic madad nahi karti"
+          ],
+          [
+            "\"Safedi wali drops se meri aankhein swasth rehti hain.\"",
+            "Yeh kuch der ke liye naso ko sikodti hain, aur laali wapas aati hai"
+          ],
+          [
+            "\"Jo drops dost ke liye kaam ki, mere liye bhi karegi.\"",
+            "Ek jaisi laal aankh ke kaaran bahut alag ho sakte hain"
+          ],
+          [
+            "\"Steroid drops aankh ke liye tez dard ki dawai hain.\"",
+            "Yeh infection ko chhupa sakti hain jab woh failta hai, aur aankh ko nuksaan pahunchaa sakti hain"
+          ],
+          [
+            "\"Zyada drops se jaldi aaram.\"",
+            "Ek boond kaafi hai. Extra sirf beh jaati hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Screen ya dhool se halki kirkiri ya thaki aankhein",
+            "Lubricating drops, har 20 minute mein break, aur saaf haath"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Ek hafte se zyada laal aankhein, baar-baar drops ki zaroorat, allergy jo lautti hai, ya laal aankh aur discharge wala bachcha",
+            "Doctor se milein, ya theek na ho to eye doctor se"
+          ],
+          [
+            "🔴 Turant",
+            "Aankh mein dard, nazar kam hona, tez roshni se takleef, chot ya rasayan ke chhinte, lens pahnne wale ki dardnaak laal aankh, ya aankh mein koi cheez",
+            "Usi din eye doctor se milein ya aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** pata laga sakti hai ki aapki aankh ki samasya halki hai ya nahi, surakshit drops suggest kar sakti hai, aur bata sakti hai ki eye specialist kab chahiye. (Hamare laal aankh aur conjunctivitis, screen se sookhi thaki aankhein, aankhon ki dekhbhal ki aadatein, motiyabind, aur eye floaters par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Academy of Ophthalmology patient guidance on eye drops and red eye, NHS guidance on conjunctivitis, public health reports of contaminated artificial tears) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Laal ya dardnaak aankh aur pata nahi kaun si drops lein? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "moles-skin-cancer-warning-signs-abcde-when-to-see-doctor-guide",
+    "title": "Moles and Skin Cancer: Warning Signs (ABCDE) and When to See a Doctor",
+    "description": "Most moles are harmless. Learn the ABCDE signs, why skin cancer can appear on palms, soles and nails in Indian skin, sore signs, and why not to remove moles at home.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🔍",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Almost everyone has a few moles, and nearly all are harmless. But a small number can turn into **skin cancer**, and many people with brown or dark skin wrongly believe they cannot get it. This guide explains **what a normal mole looks like**, **the ABCDE warning signs**, **where skin cancer can hide in Indian skin**, **why you should never remove a mole at home**, and **when to see a doctor**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A normal mole is **small, round or oval, an even colour and stays the same for years**. Look out for the **ABCDE signs**: **A**symmetry, uneven **B**order, more than one **C**olour, **D**iameter larger than about 6 mm, and **E**volving (changing in size, shape or colour). **Skin cancer is less common in darker skin, but it does occur**, and it is often found **late**, on the **palms, soles, under or around the nails**, and in the mouth, which are not sun-exposed. **A new or changing mole, a sore that does not heal in 4 weeks, or a patch that bleeds or is itchy and crusts** should be checked by a doctor. **Do not scrape, burn or use acids or \"mole removal\" creams.** **A mole that bleeds, grows quickly, or a dark streak spreading on a nail** needs a doctor soon."
+      },
+      {
+        "type": "heading",
+        "text": "Normal Mole vs Warning Mole"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Feature",
+          "Usually harmless",
+          "Needs a check"
+        ],
+        "rows": [
+          [
+            "Shape",
+            "Round or oval and even",
+            "Asymmetric, one half unlike the other"
+          ],
+          [
+            "Edge",
+            "Smooth and clear",
+            "Ragged, notched or blurred"
+          ],
+          [
+            "Colour",
+            "One even brown or black shade",
+            "Several shades such as brown, black, red, blue or white"
+          ],
+          [
+            "Size",
+            "Smaller than about 6 mm (a pencil rubber)",
+            "Larger, or growing"
+          ],
+          [
+            "Change over time",
+            "Stable for years",
+            "Changing shape, colour, height or size"
+          ],
+          [
+            "Surface and feeling",
+            "Smooth, no symptoms",
+            "Itching, bleeding, crusting, a lump or a sore"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Where Skin Cancer Hides in Indian Skin"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Site",
+          "What to look for",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Soles and palms",
+            "A dark patch or growing, irregular mole",
+            "A type of melanoma is more common here in darker skin"
+          ],
+          [
+            "Under or around a nail",
+            "A dark band that widens, darkens, or spreads to the skin around the nail",
+            "Often mistaken for an injury or fungus"
+          ],
+          [
+            "Mouth and lips",
+            "A white or red patch or a non-healing ulcer",
+            "See our oral cancer guide"
+          ],
+          [
+            "Scars, old burns or chronic ulcers",
+            "A sore that will not heal or a lump on an old scar",
+            "Can turn cancerous over years"
+          ],
+          [
+            "Sun-exposed skin",
+            "A pearly bump, a scaly red patch, or a sore that crusts and bleeds",
+            "Basal and squamous cell cancers"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Check Your Skin"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check once a month** in good light, with a mirror, from head to toe, including the scalp, back, soles, between toes and under the nails",
+          "**Know your \"normal.\"** Photograph moles of concern with a coin or ruler for size, and compare after a few weeks",
+          "**Look for the odd one out.** A mole that looks different from all the others deserves a check",
+          "**Ask someone to look** at your back, or use a phone camera",
+          "**See a doctor** with any new or changing spot, rather than waiting to see if it settles"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Protecting Your Skin"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Use sunscreen** (SPF 30 or more, broad spectrum) on exposed skin, and cover up with clothes and a hat in strong sun. See our sun protection guide",
+          "**Avoid the harshest sun** between about 11 am and 3 pm",
+          "**Do not use tanning beds**",
+          "**Look after chronic wounds and scars** and have any non-healing sore checked",
+          "**Reduce risk with a skin check** if you have many moles, a family history of melanoma, or past sunburns"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Not to Remove Moles at Home"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**You may remove a cancer without knowing,** which prevents proper diagnosis and treatment",
+          "**Acids, burning and \"mole removal\" creams** leave scars, infection and sometimes a regrowing lesion",
+          "**Salon or beauty-clinic lasers** may not send the tissue for testing",
+          "**A doctor can remove a suspicious mole** with a small procedure and send it to a laboratory (biopsy)",
+          "**Cosmetic removal of a harmless mole** is fine, but it should be done by a doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Dark skin cannot get skin cancer.\"",
+            "It can, and it is often found later because it appears in unexpected places"
+          ],
+          [
+            "\"Moles turn cancerous because I touch or scratch them.\"",
+            "Touching does not cause cancer, but a mole that bleeds or changes needs a check"
+          ],
+          [
+            "\"A mole on the palm or sole is a birthmark and nothing to worry about.\"",
+            "A new or changing one there needs examination"
+          ],
+          [
+            "\"Only sun-exposed skin gets skin cancer.\"",
+            "Some types arise on soles, nails and mucous membranes"
+          ],
+          [
+            "\"If it does not hurt, it is not serious.\"",
+            "Early skin cancers are often painless"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Long-standing, small, even-coloured moles that have not changed",
+            "Check monthly and use sunscreen"
+          ],
+          [
+            "🟡 Book a consultation",
+            "A new mole after 30, a mole that is changing, a dark streak on a nail, a sore not healing in 4 weeks, a scaly or bleeding patch, or many moles and a family history of melanoma",
+            "See a doctor or skin specialist soon"
+          ],
+          [
+            "🔴 Urgent",
+            "A mole that bleeds, grows quickly or becomes a firm lump, enlarged lumps in the armpit or neck, or a rapidly changing dark patch",
+            "See a doctor within days"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at clear photos of your skin, advise whether a mole needs a skin specialist, and explain what to expect. (See our guides on sunburn and sun protection, warts and skin tags, oral cancer warning signs, hyperpigmentation, and skin lumps.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Academy of Dermatology and NHS guidance on moles and melanoma, reviews of acral and nail melanoma in darker skin (PubMed), WHO skin cancer prevention advice). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about a mole or a patch that is changing? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Lagbhag sabke sharir par kuch til (mole) hote hain, aur lagbhag sab nuksaan rahit hote hain. Par kuch **skin cancer** ban sakte hain, aur gehri ya saanwali twacha wale bahut se log galat maan lete hain ki unhe nahi ho sakta. Is guide mein hai **aam til kaisa dikhta hai**, **ABCDE chetavani ke sanket**, **Indian twacha mein skin cancer kahan chhup sakta hai**, **til ko ghar par kabhi kyun nahi hataana chahiye**, aur **doctor se kab milein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Aam til **chhota, gol ya andakaar, ek jaisa rang aur saalon tak ek jaisa** rehta hai. **ABCDE sanket** dekhein: **A**symmetry (asantulan), uneven **B**order (kinara), ek se zyada **C**olour (rang), **D**iameter lagbhag 6 mm se bada, aur **E**volving (size, aakar ya rang badalna). **Gehri twacha mein skin cancer kam hota hai, par hota hai**, aur aksar **der se** pakda jaata hai, **hatheli, talve, nakhunon ke neeche ya aas-paas**, aur munh mein, jahan dhoop nahi lagti. **Naya ya badalta til, 4 hafte mein theek na hone wala ghaav, ya khoon dene wala ya khujli aur parat wala dhabba** doctor se check karwayein. **Til ko khurchein nahi, jalayein nahi, aur acid ya \"mole removal\" cream na lagayein.** **Til jisse khoon aaye, jaldi badhe, ya nakhun par failti kaali dhaari** ho to jaldi doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Aam Til Vs Chetavani Wala Til"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Visheshta",
+          "Aam taur par nuksaan rahit",
+          "Jaanch chahiye"
+        ],
+        "rows": [
+          [
+            "Aakar",
+            "Gol ya andakaar aur ek jaisa",
+            "Asantulit, ek aadha doosre jaisa nahi"
+          ],
+          [
+            "Kinara",
+            "Chikna aur saaf",
+            "Khurdura, katt-kata ya dhundhla"
+          ],
+          [
+            "Rang",
+            "Ek jaisa bhoora ya kaala",
+            "Kai rang jaise bhoora, kaala, laal, neela ya safed"
+          ],
+          [
+            "Size",
+            "Lagbhag 6 mm (pencil ke rubber) se chhota",
+            "Bada, ya badhta hua"
+          ],
+          [
+            "Samay ke saath badlav",
+            "Saalon tak sthir",
+            "Aakar, rang, oonchai ya size badalna"
+          ],
+          [
+            "Satah aur mehsoos",
+            "Chikna, koi lakshan nahi",
+            "Khujli, khoon, parat, gaanth ya ghaav"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Indian Twacha Mein Skin Cancer Kahan Chhupta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Jagah",
+          "Kya dekhein",
+          "Kyun mayne rakhta hai"
+        ],
+        "rows": [
+          [
+            "Talve aur hatheli",
+            "Kaala dhabba ya badhta, anaiyamit til",
+            "Gehri twacha mein melanoma ka ek prakar yahan zyada hota hai"
+          ],
+          [
+            "Nakhun ke neeche ya aas-paas",
+            "Kaali dhaari jo chaudi ho, gehri ho, ya nakhun ke aas-paas ki twacha mein faile",
+            "Aksar chot ya fungus samajh liya jaata hai"
+          ],
+          [
+            "Munh aur hoth",
+            "Safed ya laal dhabba ya na bharne wala chhaala",
+            "Hamari oral cancer guide dekhein"
+          ],
+          [
+            "Daag, purane jalne ke nishaan ya purane ghaav",
+            "Ghaav jo na bhare ya purane daag par gaanth",
+            "Saalon mein cancer ban sakta hai"
+          ],
+          [
+            "Dhoop mein khuli twacha",
+            "Moti jaisi ubhaar, parat wala laal dhabba, ya parat wala khoon dene wala ghaav",
+            "Basal aur squamous cell cancer"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Apni Twacha Kaise Check Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Mahine mein ek baar** achhi roshni mein, shisha lekar, sir se pair tak check karein, taalu, peeth, talve, ungliyon ke beech aur nakhun ke neeche sahit",
+          "**Apna \"normal\" jaanein.** Chinta wale til ki photo sikke ya scale ke saath lein aur kuch hafte baad tulna karein",
+          "**Alag dikhne wale ko dekhein.** Jo til baaki sab se alag dikhe use check karwayein",
+          "**Kisi se peeth dikhwayein,** ya phone camera ka istemaal karein",
+          "**Koi bhi naya ya badalta dhabba** ho to ruk kar dekhne ki jagah doctor se milein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Apni Twacha Ki Raksha"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Khuli twacha par sunscreen** (SPF 30 ya zyada, broad spectrum) lagayein, aur tez dhoop mein kapde aur topi se dhakein. Hamari sun protection guide dekhein",
+          "**Subah 11 se dopahar 3 baje ki tez dhoop se bachein**",
+          "**Tanning bed ka istemaal na karein**",
+          "**Purane ghaav aur daag ka khayal rakhein** aur na bharne wale ghaav ki jaanch karwayein",
+          "**Skin jaanch karwayein** agar bahut til hain, melanoma ki parivarik history hai, ya pehle dhoop se jale hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Til Kyun Nahi Hataana Chahiye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aap cancer hata sakte hain bina jaane,** jisse sahi nidaan aur ilaaj ruk jaata hai",
+          "**Acid, jalana aur \"mole removal\" cream** se daag, infection aur kabhi dobara ugne wala ghaav hota hai",
+          "**Salon ya beauty clinic ke laser** se tissue jaanch ke liye nahi bheja jaata",
+          "**Doctor shak wale til ko** chhoti procedure se hata kar laboratory (biopsy) bhej sakte hain",
+          "**Nuksaan rahit til ko sundarta ke liye hataana** theek hai, par doctor se karwayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Gehri twacha ko skin cancer nahi hota.\"",
+            "Ho sakta hai, aur aksar der se pakda jaata hai kyunki yeh anapekshit jagahon par aata hai"
+          ],
+          [
+            "\"Til chhune ya khurchne se cancer ban jaata hai.\"",
+            "Chhune se cancer nahi hota, par khoon dene wale ya badalte til ki jaanch chahiye"
+          ],
+          [
+            "\"Hatheli ya talve ka til janm ka nishaan hai, chinta nahi.\"",
+            "Wahan ka naya ya badalta til jaanch maangta hai"
+          ],
+          [
+            "\"Skin cancer sirf dhoop mein khuli twacha par hota hai.\"",
+            "Kuch prakar talve, nakhun aur shleshma parat par hote hain"
+          ],
+          [
+            "\"Dard nahi hai to gambhir nahi.\"",
+            "Shuruaati skin cancer aksar dardrahit hote hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Purane, chhote, ek jaise rang ke til jo nahi badle",
+            "Mahine mein check karein aur sunscreen lagayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "30 ke baad naya til, badalta til, nakhun par kaali dhaari, 4 hafte mein na bharta ghaav, parat wala ya khoon dene wala dhabba, ya bahut til aur melanoma ki parivarik history",
+            "Jaldi doctor ya skin specialist se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Til jisse khoon aaye, jaldi badhe ya sakht gaanth ban jaye, bagal ya gardan mein badhi gaanthein, ya tezi se badalta kaala dhabba",
+            "Kuch dinon mein doctor se milein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki twacha ki saaf photo dekh sakti hai, bata sakti hai ki til ko skin specialist chahiye ya nahi, aur kya ummeed rakhein. (Hamare sunburn aur sun protection, warts aur skin tags, oral cancer ke chetavani sanket, hyperpigmentation, aur twacha ki gaanthon par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Academy of Dermatology and NHS guidance on moles and melanoma, reviews of acral and nail melanoma in darker skin (PubMed), WHO skin cancer prevention advice) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Til ya badalte dhabbe ki chinta hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "wisdom-tooth-pain-swelling-removal-recovery-dry-socket-guide",
+    "title": "Wisdom Tooth: Pain, Swelling, When to Remove It, and Recovery",
+    "description": "Wisdom tooth pain, gum swelling and infection explained: when a tooth needs removing, what surgery involves, recovery tips, dry socket signs and urgent warnings.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🦷",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A dull ache at the back of the jaw, a swollen gum that makes opening the mouth difficult, a bad taste: these are common signs of a troubled **wisdom tooth (third molar)**. Many people are told to \"get it out\" at once, while others live with their wisdom teeth all their life without trouble. This guide explains **why wisdom teeth cause problems**, **when removal is really needed**, **what to expect from surgery**, **how to recover**, and **which signs are urgent**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Wisdom teeth usually appear between **17 and 25 years of age**. Many fit and cause no trouble, and **a healthy wisdom tooth with no symptoms usually does not need to be removed.** Removal is advised for **repeated infection or swelling of the gum (pericoronitis), decay in the tooth or the tooth in front, a cyst, damage to neighbouring teeth, or gum disease around it**. Pain and mild swelling can be eased at home with **warm salt-water rinses, careful cleaning and simple pain relief**, but **repeated attacks need a dentist**. After removal, **avoid spitting, rinsing hard, straws and smoking for the first 24 to 72 hours** to protect the clot and prevent **dry socket**. **Swelling spreading to the face or neck, difficulty opening the mouth wide, trouble swallowing or breathing, or high fever** needs urgent medical help."
+      },
+      {
+        "type": "heading",
+        "text": "Why Wisdom Teeth Cause Trouble"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "What you notice",
+          "Why it happens"
+        ],
+        "rows": [
+          [
+            "Pericoronitis (gum infection over the tooth)",
+            "Swollen, sore gum, bad taste, pain on biting, sometimes fever",
+            "Food and bacteria get trapped under a flap of gum"
+          ],
+          [
+            "Impacted tooth",
+            "Dull ache, stiff jaw, headaches, crowding",
+            "The tooth is stuck against bone or the neighbouring tooth"
+          ],
+          [
+            "Decay",
+            "Toothache, sensitivity, holes",
+            "Hard to clean at the back of the mouth"
+          ],
+          [
+            "Damage to the tooth in front",
+            "Pain in the second molar, decay behind it",
+            "The wisdom tooth presses on it and traps food"
+          ],
+          [
+            "Cyst or infection of the bone",
+            "Swelling, loosening of nearby teeth, persistent pain",
+            "Fluid-filled sac forms around an impacted tooth"
+          ],
+          [
+            "Gum disease",
+            "Bleeding, bad breath",
+            "Deep pockets that are hard to clean"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Do You Really Need It Out?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "Usual advice",
+          "Note"
+        ],
+        "rows": [
+          [
+            "No symptoms, healthy, can be cleaned",
+            "Keep it and monitor with check-ups",
+            "Removal \"just in case\" is generally not advised"
+          ],
+          [
+            "One attack of gum infection",
+            "Treat it and clean well. Review with a dentist",
+            "May settle without surgery"
+          ],
+          [
+            "Repeated infections",
+            "Removal is usually advised",
+            "Each attack can be painful and spread"
+          ],
+          [
+            "Decay in the tooth or the one beside it",
+            "Removal is often advised",
+            "Protects the healthy tooth"
+          ],
+          [
+            "Cyst, tumour or damage to bone",
+            "Removal needed",
+            "Needs an oral surgeon"
+          ],
+          [
+            "Before braces or other major dental work",
+            "Your dentist or orthodontist will decide",
+            "Based on X-rays"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Easing Pain and Swelling at Home"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Rinse gently with warm salt water** (half a teaspoon of salt in a glass of warm water), 3 to 4 times a day",
+          "**Keep the area clean** with a soft brush and floss, and a gentle rinse after meals",
+          "**Eat soft, cool or lukewarm food** and avoid chewing on that side",
+          "**Take paracetamol** within the daily limit for pain. Ibuprofen may be used only if it suits you, and not with a stomach, kidney or heart problem",
+          "**Apply a cold pack outside the cheek** for swelling, for 10 minutes at a time",
+          "**Do not put aspirin or clove oil directly on the gum,** which can burn the tissue",
+          "**See a dentist soon,** since home care only relieves symptoms"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Wisdom Tooth Removal: What to Expect"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**An X-ray** shows the position of the tooth and nearby nerves and sinuses",
+          "**The area is numbed** with local anaesthetic. Sedation or general anaesthesia is used for difficult cases",
+          "**The tooth is loosened and removed,** sometimes in pieces. Stitches may be placed",
+          "**You press on gauze** for about 30 minutes to stop bleeding",
+          "**Most people go home the same day,** and can resume work in 1 to 3 days",
+          "**Swelling peaks around day 2 to 3** and settles over a week"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Recovery and Dry Socket"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**First 24 hours:** rest, keep your head up, use cold packs, and eat only soft, cool food. Do not rinse, spit or use a straw",
+          "**From the next day:** rinse gently with warm salt water after meals",
+          "**Avoid smoking, alcohol, hot drinks and hard or crunchy foods** for several days",
+          "**Take the medicines your dentist prescribes,** and finish an antibiotic course if given",
+          "**Dry socket** happens when the blood clot is lost. It shows as **severe, throbbing pain 2 to 4 days after removal**, bad taste or smell, and an empty-looking socket. It is not an infection, but needs a dentist for a medicated dressing",
+          "**Smokers and tobacco users** have a higher risk of dry socket"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Every wisdom tooth must be removed.\"",
+            "Healthy, symptom-free ones can often stay"
+          ],
+          [
+            "\"Removal makes the face thin or damages the brain.\"",
+            "It does not. It is a routine procedure with a small risk of nerve or sinus problems that the surgeon discusses"
+          ],
+          [
+            "\"Antibiotics alone fix a painful wisdom tooth.\"",
+            "They treat infection but not the cause. Attacks often return"
+          ],
+          [
+            "\"Pain means the tooth is coming through.\"",
+            "Pain after your 20s often signals infection or decay"
+          ],
+          [
+            "\"Clove oil is a safe cure.\"",
+            "It may soothe briefly, but undiluted it can burn gums"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "No pain, a tooth appearing normally or well-cleaned, no swelling",
+            "Routine dental check-ups"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Pain or swelling that comes and goes, bad taste, difficulty cleaning, pain that lasts more than 2 to 3 days, or decay at the back",
+            "See a dentist. An X-ray will guide the plan"
+          ],
+          [
+            "🔴 Urgent",
+            "Swelling spreading to the cheek, eye or neck, difficulty opening the mouth wide, trouble swallowing or breathing, high fever, or heavy bleeding after removal",
+            "Go to a hospital emergency now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help you judge how serious a swollen jaw or tooth pain is, advise safe pain relief, and tell you if you need to see a dentist urgently. (See our guides on toothache and cavities, root canal and extraction, bleeding gums, dental problems, and mouth ulcers.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NICE guidance on wisdom tooth removal, British Dental Association and American Dental Association patient information, reviews of dry socket (PubMed)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Tooth pain or a swollen jaw? Consult a general physician online from home to decide how urgent it is."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jabde ke peeche halka dard, sujhi hui masudhe jisse munh kholna mushkil ho, buri gandh ya swaad: yeh pareshan **akal daadh (wisdom tooth, third molar)** ke aam sanket hain. Bahut se logon se kaha jaata hai ki \"turant nikalwa lo\", jabki kai log umr bhar bina takleef ke akal daadh rakhte hain. Is guide mein hai **akal daadh pareshani kyun karti hai**, **nikaalna sach mein kab zaroori hai**, **surgery se kya ummeed rakhein**, **kaise theek hon**, aur **kaun se sanket turant hain**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Akal daadh aam taur par **17 se 25 saal ki umar** ke beech aati hai. Bahut si theek se baith jaati hain aur pareshani nahi karti, aur **bina lakshan ki swasth akal daadh ko aam taur par nikaalne ki zaroorat nahi hoti.** Nikaalne ki salah **baar-baar infection ya masudhe ki sujan (pericoronitis), daadh ya aage wali daadh mein sadan, cyst, paas ki daadhon ko nuksaan, ya uske aas-paas masudhe ki beemari** mein di jaati hai. Dard aur halki sujan ghar par **garam namak ke paani ke kulle, dhyaan se safai aur saral dard nivaran** se kam ho sakte hain, par **baar-baar hone wale daure mein dentist chahiye**. Daadh nikalwane ke baad **pehle 24 se 72 ghante thookne, zor se kulle, straw aur smoking se bachein** taaki khoon ka thakka bana rahe aur **dry socket** na ho. **Chehre ya gardan tak failti sujan, munh poora na khul paana, nigalne ya saans mein takleef, ya tez bukhar** ho to turant medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Akal Daadh Pareshani Kyun Karti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samasya",
+          "Aap kya mehsoos karte hain",
+          "Kyun hota hai"
+        ],
+        "rows": [
+          [
+            "Pericoronitis (daadh ke upar masudhe ka infection)",
+            "Sujhi, dukhti masudhe, buri swaad, chabane par dard, kabhi bukhar",
+            "Khaana aur bacteria masudhe ki parat ke neeche fans jaate hain"
+          ],
+          [
+            "Phansi hui daadh (impacted)",
+            "Halka dard, jabda akadna, sir dard, daadhon ka bhid jaana",
+            "Daadh haddi ya paas ki daadh se atki hoti hai"
+          ],
+          [
+            "Sadan",
+            "Daadh dard, sanvedanshilta, chhed",
+            "Munh ke peeche saaf karna mushkil"
+          ],
+          [
+            "Aage wali daadh ko nuksaan",
+            "Doosri daadh mein dard, uske peeche sadan",
+            "Akal daadh us par dabav daalti hai aur khaana fansata hai"
+          ],
+          [
+            "Cyst ya haddi ka infection",
+            "Sujan, paas ki daadhon ka hilna, lagataar dard",
+            "Phansi daadh ke aas-paas paani ki thaili banti hai"
+          ],
+          [
+            "Masudhon ki beemari",
+            "Khoon aana, saans ki badbu",
+            "Gehri jeb jinhe saaf karna mushkil"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Sach Mein Nikalwani Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Aam salah",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Koi lakshan nahi, swasth, saaf ho sakti hai",
+            "Rakhein aur check-up mein dekhte rahein",
+            "\"Kabhi bhi kaam aaye\" soch kar nikaalna aam taur par salah nahi"
+          ],
+          [
+            "Masudhe ke infection ka ek daura",
+            "Ilaaj aur achhi safai. Dentist se samiksha",
+            "Bina surgery ke theek ho sakta hai"
+          ],
+          [
+            "Baar-baar infection",
+            "Aam taur par nikaalne ki salah",
+            "Har daura dardnaak aur faila sakta hai"
+          ],
+          [
+            "Daadh ya paas wali mein sadan",
+            "Aksar nikaalne ki salah",
+            "Swasth daadh ko bachata hai"
+          ],
+          [
+            "Cyst, gaanth ya haddi ko nuksaan",
+            "Nikaalna zaroori",
+            "Oral surgeon chahiye"
+          ],
+          [
+            "Braces ya badi dental kaam se pehle",
+            "Aapke dentist ya orthodontist tay karenge",
+            "X-ray ke aadhaar par"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Dard Aur Sujan Mein Aaram"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Garam namak ke paani se dheere kulle karein** (ek glass garam paani mein aadha chammach namak), din mein 3 se 4 baar",
+          "**Jagah saaf rakhein** naram brush aur floss se, aur khaane ke baad halke kulle",
+          "**Naram, thanda ya halka garam khaana khayein** aur us taraf na chabayein",
+          "**Dard ke liye paracetamol** roz ki seema ke andar lein. Ibuprofen sirf tab jab aapko suit kare, pet, kidney ya dil ki samasya mein nahi",
+          "**Gaal ke bahar thanda pack** sujan ke liye, 10 minute ek baar",
+          "**Aspirin ya laung ka tel seedhe masudhe par na lagayein,** jisse tissue jal sakta hai",
+          "**Jaldi dentist se milein,** kyunki ghar ke upay sirf lakshan kam karte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Akal Daadh Nikalna: Kya Ummeed Rakhein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**X-ray** daadh ki sthiti aur paas ki naso aur sinus dikhata hai",
+          "**Jagah sunn ki jaati hai** local anaesthetic se. Mushkil maamlon mein sedation ya general anaesthesia",
+          "**Daadh dheeli karke nikaali jaati hai,** kabhi tukdon mein. Taanke lag sakte hain",
+          "**Lagbhag 30 minute gauze dabayein** khoon rokne ke liye",
+          "**Zyadaatar log usi din ghar jaate hain,** aur 1 se 3 din mein kaam par laut sakte hain",
+          "**Sujan din 2 se 3 mein sabse zyada** hoti hai aur ek hafte mein theek hoti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Theek Hona Aur Dry Socket"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle 24 ghante:** aaram, sir upar rakhein, thande pack lagayein, aur sirf naram, thanda khaana. Kulle, thookna ya straw nahi",
+          "**Agle din se:** khaane ke baad garam namak ke paani se dheere kulle",
+          "**Kai din tak smoking, sharab, garam drink aur sakht ya kurkure khaane se bachein**",
+          "**Dentist ki likhi dawaiyan lein,** aur antibiotic diya ho to course poora karein",
+          "**Dry socket** tab hota hai jab khoon ka thakka chala jaata hai. Yeh **daadh nikalne ke 2 se 4 din baad tez, dhadakne wale dard**, buri gandh ya swaad, aur khaali dikhne wali jagah se pata chalta hai. Yeh infection nahi hai, par dressing ke liye dentist chahiye",
+          "**Smoking aur tambaku lene walon** ko dry socket ka jokhim zyada hota hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Har akal daadh nikalni chahiye.\"",
+            "Swasth, bina lakshan wali aksar rakhi ja sakti hain"
+          ],
+          [
+            "\"Nikalne se chehra patla hota hai ya dimaag ko nuksaan.\"",
+            "Aisa nahi hai. Yeh niyamit procedure hai jismein naso ya sinus ki chhoti samasya ka jokhim surgeon batate hain"
+          ],
+          [
+            "\"Akeli antibiotic dardnaak akal daadh theek kar deti hai.\"",
+            "Yeh infection ka ilaaj karti hai par wajah ka nahi. Daure aksar lautte hain"
+          ],
+          [
+            "\"Dard matlab daadh nikal rahi hai.\"",
+            "20 ke baad ka dard aksar infection ya sadan ka sanket hai"
+          ],
+          [
+            "\"Laung ka tel surakshit ilaaj hai.\"",
+            "Kuch der aaram de sakta hai, par bina mila masudhe jala sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Dard nahi, daadh theek se nikal rahi ya saaf hai, sujan nahi",
+            "Niyamit dental check-up"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Dard ya sujan jo aati-jaati hai, buri swaad, saaf karne mein dikkat, 2 se 3 din se zyada dard, ya peeche sadan",
+            "Dentist se milein. X-ray plan tay karegi"
+          ],
+          [
+            "🔴 Turant",
+            "Gaal, aankh ya gardan tak failti sujan, munh poora na khulna, nigalne ya saans mein takleef, tez bukhar, ya daadh nikalne ke baad zyada khoon",
+            "Abhi aspataal ke emergency mein jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapko samajhne mein madad kar sakti hai ki sujhe hue jabde ya daadh dard kitna gambhir hai, surakshit dard nivaran suggest kar sakti hai, aur bata sakti hai ki dentist ko turant dikhana hai ya nahi. (Hamare daadh dard aur cavity, root canal aur extraction, masudhon se khoon, dental samasyayen, aur munh ke chhaale par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NICE guidance on wisdom tooth removal, British Dental Association and American Dental Association patient information, reviews of dry socket (PubMed)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Daadh dard ya sujha jabda? Ghar baithe general physician se online consult karein ki kitna zaroori hai."
+      }
+    ]
+  },
+  {
+    "slug": "nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide",
+    "title": "Nicotine Pouches, Snuff and Khaini: Are They Safer and How to Quit",
+    "description": "Nicotine pouches versus snuff and khaini: what is in them, addiction and gum risks, why they are not a proven quit aid, and what truly helps to stop tobacco.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🫙",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Small white pouches tucked under the lip, tobacco-free \"nicotine pouches\", snuff, khaini, tobacco with lime: smokeless nicotine comes in many forms, and young people are told that pouches are \"clean\" and \"safer\". Our guide on chewing tobacco and gutka covers oral cancer in depth. This guide focuses on **nicotine pouches**, **how they compare with snuff and khaini**, **what the evidence really says**, and **what actually helps you quit**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Modern **nicotine pouches** contain **nicotine but no tobacco leaf**. Studies suggest they probably expose users to **fewer toxic chemicals than cigarettes and traditional smokeless tobacco**, but they are **not harmless**: **nicotine is highly addictive**, raises heart rate and BP, and can irritate the gums and mouth, and **long-term safety is unknown**. They are **not approved as a quit-smoking medicine in India**, and **non-smokers and young people should never start**. **Snuff, khaini, gutka and chewing tobacco** contain tobacco and **cause mouth cancer and gum disease**. The proven way to quit is **nicotine replacement (gum, lozenge or patch) or prescription medicine, with counselling**, and **free help is available on 1800 112 356**. **A white or red patch in the mouth, a mouth ulcer lasting 2 weeks, difficulty opening the mouth, or a lump in the neck** needs a doctor soon."
+      },
+      {
+        "type": "heading",
+        "text": "What Is in Each Product"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Product",
+          "What it is",
+          "Main concern"
+        ],
+        "rows": [
+          [
+            "Nicotine pouch",
+            "Small pouch with nicotine, flavour and fillers, but no tobacco leaf. Placed between lip and gum",
+            "Addiction. Gum irritation. Heart rate and BP rise. Long-term effects unknown"
+          ],
+          [
+            "Snuff and khaini",
+            "Tobacco leaf mixed with lime, sometimes flavours. Placed in the mouth or sniffed",
+            "Mouth cancer, gum disease, addiction"
+          ],
+          [
+            "Gutka and pan masala with tobacco",
+            "Chewed mix with tobacco, areca nut and flavours",
+            "Mouth cancer, oral submucous fibrosis (a stiff mouth)"
+          ],
+          [
+            "Nicotine gum, lozenge, patch",
+            "Medicines with a controlled nicotine dose",
+            "Approved quit aids when used as directed"
+          ],
+          [
+            "E-cigarettes",
+            "Heated nicotine liquid",
+            "Banned in India. See our vaping guide"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What the Evidence Shows"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Are pouches less toxic than cigarettes and snuff?",
+            "Chemical tests show far fewer harmful substances",
+            "Moderate. Long-term data are lacking"
+          ],
+          [
+            "Are they safe?",
+            "They still deliver nicotine, with effects on the heart and gums, and some users report mouth sores",
+            "Limited"
+          ],
+          [
+            "Do they help smokers quit?",
+            "Not proven. Some use them as a substitute, while others end up using both",
+            "Limited"
+          ],
+          [
+            "Do they hook young people?",
+            "Flavoured, discreet products appeal strongly to teenagers and non-smokers",
+            "Concern is strong"
+          ],
+          [
+            "Is smokeless tobacco linked to mouth cancer?",
+            "Yes, clearly. It is a major cause of oral cancer in India",
+            "Strong"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Actually Helps You Quit"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Set a quit date** within the next 1 to 2 weeks and tell someone close to you",
+          "**Call the free helpline 1800 112 356** (National Tobacco Quitline) or give a missed call to 011-22901701",
+          "**Ask a doctor about nicotine replacement** (gum, lozenge or patch) or a quit tablet. Together with counselling, these roughly double your chances",
+          "**Remove triggers:** throw away all tins, pouches and packets, avoid friends who use, and change the routine that goes with it, such as the post-meal habit",
+          "**Plan for cravings,** which pass in a few minutes. Chew sugar-free gum, drink water, eat fennel seeds, or take a short walk",
+          "**Look after your mouth:** brush twice daily, and see a dentist for a check",
+          "**A slip is not a failure.** Start again the next day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Mouth Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A white or red patch** that does not rub off",
+          "**A mouth ulcer or sore** that does not heal in 2 weeks",
+          "**Burning on eating spicy food,** and a stiff mouth that opens less than before",
+          "**A lump or thickening** in the cheek, tongue or neck",
+          "**Loose teeth, bleeding gums or gum recession** at the spot where you keep the product",
+          "**Do not wait.** Early oral cancer is highly treatable. See our oral cancer guide"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Tobacco-free pouches are completely safe.\"",
+            "They have less toxins but still contain addictive nicotine and their long-term effects are unknown"
+          ],
+          [
+            "\"Khaini or snuff is not as bad as cigarettes.\"",
+            "They cause mouth cancer and gum disease, and are very addictive"
+          ],
+          [
+            "\"Pouches will help me quit smoking.\"",
+            "This is not proven. Approved nicotine gum, lozenges and patches are better studied"
+          ],
+          [
+            "\"I only use it occasionally, so I am not addicted.\"",
+            "Nicotine dependence can develop quickly, especially in teenagers"
+          ],
+          [
+            "\"Cutting down is as good as quitting.\"",
+            "It helps, but the risks drop mostly after you stop completely"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Ready to quit",
+            "You use nicotine or tobacco and want to stop",
+            "Call 1800 112 356 and set a date"
+          ],
+          [
+            "🟡 See a doctor",
+            "A mouth patch, ulcer, stiff mouth or bleeding gums, a heavy craving that you cannot handle, pregnancy, a teenager who uses, or heart disease",
+            "Book a consultation for a quit plan and a mouth check"
+          ],
+          [
+            "🔴 Urgent",
+            "A mouth ulcer lasting more than 2 weeks with a lump, bleeding that does not stop, trouble swallowing or breathing, or a lump in the neck",
+            "See a doctor within days, or go to hospital if severe"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your mouth and breathing, suggest nicotine replacement or medicine, and help you stay on track. (See our guides on chewing tobacco and gutka, oral cancer warning signs, vaping, hookah, and what happens to your body when you quit smoking.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (National Tobacco Control Programme India, reviews of oral nicotine pouches (PubMed), WHO and IARC evidence on smokeless tobacco and oral cancer, systematic reviews of nicotine replacement for smokeless tobacco cessation). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want to quit tobacco or nicotine? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Honth ke neeche rakhe chhote safed pouch, bina tambaku ke \"nicotine pouch\", snuff, khaini, chuna lagi tambaku: dhuen rahit nicotine kai roopon mein aata hai, aur yuvaon ko bataya jaata hai ki pouch \"saaf\" aur \"zyada surakshit\" hain. Hamari tambaku chabane aur gutka ki guide mein munh ke cancer par gehrai se baat hai. Yeh guide **nicotine pouch** par hai, **snuff aur khaini se unki tulna**, **saboot asal mein kya kehte hain**, aur **chhodne mein asal mein kya madad karta hai**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Aadhunik **nicotine pouch** mein **nicotine hoti hai par tambaku ka patta nahi**. Adhyayan batate hain ki yeh **cigarette aur paramparik dhuen rahit tambaku ke muqable kam zehreele rasayan** dete hain, par yeh **nirdosh nahi hain**: **nicotine bahut lat lagati hai**, dhadkan aur BP badhati hai, aur masudhon aur munh ko chidha sakti hai, aur **lambe samay ki suraksha anjaan hai**. India mein **inhe smoking chhodne ki dawai ke roop mein manyata nahi hai**, aur **jo smoke nahi karte aur yuva kabhi shuru na karein**. **Snuff, khaini, gutka aur tambaku chabana** mein tambaku hota hai aur **munh ka cancer aur masudhon ki beemari** hoti hai. Chhodne ka saabit tareeka hai **nicotine replacement (gum, lozenge ya patch) ya parchi ki dawai, counselling ke saath**, aur **muft madad 1800 112 356 par milti hai**. **Munh mein safed ya laal dhabba, 2 hafte se zyada ka chhaala, munh poora na khulna, ya gardan mein gaanth** ho to jaldi doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Har Product Mein Kya Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Product",
+          "Kya hai",
+          "Mukhya chinta"
+        ],
+        "rows": [
+          [
+            "Nicotine pouch",
+            "Nicotine, flavour aur filler wala chhota pouch, tambaku ka patta nahi. Honth aur masudhe ke beech",
+            "Lat. Masudhon mein jalan. Dhadkan aur BP badhna. Lambe samay ke asar anjaan"
+          ],
+          [
+            "Snuff aur khaini",
+            "Chuna milakar tambaku ka patta, kabhi flavour. Munh mein rakha ya soongha jaata hai",
+            "Munh ka cancer, masudhon ki beemari, lat"
+          ],
+          [
+            "Tambaku wala gutka aur pan masala",
+            "Tambaku, supari aur flavour wala chabaya jaane wala mishran",
+            "Munh ka cancer, oral submucous fibrosis (akda hua munh)"
+          ],
+          [
+            "Nicotine gum, lozenge, patch",
+            "Niyantrit nicotine matra wali dawaiyan",
+            "Nirdesh ke anusar lene par manyata prapt quit aid"
+          ],
+          [
+            "E-cigarette",
+            "Garam kiya nicotine liquid",
+            "India mein pratibandhit. Hamari vaping guide dekhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Saboot Kya Dikhate Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Kya pouch cigarette aur snuff se kam zehreele hain?",
+            "Rasayanik jaanch mein bahut kam nuksaandeh padarth milte hain",
+            "Madhyam. Lambe samay ka data nahi"
+          ],
+          [
+            "Kya yeh surakshit hain?",
+            "Yeh abhi bhi nicotine dete hain, dil aur masudhon par asar ke saath, aur kuch log munh ke chhaale batate hain",
+            "Seemit"
+          ],
+          [
+            "Kya yeh smokers ko chhodne mein madad karte hain?",
+            "Saabit nahi. Kuch ise badle ke roop mein lete hain, kuch dono lene lagte hain",
+            "Seemit"
+          ],
+          [
+            "Kya yeh yuvaon ko phansa lete hain?",
+            "Flavour wale, chhupe hue products teenagers aur smoke na karne walon ko zyada aakarshit karte hain",
+            "Chinta mazboot"
+          ],
+          [
+            "Kya dhuen rahit tambaku ka munh ke cancer se sambandh hai?",
+            "Haan, saaf taur par. India mein munh ke cancer ka mukhya kaaran hai",
+            "Mazboot"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chhodne Mein Asal Mein Kya Madad Karta Hai"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Agle 1 se 2 hafte mein quit date tay karein** aur kisi apne ko batayein",
+          "**Muft helpline 1800 112 356** (National Tobacco Quitline) par call karein ya 011-22901701 par missed call dein",
+          "**Doctor se nicotine replacement** (gum, lozenge ya patch) ya quit ki goli ke bare mein poochhein. Counselling ke saath yeh aapke chhodne ke mauke lagbhag dugne kar dete hain",
+          "**Trigger hataein:** saare dabbe, pouch aur packet phenk dein, istemaal karne wale doston se bachein, aur judi aadat badlein, jaise khaane ke baad ki aadat",
+          "**Craving ke liye taiyar rahein,** jo kuch minute mein nikal jaati hai. Sugar-free gum chabayein, paani piyein, saunf khayein, ya chhoti walk karein",
+          "**Munh ka khayal rakhein:** din mein do baar brush karein, aur dentist se jaanch karwayein",
+          "**Ek phisalna haar nahi.** Agle din phir shuru karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Munh Ke Chetavani Sanket"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Safed ya laal dhabba** jo ragadne se na jaye",
+          "**Munh ka chhaala ya ghaav** jo 2 hafte mein na bhare",
+          "**Teekha khaane par jalan,** aur munh jo pehle se kam khulta hai",
+          "**Gaal, jeebh ya gardan mein gaanth ya motapan**",
+          "**Dhili daadhein, masudhon se khoon ya masudhe ka peeche hatna** us jagah par jahan aap product rakhte hain",
+          "**Intezaar na karein.** Shuruaati munh ka cancer bahut theek ho sakta hai. Hamari oral cancer guide dekhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Bina tambaku wale pouch bilkul surakshit hain.\"",
+            "Inmein kam zehar hain par lat lagane wali nicotine hai aur lambe samay ke asar anjaan hain"
+          ],
+          [
+            "\"Khaini ya snuff cigarette jitna kharab nahi.\"",
+            "Yeh munh ka cancer aur masudhon ki beemari karte hain, aur bahut lat lagate hain"
+          ],
+          [
+            "\"Pouch se mujhe smoking chhodne mein madad milegi.\"",
+            "Yeh saabit nahi. Manyata prapt nicotine gum, lozenge aur patch behtar adhyayan kiye gaye hain"
+          ],
+          [
+            "\"Main kabhi-kabhi leta hoon, isliye lat nahi.\"",
+            "Nicotine ki nirbharta jaldi ban sakti hai, khaaskar teenagers mein"
+          ],
+          [
+            "\"Kam karna chhodne jitna achha hai.\"",
+            "Madad karta hai, par jokhim zyadatar poori tarah rukne ke baad kam hote hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Chhodne ko taiyar",
+            "Aap nicotine ya tambaku lete hain aur rukna chahte hain",
+            "1800 112 356 par call karein aur tareekh tay karein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Munh ka dhabba, chhaala, akda munh ya masudhon se khoon, tez craving jo sambhal na paye, pregnancy, istemaal karne wala teenager, ya dil ki beemari",
+            "Quit plan aur munh ki jaanch ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "2 hafte se zyada ka chhaala gaanth ke saath, khoon jo na ruke, nigalne ya saans mein takleef, ya gardan mein gaanth",
+            "Kuch dinon mein doctor se milein, gambhir ho to aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka munh aur saans dekh sakti hai, nicotine replacement ya dawai suggest kar sakti hai, aur aapko sahi raste par rakhne mein madad kar sakti hai. (Hamare tambaku chabane aur gutka, munh ke cancer ke chetavani sanket, vaping, hookah, aur smoking chhodne par sharir mein kya hota hai par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (National Tobacco Control Programme India, reviews of oral nicotine pouches (PubMed), WHO and IARC evidence on smokeless tobacco and oral cancer, systematic reviews of nicotine replacement for smokeless tobacco cessation) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Tambaku ya nicotine chhodna chahte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];

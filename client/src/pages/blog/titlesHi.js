@@ -492,4 +492,9 @@ export const titlesHi = {
   "blood-pressure-tablets-amlodipine-telmisartan-losartan-common-questions-guide": "BP Ki Goliyan (Amlodipine, Telmisartan, Losartan): Aam Sawaal Aur Galtiyan",
   "metformin-side-effects-how-to-take-vitamin-b12-sick-day-rules-guide": "Metformin: Kaise Lein, Side Effect, Vitamin B12 Aur Kab Rokein",
   "thyroid-tablet-levothyroxine-thyronorm-how-to-take-timing-mistakes-guide": "Thyroid Ki Goli (Thyronorm, Eltroxin): Kaise Lein, Sahi Samay Aur Aam Galtiyan",
+  "sleeping-pills-melatonin-sleep-aids-safe-use-dependence-guide": "Neend Ki Goliyan, Melatonin Aur Sleep Aid: Kya Kaam Karta Hai, Jokhim Aur Kaise Chhodein",
+  "eye-drops-safe-use-steroid-redness-drops-contamination-guide": "Eye Drops: Surakshit Istemaal, Steroid Aur Laali Wali Drops, Aur Infection Se Bachaav",
+  "moles-skin-cancer-warning-signs-abcde-when-to-see-doctor-guide": "Til (Mole) Aur Skin Cancer: Chetavani Ke Sanket (ABCDE) Aur Doctor Se Kab Milein",
+  "wisdom-tooth-pain-swelling-removal-recovery-dry-socket-guide": "Akal Daadh (Wisdom Tooth): Dard, Sujan, Kab Nikalwayein Aur Theek Hone Ka Samay",
+  "nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide": "Nicotine Pouch, Snuff Aur Khaini: Kya Yeh Surakshit Hain Aur Kaise Chhodein",
 };
