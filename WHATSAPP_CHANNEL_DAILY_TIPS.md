@@ -153,10 +153,30 @@ https://www.promedicoz.in/blog/exercise-during-pregnancy-safe-workouts-warning-s
 
 Day 36
 🏃 Bachchon ko roz kitna khelna chahiye aur screen kitni? Umar ke hisaab se WHO ki salah:
-https://www.promedicoz.in/blog/children-physical-activity-how-much-play-screen-time-by-age-guide?utm_source=whatsapp&utm_medium=channel
 
 ---
-
-After day 36: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+Day 37
+👟 Running shuru karna chahte hain? 8 hafte ka halka walk-run plan, sahi joote, aur ghutne ya pindli ke dard se bachaav:
+https://www.promedicoz.in/blog/running-for-beginners-walk-run-plan-injury-prevention-guide?utm_source=whatsapp&utm_medium=channel
+Day 38
+🤸 Stretching se soreness nahi rukti, par warm-up zaroor kaam aata hai. 5 minute ka warm-up aur sach vs myth:
+https://www.promedicoz.in/blog/warm-up-cool-down-stretching-what-works-and-what-is-myth-guide?utm_source=whatsapp&utm_medium=channel
+Day 39
+❤️ Gym mein chakkar, seene mein dard ya behoshi ko kabhi andekha na karein. Chetavani ke lakshan aur hands-only CPR:
+https://www.promedicoz.in/blog/heart-safety-young-gym-goers-sudden-cardiac-arrest-warning-signs-guide?utm_source=whatsapp&utm_medium=channel
+Day 40
+🧘 Kamar ya gardan dard mein yoga thoda madad karta hai. Kaun se halke asan karein, kin se bachein aur kab doctor ko dikhayein:
+https://www.promedicoz.in/blog/yoga-for-back-and-neck-pain-safe-poses-what-to-avoid-guide?utm_source=whatsapp&utm_medium=channel
+Day 41
+🌞 Surya Namaskar tez chalne jitni mehnat hai. Kadam-dar-kadam tareeka, kitne round, aur kise nahi karna chahiye:
+https://www.promedicoz.in/blog/surya-namaskar-how-to-do-benefits-who-should-avoid-guide?utm_source=whatsapp&utm_medium=channel
+Day 42
+🌙 Neend nahi aati ya stress hai? 10 minute ka yoga nidra aur sone ki aadatein jo zyada kaam karti hain:
+https://www.promedicoz.in/blog/yoga-nidra-and-meditation-for-stress-and-sleep-how-to-start-guide?utm_source=whatsapp&utm_medium=channel
+Day 43
+🌸 Period ke dard aur PCOS mein yoga kya kar sakta hai aur kya nahi. Halke asan aur kab gynaecologist se milein:
+https://www.promedicoz.in/blog/yoga-for-period-pain-and-pcos-what-helps-and-what-to-avoid-guide?utm_source=whatsapp&utm_medium=channel
+---
+After day 43: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.
