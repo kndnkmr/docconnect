@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 43 ready daily tips
+# ProMedicoz WhatsApp Channel — 45 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -175,7 +175,13 @@ https://www.promedicoz.in/blog/yoga-nidra-and-meditation-for-stress-and-sleep-ho
 Day 43
 🌸 Period ke dard aur PCOS mein yoga kya kar sakta hai aur kya nahi. Halke asan aur kab gynaecologist se milein:
 https://www.promedicoz.in/blog/yoga-for-period-pain-and-pcos-what-helps-and-what-to-avoid-guide?utm_source=whatsapp&utm_medium=channel
+Day 44
+🥛 Roz kitna protein aur kitna paani chahiye? Apna wazan daalein aur ICMR-NIN ki salah par apna number dekhein. Free, phone par hi rehta hai:
+https://www.promedicoz.in/tools/protein-water-check/hi?utm_source=whatsapp&utm_medium=channel
+Day 45
+🥗 Protein ke liye powder zaroori nahi. Dal, doodh, dahi, ande, paneer aur soya se zyadaatar zaroorat poori ho jaati hai. Poori guide:
+https://www.promedicoz.in/blog/protein-how-much-do-you-need-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 43: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 45: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.
