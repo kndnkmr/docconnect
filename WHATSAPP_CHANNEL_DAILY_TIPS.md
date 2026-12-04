@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 28 ready daily tips
+# ProMedicoz WhatsApp Channel — 32 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -123,8 +123,24 @@ Day 28
 💬 Koi bhi health sawaal — ghar baithe verified doctor se video/phone par baat karein, fees seedhe doctor ko, koi commission nahi:
 https://www.promedicoz.in/doctors?utm_source=whatsapp&utm_medium=channel
 
+Day 29
+⚖️ Kya aapka wazan healthy hai? Indians ke liye alag BMI limits hoti hain (23 se overweight, 25 se motapa). Free tool mein BMI aur waist check karein, jaankari aapke phone par hi rehti hai:
+https://www.promedicoz.in/tools/healthy-weight-check/hi?utm_source=whatsapp&utm_medium=channel
+
+Day 30
+💪 Sirf walk kaafi nahi, masal bhi majboot rakhein. WHO kehta hai hafte mein kam se kam 2 din. Bina gym, ghar par shuru karein:
+https://www.promedicoz.in/blog/strength-training-for-beginners-muscle-health-at-home-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 31
+😴 Kam neend se bhookh badhti hai aur wazan par asar padta hai. 7 se 8 ghante kyun zaroori hain aur kaise sudhaarein:
+https://www.promedicoz.in/blog/poor-sleep-and-weight-gain-why-short-sleep-makes-you-hungrier-guide?utm_source=whatsapp&utm_medium=channel
+
+Day 32
+🥜 Khaate ho par wazan nahi badhta? Kam wazan ke kaaran aur healthy tareeke se wazan badhaane ka surakshit plan (tonic ya steroid nahi):
+https://www.promedicoz.in/blog/underweight-adults-low-bmi-how-to-gain-weight-healthily-guide?utm_source=whatsapp&utm_medium=channel
+
 ---
 
-After day 28: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 32: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

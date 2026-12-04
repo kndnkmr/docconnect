@@ -22,7 +22,7 @@ import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
 import { titlesHi } from '../blog/titlesHi';
 import {
-  TOOL_PATH, COPY, RELATED_ARTICLES, CHILD_ARTICLE, BAR, calculate,
+  TOOL_PATH, COPY, RELATED_ARTICLES, CHILD_ARTICLE, UNDERWEIGHT_ARTICLE, BAR, calculate,
   MIN_AGE, MAX_AGE, MIN_HEIGHT, MAX_HEIGHT, MIN_WEIGHT, MAX_WEIGHT, MIN_WAIST, MAX_WAIST,
 } from './bmi';
 
@@ -86,6 +86,7 @@ function WeightCheck({ defaultLang }) {
     .map((slug) => articleMeta.find((a) => a.slug === slug))
     .filter(Boolean), []);
   const childArticle = useMemo(() => articleMeta.find((a) => a.slug === CHILD_ARTICLE), []);
+  const underweightArticle = useMemo(() => articleMeta.find((a) => a.slug === UNDERWEIGHT_ARTICLE), []);
 
   const isHindiRoute = defaultLang === 'hi';
   const fieldCls = 'mt-1.5 w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-400 focus:bg-white outline-none';
@@ -239,9 +240,9 @@ function WeightCheck({ defaultLang }) {
                 </div>
               )}
 
-              {/* Read next (the two links are about belly fat / obesity, so not shown to an underweight result) */}
+              {/* Read next (an underweight result gets the weight-gain guide instead of the belly-fat / obesity links) */}
               <ul className="mt-5 grid gap-2">
-                {(result.category === 'under' ? [] : related.slice(0, 2)).map((a) => (
+                {(result.category === 'under' ? [underweightArticle].filter(Boolean) : related.slice(0, 2)).map((a) => (
                   <li key={a.slug}>
                     <Link
                       to={articleLink(a.slug)}

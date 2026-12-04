@@ -446,4 +446,7 @@ export const titlesHi = {
   "food-adulteration-home-tests-milk-ghee-haldi-chilli-honey-guide": "Khaane Mein Milawat Kaise Pehchaanein? Doodh, Haldi, Mirch, Shahad Aur Atte Ke Aasaan Ghar Ke Test",
   "cooking-without-losing-vitamins-boil-steam-pressure-cook-guide": "Vitamin Bachaate Hue Pakaayein: Ubaalein, Steam Karein Ya Cooker Mein?",
   "frying-tadka-oven-temperature-how-hot-how-long-safe-guide": "Talna, Tadka Aur Oven Ki Garmi: Kitni Tez Aur Kitni Der Safe?",
+  "strength-training-for-beginners-muscle-health-at-home-guide": "Strength Training Shuru Karein: Masal Kyun Zaroori Hain Aur Ghar Par Kaise Karein",
+  "poor-sleep-and-weight-gain-why-short-sleep-makes-you-hungrier-guide": "Kam Neend Aur Wazan Badhna: Kam Sone Se Zyada Bhookh Kyun Lagti Hai",
+  "underweight-adults-low-bmi-how-to-gain-weight-healthily-guide": "Adult Mein Kam Wazan: Kyun Hota Hai Aur Healthy Tareeke Se Wazan Kaise Badhayein",
 };

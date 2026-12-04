@@ -50161,5 +50161,1192 @@ export const articles = [
         "text": "Tel wale khaane ke baad acidity, ya cholesterol ki chinta? Ghar baithe general physician se online consult karein, aasaan aur sachchi salah ke liye."
       }
     ]
+  },
+  {
+    "slug": "strength-training-for-beginners-muscle-health-at-home-guide",
+    "title": "Strength Training for Beginners: Why Muscle Matters and How to Start at Home",
+    "description": "Walking is great, but muscle needs work too. Why strength training helps sugar, bones and weight, and a safe 2-day home plan with no gym and no equipment.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-05",
+    "readTime": "8 min",
+    "image": "💪",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Most of us think of exercise as walking, and walking is wonderful. But there is a second half of fitness that many Indians miss: **keeping your muscles strong**. Muscle is not just for gym-goers. It helps your body use sugar, protects your bones and joints, keeps you steady on your feet and makes everyday work, like climbing stairs or lifting a bucket, easier. This guide explains why it matters and gives a **simple, safe plan you can do at home**, based on WHO advice."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "WHO advises all adults to do **muscle-strengthening exercise on 2 or more days a week**, in addition to 150 to 300 minutes of moderate activity such as brisk walking. You do not need a gym or protein powder. **Body-weight moves** like chair squats, wall push-ups and glute bridges, done for **8 to 12 repeats, 1 to 3 rounds, on 2 or 3 non-consecutive days**, are enough to start. **Go slowly, breathe out as you push, never hold your breath**, and stop if you feel chest pain, dizziness or sharp joint pain."
+      },
+      {
+        "type": "heading",
+        "text": "Why Muscle Matters"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood sugar:** muscle is a major place where your body uses sugar. Stronger muscles can help control sugar, which matters because diabetes is common in Indians",
+          "**Bones and joints:** working your muscles also keeps bones stronger and takes load off your knees and back",
+          "**Weight control:** muscle burns more energy than fat, even at rest, so keeping it helps you hold a healthy weight",
+          "**Balance and falls:** strong legs and hips cut the risk of falls as you get older",
+          "**Everyday strength:** lifting a child, carrying shopping or getting up from the floor becomes easier",
+          "**Mood and sleep:** regular exercise of any kind helps both. Muscle is lost slowly from about your thirties and faster after 60, unless you use it"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Simple Beginner Plan (No Equipment)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Exercise",
+          "How to do it",
+          "Works"
+        ],
+        "rows": [
+          [
+            "Chair squat (sit to stand)",
+            "Sit on a sturdy chair, stand up slowly, sit back down with control",
+            "Thighs, hips"
+          ],
+          [
+            "Wall push-up",
+            "Hands on a wall at chest height, bend elbows to bring chest close, push back",
+            "Chest, arms, shoulders"
+          ],
+          [
+            "Glute bridge",
+            "Lie on your back, knees bent, lift hips up, hold 2 seconds, lower",
+            "Hips, lower back"
+          ],
+          [
+            "Bird-dog",
+            "On hands and knees, stretch out one arm and the opposite leg, hold, switch",
+            "Back, core"
+          ],
+          [
+            "Step-up",
+            "Step onto a low, firm step with one foot, bring the other up, step down",
+            "Legs, balance"
+          ],
+          [
+            "Bottle or bag row",
+            "Bend slightly forward, pull a filled water bottle or light bag up toward your ribs",
+            "Back, arms"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Often and How Much"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**2 or 3 days a week**, with a rest day between. Muscle grows during rest, not during the exercise",
+          "**8 to 12 repeats** of each move, then rest for a minute. Start with **1 round**, and slowly build to 2 or 3",
+          "**It should feel challenging, not painful.** The last 2 repeats should feel hard but doable",
+          "**Breathe out** as you push or lift and breathe in as you return. **Never hold your breath**, as it can raise blood pressure suddenly",
+          "**Add more slowly:** when it feels easy, do more repeats, slow the movement down, or hold a heavier bottle or bag",
+          "A **warm-up** of 5 minutes of walking or marching on the spot, and a gentle stretch at the end, make it safer"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Feed Your Muscles"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You do **not** need protein powder or supplements. Normal food does the job",
+          "Include **dal, pulses, eggs, paneer, curd, milk, sprouts, nuts or fish or chicken** in your meals, as you prefer",
+          "Spread protein through the day rather than eating it all at dinner",
+          "Drink water and sleep 7 to 8 hours, because recovery happens at night",
+          "Teenagers and growing children should not follow adult programmes. This guide is for adults"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Weights will make women bulky.\"",
+            "Women do not build large muscles easily. Strength training makes the body firmer and stronger, not bulky"
+          ],
+          [
+            "\"Strength training is only for young people or gym-goers.\"",
+            "It is useful at any age, and especially important after 40. Older adults gain a lot from it, started gently"
+          ],
+          [
+            "\"I need protein powder to build muscle.\"",
+            "Regular food with dal, eggs, paneer, curd and milk is enough for most people"
+          ],
+          [
+            "\"Only cardio burns fat.\"",
+            "Walking and cardio help, and muscle helps you keep the weight off. The best plan includes both"
+          ],
+          [
+            "\"Soreness means I damaged myself.\"",
+            "Mild soreness for 1 or 2 days is normal. Sharp pain, swelling or joint pain is not normal"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Check With a Doctor First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most adults",
+            "Healthy, no heart or joint problems",
+            "Start the beginner plan slowly and build up over weeks"
+          ],
+          [
+            "🟡 Ask a doctor first",
+            "Heart disease, high BP that is not controlled, diabetes with complications, a recent surgery or hernia, osteoporosis, long-standing back or knee pain, pregnancy, or you are over 60 and new to exercise",
+            "Book a consultation to plan safe exercises for you"
+          ],
+          [
+            "🔴 Stop and get help",
+            "Chest pain or pressure, severe breathlessness, dizziness or fainting, or sharp pain in a joint or back during exercise",
+            "Stop at once. Call 108 for chest pain, or see a doctor the same day"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **age, height and weight**, and your **waist size**",
+          "Any **heart, BP, sugar, bone or joint problems** and your current medicines",
+          "Your **daily activity** now, such as how much you walk",
+          "Any **pain or discomfort** with movement, and where",
+          "Your **goal**, such as better sugar, weight, strength or being able to climb stairs"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check whether strength exercise is safe for you, review your sugar, BP and weight, and suggest a plan that fits your health and routine. (See our guides on walking, simple home workouts, how much protein you need, and the free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO Guidelines on Physical Activity and Sedentary Behaviour (2020), ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure if you can start exercise safely? Consult a general physician online from home for a simple, honest plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Zyadaatar log exercise matlab walk samajhte hain, aur walk bahut achhi hai. Par fitness ka ek doosra hissa hai jo kai Indians chhod dete hain: **apni masalpeshiyon ko majboot rakhna**. Masal sirf gym jaane waalon ke liye nahi hai. Yeh aapke sharir ko sugar istemaal karne mein madad karti hai, haddiyon aur jodon ko bachaati hai, aapko apne pairon par sthir rakhti hai aur seedhi chadhna ya baalti uthana jaise rozmarra ke kaam aasaan banaati hai. Yeh guide batati hai ki yeh kyun zaroori hai aur **ghar par karne ka ek saral, surakshit plan** deti hai, WHO ki salah par aadhaarit."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "WHO salah deta hai ki sabhi adults hafte mein **kam se kam 2 din masal majboot karne wali exercise** karein, saath mein tez walk jaisi 150 se 300 minute ki moderate activity bhi. Aapko gym ya protein powder ki zaroorat nahi. **Sharir ke apne wazan wali moves** jaise chair squat, wall push-up aur glute bridge, **8 se 12 baar, 1 se 3 round, hafte mein 2 ya 3 alag-alag din**, shuru karne ke liye kaafi hain. **Dheere chalein, zor lagate waqt saans bahar chhodein, saans kabhi na rokein**, aur seene mein dard, chakkar ya joint mein tez dard ho to ruk jaayein."
+      },
+      {
+        "type": "heading",
+        "text": "Masal Kyun Zaroori Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood sugar:** masal woh badi jagah hai jahan sharir sugar istemaal karta hai. Majboot masal sugar control karne mein madad kar sakti hain, jo Indians mein diabetes ko dekhte hue zaroori hai",
+          "**Haddi aur jod:** masal par kaam karne se haddi bhi majboot hoti hai aur ghutne tatha kamar ka bojh kam hota hai",
+          "**Wazan control:** masal, aaram ki halat mein bhi, charbi se zyada energy jalaati hai, isliye ise bachaane se healthy wazan banaye rakhne mein madad milti hai",
+          "**Santulan aur girna:** majboot pair aur kulhe umar badhne par girne ka khatra ghataate hain",
+          "**Rozmarra ki taakat:** bachche ko uthana, saaman le jaana ya zameen se uthna aasaan ho jaata hai",
+          "**Mood aur neend:** kisi bhi tarah ki niyamit exercise dono mein madad karti hai. Masal lagbhag tees ki umar ke baad dheere-dheere ghat-ti hai aur 60 ke baad tezi se, jab tak ise istemaal na karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Shuruaat Karne Wala Saral Plan (Bina Samaan)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Exercise",
+          "Kaise karein",
+          "Kaun si masal"
+        ],
+        "rows": [
+          [
+            "Chair squat (baith kar uthna)",
+            "Majboot kursi par baithein, dheere se khade hon, kaabu ke saath wapas baithein",
+            "Jaanghein, kulhe"
+          ],
+          [
+            "Wall push-up",
+            "Seene ki unchai par deewar par haath rakhein, kohni mod kar seena paas laayein, wapas dhakelein",
+            "Seena, bhujaayein, kandhe"
+          ],
+          [
+            "Glute bridge",
+            "Peeth ke bal let kar ghutne modein, kulhe upar uthayein, 2 second rokein, neeche laayein",
+            "Kulhe, kamar ka neecha hissa"
+          ],
+          [
+            "Bird-dog",
+            "Haath aur ghutno par ek haath aur ulte pair ko seedha failayein, rokein, badlein",
+            "Peeth, pet ki masal"
+          ],
+          [
+            "Step-up",
+            "Neeche, majboot seedhi par ek pair rakhein, doosra upar laayein, wapas utarein",
+            "Pair, santulan"
+          ],
+          [
+            "Bottle ya bag row",
+            "Thoda aage jhukein, bhari paani ki bottle ya halka bag pasliyon ki taraf kheenchein",
+            "Peeth, bhujaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Baar Aur Kitna"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Hafte mein 2 ya 3 din**, beech mein ek aaram ka din. Masal exercise ke dauraan nahi, aaram ke dauraan badhti hai",
+          "Har move **8 se 12 baar**, phir ek minute aaram. **1 round** se shuru karein aur dheere-dheere 2 ya 3 tak jaayein",
+          "**Yeh mushkil lage par dardnaak nahi.** Aakhri 2 baar kathin par kiye ja sakne wale lagne chahiye",
+          "Dhakelte ya uthate waqt **saans bahar chhodein**, wapas aate waqt andar lein. **Saans kabhi na rokein**, kyunki isse BP achanak badh sakta hai",
+          "**Dheere badhaayein:** aasaan lage to zyada baar karein, move ko dheere karein, ya bhaari bottle ya bag lein",
+          "Shuru mein 5 minute ki walk ya jagah par chalna aur ant mein halka stretch ise surakshit banaata hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Masal Ko Khuraak Dein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Aapko protein powder ya supplement ki **zaroorat nahi**. Rozana ka khaana kaam kar deta hai",
+          "Apni pasand ke hisaab se khaane mein **dal, rajma, chhole, ande, paneer, dahi, doodh, ankurit anaaj, dry fruits ya machhli ya chicken** shaamil karein",
+          "Protein ko poore din mein baantein, sab raat ke khaane mein nahi",
+          "Paani peeyein aur 7 se 8 ghante sooyein, kyunki recovery raat ko hoti hai",
+          "Kishor aur badhte bachche adults wale programme na karein. Yeh guide adults ke liye hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Weights se mahilayein bhaari ho jaati hain.\"",
+            "Mahilayein aasaani se badi masal nahi banaatin. Strength training sharir ko kasa hua aur majboot banaati hai, bhaari nahi"
+          ],
+          [
+            "\"Strength training sirf jawaan ya gym waalon ke liye hai.\"",
+            "Yeh har umar mein kaam ki hai, aur 40 ke baad khaas zaroori. Bujurg ise dheere shuru karke bahut faayda paate hain"
+          ],
+          [
+            "\"Masal banane ke liye protein powder chahiye.\"",
+            "Dal, ande, paneer, dahi aur doodh wala rozana ka khaana zyadaatar logon ke liye kaafi hai"
+          ],
+          [
+            "\"Sirf cardio charbi jalaata hai.\"",
+            "Walk aur cardio madad karte hain, aur masal wazan wapas badhne se bachaati hai. Sabse achha plan dono rakhta hai"
+          ],
+          [
+            "\"Dukhan ka matlab maine nuksaan kar liya.\"",
+            "1 ya 2 din halka dard samanya hai. Tez dard, soojan ya joint ka dard samanya nahi hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Pehle Kab Poochhein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar adults",
+            "Swasth, dil ya jod ki koi samasya nahi",
+            "Beginner plan dheere shuru karein aur hafton mein badhaayein"
+          ],
+          [
+            "🟡 Pehle doctor se poochhein",
+            "Dil ki beemari, BP jo control mein nahi, complication wala diabetes, haal ki surgery ya hernia, osteoporosis, purana kamar ya ghutne ka dard, pregnancy, ya aap 60 se upar hain aur exercise mein naye",
+            "Apne liye surakshit exercise ke liye consultation lein"
+          ],
+          [
+            "🔴 Ruk jaayein aur madad lein",
+            "Exercise ke dauraan seene mein dard ya dabaav, bahut saans phoolna, chakkar ya behoshi, ya joint ya kamar mein tez dard",
+            "Turant ruk jaayein. Seene ke dard ke liye 108 call karein, ya usi din doctor se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapki **umar, height aur wazan**, aur **waist ka naap**",
+          "Koi **dil, BP, sugar, haddi ya jod ki samasya** aur aapki chal rahi dawaiyan",
+          "Abhi aapki **rozana ki activity**, jaise kitna chalte hain",
+          "Harkat ke dauraan koi **dard ya takleef**, aur kahan",
+          "Aapka **lakshya**, jaise behtar sugar, wazan, taakat ya seedhi chadh paana"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** bata sakti hai ki aapke liye strength exercise surakshit hai ya nahi, aapka sugar, BP aur wazan dekh sakti hai, aur aapki sehat aur dincharya ke hisaab se plan suggest kar sakti hai. (Hamaare guide dekhein: walk, ghar par saral workout, kitna protein chahiye, aur free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO Guidelines on Physical Activity and Sedentary Behaviour (2020), ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pakka nahi ki exercise surakshit tareeke se shuru kar sakte hain? Ghar baithe general physician se online consult karein, ek aasaan aur sachchi salah ke liye."
+      }
+    ]
+  },
+  {
+    "slug": "poor-sleep-and-weight-gain-why-short-sleep-makes-you-hungrier-guide",
+    "title": "Poor Sleep and Weight Gain: Why Short Sleep Makes You Hungrier",
+    "description": "Short sleep can raise hunger, cravings and sugar, and is linked to weight gain. How much sleep adults need, what changes in the body, and simple habits that help.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-05",
+    "readTime": "7 min",
+    "image": "😴",
+    "content": [
+      {
+        "type": "intro",
+        "text": "You are trying to eat well and walk daily, but the weight does not move. Look at your **sleep**. Many of us sleep 5 or 6 hours because of work, phones or late dinners, and treat sleep as the first thing to give up. But sleep is one of the quiet drivers of **hunger, cravings and blood sugar**. This guide explains, in simple words, what short sleep does to your appetite and weight, and what actually helps, based on sleep and nutrition research."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Most adults need about **7 to 8 hours of sleep**. People who sleep **less than 7 hours** tend to have a higher BMI and more obesity, and in studies, cutting sleep makes people **eat more**, with higher hunger hormone (ghrelin) and lower fullness hormone (leptin). Poor sleep also makes it harder for the body to handle sugar. Sleep alone does not make you fat, but it makes healthy choices harder. Aim for a **fixed bedtime and wake time**, **no screens in the last hour**, **dinner 2 to 3 hours before bed**, and **no tea or coffee after the afternoon**. See a doctor for loud snoring with gasping, constant daytime sleepiness, or trouble sleeping for over 3 months."
+      },
+      {
+        "type": "heading",
+        "text": "What Short Sleep Does to Your Body"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "What changes",
+          "What you may notice"
+        ],
+        "rows": [
+          [
+            "Hunger hormone (ghrelin) goes up",
+            "You feel hungrier, even after eating"
+          ],
+          [
+            "Fullness hormone (leptin) goes down",
+            "You do not feel satisfied, so you eat more"
+          ],
+          [
+            "Stress hormone (cortisol) rises",
+            "More cravings, more belly fat over time"
+          ],
+          [
+            "The body handles sugar less well",
+            "Higher blood sugar and a bigger risk of diabetes over the years"
+          ],
+          [
+            "The tired brain wants quick energy",
+            "Cravings for sweets, fried snacks and tea with sugar"
+          ],
+          [
+            "You feel too tired to be active",
+            "Less walking and exercise, which adds to weight gain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Sleep Is Enough?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Most adults:** about **7 to 8 hours** a night. Some people feel fine on a little less or more, but regularly under 7 hours is linked to health risks",
+          "**Teenagers** need more, about 8 to 10 hours",
+          "**Quality counts too.** Waking many times, snoring or waking tired means your sleep may not be restful even if the hours look fine",
+          "**Weekend catch-up** helps a little but does not fully undo a week of short sleep. A steady routine works better",
+          "**Shift workers** have a harder time. Dark curtains, a fixed sleep window and a quiet room help"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Habits That Actually Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Same time every day.** Go to bed and wake up at about the same time, including weekends",
+          "**Screens off in the last hour.** Phone light and reels keep the brain awake. Charge the phone away from the bed",
+          "**Early, lighter dinner.** Finish eating 2 to 3 hours before bed. A heavy, late meal hurts sleep and adds weight",
+          "**Tea, coffee and cola in the morning only.** Caffeine stays in the body for many hours",
+          "**Dark, quiet, cool room.** A fan or a light blanket, and no TV running in the background",
+          "**Move in the day.** A 30 minute walk helps you fall asleep faster, but not heavy exercise right before bed",
+          "**Do not use alcohol or sleeping pills to sleep.** They disturb sleep quality and can become a habit. Talk to a doctor if you cannot sleep"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"I am fine with 5 hours, I am used to it.\"",
+            "You may feel used to it, but studies show your hunger, sugar control and focus still suffer"
+          ],
+          [
+            "\"Sleep does not affect weight, only food and exercise do.\"",
+            "Food and exercise matter most, but short sleep makes you hungrier and makes good choices harder"
+          ],
+          [
+            "\"A drink before bed helps me sleep.\"",
+            "Alcohol may make you drowsy but breaks up your sleep and leaves you tired"
+          ],
+          [
+            "\"Sleeping more will make me lose weight on its own.\"",
+            "Better sleep helps, but it works together with food and activity. It is not a weight loss cure"
+          ],
+          [
+            "\"Napping all afternoon makes up for the night.\"",
+            "Long naps can disturb night sleep. Keep a nap under 30 minutes, and early in the day"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Short sleep now and then, with a few simple habits to fix",
+            "Try the habits above for 2 to 3 weeks"
+          ],
+          [
+            "🟡 See a doctor",
+            "Trouble sleeping for over 3 months, loud snoring or someone sees you stop breathing, always sleepy in the day, weight gain with swelling, feeling cold, or irregular periods",
+            "Book a consultation. Snoring with gasping can be sleep apnea, and thyroid or PCOS can affect both sleep and weight"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain at night, severe breathlessness lying down, or falling asleep while driving",
+            "Get medical help now. Call 108 for chest pain or breathing trouble"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**What time you sleep and wake**, and how many hours you really get",
+          "**Snoring**, breathing pauses, or waking up gasping, as told by family",
+          "**Daytime sleepiness**, headaches or mood changes",
+          "Your **weight change** over the last few months",
+          "**Tea, coffee, alcohol and medicines** you take, and recent **thyroid, sugar or haemoglobin** reports"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look for causes such as sleep apnea, thyroid problems, anaemia or stress, and suggest safe steps to improve your sleep and weight together. (See our guides on better sleep, a bedtime routine, snoring and sleep apnea, and the free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Sleep and obesity research reviews (NIH/PubMed), National Sleep Foundation, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Sleeping badly or gaining weight without a clear reason? Consult a general physician online from home for a simple, honest plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aap achha khaane aur rozana chalne ki koshish kar rahe hain, phir bhi wazan nahi hilta. Apni **neend** dekhein. Hum mein se kai log kaam, phone ya der raat ke khaane ki wajah se 5 ya 6 ghante sote hain, aur neend ko sabse pehle chhodne wali cheez maan lete hain. Par neend **bhookh, craving aur blood sugar** ko chupchaap chalaane waali cheezon mein se ek hai. Yeh guide saral shabdon mein batati hai ki kam neend aapki bhookh aur wazan par kya asar daalti hai, aur kya sach mein madad karta hai, neend aur poshan ki research par aadhaarit."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "Zyadaatar adults ko lagbhag **7 se 8 ghante ki neend** chahiye. Jo log **7 ghante se kam** sote hain unka BMI aur motapa zyada hota hai, aur studies mein neend kam karne par log **zyada khaate** hain, bhookh ka hormone (ghrelin) badhta hai aur pet bharne ka hormone (leptin) ghat-ta hai. Kam neend se sharir ko sugar sambhalna bhi mushkil hota hai. Sirf neend se wazan nahi badhta, par woh achhe faisle kathin bana deti hai. **Tay samay par sona aur uthna**, **aakhri ghante mein screen band**, **sone se 2 se 3 ghante pehle khaana**, aur **dopahar ke baad chai ya coffee nahi** rakhein. Zor ke kharraate ke saath saans rukna, din bhar neend aana, ya 3 mahine se zyada neend ki dikkat ho to doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Kam Neend Sharir Par Kya Karti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kya badalta hai",
+          "Aapko kya mehsoos ho sakta hai"
+        ],
+        "rows": [
+          [
+            "Bhookh ka hormone (ghrelin) badhta hai",
+            "Khaane ke baad bhi zyada bhookh lagti hai"
+          ],
+          [
+            "Pet bharne ka hormone (leptin) ghat-ta hai",
+            "Santusht nahi lagte, isliye zyada khaate hain"
+          ],
+          [
+            "Tanav ka hormone (cortisol) badhta hai",
+            "Zyada craving, aur samay ke saath pet par charbi"
+          ],
+          [
+            "Sharir sugar ko kam achhe se sambhalta hai",
+            "Sugar zyada aur saalon mein diabetes ka khatra"
+          ],
+          [
+            "Thaka dimaag turant energy chahta hai",
+            "Meetha, tali hui cheezein aur cheeni waali chai ki craving"
+          ],
+          [
+            "Activity ke liye bahut thakaan lagti hai",
+            "Kam walk aur exercise, jisse wazan aur badhta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitni Neend Kaafi Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Zyadaatar adults:** roz raat lagbhag **7 se 8 ghante**. Kuch log thodi kam ya zyada mein theek rehte hain, par aksar 7 ghante se kam hone se sehat ke khatre jude hain",
+          "**Kishoron** ko zyada, lagbhag 8 se 10 ghante chahiye",
+          "**Gunvatta bhi zaroori hai.** Baar-baar uthna, kharraate ya thake hue uthna ka matlab hai ki ghante theek dikhne par bhi neend araam wali nahi",
+          "**Weekend par bharpai** thodi madad karti hai par hafte bhar ki kam neend poori tarah nahi bharti. Tay routine behtar hai",
+          "**Shift mein kaam karne waalon** ko zyada mushkil hoti hai. Andhere parde, tay sone ka samay aur shaant kamra madad karte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaun Si Aadatein Sach Mein Madad Karti Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Roz ek hi samay.** Weekend sahit, lagbhag ek hi samay par sonein aur uthein",
+          "**Aakhri ghante mein screen band.** Phone ki roshni aur reels dimaag ko jaagaaye rakhte hain. Phone ko bistar se door charge karein",
+          "**Jaldi aur halka raat ka khaana.** Sone se 2 se 3 ghante pehle khaana khatam karein. Bhaari aur der se khaana neend bigaadta hai aur wazan badhaata hai",
+          "**Chai, coffee aur cola sirf subah.** Caffeine sharir mein kai ghante rehta hai",
+          "**Andhera, shaant, thanda kamra.** Pankha ya halka kambal, aur peeche TV chalta hua na ho",
+          "**Din mein harkat karein.** 30 minute ki walk jaldi neend lane mein madad karti hai, par sone se theek pehle bhaari exercise nahi",
+          "**Neend ke liye sharab ya neend ki goli na lein.** Yeh neend ki gunvatta bigaadti hain aur aadat ban sakti hain. Neend na aaye to doctor se baat karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Mujhe 5 ghante theek hain, mujhe aadat hai.\"",
+            "Aapko aadat lag sakti hai, par studies dikhati hain ki bhookh, sugar control aur dhyaan phir bhi bigadte hain"
+          ],
+          [
+            "\"Neend wazan par asar nahi karti, sirf khaana aur exercise karte hain.\"",
+            "Khaana aur exercise sabse zaroori hain, par kam neend zyada bhookh lagaati hai aur achhe faisle kathin banaati hai"
+          ],
+          [
+            "\"Sone se pehle ek peg se neend aati hai.\"",
+            "Sharab se neend aa sakti hai par woh neend ko todti hai aur aap thake uthte hain"
+          ],
+          [
+            "\"Zyada sone se apne aap wazan ghat jaayega.\"",
+            "Behtar neend madad karti hai, par woh khaane aur activity ke saath kaam karti hai. Yeh wazan ghataane ka ilaaj nahi"
+          ],
+          [
+            "\"Dopahar bhar sone se raat ki neend poori ho jaati hai.\"",
+            "Lambi jhapki raat ki neend bigaad sakti hai. Jhapki 30 minute se kam aur din mein jaldi rakhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Kabhi-kabhi kam neend, aur kuch saral aadatein sudhaarni hain",
+            "Upar ki aadatein 2 se 3 hafte aazmayein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "3 mahine se zyada neend ki dikkat, zor ke kharraate ya koi dekhe ki aapki saans ruk rahi hai, din bhar neend, soojan ke saath wazan badhna, thand lagna, ya periods ka aniyamit hona",
+            "Consultation lein. Saans ruk-ke kharraate sleep apnea ho sakte hain, aur thyroid ya PCOS neend aur wazan dono ko asar karte hain"
+          ],
+          [
+            "🔴 Turant",
+            "Raat ko seene mein dard, let kar bahut saans phoolna, ya gaadi chalate waqt neend aana",
+            "Abhi medical madad lein. Seene ke dard ya saans ki taklif mein 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Aap kitne baje sote aur uthte hain**, aur sach mein kitne ghante neend milti hai",
+          "**Kharraate**, saans rukna, ya hanfte hue uthna, jaisa parivaar bataye",
+          "**Din mein neend**, sar dard ya mood mein badlaav",
+          "Pichhle kuch mahino mein aapka **wazan badlaav**",
+          "Aap jo **chai, coffee, sharab aur dawaiyan** lete hain, aur haal ki **thyroid, sugar ya haemoglobin** reports"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** sleep apnea, thyroid ki samasya, anaemia ya tanav jaise kaaranon ko dekh sakti hai, aur neend aur wazan dono ko saath sudhaarne ke surakshit kadam bata sakti hai. (Hamaare guide dekhein: behtar neend, sone se pehle ki routine, kharraate aur sleep apnea, aur free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Neend aur motape par research reviews (NIH/PubMed), National Sleep Foundation, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Neend kharab hai ya bina saaf wajah ke wazan badh raha hai? Ghar baithe general physician se online consult karein, ek aasaan aur sachchi salah ke liye."
+      }
+    ]
+  },
+  {
+    "slug": "underweight-adults-low-bmi-how-to-gain-weight-healthily-guide",
+    "title": "Underweight as an Adult: Why It Happens and How to Gain Weight Healthily",
+    "description": "Is your BMI under 18.5? Common reasons adults stay thin, when low weight needs a doctor, and a safe plan to gain weight with food and strength, not junk or tonics.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-05",
+    "readTime": "8 min",
+    "image": "🥜",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Everyone talks about losing weight, but many adults have the opposite worry: **\"I eat but I do not put on weight.\"** Being too thin is also a health problem. It can leave you tired, weak, often ill and low on iron, vitamins and bone strength. This guide explains how to know if you are underweight, the common reasons, when it needs a doctor, and a **safe plan to gain healthy weight** with food, rest and exercise, not with tonics, steroids or sugary junk."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "You are underweight if your **BMI is below 18.5** (weight in kg divided by height in metres, squared). Reasons range from simply **not eating enough** (especially protein and healthy fats) to **being naturally thin**, and also **medical causes** such as an overactive thyroid, diabetes that is not controlled, TB, stomach or gut problems, worms, depression or poor teeth. To gain safely, aim for **about 0.25 to 0.5 kg a week**: **3 meals plus 2 or 3 snacks**, **add healthy calories** (nuts, milk, curd, paneer, eggs, banana, a little ghee or oil), and **do strength exercises** so the weight goes on as muscle. **Avoid** weight-gain powders, steroid or \"appetite\" tablets and unknown tonics. See a doctor if your **BMI is under 17**, you **lost weight without trying**, or you feel weak or unwell."
+      },
+      {
+        "type": "heading",
+        "text": "Are You Underweight? A Quick Check"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "BMI",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Under 17",
+            "Very low. Often a sign that something needs checking",
+            "See a doctor soon"
+          ],
+          [
+            "17 to 18.4",
+            "Below the healthy range",
+            "Look at food and habits, and check with a doctor if you feel tired or unwell"
+          ],
+          [
+            "18.5 to 22.9",
+            "Healthy range for Indians",
+            "Keep going, no need to gain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Some Adults Stay Thin"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Not eating enough.** Skipped meals, small portions, little protein, or long gaps without food",
+          "**Naturally thin.** Some families are lean, and some people have a fast metabolism. This is fine only if you feel strong and your reports are normal",
+          "**Overactive thyroid.** Weight loss with a fast heartbeat, sweating, shaking hands and feeling hot",
+          "**Diabetes not under control.** Weight loss with thirst and frequent urine",
+          "**Infections and gut problems.** TB (long cough, fever, night sweats), worms, coeliac disease or long-term loose stools stop the body absorbing food",
+          "**Mind and mouth.** Depression, stress, anxiety, poor teeth or mouth ulcers can cut how much you eat",
+          "**Medicines, tobacco, alcohol or an eating disorder** can also reduce appetite or weight"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Safe Plan to Gain Weight"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat on a schedule:** 3 proper meals and 2 or 3 snacks, so you eat every 3 to 4 hours instead of when you feel hungry",
+          "**Add calories to what you already eat:** a spoon of ghee or oil on roti and dal, a handful of nuts, milk with a banana, paneer or an egg with a meal",
+          "**Protein at every meal:** dal, pulses, eggs, paneer, curd, milk, sprouts, fish or chicken",
+          "**Go slowly:** aim for 0.25 to 0.5 kg a week. Faster gain is mostly fat and hard to keep",
+          "**Do strength exercises** 2 or 3 days a week, so extra food builds muscle, not just belly fat",
+          "**Sleep 7 to 8 hours** and manage stress, since both affect appetite and recovery",
+          "**Weigh once a week**, same time, same scale, and note it down"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Easy Calorie Boosters"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Add this",
+          "To this",
+          "Why it helps"
+        ],
+        "rows": [
+          [
+            "A spoon of ghee, oil or peanut butter",
+            "Roti, dal, khichdi, paratha",
+            "Adds calories without more bulk"
+          ],
+          [
+            "A handful of nuts, peanuts or dry fruit",
+            "Between meals, or in porridge",
+            "Healthy fats, protein and minerals"
+          ],
+          [
+            "Milk, curd or lassi with a banana",
+            "Breakfast or evening snack",
+            "Protein, calcium and easy calories"
+          ],
+          [
+            "An egg, paneer or sprouts",
+            "Lunch and dinner",
+            "Protein for muscle"
+          ],
+          [
+            "Roasted chana, makhana or til laddoo",
+            "Snack time",
+            "Cheap, filling and nutritious"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Avoid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Weight-gain powders, steroids and \"appetite\" tablets** sold at gyms or shops. Steroids can cause serious harm to the heart, liver, sugar and mood",
+          "**Sugary drinks, chips and sweets** as the main way to gain. They add weight but not strength, and can push up sugar and cholesterol",
+          "**Ignoring the cause.** If a medical problem is behind it, eating more will not fix it",
+          "**Unknown tonics or herbal mixes** with no ingredient list"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thin people are always healthier.\"",
+            "Being too thin brings its own risks: weak immunity, anaemia, weak bones and tiredness"
+          ],
+          [
+            "\"I just have a fast metabolism.\"",
+            "That can be true, but a thyroid, sugar or gut problem can look the same. Get checked if it is new or you feel unwell"
+          ],
+          [
+            "\"Gym supplements are the quickest way.\"",
+            "Food, strength exercise and sleep work, and are safe. Many powders and tablets are not"
+          ],
+          [
+            "\"Eat as much junk as possible to gain.\"",
+            "Junk adds fat and raises sugar. Choose nutritious, calorie-rich food instead"
+          ],
+          [
+            "\"Only women worry about being thin.\"",
+            "Many men are underweight too, and it deserves the same attention"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Probably fine",
+            "BMI 17 to 18.4, feel well, steady weight, normal reports",
+            "Follow the plan for 2 to 3 months and track your weight"
+          ],
+          [
+            "🟡 See a doctor",
+            "BMI under 17, weight loss without trying, weakness or tiredness, long cough or fever, loose stools, thirst, a fast heartbeat, or no appetite for weeks",
+            "Book a consultation for blood tests and a cause check"
+          ],
+          [
+            "🔴 Urgent",
+            "Very rapid weight loss, repeated vomiting, blood in stools or cough, fainting, or confusion",
+            "Get medical help now. Call 108 if it is serious"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **height and weight now**, and how it has **changed** over the last 6 months",
+          "What you **eat in a normal day**, and how often",
+          "**Symptoms** such as tiredness, cough, fever, loose stools, thirst or a fast heartbeat",
+          "**Medicines**, tobacco, alcohol and any weight-gain products you have used",
+          "Recent **haemoglobin, thyroid, sugar and vitamin** reports, if you have them"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check for causes such as thyroid, sugar, anaemia or infection, and give you a food and exercise plan that fits your budget and routine. (See our guides on losing weight without trying, how much protein you need, a balanced plate, strength training at home, and the free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO and Asian Indian BMI consensus guidelines, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Thin, tired or not gaining weight? Consult a general physician online from home to find the cause and a safe plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Sab wazan ghataane ki baat karte hain, par kai adults ki chinta ulti hoti hai: **\"Main khaata hoon par wazan nahi badhta.\"** Bahut patla hona bhi sehat ki samasya hai. Isse thakaan, kamzori, baar-baar beemar padna aur iron, vitamin tatha haddi ki kami ho sakti hai. Yeh guide batati hai ki kaise jaanein ki aap kam wazan ke hain, aam kaaran kya hain, doctor ki zaroorat kab hai, aur **healthy wazan badhaane ka surakshit plan**, khaane, aaram aur exercise se, tonic, steroid ya meethe junk se nahi."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "Agar aapka **BMI 18.5 se kam** hai (wazan kg mein, height metre ke varg se bhaag), to aap kam wazan ke hain. Kaaran sirf **kam khaana** (khaaskar protein aur achhi charbi) se lekar **swabhaav se patla hona**, aur **medical kaaran** jaise overactive thyroid, control mein na rehne wala diabetes, TB, pet ya aant ki samasya, keede, depression ya kharaab daant tak ho sakte hain. Surakshit tareeke se badhaane ke liye **hafte mein lagbhag 0.25 se 0.5 kg** ka lakshya rakhein: **3 meals aur 2 ya 3 snacks**, **achhi calories jodein** (dry fruits, doodh, dahi, paneer, ande, kela, thoda ghee ya tel), aur **strength exercise** karein taaki wazan masal ke roop mein badhe. **Wazan badhane ke powder**, steroid ya \"bhookh\" ki goliyon aur anjaan tonic se **bachein**. **BMI 17 se kam** ho, **bina koshish wazan ghata** ho, ya kamzori ya beemari lage to doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Kya Aap Kam Wazan Ke Hain? Jaldi Jaanch"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "BMI",
+          "Matlab",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "17 se kam",
+            "Bahut kam. Aksar jaanch ki zaroorat ka sanket",
+            "Jaldi doctor se milein"
+          ],
+          [
+            "17 se 18.4",
+            "Healthy range se neeche",
+            "Khaana aur aadatein dekhein, aur thakaan ya beemari lage to doctor se poochhein"
+          ],
+          [
+            "18.5 se 22.9",
+            "Indians ke liye healthy range",
+            "Aise hi rakhein, badhaane ki zaroorat nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kuch Adults Patle Kyun Rehte Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kam khaana.** Meals chhodna, chhoti portion, kam protein, ya lambe gap tak kuch na khaana",
+          "**Swabhaav se patla.** Kuch parivaar patle hote hain, aur kuch logon ka metabolism tez hota hai. Yeh tab theek hai jab aap majboot mehsoos karein aur reports normal hon",
+          "**Overactive thyroid.** Wazan ghatne ke saath tez dhadkan, paseena, haath kaanpna aur garmi lagna",
+          "**Control mein na rehne wala diabetes.** Wazan ghatne ke saath pyaas aur baar-baar peshaab",
+          "**Infection aur pet ki samasya.** TB (lambi khansi, bukhaar, raat ko paseena), keede, coeliac disease ya lambe samay ke patle dast, sharir ko khaana sokhne se rokte hain",
+          "**Mann aur munh.** Depression, tanav, ghabrahat, kharaab daant ya munh ke chhaale aap kitna khaate hain, ghata sakte hain",
+          "**Dawaiyan, tambaaku, sharab ya eating disorder** bhi bhookh ya wazan kam kar sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Wazan Badhane Ka Surakshit Plan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Samay par khaayein:** 3 poore meals aur 2 ya 3 snacks, taaki aap bhookh lagne par nahi, har 3 se 4 ghante mein khaayein",
+          "**Jo khaate hain usmein calories jodein:** roti aur dal par ek chammach ghee ya tel, ek mutthi dry fruits, kele ke saath doodh, khaane ke saath paneer ya ek anda",
+          "**Har meal mein protein:** dal, rajma, chhole, ande, paneer, dahi, doodh, ankurit anaaj, machhli ya chicken",
+          "**Dheere chalein:** hafte mein 0.25 se 0.5 kg ka lakshya rakhein. Tez badhna zyadaatar charbi hota hai aur rakhna mushkil",
+          "**Hafte mein 2 ya 3 din strength exercise** karein, taaki extra khaana masal banaye, sirf pet ki charbi nahi",
+          "**7 se 8 ghante sooyein** aur tanav sambhaalein, kyunki dono bhookh aur recovery ko asar karte hain",
+          "**Hafte mein ek baar wazan lein**, ek hi samay, ek hi machine par, aur likh lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aasaan Calorie Badhaane Wali Cheezein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Yeh jodein",
+          "Isme",
+          "Kyun madad karta hai"
+        ],
+        "rows": [
+          [
+            "Ek chammach ghee, tel ya peanut butter",
+            "Roti, dal, khichdi, paratha",
+            "Bina zyada maatra badhaye calories jodta hai"
+          ],
+          [
+            "Ek mutthi dry fruit ya moongphali",
+            "Khaane ke beech ya daliya mein",
+            "Achhi charbi, protein aur mineral"
+          ],
+          [
+            "Doodh, dahi ya lassi kele ke saath",
+            "Naashta ya shaam ka snack",
+            "Protein, calcium aur aasaan calories"
+          ],
+          [
+            "Ek anda, paneer ya ankurit anaaj",
+            "Dopahar aur raat ka khaana",
+            "Masal ke liye protein"
+          ],
+          [
+            "Bhuna chana, makhana ya til ke laddoo",
+            "Snack ka samay",
+            "Sasta, pet bharne wala aur poshak"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Na Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Gym ya dukaan par bikne wale **wazan badhane ke powder, steroid aur \"bhookh\" ki goliyan**. Steroid dil, jigar, sugar aur mood ko gambhir nuksaan pahuncha sakte hain",
+          "Wazan badhaane ka mukhya tareeka **meethe drinks, chips aur mithai**. Yeh wazan jodte hain par taakat nahi, aur sugar tatha cholesterol badha sakte hain",
+          "**Kaaran ko andekha karna.** Agar peeche koi medical samasya hai, to zyada khaane se theek nahi hogi",
+          "**Anjaan tonic ya jadi-booti ke mixture** jinki ingredient list nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Patle log hamesha zyada healthy hote hain.\"",
+            "Bahut patla hone ke apne khatre hain: kamzor immunity, anaemia, kamzor haddi aur thakaan"
+          ],
+          [
+            "\"Mera bas metabolism tez hai.\"",
+            "Yeh sach ho sakta hai, par thyroid, sugar ya pet ki samasya bhi aisi dikh sakti hai. Naya ho ya beemar lage to jaanch karwayein"
+          ],
+          [
+            "\"Gym ke supplement sabse tez tareeka hain.\"",
+            "Khaana, strength exercise aur neend kaam karte hain aur surakshit hain. Kai powder aur goliyan nahi hain"
+          ],
+          [
+            "\"Wazan badhane ke liye jitna ho sake junk khaayein.\"",
+            "Junk charbi badhaata hai aur sugar badhaata hai. Poshak, calorie-bhari cheezein chunein"
+          ],
+          [
+            "\"Sirf mahilayein patla hone ki chinta karti hain.\"",
+            "Kai purush bhi kam wazan ke hote hain, aur ismein bhi utna hi dhyaan chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Shaayad theek",
+            "BMI 17 se 18.4, achha mehsoos hota hai, wazan sthir, reports normal",
+            "Plan 2 se 3 mahine follow karein aur wazan likhte rahein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "BMI 17 se kam, bina koshish wazan ghatna, kamzori ya thakaan, lambi khansi ya bukhaar, patle dast, pyaas, tez dhadkan, ya hafton se bhookh na lagna",
+            "Blood test aur kaaran ki jaanch ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Bahut tezi se wazan ghatna, baar-baar ulti, potty ya khansi mein khoon, behoshi, ya uljhan",
+            "Abhi medical madad lein. Gambhir ho to 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapki **abhi ki height aur wazan**, aur pichhle 6 mahine mein woh kaise **badla**",
+          "Aap **ek aam din mein kya khaate hain**, aur kitni baar",
+          "**Lakshan** jaise thakaan, khansi, bukhaar, patle dast, pyaas ya tez dhadkan",
+          "**Dawaiyan**, tambaaku, sharab aur wazan badhane ke jo bhi product aapne istemaal kiye",
+          "Haal ki **haemoglobin, thyroid, sugar aur vitamin** reports, agar hain"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** thyroid, sugar, anaemia ya infection jaise kaaranon ki jaanch kar sakti hai, aur aapke budget aur dincharya ke hisaab se khaane aur exercise ka plan de sakti hai. (Hamaare guide dekhein: bina koshish wazan ghatna, kitna protein chahiye, balanced thali, ghar par strength training, aur free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO aur Asian Indian BMI consensus guidelines, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Patle, thake hue hain ya wazan nahi badh raha? Ghar baithe general physician se online consult karein, kaaran dhoondhne aur surakshit plan ke liye."
+      }
+    ]
   }
 ];

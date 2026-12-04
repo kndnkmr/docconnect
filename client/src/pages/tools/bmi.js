@@ -115,7 +115,11 @@ export const RELATED_ARTICLES = [
   'exercise-for-beginners-how-much-getting-started-guide',
   'healthy-weight-loss-without-crash-diets-guide',
   'simple-home-workouts-no-gym-equipment-guide',
+  'strength-training-for-beginners-muscle-health-at-home-guide',
+  'poor-sleep-and-weight-gain-why-short-sleep-makes-you-hungrier-guide',
 ];
+// Shown to an underweight result instead of the belly-fat / obesity links.
+export const UNDERWEIGHT_ARTICLE = 'underweight-adults-low-bmi-how-to-gain-weight-healthily-guide';
 // Shown when someone under 18 uses the tool.
 export const CHILD_ARTICLE = 'childhood-obesity-healthy-weight-kids-guide';
 
