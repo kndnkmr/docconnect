@@ -67696,5 +67696,2070 @@ export const articles = [
         "text": "Allergy ya khaansi theek nahi ho rahi? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "steroid-creams-fairness-creams-misuse-skin-damage-safe-use-guide",
+    "title": "Steroid Creams and Fairness Creams: Why Misuse Damages Skin and How to Use Them Safely",
+    "description": "Hidden steroids in fairness creams cause thin skin, acne and fungal spread. How to spot them, use steroid creams safely, and what to do if you have misused one.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🧴",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many people in India use a cream from the chemist, a neighbour or a \"fairness\" tube for a rash, pimples, dark patches or even to look fairer, without knowing that it contains a **strong steroid**. Used wrongly, these creams cause **thin, red, acne-prone skin**, make **fungal infections worse**, and can lead to a **damaging dependence**. This guide explains **what steroid creams are**, **how misuse harms skin**, **how to spot risky products**, **how to use steroid creams safely when a doctor prescribes them**, and **what to do if you have already misused one**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Topical steroids such as **clobetasol, betamethasone and mometasone** are prescription medicines that calm inflammation. Doctors use them for **short courses on the right area**. Studies in India show that **misuse is widespread**, with about **3 in 10 patients** at one rural dermatology clinic using them wrongly, often for fairness, acne or an itchy rash, and often advised by **chemists or local healers**. Misuse can cause **skin thinning, stretch marks, visible veins, acne, rosacea-like redness, unwanted hair, dark or pale patches, and fungal infections that spread and look different**. **Fairness creams may hide a strong steroid, hydroquinone or even mercury.** **Never use a steroid cream on the face without a doctor's advice**, and do not stop a long-used one suddenly without help. **Skin that burns, swells, oozes pus, or a rash with fever** needs a doctor now."
+      },
+      {
+        "type": "heading",
+        "text": "What Misuse Does to Skin"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "What you see",
+          "Why it happens"
+        ],
+        "rows": [
+          [
+            "Skin thinning",
+            "Shiny, fragile skin, easy bruising, visible veins, stretch marks",
+            "Steroids reduce skin thickness with long use"
+          ],
+          [
+            "Acne and redness",
+            "Pimples, flushed face, burning, rosacea-like look",
+            "Steroids inflame the pores and widen small vessels"
+          ],
+          [
+            "Fungal infection that spreads",
+            "Itchy, ring-shaped or unusual-looking rash that keeps returning",
+            "Steroids switch off the skin's defence, so fungus grows"
+          ],
+          [
+            "Rebound after stopping",
+            "Red, burning, itchy rash when the cream is missed",
+            "Often called steroid-damaged or steroid-dependent face"
+          ],
+          [
+            "Colour change",
+            "Dark or pale patches",
+            "Skin pigment is disturbed"
+          ],
+          [
+            "Absorption into the body",
+            "Rarely, weight gain, high sugar or BP with large-area long use",
+            "Steroid enters the blood"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs a Product May Contain a Steroid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**It gives a \"miracle\" quick result,** such as fairer skin or cleared pimples in days, but the rash returns when you stop",
+          "**The label lists** clobetasol, betamethasone, mometasone, fluocinolone, halobetasol or similar, often in a combination with an antifungal or antibiotic",
+          "**It is sold without a prescription,** in a plain tube, or has no clear ingredient list, batch or manufacturer",
+          "**It \"burns\" or turns the skin red** when you miss a day",
+          "**Fairness creams** may contain steroid, hydroquinone, or mercury (\"mercurous chloride\", \"calomel\"). Mercury can damage the kidneys and nervous system",
+          "**Triple or double combination creams** sold for every rash are a common source of trouble. Only a doctor should choose them"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Using a Prescribed Steroid Cream Safely"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rule",
+          "What to do",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Use the right strength for the area",
+            "Mild for the face and skin folds. Stronger only on thick skin of the palms and soles, as your doctor decides",
+            "Face, groin and armpit skin absorbs far more"
+          ],
+          [
+            "Keep it short",
+            "Use only for the days your doctor says, often 1 to 2 weeks",
+            "Longer use risks damage"
+          ],
+          [
+            "Use a small amount",
+            "A fingertip unit covers an area about the size of two palms",
+            "More does not work better"
+          ],
+          [
+            "Do not use for dark patches or fairness",
+            "Ask a doctor about pigmentation",
+            "Steroids can worsen dark marks and thin the skin"
+          ],
+          [
+            "Do not share or reuse",
+            "A cream that suited one rash may harm another",
+            "Fungal and bacterial rashes worsen with steroids"
+          ],
+          [
+            "Taper if told to",
+            "Reduce use gradually on advice",
+            "Stops the rebound"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Have Already Used Them"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Do not stop suddenly** if you have used a steroid cream on the face for months. Stopping can cause a severe flare",
+          "**See a doctor soon.** A plan to taper off, and treatments for the redness, acne or fungus, can be given",
+          "**Bring the tube or a photo** of every cream you have used",
+          "**Protect your skin:** use a gentle cleanser, a plain moisturiser and sunscreen, and avoid scrubs and harsh products",
+          "**Expect it to take months** for the skin to settle. It improves with care and patience",
+          "**Do not switch to another strong cream** from a chemist while waiting"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"My cream is herbal, so it has no steroid.\"",
+            "Many \"herbal\" or \"ayurvedic\" creams have been found to contain hidden steroids"
+          ],
+          [
+            "\"The chemist knows which cream is best.\"",
+            "Many damaged-skin cases follow chemist advice. A diagnosis needs a doctor"
+          ],
+          [
+            "\"Fairness creams are harmless.\"",
+            "Some contain steroid, hydroquinone or mercury, and skin colour is mostly genetic"
+          ],
+          [
+            "\"Steroid creams are for any itchy rash.\"",
+            "They worsen fungal infections and scabies"
+          ],
+          [
+            "\"If a little works, more is better.\"",
+            "More raises the risk of thinning and rebound"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "A doctor-prescribed cream used as directed for the right area",
+            "Follow the instructions and stop on time"
+          ],
+          [
+            "🟡 Book a consultation",
+            "A rash or acne that keeps returning, thinning or red skin, a cream used on the face for weeks, a fairness cream used regularly, or a rash that looks different after a chemist cream",
+            "See a doctor with the product in hand"
+          ],
+          [
+            "🔴 Urgent",
+            "Burning, swelling or oozing skin, pus, fever with a rash, swelling of the face, or severe pain",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at photos of your skin, advise on what to stop and how, and refer you to a dermatologist if needed. (See our guides on pigmentation and melasma, acne, fungal skin infections, ringworm that keeps returning, and dry and itchy skin.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Indian dermatology studies on topical corticosteroid misuse (PubMed Central), WHO advice on mercury in skin-lightening products, reviews of topical steroid-damaged face). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Used a cream and your skin got worse? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bahut se log rash, muhaase, kaale dhabbe ya sirf gora dikhne ke liye chemist, padosi ya \"fairness\" tube ki cream lagate hain, bina jaane ki usmein **tez steroid** hai. Galat istemaal se in creams se **patli, laal, muhaason wali twacha** hoti hai, **fungal infection badhta hai**, aur **nuksaandeh nirbharta** ho sakti hai. Is guide mein hai **steroid cream kya hoti hai**, **galat istemaal se twacha ko kaise nuksaan hota hai**, **jokhim wale products kaise pehchanein**, **doctor ke likhne par steroid cream surakshit tareeke se kaise lagayein**, aur **agar pehle galat istemaal ho chuka hai to kya karein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Clobetasol, betamethasone aur mometasone** jaise topical steroid sujan shaant karne wali parchi ki dawaiyan hain. Doctor inhe **sahi jagah par chhote course** ke liye dete hain. India ke adhyayanon mein **galat istemaal bahut aam** paaya gaya, ek gramin dermatology clinic mein lagbhag **10 mein se 3 marizon** ne ise galat tareeke se use kiya, aksar fairness, muhaase ya khujli ke liye, aur aksar **chemist ya sthaniya vaidya ki salah par**. Galat istemaal se **twacha patli hona, stretch marks, dikhti nasein, muhaase, rosacea jaisi laali, anchaha baal, kaale ya safed dhabbe, aur fungal infection jo faile aur alag dikhe** ho sakte hain. **Fairness cream mein chhupa tez steroid, hydroquinone ya paara bhi ho sakta hai.** **Chehre par doctor ki salah ke bina steroid cream kabhi na lagayein**, aur lambe samay se lagi cream achanak bina madad ke na rokein. **Jalti, sujhi, peep wali twacha, ya bukhar ke saath rash** ho to abhi doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Galat Istemaal Twacha Ke Saath Kya Karta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samasya",
+          "Kya dikhta hai",
+          "Kyun hota hai"
+        ],
+        "rows": [
+          [
+            "Twacha patli hona",
+            "Chamakdaar, nazuk twacha, aasaani se neel, dikhti nasein, stretch marks",
+            "Lambe istemaal se steroid twacha ki motai kam karta hai"
+          ],
+          [
+            "Muhaase aur laali",
+            "Daane, laal chehra, jalan, rosacea jaisa roop",
+            "Steroid chhidron mein sujan lata hai aur chhoti naso ko chauda karta hai"
+          ],
+          [
+            "Fungal infection jo failta hai",
+            "Khujli wala, gol ya anokha rash jo baar-baar lautta hai",
+            "Steroid twacha ki raksha band kar deta hai, isliye fungus badhta hai"
+          ],
+          [
+            "Rukne par waapsi",
+            "Cream chhootne par laal, jalan, khujli wala rash",
+            "Aksar steroid se kharab ya steroid par nirbhar chehra kehlata hai"
+          ],
+          [
+            "Rang mein badlav",
+            "Kaale ya safed dhabbe",
+            "Twacha ka rang bigadta hai"
+          ],
+          [
+            "Sharir mein jaana",
+            "Kabhi-kabhi badi jagah par lambe istemaal se wazan badhna, sugar ya BP",
+            "Steroid khoon mein pahunchta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chetavani Ke Sanket Ki Product Mein Steroid Ho Sakta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Yeh \"chamatkari\" jaldi nateeja deta hai,** jaise din mein gora rang ya saaf muhaase, par rukne par rash wapas aa jaata hai",
+          "**Label par** clobetasol, betamethasone, mometasone, fluocinolone, halobetasol ya milte-julte naam likhe hon, aksar antifungal ya antibiotic ke saath mishran mein",
+          "**Bina parchi ke bikti hai,** saadi tube mein, ya saaf ingredient list, batch ya nirmata nahi",
+          "**Ek din chhootne par** twacha \"jalti\" ya laal ho jaati hai",
+          "**Fairness cream mein** steroid, hydroquinone ya paara (\"mercurous chloride\", \"calomel\") ho sakta hai. Paara kidney aur naso ko nuksaan pahunchata hai",
+          "**Har rash ke liye bikne wali double ya triple mishran cream** samasya ka aam strot hain. Inhe sirf doctor chune"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Likhi Hui Steroid Cream Surakshit Tareeke Se"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niyam",
+          "Kya karein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Jagah ke hisaab se sahi taakat",
+            "Chehre aur twacha ki tah ke liye halki. Tez sirf hatheli aur talve ki mooti twacha par, doctor ke anusar",
+            "Chehre, jaangh aur bagal ki twacha bahut zyada absorb karti hai"
+          ],
+          [
+            "Chhota rakhein",
+            "Sirf doctor ke bataye dinon tak, aksar 1 se 2 hafte",
+            "Zyada samay nuksaan ka jokhim"
+          ],
+          [
+            "Thodi matra lein",
+            "Ek fingertip unit lagbhag do hatheli jitni jagah dhakta hai",
+            "Zyada se behtar kaam nahi karta"
+          ],
+          [
+            "Kaale dhabbe ya fairness ke liye nahi",
+            "Pigmentation ke bare mein doctor se poochhein",
+            "Steroid kaale nishaan badha sakte hain aur twacha patli karte hain"
+          ],
+          [
+            "Baantein ya dobara na lagayein",
+            "Ek rash ke liye theek cream doosre ko nuksaan pahunchaa sakti hai",
+            "Fungal aur bacterial rash steroid se badhte hain"
+          ],
+          [
+            "Kehne par dheere kam karein",
+            "Salah par dheere-dheere istemaal kam karein",
+            "Waapsi rokta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Pehle Se Istemaal Kiya Hai"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Achanak na rokein** agar mahino se chehre par steroid cream lagayi hai. Achanak rokne se tez bhadak sakta hai",
+          "**Jaldi doctor se milein.** Dheere kam karne ka plan, aur laali, muhaason ya fungus ka ilaaj diya ja sakta hai",
+          "**Tube ya photo saath le jayein** har us cream ki jo aapne lagayi",
+          "**Twacha ki raksha karein:** halka cleanser, saada moisturiser aur sunscreen, aur scrub aur tez products se bachein",
+          "**Mahine lag sakte hain** twacha ke theek hone mein. Dekhbhal aur dhairya se sudhar hota hai",
+          "**Intezaar mein chemist ki doosri tez cream na lagayein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Meri cream herbal hai, usmein steroid nahi hoga.\"",
+            "Kai \"herbal\" ya \"ayurvedic\" creams mein chhupe steroid paaye gaye hain"
+          ],
+          [
+            "\"Chemist ko pata hota hai kaun si cream behtar hai.\"",
+            "Kharab twacha ke kai maamle chemist ki salah ke baad hote hain. Nidaan ke liye doctor chahiye"
+          ],
+          [
+            "\"Fairness cream nirdosh hai.\"",
+            "Kuch mein steroid, hydroquinone ya paara hota hai, aur twacha ka rang zyadatar aanuvanshik hota hai"
+          ],
+          [
+            "\"Steroid cream har khujli wale rash ke liye hai.\"",
+            "Yeh fungal infection aur scabies ko badhati hai"
+          ],
+          [
+            "\"Thodi se kaam chale to zyada behtar.\"",
+            "Zyada se twacha patli hone aur waapsi ka jokhim badhta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Doctor ki likhi cream nirdesh ke anusar sahi jagah par",
+            "Nirdesh maanein aur samay par rokein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Rash ya muhaase jo lautte hain, patli ya laal twacha, chehre par hafton lagayi cream, niyamit fairness cream, ya chemist ki cream ke baad alag dikhne wala rash",
+            "Product haath mein lekar doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Jalti, sujhi ya peep wali twacha, bukhar ke saath rash, chehre ki sujan, ya tez dard",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki twacha ki photo dekh sakti hai, bata sakti hai ki kya rokna hai aur kaise, aur zaroorat par dermatologist ke paas bhej sakti hai. (Hamare pigmentation aur melasma, muhaase, fungal skin infection, baar-baar lautne wale daad, aur sookhi khujli twacha par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Indian dermatology studies on topical corticosteroid misuse (PubMed Central), WHO advice on mercury in skin-lightening products, reviews of topical steroid-damaged face) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Cream lagane ke baad twacha kharab hui? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "hair-growth-treatments-minoxidil-finasteride-prp-biotin-transplant-guide",
+    "title": "Hair Growth Treatments: Minoxidil, Finasteride, PRP, Biotin and Hair Transplant",
+    "description": "Which hair loss treatments work? Minoxidil, finasteride, PRP, biotin, oils and transplants compared honestly, with side effects and who should avoid them.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "💇",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Hair loss is among the most searched health worries in India, and one of the most exploited by oils, \"growth\" shampoos, biotin tablets and costly clinics. Our guide on hair fall explains the causes. This guide is about **the treatments**: **which ones have real evidence**, **what to expect and how long it takes**, **side effects**, and **who should avoid them**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For **pattern hair loss** (receding hairline, thinning crown in men, or widening parting in women), only a few treatments have strong evidence: **minoxidil** (topical, for men and women) and **finasteride** (a tablet, for men). Both **work only while you use them**, **take 3 to 6 months to show results**, and may cause **early extra shedding**. **PRP** has some supportive studies but results vary and it is costly. **Hair transplant** is for stable, established baldness and needs a qualified surgeon. **Biotin has no proven benefit unless you are deficient**, and it can **interfere with blood tests**, including troponin used for heart attacks. **Oils and shampoos do not regrow hair.** **Sudden patchy hair loss, scalp pain, or hair loss with tiredness, weight change or irregular periods** needs a doctor first, because it may be a treatable cause."
+      },
+      {
+        "type": "heading",
+        "text": "Treatments Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Treatment",
+          "What the evidence shows",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "Minoxidil (2% or 5% lotion or foam)",
+            "Slows loss and regrows some hair in men and women with pattern loss",
+            "Evidence-based. Needs continuous use"
+          ],
+          [
+            "Finasteride 1 mg (men)",
+            "Stops further loss in most men and regrows some hair",
+            "Evidence-based. Prescription only. Not for women who may become pregnant"
+          ],
+          [
+            "PRP (platelet-rich plasma)",
+            "Some trials show benefit, but methods differ and results vary",
+            "Possible help. Costly. Repeat sessions needed"
+          ],
+          [
+            "Hair transplant",
+            "Moves your own hair to thin areas",
+            "Permanent, if the donor area is stable. Needs a skilled surgeon"
+          ],
+          [
+            "Biotin and hair vitamins",
+            "No benefit shown in people who are not deficient",
+            "Not recommended. May disturb blood tests"
+          ],
+          [
+            "Oils, shampoos, herbal pastes",
+            "No proof of regrowth",
+            "Fine for grooming. Not a treatment"
+          ],
+          [
+            "Low-level laser caps and combs",
+            "Small studies suggest modest benefit",
+            "Uncertain. Costly"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Minoxidil: What to Know"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Apply once or twice daily** to a dry scalp as directed on the pack. A 5% strength works better in men. Women are usually advised 2%, or 5% on a doctor's advice",
+          "**Be patient.** Hair often sheds more in the first 1 to 2 months, then regrows. Judge it after 4 to 6 months",
+          "**Continue it.** Hair thins again within months of stopping",
+          "**Side effects:** itchy or dry scalp, and unwanted hair on the face or hands. Rarely, dizziness or a fast heartbeat",
+          "**Not for pregnancy or breastfeeding.** Ask a doctor if you have heart disease",
+          "**Oral minoxidil** in low doses is used off-label by some doctors. It needs medical supervision"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Finasteride: What to Know"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**For men with pattern hair loss.** A doctor prescribes it, usually 1 mg once a day",
+          "**Results take 6 to 12 months** and last only while you take it",
+          "**Side effects are uncommon,** but can include lower sex drive, erection problems or breast tenderness. Tell your doctor if you notice any, and about mood changes",
+          "**Women who are or may become pregnant must not handle or take it.** It can harm a male baby",
+          "**It lowers the PSA blood test** used for prostate screening, so tell your doctor you take it",
+          "**Do not buy it online or from gyms without a prescription,** and avoid unproven mesotherapy mixes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "PRP, Transplants and Other Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "Good to know",
+          "Choose carefully"
+        ],
+        "rows": [
+          [
+            "PRP",
+            "Your own blood is spun and injected into the scalp. Usually 3 to 4 sessions, then top-ups",
+            "A doctor should do it with sterile equipment. Results vary"
+          ],
+          [
+            "Hair transplant",
+            "Best after the pattern of loss is stable, usually in the late 20s or 30s",
+            "Check the surgeon's qualification and avoid cheap \"camp\" clinics. Some centres have had serious infections"
+          ],
+          [
+            "Camouflage",
+            "Hair fibres, a hairpiece or a shorter cut can give a full look without treatment",
+            "A valid choice if you prefer"
+          ],
+          [
+            "Treating the cause",
+            "Low iron or ferritin, thyroid problems, low vitamin D or B12, crash diets, stress, PCOS",
+            "A blood test can show these and treatment helps"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Biotin makes hair grow.\"",
+            "Not unless you are deficient. It can also give false results in some lab tests"
+          ],
+          [
+            "\"Frequent shampooing or a cap causes baldness.\"",
+            "They do not. Pattern baldness is mostly genetic and hormonal"
+          ],
+          [
+            "\"Hair oils with herbs regrow hair.\"",
+            "No good evidence. They may condition the hair"
+          ],
+          [
+            "\"Minoxidil makes hair fall, so I should stop.\"",
+            "Early shedding is common and then settles. Do not stop in the first weeks"
+          ],
+          [
+            "\"A transplant cures hair loss.\"",
+            "It moves hair, and the rest of your hair can still thin. Medicines may still be needed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Slow thinning in a familiar family pattern, no other symptoms",
+            "Consider minoxidil, and see a doctor for finasteride"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Sudden or patchy hair loss, rapid shedding, hair loss in a young woman, irregular periods, acne or excess facial hair, tiredness, weight change, or scalp itching or scaling",
+            "See a doctor for tests. Treat the cause first"
+          ],
+          [
+            "🔴 Urgent",
+            "Painful, pus-filled or very red scalp, a sudden bald patch with skin changes, or hair loss with fever and joint pain",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check for treatable causes such as iron, thyroid or hormone problems, advise whether minoxidil or finasteride suits you, and suggest what is worth spending on. (See our guides on hair fall, dandruff, thyroid, PCOS, iron deficiency, and vitamin D.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Systematic reviews and network meta-analyses of minoxidil, finasteride and PRP for androgenetic alopecia (PubMed Central), US FDA warning on biotin interference with laboratory tests). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Losing hair and unsure what to try? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Baal jhadna India mein sabse zyada khoji jaane wali sehat ki chintaon mein se ek hai, aur tel, \"growth\" shampoo, biotin ki goliyon aur mehnge clinics se sabse zyada bhunaya jaane wala bhi. Hamari hair fall guide kaaran batati hai. Yeh guide **ilaaj** ke bare mein hai: **kin ke paas asli saboot hain**, **kya ummeed rakhein aur kitna samay lagta hai**, **side effect**, aur **kise bachna chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Pattern hair loss** (purushon mein peeche hatti hairline ya patla taalu, mahilaon mein chauda hota seenth) ke liye sirf kuch ilaajon ke paas mazboot saboot hain: **minoxidil** (lagane wali, purush aur mahila dono ke liye) aur **finasteride** (goli, purushon ke liye). Dono **tab tak kaam karte hain jab tak aap lete hain**, **nateeje dikhne mein 3 se 6 mahine lagte hain**, aur **shuru mein zyada baal jhad** sakte hain. **PRP** ke kuch madadgaar adhyayan hain par nateeje alag-alag aur kharch zyada hai. **Hair transplant** sthir, jami hui ganjhapan ke liye hai aur yogya surgeon chahiye. **Biotin ka koi saabit faayda nahi jab tak aapmein kami na ho**, aur yeh **blood test mein dakhal** de sakta hai, jismein heart attack ke liye troponin bhi hai. **Tel aur shampoo baal wapas nahi ugate.** **Achanak gol dhabbon mein baal jhadna, taalu mein dard, ya thakaan, wazan badlav ya anaiyamit period ke saath baal jhadna** ho to pehle doctor se milein, kyunki yeh ilaaj yogya kaaran ho sakta hai."
+      },
+      {
+        "type": "heading",
+        "text": "Ilaajon Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Ilaaj",
+          "Saboot kya dikhate hain",
+          "Nateeja"
+        ],
+        "rows": [
+          [
+            "Minoxidil (2% ya 5% lotion ya foam)",
+            "Pattern loss wale purushon aur mahilaon mein jhadna dheema karta hai aur kuch baal ugata hai",
+            "Saboot-aadharit. Lagatar istemaal chahiye"
+          ],
+          [
+            "Finasteride 1 mg (purush)",
+            "Zyadaatar purushon mein aage ka jhadna rokta hai aur kuch baal ugata hai",
+            "Saboot-aadharit. Sirf parchi par. Pregnancy ki sambhavna wali mahilaon ke liye nahi"
+          ],
+          [
+            "PRP (platelet-rich plasma)",
+            "Kuch trials mein faayda, par tareeke alag aur nateeje alag-alag",
+            "Shayad madad. Mehnga. Baar-baar session chahiye"
+          ],
+          [
+            "Hair transplant",
+            "Aapke apne baal patle hisson mein le jaata hai",
+            "Sthayi, agar donor jagah sthir ho. Kushal surgeon chahiye"
+          ],
+          [
+            "Biotin aur hair vitamin",
+            "Jinmein kami nahi unmein koi faayda nahi dikha",
+            "Salah nahi. Blood test bigaad sakta hai"
+          ],
+          [
+            "Tel, shampoo, herbal lep",
+            "Baal ugane ka koi saboot nahi",
+            "Saaj-sajja ke liye theek. Ilaaj nahi"
+          ],
+          [
+            "Low-level laser cap aur comb",
+            "Chhote adhyayan mein halka faayda",
+            "Anischit. Mehnge"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Minoxidil: Kya Jaanein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Din mein ek ya do baar** sookhe taalu par pack ke nirdesh anusar lagayein. Purushon mein 5% behtar kaam karta hai. Mahilaon ko aam taur par 2% ya doctor ki salah par 5% di jaati hai",
+          "**Dhairya rakhein.** Shuru ke 1 se 2 mahine mein baal zyada jhad sakte hain, phir ugte hain. 4 se 6 mahine baad dekhein",
+          "**Jaari rakhein.** Rukne ke kuch mahine mein baal phir patle ho jaate hain",
+          "**Side effect:** khujli ya sookha taalu, aur chehre ya haathon par anchaha baal. Kabhi-kabhi chakkar ya tez dhadkan",
+          "**Pregnancy ya doodh pilane mein nahi.** Dil ki beemari ho to doctor se poochhein",
+          "**Oral minoxidil** kam matra mein kuch doctor off-label dete hain. Ismein medical nigrani chahiye"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Finasteride: Kya Jaanein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pattern hair loss wale purushon ke liye.** Doctor likhte hain, aam taur par 1 mg din mein ek baar",
+          "**Nateeje 6 se 12 mahine mein aate hain** aur sirf lene tak rehte hain",
+          "**Side effect kam hote hain,** par kam sex iccha, erection ki samasya ya stan mein dard ho sakta hai. Koi dikhe ya mood mein badlav ho to doctor ko batayein",
+          "**Pregnant ya pregnancy ki sambhavna wali mahilayein ise na chhuyein na lein.** Yeh ladke bachche ko nuksaan pahunchaa sakti hai",
+          "**Yeh PSA blood test ko kam kar deti hai** jo prostate jaanch mein kaam aata hai, isliye doctor ko batayein",
+          "**Parchi ke bina online ya gym se na kharidein,** aur bina saboot ke mesotherapy mishran se bachein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "PRP, Transplant Aur Doosre Vikalp"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Vikalp",
+          "Jaanne layak",
+          "Soch-samajh kar chunein"
+        ],
+        "rows": [
+          [
+            "PRP",
+            "Aapka apna khoon ghuma kar taalu mein lagaya jaata hai. Aam taur par 3 se 4 session, phir top-up",
+            "Doctor ko steril upkaranon se karna chahiye. Nateeje alag-alag"
+          ],
+          [
+            "Hair transplant",
+            "Baal jhadne ka pattern sthir hone ke baad behtar, aam taur par 20 ke ant ya 30 ke dashak mein",
+            "Surgeon ki yogyata dekhein aur sasti \"camp\" clinic se bachein. Kuch kendron mein gambhir infection hue hain"
+          ],
+          [
+            "Chhupane ke upay",
+            "Hair fibre, wig ya chhota haircut bina ilaaj ke bhara dikhata hai",
+            "Aapki pasand ho to sahi vikalp"
+          ],
+          [
+            "Kaaran ka ilaaj",
+            "Kam iron ya ferritin, thyroid ki samasya, kam vitamin D ya B12, crash diet, tanaav, PCOS",
+            "Blood test se pata chalta hai aur ilaaj madad karta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Biotin se baal ugte hain.\"",
+            "Jab tak kami na ho nahi. Yeh kuch lab test mein galat nateeje bhi de sakta hai"
+          ],
+          [
+            "\"Roz shampoo ya topi se ganjhapan hota hai.\"",
+            "Nahi hota. Pattern ganjhapan zyadatar aanuvanshik aur hormonal hota hai"
+          ],
+          [
+            "\"Jadi-booti wale tel baal ugate hain.\"",
+            "Koi achha saboot nahi. Baal ko mulayam kar sakte hain"
+          ],
+          [
+            "\"Minoxidil se baal jhadte hain, isliye rok dun.\"",
+            "Shuruaati jhadna aam hai aur phir theek ho jaata hai. Pehle hafton mein na rokein"
+          ],
+          [
+            "\"Transplant se ganjhapan theek ho jaata hai.\"",
+            "Yeh baal kahin aur le jaata hai, baaki baal phir bhi patle ho sakte hain. Dawai ki zaroorat ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Parivaar jaisa dheema patla hona, koi aur lakshan nahi",
+            "Minoxidil par vichar karein, aur finasteride ke liye doctor se milein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Achanak ya dhabbon mein baal jhadna, tez jhadna, jawan mahila mein baal jhadna, anaiyamit period, muhaase ya chehre par zyada baal, thakaan, wazan badlav, ya taalu mein khujli ya parat",
+            "Jaanch ke liye doctor se milein. Pehle kaaran ka ilaaj"
+          ],
+          [
+            "🔴 Turant",
+            "Dardnaak, peep wala ya bahut laal taalu, twacha badlav ke saath achanak ganja dhabba, ya bukhar aur jodon ke dard ke saath baal jhadna",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** iron, thyroid ya hormone jaise ilaaj yogya kaaran dekh sakti hai, bata sakti hai ki minoxidil ya finasteride aapko suit karta hai ya nahi, aur suggest kar sakti hai ki kahan kharch karna sahi hai. (Hamare hair fall, dandruff, thyroid, PCOS, iron ki kami, aur vitamin D par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Systematic reviews and network meta-analyses of minoxidil, finasteride and PRP for androgenetic alopecia (PubMed Central), US FDA warning on biotin interference with laboratory tests) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Baal jhad rahe hain aur pata nahi kya aazmayein? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "blood-pressure-tablets-amlodipine-telmisartan-losartan-common-questions-guide",
+    "title": "BP Tablets (Amlodipine, Telmisartan, Losartan): Common Questions and Mistakes",
+    "description": "BP medicines explained: how they work, ankle swelling and cough, missed doses, morning or night timing, pregnancy risks, and why you should not stop them.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "If you or a parent has been told to start a BP tablet, the same questions come up. **Is it for life? Will it harm my kidneys? When should I take it? What if I miss a dose?** This guide answers these questions about the commonly used medicines, including **amlodipine, telmisartan, losartan, enalapril, metoprolol and water tablets**, and explains **what to do and what not to do**. It does not replace your doctor's advice, because the right medicine depends on you."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "BP tablets work by **relaxing blood vessels, slowing the heart, or removing extra salt and water**. **Take them every day at about the same time**, morning or evening, since a large trial found **no difference in heart attacks or strokes** between the two. **Do not stop a BP tablet because your BP looks normal**, because that is usually because of the tablet. **Do not stop beta-blockers (such as metoprolol or atenolol) suddenly.** **Telmisartan, losartan and enalapril must not be used in pregnancy**, so tell your doctor if you plan to conceive. **Painkillers like ibuprofen and diclofenac and cold tablets with decongestants** can raise BP. Common side effects are mild, such as **ankle swelling with amlodipine** and **a dry cough with enalapril**, and can be solved by changing the medicine, not by quitting. **Fainting, a very slow pulse, severe dizziness, swelling of the face or lips, or chest pain** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Main Types of BP Medicines"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type (examples)",
+          "How it works",
+          "Common issues"
+        ],
+        "rows": [
+          [
+            "Calcium channel blockers (amlodipine, cilnidipine)",
+            "Relax the blood vessels",
+            "Ankle swelling, flushing, headache"
+          ],
+          [
+            "ARBs (telmisartan, losartan, olmesartan)",
+            "Relax vessels by blocking angiotensin",
+            "Dizziness. High potassium or kidney changes. Not in pregnancy"
+          ],
+          [
+            "ACE inhibitors (enalapril, ramipril)",
+            "Relax vessels",
+            "Dry cough. Rare swelling of lips or face. Not in pregnancy"
+          ],
+          [
+            "Beta-blockers (metoprolol, atenolol)",
+            "Slow the heart",
+            "Tiredness, slow pulse, cold hands. May worsen asthma. Do not stop suddenly"
+          ],
+          [
+            "Diuretics or water tablets (chlorthalidone, indapamide)",
+            "Remove extra salt and water",
+            "Cramps, low potassium or sodium, higher uric acid or sugar, passing more urine"
+          ],
+          [
+            "Combination tablets",
+            "Two medicines in one",
+            "Easier to take, but the doctor must choose the combination"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Questions"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "Answer",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Is a BP tablet for life?",
+            "Often long-term, since high BP usually returns when stopped",
+            "With weight loss, less salt and exercise, some people can reduce the dose, only on a doctor's advice"
+          ],
+          [
+            "Does it damage the kidneys?",
+            "No. High BP itself damages kidneys. Some tablets are protective",
+            "Kidney tests are checked from time to time"
+          ],
+          [
+            "Morning or night?",
+            "Either works. Choose one and keep it",
+            "A water tablet is better in the morning to avoid night-time urination"
+          ],
+          [
+            "What if I miss a dose?",
+            "Take it when you remember the same day. If it is nearly time for the next, skip it",
+            "Never take a double dose"
+          ],
+          [
+            "Can I stop if BP is normal?",
+            "No. Normal readings mean the tablet is working",
+            "Your doctor can lower the dose when appropriate"
+          ],
+          [
+            "Can I take it with other medicines?",
+            "Many are safe, but painkillers, decongestants and some herbal products raise BP",
+            "Show all medicines to your doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Living With BP Tablets"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Check your BP at home** with a validated upper-arm monitor. A written log helps the doctor adjust treatment",
+          "**Common goals:** many adults aim for below 130/80 when tolerated, but your doctor sets your target based on age, kidney, diabetes and other conditions",
+          "**Cut salt** and processed food, which also makes the tablets work better",
+          "**Stand up slowly** if you feel dizzy, especially in the first weeks and in older adults",
+          "**Keep a supply** so that you never run out, and refill a few days early",
+          "**Do not share tablets** or buy a stronger one on a neighbour's advice",
+          "**Tell your doctor** about planned pregnancy, a cough that will not go away, ankle swelling, or erectile problems, because a change of medicine can help"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"BP tablets weaken the heart and kidneys.\"",
+            "Uncontrolled high BP does. The tablets protect them"
+          ],
+          [
+            "\"I feel fine, so I do not need the tablet.\"",
+            "High BP often has no symptoms until a stroke or heart attack"
+          ],
+          [
+            "\"Once I start, I can never stop.\"",
+            "Some people can reduce them after weight loss and lifestyle change, but only under supervision"
+          ],
+          [
+            "\"Ayurvedic powders can replace BP tablets.\"",
+            "There is no proof, and stopping tablets for them is risky"
+          ],
+          [
+            "\"Cough or swelling is a sign I must quit.\"",
+            "It is a sign to change the medicine, not to stop treatment"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "BP controlled, taking tablets daily, only mild side effects",
+            "Continue, and review at the next visit"
+          ],
+          [
+            "🟡 Book a consultation",
+            "BP still above target, a dry cough, ankle swelling, dizziness on standing, cramps, planning pregnancy, or you cannot afford or keep taking it",
+            "See a doctor. A change of dose or medicine often solves it"
+          ],
+          [
+            "🔴 Urgent",
+            "Fainting, a very slow pulse, severe dizziness, swelling of the lips, tongue or face, chest pain, or BP above 180/120 with headache, vision change or weakness",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your readings and medicines, adjust the plan, and order kidney and other tests. (See our guides on high BP, understanding BP readings, low BP and dizziness, swollen feet, and exercise with BP.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (TIME trial (Lancet 2022) on morning versus evening dosing, ACC and ESC hypertension guidance, NHS patient information on blood pressure medicines). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Questions about your BP medicine? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Agar aapko ya aapke mata-pita ko BP ki goli shuru karne ko kaha gaya hai, to wahi sawaal uthte hain. **Kya yeh umr bhar ki hai? Kya kidney ko nuksaan karegi? Kab lein? Ek dose chhoot jaye to?** Is guide mein in sawaalon ke jawab hain, jin dawaiyon mein aam hain **amlodipine, telmisartan, losartan, enalapril, metoprolol aur paani ki goliyan**, aur **kya karein aur kya nahi**. Yeh aapke doctor ki salah ki jagah nahi leti, kyunki sahi dawai aap par nirbhar karti hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "BP ki goliyan **naso ko dheela karke, dil ki gati dheemi karke, ya extra namak aur paani nikaal kar** kaam karti hain. **Roz lagbhag ek hi samay par lein**, subah ya shaam, kyunki ek bade trial mein dono ke beech **heart attack ya stroke mein koi antar nahi** mila. **BP normal dikhne par BP ki goli na rokein**, kyunki woh aksar goli ke karan hota hai. **Beta-blocker (jaise metoprolol ya atenolol) achanak na rokein.** **Telmisartan, losartan aur enalapril pregnancy mein nahi lene chahiye**, isliye pregnancy ki yojana ho to doctor ko batayein. **Ibuprofen aur diclofenac jaisi dard ki goliyan aur decongestant wali cold goliyan** BP badha sakti hain. Aam side effect halke hote hain, jaise **amlodipine se takhno ki sujan** aur **enalapril se sookhi khaansi**, aur inhe goli badalkar theek kiya ja sakta hai, band karke nahi. **Behoshi, bahut dheemi nabz, tez chakkar, chehre ya hothon ki sujan, ya seene mein dard** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "BP Ki Dawaiyon Ke Mukhya Prakar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar (udaharan)",
+          "Kaise kaam karti hai",
+          "Aam samasyayen"
+        ],
+        "rows": [
+          [
+            "Calcium channel blocker (amlodipine, cilnidipine)",
+            "Naso ko dheela karti hain",
+            "Takhno ki sujan, chehra laal hona, sir dard"
+          ],
+          [
+            "ARB (telmisartan, losartan, olmesartan)",
+            "Angiotensin rok kar naso ko dheela karti hain",
+            "Chakkar. Zyada potassium ya kidney mein badlav. Pregnancy mein nahi"
+          ],
+          [
+            "ACE inhibitor (enalapril, ramipril)",
+            "Naso ko dheela karti hain",
+            "Sookhi khaansi. Dulabh roop se hothon ya chehre ki sujan. Pregnancy mein nahi"
+          ],
+          [
+            "Beta-blocker (metoprolol, atenolol)",
+            "Dil ki gati dheemi karti hain",
+            "Thakaan, dheemi nabz, thande haath. Asthma badha sakti hain. Achanak na rokein"
+          ],
+          [
+            "Diuretic ya paani ki goliyan (chlorthalidone, indapamide)",
+            "Extra namak aur paani nikaalti hain",
+            "Jakdan, kam potassium ya sodium, zyada uric acid ya sugar, zyada peshab"
+          ],
+          [
+            "Mishran goliyan",
+            "Ek goli mein do dawaiyan",
+            "Lena aasaan, par mishran doctor ko chunna chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Sawaal"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Jawab",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Kya BP ki goli umr bhar ki hai?",
+            "Aksar lambe samay ki, kyunki rokne par BP aam taur par wapas badhta hai",
+            "Wazan ghatane, kam namak aur exercise se kuch log doctor ki salah par matra kam kar sakte hain"
+          ],
+          [
+            "Kya yeh kidney kharab karti hai?",
+            "Nahi. Zyada BP khud kidney kharab karta hai. Kuch goliyan kidney ki raksha karti hain",
+            "Kidney ki jaanch samay-samay par hoti hai"
+          ],
+          [
+            "Subah ya raat?",
+            "Dono theek. Ek chunkar usi par rahein",
+            "Paani ki goli subah behtar hai taaki raat ko peshab na aaye"
+          ],
+          [
+            "Ek dose chhoot jaye to?",
+            "Usi din yaad aane par lein. Agli dose ka samay paas ho to chhod dein",
+            "Kabhi dugni dose na lein"
+          ],
+          [
+            "Kya BP normal ho to rok sakte hain?",
+            "Nahi. Normal reading ka matlab goli kaam kar rahi hai",
+            "Doctor sahi samay par matra kam kar sakte hain"
+          ],
+          [
+            "Kya doosri dawaiyon ke saath le sakte hain?",
+            "Kai surakshit hain, par dard ki goliyan, decongestant aur kuch herbal products BP badhate hain",
+            "Doctor ko saari dawaiyan dikhayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "BP Ki Goliyon Ke Saath Jeevan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ghar par BP check karein** validated upper-arm monitor se. Likhit record doctor ko ilaaj badalne mein madad karta hai",
+          "**Aam lakshya:** kai adults ka 130/80 se kam, agar sahan ho, par doctor umar, kidney, diabetes aur doosri sthitiyon ke hisaab se aapka target tay karte hain",
+          "**Namak aur processed khaana kam karein,** jisse goliyan behtar kaam karti hain",
+          "**Dheere se uthein** agar chakkar aaye, khaaskar pehle hafton mein aur bujurgon mein",
+          "**Stock rakhein** taaki goli kabhi khatam na ho, aur kuch din pehle bhar lein",
+          "**Goliyan baantein nahi** aur padosi ki salah par tez goli na kharidein",
+          "**Doctor ko batayein** pregnancy ki yojana, jo khaansi theek na ho, takhno ki sujan, ya erectile samasya, kyunki dawai badalna madad kar sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"BP ki goliyan dil aur kidney ko kamzor karti hain.\"",
+            "Anyantrit zyada BP karta hai. Goliyan unki raksha karti hain"
+          ],
+          [
+            "\"Main theek hoon, mujhe goli nahi chahiye.\"",
+            "Zyada BP mein aksar stroke ya heart attack tak koi lakshan nahi hota"
+          ],
+          [
+            "\"Ek baar shuru ki to kabhi band nahi ho sakti.\"",
+            "Wazan ghatane aur jeevanshaili badalne ke baad kuch log kam kar sakte hain, par sirf nigrani mein"
+          ],
+          [
+            "\"Ayurvedic churn BP ki goli ki jagah le sakta hai.\"",
+            "Iska koi saboot nahi, aur unke liye goli chhodna jokhim bhara hai"
+          ],
+          [
+            "\"Khaansi ya sujan matlab mujhe chhodna padega.\"",
+            "Yeh dawai badalne ka sanket hai, ilaaj rokne ka nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "BP control mein, roz goli le rahe hain, sirf halke side effect",
+            "Jaari rakhein aur agli visit par samiksha karein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "BP abhi bhi target se upar, sookhi khaansi, takhno ki sujan, khade hone par chakkar, jakdan, pregnancy ki yojana, ya aap kharid ya jaari nahi rakh paa rahe",
+            "Doctor se milein. Matra ya dawai badalne se aksar hal hota hai"
+          ],
+          [
+            "🔴 Turant",
+            "Behoshi, bahut dheemi nabz, tez chakkar, hothon, jeebh ya chehre ki sujan, seene mein dard, ya 180/120 se upar BP ke saath sir dard, nazar mein badlav ya kamzori",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki readings aur dawaiyan dekh sakti hai, plan badal sakti hai, aur kidney aur doosri jaanch likh sakti hai. (Hamare high BP, BP readings samajhne, low BP aur chakkar, pairon ki sujan, aur BP mein exercise par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (TIME trial (Lancet 2022) on morning versus evening dosing, ACC and ESC hypertension guidance, NHS patient information on blood pressure medicines) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "BP ki dawai ke bare mein sawaal hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "metformin-side-effects-how-to-take-vitamin-b12-sick-day-rules-guide",
+    "title": "Metformin: How to Take It, Side Effects, Vitamin B12 and When to Pause",
+    "description": "Metformin explained: when to take it, nausea and loose stools, vitamin B12 checks, kidney limits, sick-day pauses, alcohol, and myths about kidney harm.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Metformin is the most commonly prescribed diabetes medicine in the world, and it is also used in prediabetes and PCOS. Many people worry about it: **\"Will it harm my kidneys?\" \"Why do I feel sick after taking it?\" \"Do I need a B12 check?\"** This guide explains **how to take it**, **common side effects and how to ease them**, **the vitamin B12 link**, **when to pause it**, and **myths**. Dose changes must always come from your doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Metformin lowers blood sugar by **reducing the sugar made by the liver and helping the body respond to insulin**. It is taken **with or just after meals** to reduce stomach upset, and doctors usually **start with a low dose and increase slowly**. Nausea, gas and loose stools are common at first and **often settle in a few weeks**, and an **extended-release tablet** is gentler. **It does not cause kidney damage in people with normal kidney function**, but it **should be stopped if kidney function is very low (eGFR below 30)**, so kidney tests are done at least once a year. **Long-term use can lower vitamin B12**, so ask your doctor to check it every year or two. **Stop and call your doctor** if you have severe vomiting, diarrhoea or dehydration, and **tell staff you take metformin before scans with contrast dye or surgery**. **Fast breathing, severe weakness, muscle pain, stomach pain with vomiting, or drowsiness** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "How to Take It"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Take it with a meal** (or just after) so the stomach tolerates it, once or twice a day as prescribed",
+          "**Start low:** the dose is usually raised slowly over weeks. Do not jump to a higher dose yourself",
+          "**Swallow extended-release tablets whole** and do not crush them",
+          "**Take it at the same times** each day, and do not double up if you miss a dose. Take the next dose with the next meal",
+          "**Keep eating regularly** and follow your diet and exercise plan. Metformin helps but does not replace them",
+          "**Go for checks:** kidney function, HbA1c and vitamin B12 at the intervals your doctor sets"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and What Helps"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Effect",
+          "How common",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Nausea, gas, loose stools, stomach discomfort",
+            "Common at the start",
+            "Take with food, start low, ask for the extended-release form"
+          ],
+          [
+            "Metallic taste, reduced appetite",
+            "Sometimes",
+            "Usually settles. Mention it to your doctor"
+          ],
+          [
+            "Low vitamin B12",
+            "More with long use and higher doses",
+            "Check B12 every 1 to 2 years. Treat if low"
+          ],
+          [
+            "Low sugar (hypoglycaemia)",
+            "Uncommon with metformin alone",
+            "More likely if combined with insulin or some tablets"
+          ],
+          [
+            "Lactic acidosis",
+            "Very rare, mostly with kidney failure, severe illness or heavy alcohol",
+            "Follow sick-day rules and avoid heavy drinking"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Vitamin B12 Link"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Metformin can reduce B12 absorption,** especially after several years and at higher doses",
+          "**Signs of low B12:** tingling or numbness in hands and feet, weakness, tiredness, sore tongue, memory problems, anaemia",
+          "**Vegetarians and older adults** are at higher risk, as are people taking acidity tablets as well",
+          "**Ask for a B12 test** every year or two, and sooner if you have tingling or tiredness",
+          "**Treat low B12** with tablets or injections as your doctor advises. Do not stop metformin on your own"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Pause or Avoid It"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "What to do",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Vomiting, diarrhoea or dehydration",
+            "Hold metformin and call your doctor the same day",
+            "Dehydration can strain the kidneys and raise the rare risk of lactic acidosis"
+          ],
+          [
+            "Scan with contrast dye (CT) or surgery",
+            "Tell the staff you take metformin. It may be paused for a short time",
+            "Contrast can briefly affect the kidneys"
+          ],
+          [
+            "Severe kidney disease (eGFR below 30)",
+            "Metformin should not be used",
+            "The kidneys clear it from the body"
+          ],
+          [
+            "Heavy alcohol drinking",
+            "Avoid, or keep very low",
+            "Raises the rare risk of lactic acidosis"
+          ],
+          [
+            "Severe liver, heart or lung illness",
+            "Needs a doctor's review",
+            "Raises risk of low oxygen and acid build-up"
+          ],
+          [
+            "Pregnancy",
+            "Ask your doctor. Some use it on advice, and many switch to insulin",
+            "Treatment plans differ"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Metformin damages the kidneys.\"",
+            "It does not in people with normal kidney function. High sugar is what damages them"
+          ],
+          [
+            "\"Once I start, I will be on tablets forever.\"",
+            "Diet, weight loss and exercise can reduce or sometimes stop the need, with your doctor's guidance"
+          ],
+          [
+            "\"It makes me lose weight, so everyone should take it.\"",
+            "It is weight-neutral or gives mild loss. It is a medicine, not a slimming pill"
+          ],
+          [
+            "\"Metformin is only for diabetes.\"",
+            "It is also used in prediabetes and PCOS on a doctor's advice"
+          ],
+          [
+            "\"I feel sick, so I must stop it.\"",
+            "Often it settles. Ask for a gentler form instead of quitting"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Taking it with meals, mild stomach upset that is settling",
+            "Continue and attend your checks"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Nausea or loose stools that persist for more than 2 to 3 weeks, tingling in the feet, tiredness, kidney problems, a planned scan or surgery, or pregnancy",
+            "See a doctor. A dose or form change often helps"
+          ],
+          [
+            "🔴 Urgent",
+            "Fast breathing, severe weakness, muscle pain, stomach pain with vomiting, drowsiness or confusion, or signs of dehydration",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your sugar, kidney and B12 results, adjust the plan, and answer medicine questions. (See our guides on diabetes types, diabetes tests, the normal blood sugar chart, checking sugar at home, vitamin B12 deficiency, and neuropathy.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ADA Standards of Care on metformin and vitamin B12 monitoring, product labelling on renal thresholds (eGFR), reviews of metformin-associated vitamin B12 deficiency (PubMed)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Side effects or questions about metformin? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Metformin duniya mein sabse zyada likhi jaane wali diabetes ki dawai hai, aur prediabetes aur PCOS mein bhi istemaal hoti hai. Bahut se log chinta karte hain: **\"Kya yeh meri kidney ko nuksaan karegi?\" \"Lene ke baad mujhe ji kyun machlata hai?\" \"Kya B12 check chahiye?\"** Is guide mein hai **kaise lein**, **aam side effect aur unhe kaise kam karein**, **vitamin B12 ka sambandh**, **kab rokein**, aur **myth**. Matra ka badlav hamesha doctor se hi aana chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Metformin **liver se banne wali sugar kam karke aur sharir ko insulin par behtar pratikriya dene mein madad karke** blood sugar kam karti hai. Ise **khaane ke saath ya turant baad** lete hain taaki pet kam kharab ho, aur doctor aam taur par **kam matra se shuru karke dheere badhate hain**. Shuru mein ji machlana, gas aur patle dast aam hain aur **aksar kuch hafton mein theek ho jaate hain**, aur **extended-release goli** naram hoti hai. **Saamanya kidney kaam karne wale logon mein yeh kidney ko nuksaan nahi karti**, par **kidney ka kaam bahut kam ho (eGFR 30 se kam) to rokni chahiye**, isliye kidney ki jaanch kam se kam saal mein ek baar hoti hai. **Lambe istemaal se vitamin B12 kam ho sakta hai**, isliye doctor se har ek-do saal mein check karwayein. **Tez ulti, dast ya paani ki kami ho to rokein aur doctor ko call karein**, aur **contrast dye wale scan ya surgery se pehle staff ko batayein ki aap metformin lete hain**. **Tez saans, bahut kamzori, maanspeshiyon mein dard, ulti ke saath pet dard, ya sustee** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Khaane ke saath** (ya turant baad) lein taaki pet sahan kare, doctor ke likhe anusar din mein ek ya do baar",
+          "**Kam matra se shuru karein:** matra aam taur par hafton mein dheere badhai jaati hai. Khud ooncha dose na lein",
+          "**Extended-release goli poori nigalein** aur kuchlein nahi",
+          "**Roz ek hi samay par lein,** aur dose chhootne par dugna na lein. Agli dose agle khaane ke saath lein",
+          "**Niyamit khaate rahein** aur diet aur exercise ka plan maanein. Metformin madad karti hai par unki jagah nahi leti",
+          "**Jaanch karwayein:** kidney ka kaam, HbA1c aur vitamin B12 doctor ke tay antar par"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effect Aur Kya Madad Karta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Asar",
+          "Kitna aam",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Ji machlana, gas, patle dast, pet mein takleef",
+            "Shuru mein aam",
+            "Khaane ke saath lein, kam matra se shuru karein, extended-release rup maangein"
+          ],
+          [
+            "Munh mein dhaatu ka swaad, bhookh kam",
+            "Kabhi-kabhi",
+            "Aam taur par theek ho jaata hai. Doctor ko batayein"
+          ],
+          [
+            "Kam vitamin B12",
+            "Lambe istemaal aur zyada matra mein zyada",
+            "Har 1 se 2 saal mein B12 check karein. Kam ho to ilaaj karein"
+          ],
+          [
+            "Kam sugar (hypoglycaemia)",
+            "Akeli metformin se kam",
+            "Insulin ya kuch goliyon ke saath zyada sambhav"
+          ],
+          [
+            "Lactic acidosis",
+            "Bahut dulabh, zyadaatar kidney failure, gambhir beemari ya zyada sharab mein",
+            "Beemari ke din ke niyam maanein aur zyada sharab se bachein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Vitamin B12 Ka Sambandh"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Metformin B12 ke absorb hone ko kam kar sakti hai,** khaaskar kuch saalon ke baad aur zyada matra mein",
+          "**Kam B12 ke lakshan:** haath-pairon mein jhanjhanahat ya sunn hona, kamzori, thakaan, jeebh mein jalan, yaaddasht ki samasya, khoon ki kami",
+          "**Shakahari aur bujurg** zyada jokhim mein hote hain, jaise woh log bhi jo acidity ki goliyan bhi lete hain",
+          "**B12 test maangein** har ek-do saal mein, aur jhanjhanahat ya thakaan ho to jaldi",
+          "**Kam B12 ka ilaaj** doctor ki salah se goli ya injection se karein. Metformin khud na rokein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kab Rokein Ya Bachein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Kya karein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Ulti, dast ya paani ki kami",
+            "Metformin rokein aur usi din doctor ko call karein",
+            "Paani ki kami kidney par bojh daal sakti hai aur lactic acidosis ke dulabh khatre ko badha sakti hai"
+          ],
+          [
+            "Contrast dye wala scan (CT) ya surgery",
+            "Staff ko batayein ki aap metformin lete hain. Kuch samay ke liye roki ja sakti hai",
+            "Contrast kuch samay ke liye kidney ko prabhavit kar sakta hai"
+          ],
+          [
+            "Gambhir kidney ki beemari (eGFR 30 se kam)",
+            "Metformin nahi leni chahiye",
+            "Kidney ise sharir se saaf karti hai"
+          ],
+          [
+            "Zyada sharab peena",
+            "Bachein ya bahut kam rakhein",
+            "Lactic acidosis ke dulabh khatre ko badhata hai"
+          ],
+          [
+            "Gambhir liver, dil ya phephde ki beemari",
+            "Doctor ki samiksha chahiye",
+            "Kam oxygen aur acid jamne ka jokhim badhta hai"
+          ],
+          [
+            "Pregnancy",
+            "Doctor se poochhein. Kuch salah par lete hain, kai insulin par badalte hain",
+            "Ilaaj ki yojanayein alag hoti hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Metformin kidney kharab karti hai.\"",
+            "Saamanya kidney wale logon mein nahi karti. Zyada sugar kidney kharab karti hai"
+          ],
+          [
+            "\"Ek baar shuru ki to umr bhar goliyan.\"",
+            "Diet, wazan ghatna aur exercise se zaroorat kam ya kabhi band ho sakti hai, doctor ki salah se"
+          ],
+          [
+            "\"Isse wazan ghatta hai, isliye sabko leni chahiye.\"",
+            "Yeh wazan par tatasth ya halka kam karti hai. Yeh dawai hai, patla karne ki goli nahi"
+          ],
+          [
+            "\"Metformin sirf diabetes ke liye hai.\"",
+            "Doctor ki salah par prediabetes aur PCOS mein bhi di jaati hai"
+          ],
+          [
+            "\"Ji machlata hai, isliye rok doon.\"",
+            "Aksar theek ho jaata hai. Chhodne ki jagah naram rup maangein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Khaane ke saath le rahe hain, halka pet kharab jo theek ho raha hai",
+            "Jaari rakhein aur jaanch karwate rahein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "2 se 3 hafte se zyada ji machlana ya patle dast, pairon mein jhanjhanahat, thakaan, kidney ki samasya, scan ya surgery ki yojana, ya pregnancy",
+            "Doctor se milein. Matra ya rup badalne se aksar madad milti hai"
+          ],
+          [
+            "🔴 Turant",
+            "Tez saans, bahut kamzori, maanspeshiyon mein dard, ulti ke saath pet dard, sustee ya uljhan, ya paani ki kami ke sanket",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki sugar, kidney aur B12 ki reports dekh sakti hai, plan badal sakti hai, aur dawai ke sawaalon ke jawab de sakti hai. (Hamare diabetes ke prakar, diabetes tests, normal sugar chart, ghar par sugar check, vitamin B12 ki kami, aur neuropathy par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ADA Standards of Care on metformin and vitamin B12 monitoring, product labelling on renal thresholds (eGFR), reviews of metformin-associated vitamin B12 deficiency (PubMed)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Metformin ke side effect ya sawaal hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "thyroid-tablet-levothyroxine-thyronorm-how-to-take-timing-mistakes-guide",
+    "title": "Thyroid Tablet (Thyronorm, Eltroxin): How to Take It, Timing and Common Mistakes",
+    "description": "How to take levothyroxine (Thyronorm, Eltroxin): empty stomach, gap from calcium and iron, TSH rechecks, missed doses, pregnancy, signs of too much or too little.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🦋",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Millions of Indians take a thyroid tablet every morning, such as **levothyroxine (Thyronorm, Eltroxin, Thyrox)**. It works very well, but only if it is taken in the right way. Small habits like **tea with the tablet, calcium taken together, or missed doses** can keep your TSH high even on the right dose. This guide explains **how and when to take it**, **what to avoid together**, **how often to test**, **pregnancy**, and **signs of too much or too little**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Levothyroxine is best taken **once a day on an empty stomach with plain water, 30 to 60 minutes before breakfast** (or at bedtime, at least 3 hours after the last meal), **at the same time every day**. **Wait 30 to 60 minutes before tea or coffee**, and keep **calcium, iron, antacids and multivitamins at least 4 hours away**. The dose is set by your **TSH blood test**, which is repeated **6 to 8 weeks after any change in dose** and then once or twice a year. **Do not stop it or change the dose yourself**, even if you feel fine, since hypothyroidism is usually lifelong. **Tell your doctor at once if you become pregnant**, because the dose often needs to rise. **Palpitations, tremor, weight loss and sweating** can mean the dose is too high. **Chest pain, a very fast or irregular heartbeat, severe breathlessness, or drowsiness with extreme cold intolerance** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "The Right Way to Take It"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Take one tablet with a glass of plain water** as soon as you wake, on an empty stomach",
+          "**Wait 30 to 60 minutes** before breakfast, tea, coffee or milk",
+          "**If mornings do not work,** take it at bedtime, at least 3 hours after your last meal. Stick to one routine",
+          "**Keep the same brand** if you can. Switching brands can change the dose slightly, so recheck TSH 6 to 8 weeks after a switch",
+          "**Store it** in a cool, dry place, away from sunlight, in its original strip",
+          "**Carry spare tablets** when travelling so you do not miss doses"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Keep Apart"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Item",
+          "Gap needed",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Calcium tablets, antacids",
+            "At least 4 hours",
+            "They bind the thyroid hormone in the gut"
+          ],
+          [
+            "Iron tablets, multivitamins with iron or calcium",
+            "At least 4 hours",
+            "They reduce absorption"
+          ],
+          [
+            "Tea, coffee, milk",
+            "30 to 60 minutes",
+            "They reduce absorption when taken together"
+          ],
+          [
+            "High-fibre meals, soya, and big breakfasts",
+            "Wait until after the 30 to 60 minutes",
+            "They can slow absorption"
+          ],
+          [
+            "Acidity tablets (PPI)",
+            "No exact gap, but tell your doctor",
+            "They can raise the dose needed"
+          ],
+          [
+            "Grapefruit and some herbal products",
+            "Ask your doctor",
+            "May interfere"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Testing and Dose Changes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**TSH test** is the guide. Repeat it **6 to 8 weeks after starting or changing the dose**",
+          "**Once the dose is steady,** test every 6 to 12 months",
+          "**Do the blood test before taking that day's tablet** or as your lab or doctor advises. Report if you take biotin, which can disturb thyroid tests",
+          "**The dose depends on weight, age and the cause.** Do not copy someone else's dose",
+          "**Changes usually happen in small steps,** since the body needs time to adjust",
+          "**Pregnancy, weight changes, new medicines and illness** can change what you need"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Too Much or Too Little"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Too little (TSH high)",
+          "Too much (TSH low)",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Tiredness, feeling cold, weight gain, constipation, dry skin, slow thinking",
+            "Palpitations, tremor, sweating, weight loss, anxiety, poor sleep, diarrhoea",
+            "Do not adjust the dose yourself. Get a TSH test and see your doctor"
+          ],
+          [
+            "Heavy periods, hair loss, low mood",
+            "Bone loss over time, irregular heartbeat",
+            "Your doctor adjusts in small steps"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pregnancy, Children and Other Situations"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Planning pregnancy:** get your TSH checked first and tell your doctor",
+          "**When pregnant:** call your doctor straight away. Many women need a higher dose, and TSH is checked often",
+          "**After delivery:** the dose usually goes back to the earlier one. Your doctor will advise",
+          "**Children and babies:** doses depend on weight and age and must come from a paediatrician",
+          "**Older adults and people with heart disease:** start low and increase slowly",
+          "**Missed a dose:** take it when you remember that day on an empty stomach. Do not double the next day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thyroid tablets are addictive or harm the heart.\"",
+            "At the right dose they are the body's own hormone and are safe"
+          ],
+          [
+            "\"I feel fine now, so I can stop.\"",
+            "Hypothyroidism usually needs lifelong treatment. Stopping brings symptoms back"
+          ],
+          [
+            "\"A higher dose will help me lose weight.\"",
+            "Too much hormone is unsafe for the heart and bones and does not help weight"
+          ],
+          [
+            "\"Any time of day is fine.\"",
+            "The timing and food gap decide how much is absorbed"
+          ],
+          [
+            "\"Natural remedies can replace the tablet.\"",
+            "There is no proof, and stopping the tablet is risky"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "TSH in range, taking the tablet correctly",
+            "Continue and test as advised"
+          ],
+          [
+            "🟡 Book a consultation",
+            "TSH is still high or low despite taking the tablet, symptoms returning, planning or in pregnancy, a new medicine or supplement, switching brands, or irregular tablet-taking",
+            "See a doctor. A timing and dose review often helps"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, a very fast or irregular heartbeat, severe breathlessness, fainting, extreme drowsiness or confusion",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your TSH reports, check how you take the tablet, and plan the next test. (See our guides on understanding thyroid tests, hypo and hyperthyroidism, thyroid nodules, PCOS, and vitamin D, calcium and iron tablets.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Thyroid Association and European Thyroid Association guidance on levothyroxine treatment, NCBI Bookshelf dosing references, drug interaction references for calcium and iron with levothyroxine). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "TSH not settling despite taking your thyroid tablet? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Lakhon Indians roz subah **levothyroxine (Thyronorm, Eltroxin, Thyrox)** jaisi thyroid ki goli lete hain. Yeh bahut achhi tarah kaam karti hai, par tabhi jab sahi tareeke se li jaye. **Goli ke saath chai, calcium saath mein lena, ya dose chhootna** jaisi chhoti aadatein sahi matra par bhi TSH ko zyada rakh sakti hain. Is guide mein hai **kaise aur kab lein**, **kya saath mein na lein**, **kitni baar test karein**, **pregnancy**, aur **zyada ya kam matra ke sanket**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Levothyroxine **din mein ek baar khaali pet saade paani ke saath, breakfast se 30 se 60 minute pehle** (ya sone se pehle, aakhri khaane ke kam se kam 3 ghante baad), **roz ek hi samay par** lena behtar hai. **Chai ya coffee se 30 se 60 minute ruko**, aur **calcium, iron, antacid aur multivitamin kam se kam 4 ghante door rakhein**. Matra aapke **TSH blood test** se tay hoti hai, jo **matra badalne ke 6 se 8 hafte baad** dohraya jaata hai aur phir saal mein ek ya do baar. **Khud na rokein na matra badlein**, chaahe aap theek mehsoos karein, kyunki hypothyroidism aam taur par jeevan bhar ka hota hai. **Pregnancy hone par turant doctor ko batayein**, kyunki aksar matra badhani padti hai. **Dhadkan tez, haath kaampna, wazan ghatna aur pasina** ka matlab matra zyada ho sakti hai. **Seene mein dard, bahut tez ya anaiyamit dhadkan, tez saans phoolna, ya sustee ke saath bahut thand lagna** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Sahi Tareeka"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Uthte hi khaali pet ek goli ek glass saade paani ke saath lein**",
+          "**30 se 60 minute ruko** breakfast, chai, coffee ya doodh se pehle",
+          "**Subah na ho paaye to** sone se pehle lein, aakhri khaane ke kam se kam 3 ghante baad. Ek hi routine rakhein",
+          "**Ho sake to ek hi brand rakhein.** Brand badalne se matra thodi badal sakti hai, isliye badalne ke 6 se 8 hafte baad TSH dobara dekhein",
+          "**Thandi, sookhi jagah par, dhoop se door,** apni original strip mein rakhein",
+          "**Safar mein extra goliyan saath rakhein** taaki dose na chhoote"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Door Rakhein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cheez",
+          "Zaroori gap",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Calcium ki goliyan, antacid",
+            "Kam se kam 4 ghante",
+            "Yeh aant mein thyroid hormone ko baandh lete hain"
+          ],
+          [
+            "Iron ki goliyan, iron ya calcium wale multivitamin",
+            "Kam se kam 4 ghante",
+            "Yeh absorption kam karte hain"
+          ],
+          [
+            "Chai, coffee, doodh",
+            "30 se 60 minute",
+            "Saath lene par absorption kam karte hain"
+          ],
+          [
+            "Zyada fibre wale khaane, soya aur bada breakfast",
+            "30 se 60 minute ke baad hi",
+            "Absorption dheema kar sakte hain"
+          ],
+          [
+            "Acidity ki goliyan (PPI)",
+            "Koi tay gap nahi, par doctor ko batayein",
+            "Zaroori matra badha sakti hain"
+          ],
+          [
+            "Grapefruit aur kuch herbal products",
+            "Doctor se poochhein",
+            "Takrav kar sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Test Aur Matra Mein Badlav"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**TSH test** margdarshak hai. **Shuru karne ya matra badalne ke 6 se 8 hafte baad** dohrayein",
+          "**Matra sthir hone ke baad** har 6 se 12 mahine mein test karein",
+          "**Us din ki goli lene se pehle blood test karwayein** ya lab ya doctor ki salah ke anusar. Biotin lete hon to batayein, kyunki yeh thyroid test bigaad sakta hai",
+          "**Matra wazan, umar aur kaaran par nirbhar karti hai.** Kisi aur ki matra ki nakal na karein",
+          "**Badlav aam taur par chhote kadmon mein hota hai,** kyunki sharir ko adjust hone mein samay lagta hai",
+          "**Pregnancy, wazan mein badlav, nayi dawaiyan aur beemari** aapki zaroorat badal sakti hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zyada Ya Kam"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kam matra (TSH zyada)",
+          "Zyada matra (TSH kam)",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Thakaan, thand lagna, wazan badhna, kabz, sookhi twacha, dheeri soch",
+            "Dhadkan tez, haath kaampna, pasina, wazan ghatna, chinta, kharab neend, dast",
+            "Matra khud na badlein. TSH test karwayein aur doctor se milein"
+          ],
+          [
+            "Zyada period, baal jhadna, udaas mann",
+            "Samay ke saath haddi kamzor hona, anaiyamit dhadkan",
+            "Doctor chhote kadmon mein badalte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pregnancy, Bachche Aur Doosri Sthitiyan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pregnancy ki yojana:** pehle TSH check karwayein aur doctor ko batayein",
+          "**Pregnant hone par:** turant doctor ko call karein. Kai mahilaon ko zyada matra chahiye hoti hai, aur TSH baar-baar dekha jaata hai",
+          "**Delivery ke baad:** matra aam taur par pehle jaisi ho jaati hai. Doctor batayenge",
+          "**Bachche aur shishu:** matra wazan aur umar par nirbhar karti hai aur bachchon ke doctor se leni chahiye",
+          "**Bujurg aur dil ke rogi:** kam se shuru karein aur dheere badhayein",
+          "**Dose chhoot jaye to:** usi din yaad aane par khaali pet lein. Agle din dugna na lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thyroid ki goli ki lat lagti hai ya dil ko nuksaan karti hai.\"",
+            "Sahi matra par yeh sharir ka apna hormone hai aur surakshit hai"
+          ],
+          [
+            "\"Ab theek lag raha hai to chhod doon.\"",
+            "Hypothyroidism ko aam taur par umr bhar ilaaj chahiye. Rokne par lakshan lautte hain"
+          ],
+          [
+            "\"Zyada matra se wazan ghatega.\"",
+            "Zyada hormone dil aur haddi ke liye asurakshit hai aur wazan mein madad nahi karta"
+          ],
+          [
+            "\"Din ka koi bhi samay theek hai.\"",
+            "Samay aur khaane ka gap tay karte hain kitna absorb hoga"
+          ],
+          [
+            "\"Prakritik upay goli ki jagah le sakte hain.\"",
+            "Iska koi saboot nahi, aur goli rokna jokhim bhara hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "TSH range mein, goli sahi tareeke se le rahe hain",
+            "Jaari rakhein aur salah ke anusar test karwayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Goli lene par bhi TSH abhi bhi zyada ya kam, lakshan lautna, pregnancy ki yojana ya pregnancy, nayi dawai ya supplement, brand badalna, ya goli aniyamit lena",
+            "Doctor se milein. Samay aur matra ki samiksha aksar madad karti hai"
+          ],
+          [
+            "🔴 Turant",
+            "Seene mein dard, bahut tez ya anaiyamit dhadkan, tez saans phoolna, behoshi, bahut sustee ya uljhan",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki TSH reports dekh sakti hai, check kar sakti hai ki aap goli kaise lete hain, aur agla test tay kar sakti hai. (Hamare thyroid test samajhne, hypo aur hyperthyroidism, thyroid nodule, PCOS, aur vitamin D, calcium aur iron ki goliyon par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Thyroid Association and European Thyroid Association guidance on levothyroxine treatment, NCBI Bookshelf dosing references, drug interaction references for calcium and iron with levothyroxine) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Thyroid ki goli lene par bhi TSH theek nahi ho raha? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];

@@ -487,4 +487,9 @@ export const titlesHi = {
   "swollen-feet-legs-edema-causes-when-to-worry-guide": "Pairon Aur Taangon Ki Sujan (Edema): Kaaran, Ghar Par Dekhbhal Aur Kab Chinta Karein",
   "vitamin-d-calcium-iron-tablets-dose-timing-mistakes-guide": "Vitamin D, Calcium Aur Iron Ki Goliyan: Matra, Sahi Samay Aur Aam Galtiyan",
   "cetirizine-allergy-tablets-cough-syrups-safe-use-drowsiness-guide": "Cetirizine, Allergy Ki Goliyan Aur Cough Syrup: Surakshit Istemaal, Neend Aur Bachche",
+  "steroid-creams-fairness-creams-misuse-skin-damage-safe-use-guide": "Steroid Cream Aur Fairness Cream: Galat Istemaal Se Twacha Kharab Kyun Hoti Hai Aur Surakshit Upyog",
+  "hair-growth-treatments-minoxidil-finasteride-prp-biotin-transplant-guide": "Baal Ugane Ke Ilaaj: Minoxidil, Finasteride, PRP, Biotin Aur Hair Transplant",
+  "blood-pressure-tablets-amlodipine-telmisartan-losartan-common-questions-guide": "BP Ki Goliyan (Amlodipine, Telmisartan, Losartan): Aam Sawaal Aur Galtiyan",
+  "metformin-side-effects-how-to-take-vitamin-b12-sick-day-rules-guide": "Metformin: Kaise Lein, Side Effect, Vitamin B12 Aur Kab Rokein",
+  "thyroid-tablet-levothyroxine-thyronorm-how-to-take-timing-mistakes-guide": "Thyroid Ki Goli (Thyronorm, Eltroxin): Kaise Lein, Sahi Samay Aur Aam Galtiyan",
 };

@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 72 ready daily tips
+# ProMedicoz WhatsApp Channel — 77 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -262,7 +262,22 @@ https://www.promedicoz.in/blog/vitamin-d-calcium-iron-tablets-dose-timing-mistak
 Day 72
 🤧 Cetirizine se neend kyun aati hai? Cough syrup bachchon ko kab na dein? Surakshit istemaal:
 https://www.promedicoz.in/blog/cetirizine-allergy-tablets-cough-syrups-safe-use-drowsiness-guide?utm_source=whatsapp&utm_medium=channel
+Day 73
+🧴 Fairness cream ya chemist ki cream mein chhupa steroid? Twacha patli, muhaase aur fungus kaise hote hain, aur kya karein:
+https://www.promedicoz.in/blog/steroid-creams-fairness-creams-misuse-skin-damage-safe-use-guide?utm_source=whatsapp&utm_medium=channel
+Day 74
+💇 Baal ugane ke ilaaj: minoxidil, finasteride, PRP, biotin aur transplant. Kya kaam karta hai aur kya sirf hype:
+https://www.promedicoz.in/blog/hair-growth-treatments-minoxidil-finasteride-prp-biotin-transplant-guide?utm_source=whatsapp&utm_medium=channel
+Day 75
+💊 BP ki goli (amlodipine, telmisartan) kab aur kaise lein? BP normal ho to bhi kyun na rokein:
+https://www.promedicoz.in/blog/blood-pressure-tablets-amlodipine-telmisartan-losartan-common-questions-guide?utm_source=whatsapp&utm_medium=channel
+Day 76
+💊 Metformin lene wale: khaane ke saath lein, B12 check karwayein, aur ulti-dast mein kab rokein:
+https://www.promedicoz.in/blog/metformin-side-effects-how-to-take-vitamin-b12-sick-day-rules-guide?utm_source=whatsapp&utm_medium=channel
+Day 77
+🦋 Thyronorm kab aur kaise lein? Chai aur calcium se gap kyun zaroori hai. Thyroid ki goli ki aam galtiyan:
+https://www.promedicoz.in/blog/thyroid-tablet-levothyroxine-thyronorm-how-to-take-timing-mistakes-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 72: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 77: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.
