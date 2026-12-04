@@ -32,6 +32,19 @@ export const REPORT_ARTICLE_SLUGS = new Set([
   'dengue-mosquito-fever-warning-signs-guide',
 ]);
 
+export const WEIGHT_PATH = '/tools/healthy-weight-check';
+export const weightPath = (lang) => (lang === 'hi' ? `${WEIGHT_PATH}/hi` : WEIGHT_PATH);
+// Weight / fitness / metabolic articles that show the "Check your weight" card.
+export const WEIGHT_ARTICLE_SLUGS = new Set([
+  'belly-fat-metabolic-health-india',
+  'understanding-obesity-bmi-health-guide',
+  'healthy-weight-loss-without-crash-diets-guide',
+  'walking-for-health-simplest-exercise-guide',
+  'exercise-for-beginners-how-much-getting-started-guide',
+  'simple-home-workouts-no-gym-equipment-guide',
+  'prediabetes-warning-stage-reverse-guide',
+  'losing-weight-without-trying-causes-when-to-worry-guide',
+]);
 export const VACCINE_PATH = '/tools/vaccination-schedule';
 export const vaccinePath = (lang) => (lang === 'hi' ? `${VACCINE_PATH}/hi` : VACCINE_PATH);
 

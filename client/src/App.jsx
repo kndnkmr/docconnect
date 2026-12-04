@@ -110,6 +110,7 @@ const AdminDashboard = lazy(() => import('./pages/AdminDashboard'));
 // Free patient tools (loaded on demand).
 const DueDateCalculator = lazy(() => import('./pages/tools/DueDateCalculator'));
 const OvulationCalculator = lazy(() => import('./pages/tools/OvulationCalculator'));
+const WeightCheck = lazy(() => import('./pages/tools/WeightCheck'));
 const VaccinationSchedule = lazy(() => import('./pages/tools/VaccinationSchedule'));
 const ToolsHub = lazy(() => import('./pages/tools/ToolsHub'));
 const ReportSamjhao = lazy(() => import('./pages/tools/ReportSamjhao'));
@@ -227,6 +228,9 @@ function App() {
           {/* Ovulation & period calculator: English + Hindi. */}
           <Route path="/tools/ovulation-calculator" element={<OvulationCalculator />} />
           <Route path="/tools/ovulation-calculator/hi" element={<OvulationCalculator defaultLang="hi" />} />
+          {/* Healthy Weight Check (BMI + waist, Indian cut-offs): English + Hindi. */}
+          <Route path="/tools/healthy-weight-check" element={<WeightCheck />} />
+          <Route path="/tools/healthy-weight-check/hi" element={<WeightCheck defaultLang="hi" />} />
           {/* Baby vaccination schedule: English + Hindi. */}
           <Route path="/tools/vaccination-schedule" element={<VaccinationSchedule />} />
           <Route path="/tools/vaccination-schedule/hi" element={<VaccinationSchedule defaultLang="hi" />} />
