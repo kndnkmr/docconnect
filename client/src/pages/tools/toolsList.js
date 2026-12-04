@@ -38,12 +38,18 @@ export const TOOLS = [
     name: { en: 'Healthy Weight Check (BMI + waist)', hi: 'Healthy Weight Check (BMI + waist)' },
     desc: { en: 'BMI and waist with Indian cut-offs, plus your healthy weight range', hi: 'Indian cut-offs ke saath BMI aur waist, aur healthy wazan' },
   },
+  {
+    id: 'protein_water', path: '/tools/protein-water-check', emoji: '🥛',
+    cls: 'bg-teal-50 border-teal-200 text-teal-900',
+    name: { en: 'Protein and Water Check', hi: 'Protein aur Water Check' },
+    desc: { en: 'How many grams of protein and litres of water you need each day', hi: 'Roz kitne gram protein aur kitne litre paani chahiye' },
+  },
 ];
 
 export const HUB_COPY = {
   en: {
     seoTitle: 'Free Health Tools — BMI, Blood Report, Due Date, Ovulation, Baby Vaccines & More',
-    seoDesc: 'Free, private health tools from ProMedicoz in English and Hindi: Sehat Kundli (family health chart), Report Samjhao (blood report explained), pregnancy due date calculator, ovulation & period calculator, baby vaccination schedule, and a healthy weight (BMI) check. Everything you enter stays on your phone.',
+    seoDesc: 'Free, private health tools from ProMedicoz in English and Hindi: Sehat Kundli (family health chart), Report Samjhao (blood report explained), pregnancy due date calculator, ovulation & period calculator, baby vaccination schedule, a healthy weight (BMI) check, and a protein and water calculator. Everything you enter stays on your phone.',
     title: 'Free health tools',
     subtitle: 'Free · Hindi + English · Your details stay on your phone',
     privacy: 'All tools work right here on your phone. What you type or photograph is never sent to ProMedicoz and never shared with anyone.',

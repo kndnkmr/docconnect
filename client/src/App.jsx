@@ -111,6 +111,7 @@ const AdminDashboard = lazy(() => import('./pages/AdminDashboard'));
 const DueDateCalculator = lazy(() => import('./pages/tools/DueDateCalculator'));
 const OvulationCalculator = lazy(() => import('./pages/tools/OvulationCalculator'));
 const WeightCheck = lazy(() => import('./pages/tools/WeightCheck'));
+const ProteinWaterCheck = lazy(() => import('./pages/tools/ProteinWaterCheck'));
 const VaccinationSchedule = lazy(() => import('./pages/tools/VaccinationSchedule'));
 const ToolsHub = lazy(() => import('./pages/tools/ToolsHub'));
 const ReportSamjhao = lazy(() => import('./pages/tools/ReportSamjhao'));
@@ -231,6 +232,8 @@ function App() {
           {/* Healthy Weight Check (BMI + waist, Indian cut-offs): English + Hindi. */}
           <Route path="/tools/healthy-weight-check" element={<WeightCheck />} />
           <Route path="/tools/healthy-weight-check/hi" element={<WeightCheck defaultLang="hi" />} />
+          <Route path="/tools/protein-water-check" element={<ProteinWaterCheck />} />
+          <Route path="/tools/protein-water-check/hi" element={<ProteinWaterCheck defaultLang="hi" />} />
           {/* Baby vaccination schedule: English + Hindi. */}
           <Route path="/tools/vaccination-schedule" element={<VaccinationSchedule />} />
           <Route path="/tools/vaccination-schedule/hi" element={<VaccinationSchedule defaultLang="hi" />} />

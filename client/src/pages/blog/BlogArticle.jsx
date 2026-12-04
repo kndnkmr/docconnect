@@ -43,7 +43,7 @@ import { hasArticle, loadArticleBody, readyArticle, prefetchArticle, articleFail
 import { blogViewAPI } from '../../services/api';
 import { INTERNAL_LINKS } from './linkMap';
 import { trackEvent } from '../../components/Analytics';
-import { PREGNANCY_ARTICLE_SLUGS, dueDatePath, CYCLE_ARTICLE_SLUGS, ovulationPath, BABY_ARTICLE_SLUGS, vaccinePath, REPORT_ARTICLE_SLUGS, reportPath, WEIGHT_ARTICLE_SLUGS, weightPath } from '../tools/toolLinks';
+import { PREGNANCY_ARTICLE_SLUGS, dueDatePath, CYCLE_ARTICLE_SLUGS, ovulationPath, BABY_ARTICLE_SLUGS, vaccinePath, REPORT_ARTICLE_SLUGS, reportPath, WEIGHT_ARTICLE_SLUGS, weightPath, PROTEIN_WATER_ARTICLE_SLUGS, proteinWaterPath } from '../tools/toolLinks';
 
 // ---- Internal auto-linking ----
 // Turn key topic phrases in the body into links to their article (big SEO win
@@ -770,6 +770,25 @@ function BlogArticle({ defaultLang = 'en' }) {
               </span>
             </span>
             <span className="text-emerald-700 font-semibold" aria-hidden="true">→</span>
+          </Link>
+        )}
+        {/* Protein / water articles: point to the Protein and Water Check. */}
+        {PROTEIN_WATER_ARTICLE_SLUGS.has(slug) && (
+          <Link
+            to={proteinWaterPath(lang === 'hi' && hasHindi ? 'hi' : 'en')}
+            onClick={() => trackEvent('tool_protein_water_entry', { source: 'article_card', article_slug: slug })}
+            className="mb-6 flex items-center gap-3 rounded-lg border border-teal-200 bg-teal-50 px-4 py-3 hover:bg-teal-100 transition-colors"
+          >
+            <span className="text-2xl" aria-hidden="true">🥛</span>
+            <span className="flex-1">
+              <span className="block text-sm font-semibold text-teal-800">
+                {lang === 'hi' && hasHindi ? 'Apna roz ka protein aur paani jaanein' : 'Find your daily protein and water'}
+              </span>
+              <span className="block text-xs text-teal-700">
+                {lang === 'hi' && hasHindi ? 'Free tool · ICMR-NIN ki salah · jaankari aapke phone par hi rehti hai' : 'Free tool · ICMR-NIN guidance · your details stay on your phone'}
+              </span>
+            </span>
+            <span className="text-teal-700 font-semibold" aria-hidden="true">→</span>
           </Link>
         )}
         {/* Lab-test articles: point to Report Samjhao. */}

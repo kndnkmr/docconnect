@@ -134,3 +134,14 @@ export const isReportQuery = matches([
   'vitamin d', 'vit d', 'b12', 'lab test', 'samjhao',
   'रिपोर्ट', 'खून की जांच', 'हीमोग्लोबिन', 'प्लेटलेट', 'शुगर टेस्ट', 'थायराइड',
 ]);
+export const PROTEIN_WATER_PATH = '/tools/protein-water-check';
+export const proteinWaterPath = (lang) => (lang === 'hi' ? `${PROTEIN_WATER_PATH}/hi` : PROTEIN_WATER_PATH);
+// Protein / water / nutrition articles that show the "Protein and Water Check" card.
+export const PROTEIN_WATER_ARTICLE_SLUGS = new Set([
+  'protein-how-much-do-you-need-guide',
+  'plant-protein-vegetarian-sources-how-to-get-enough-guide',
+  'how-much-water-hydration-myths',
+  'best-morning-drinks-warm-water-detox-myths-guide',
+  'strength-training-for-beginners-muscle-health-at-home-guide',
+  'underweight-adults-low-bmi-how-to-gain-weight-healthily-guide',
+]);

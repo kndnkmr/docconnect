@@ -633,6 +633,73 @@ async function buildWeightCheckRoutes(articles) {
       hreflang, htmlLang: 'hi', bodyHtml: pHi.body, jsonLd: [appLd('hi', hi), pHi.faqLd, crumbs('BMI Calculator (Hindi)', hi)] },
   ];
 }
+// ---- Protein and Water Check pages ----
+// EN + HI tool pages (indexable, hreflang pair). Copy comes from
+// src/pages/tools/proteinWater.js — the same text the page shows. No share
+// pages: the tool's share button sends only the tool link, never anyone's
+// numbers.
+async function buildProteinWaterRoutes(articles) {
+  const { COPY, RELATED_ARTICLES, TOOL_PATH, FOODS } = await import('../src/pages/tools/proteinWater.js');
+  const card = `${SITE}/og/tools.png`;
+  const en = `${SITE}${TOOL_PATH}`;
+  const hi = `${SITE}${TOOL_PATH}/hi`;
+  const hreflang = [{ lang: 'en', href: en }, { lang: 'hi', href: hi }, { lang: 'x-default', href: en }];
+  const bySlug = new Map(articles.map((a) => [a.slug, a]));
+  const page = (lang) => {
+    const c = COPY[lang];
+    const relLinks = RELATED_ARTICLES.map((s) => bySlug.get(s)).filter(Boolean).map((a) => lang === 'hi'
+      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      : linkItem(`/blog/${a.slug}`, a.title)).join('');
+    const tools = lang === 'hi'
+      ? linkItem('/specialization/general-physician', 'General Physician dhoondhein')
+      : linkItem('/specialization/general-physician', 'Find a general physician');
+    const foods = FOODS.map((f) => `<li>${escText(c.foods[f.key])}: about ${f.g} g</li>`).join('');
+    return {
+      body:
+        `<main${lang === 'hi' ? ' lang="hi"' : ''}><h1>${escText(c.title)}</h1><p>${escText(c.subtitle)}</p>` +
+        `<p>${escText(c.intro)} ${escText(c.weightLabel)} · ${escText(c.activityLabel)} · ${escText(c.climateLabel)}</p>` +
+        `<h2>${escText(c.howTitle)}</h2><p>${escText(c.how)}</p><h3>${escText(c.foodsTitle)}</h3><ul>${foods}</ul>` +
+        `<p>${escText(c.safety)}</p><p>${escText(c.privacy)}</p>` +
+        `<h2>${escText(c.faqTitle)}</h2>${c.faq.map((f) => `<h3>${escText(f.q)}</h3><p>${escText(f.a)}</p>`).join('')}` +
+        `<h2>${escText(c.readMore)}</h2><ul>${relLinks}${tools}</ul></main>`,
+      faqLd: {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      },
+    };
+  };
+  const appLd = (lang, url) => ({
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: COPY[lang].seoTitle,
+    url,
+    description: COPY[lang].seoDesc,
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'Any',
+    inLanguage: lang === 'hi' ? 'hi' : 'en-IN',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+    publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE },
+  });
+  const crumbs = (name, url) => ({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+      { '@type': 'ListItem', position: 2, name, item: url },
+    ],
+  });
+  const pEn = page('en');
+  const pHi = page('hi');
+  console.log('[prerender] Built protein and water check pages (EN + HI).');
+  return [
+    { path: TOOL_PATH, title: COPY.en.seoTitle, description: COPY.en.seoDesc, type: 'website', ogImage: card,
+      hreflang, bodyHtml: pEn.body, jsonLd: [appLd('en', en), pEn.faqLd, crumbs('Protein and Water Check', en)] },
+    { path: `${TOOL_PATH}/hi`, title: COPY.hi.seoTitle, description: COPY.hi.seoDesc, type: 'website', ogImage: card,
+      hreflang, htmlLang: 'hi', bodyHtml: pHi.body, jsonLd: [appLd('hi', hi), pHi.faqLd, crumbs('Protein and Water Check (Hindi)', hi)] },
+  ];
+}
 // ---- Baby vaccination schedule pages + /tools hub ----
 // EN + HI schedule pages (indexable, hreflang pair) with the full government
 // schedule as a crawler-readable table, plus the /tools hub. Copy comes from
@@ -918,7 +985,7 @@ async function attachListingBodies(routes, articles, specializationData) {
       `<ul>${HOME_COPY.trust.map((t) => `<li>${escText(t)}</li>`).join('')}</ul>` +
       `<h2>Consult by Specialization</h2><ul>${specSlugs.map((s) => linkItem(`/specialization/${s}`, `${specializationData[s].title} doctors`)).join('')}</ul>` +
       (DOCTORS_RAW.length ? `<h2>Doctors on ProMedicoz</h2><ul>${DOCTORS_RAW.map(doctorLine).join('')}</ul>` : '') +
-      `<h2>Free health tools</h2><ul>${linkItem('/tools/due-date-calculator', 'Pregnancy due date calculator')}${linkItem('/tools/due-date-calculator/hi', 'Meri due date kab hai? (Hindi)')}${linkItem('/tools/ovulation-calculator', 'Ovulation & period calculator')}${linkItem('/tools/ovulation-calculator/hi', 'Ovulation kab hai? (Hindi)')}${linkItem('/tools/vaccination-schedule', 'Baby vaccination schedule')}${linkItem('/tools/healthy-weight-check', 'Healthy weight check: BMI and waist for Indians')}${linkItem('/tools/healthy-weight-check/hi', 'BMI calculator (Hindi)')}${linkItem('/tools/vaccination-schedule/hi', 'Baby ko teeka kab lagega? (Hindi)')}${linkItem('/tools/blood-report', 'Report Samjhao: understand your blood report')}${linkItem('/tools/blood-report/hi', 'Report Samjhao (Hindi)')}${linkItem('/tools', 'All free health tools')}</ul>` +
+      `<h2>Free health tools</h2><ul>${linkItem('/tools/due-date-calculator', 'Pregnancy due date calculator')}${linkItem('/tools/due-date-calculator/hi', 'Meri due date kab hai? (Hindi)')}${linkItem('/tools/ovulation-calculator', 'Ovulation & period calculator')}${linkItem('/tools/ovulation-calculator/hi', 'Ovulation kab hai? (Hindi)')}${linkItem('/tools/vaccination-schedule', 'Baby vaccination schedule')}${linkItem('/tools/healthy-weight-check', 'Healthy weight check: BMI and waist for Indians')}${linkItem('/tools/healthy-weight-check/hi', 'BMI calculator (Hindi)')}${linkItem('/tools/protein-water-check', 'Protein and water calculator')}${linkItem('/tools/protein-water-check/hi', 'Protein aur paani calculator (Hindi)')}${linkItem('/tools/vaccination-schedule/hi', 'Baby ko teeka kab lagega? (Hindi)')}${linkItem('/tools/blood-report', 'Report Samjhao: understand your blood report')}${linkItem('/tools/blood-report/hi', 'Report Samjhao (Hindi)')}${linkItem('/tools', 'All free health tools')}</ul>` +
       `<h2>${escText(HOME_COPY.howHeading)}</h2><ol>${HOME_COPY.steps.map((s) => `<li><strong>${escText(s.title)}</strong> — ${escText(s.desc)}</li>`).join('')}</ol>` +
       `<h2>Latest health articles</h2><ul>${latest.slice(0, 12).map((a) => linkItem(`/blog/${a.slug}`, a.title)).join('')}</ul>` +
       `<h2>${escText(HOME_COPY.faqHeading)}</h2>${HOME_COPY.faqs.map((f) => `<h3>${escText(f.q)}</h3><p>${escText(f.a)}</p>`).join('')}` +
@@ -1249,6 +1316,7 @@ async function buildRoutes() {
   routes.push(...(await buildDueDateRoutes(articles)));
   routes.push(...(await buildOvulationRoutes(articles)));
   routes.push(...(await buildWeightCheckRoutes(articles)));
+  routes.push(...(await buildProteinWaterRoutes(articles)));
   routes.push(...(await buildVaccineAndHubRoutes(articles)));
   routes.push(...(await buildReportRoutes(articles)));
   routes.push(...(await buildKundliRoutes(articles)));
@@ -1489,6 +1557,7 @@ async function writeLlmsTxt(routes) {
     `- [Pregnancy due date calculator](${SITE}/tools/due-date-calculator): Free, private due date + pregnancy week calculator (Hindi version at /tools/due-date-calculator/hi)`,
     `- [Ovulation & period calculator](${SITE}/tools/ovulation-calculator): Free, private fertile-days, ovulation and next-period calculator (Hindi version at /tools/ovulation-calculator/hi)`,
     `- [Healthy weight check](${SITE}/tools/healthy-weight-check): Free, private BMI and waist calculator using Indian cut-offs, with a healthy weight range for your height (Hindi version at /tools/healthy-weight-check/hi)`,
+    `- [Protein and water check](${SITE}/tools/protein-water-check): Free, private calculator for daily protein (grams) and water (litres) using ICMR-NIN guidance (Hindi version at /tools/protein-water-check/hi)`,
     `- [Baby vaccination schedule](${SITE}/tools/vaccination-schedule): Free vaccine dates by date of birth, India's government schedule (UIP) (Hindi version at /tools/vaccination-schedule/hi)`,
     `- [Report Samjhao](${SITE}/tools/blood-report): Understand a blood report (CBC, thyroid, sugar, vitamin D, B12) in simple English or Hindi; photo read on the phone, nothing uploaded (Hindi version at /tools/blood-report/hi)`,
     `- [Sehat Kundli](${SITE}/tools/sehat-kundli): Free family health chart: tick which relatives have diabetes, BP, heart disease, thyroid, cancer or thalassaemia and see which check-ups you need from what age; medical guidance, not astrology (Hindi version at /tools/sehat-kundli/hi)`,
