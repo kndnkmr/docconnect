@@ -62426,5 +62426,2567 @@ export const articles = [
         "text": "Hookah ya smoking chhodna chahte hain? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "normal-blood-sugar-levels-chart-fasting-after-meals-hba1c-guide",
+    "title": "Normal Blood Sugar Levels: Fasting, After Meals and HbA1c Chart",
+    "description": "Normal, prediabetes and diabetes blood sugar numbers in mg/dL: fasting, after meals, HbA1c and random sugar, plus low sugar signs and when to repeat a test.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🩸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"My fasting sugar is 108. Is that normal?\" This is one of the most searched health questions in India. A sugar report is only useful if you know **which number is normal, which means prediabetes, and which means diabetes**. This guide gives the **standard ranges in mg/dL**, explains **how each test differs**, covers **low sugar**, and tells you **when to repeat a test or see a doctor**. It is for adults. Children and pregnancy have different targets."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "In adults, a **fasting sugar below 100 mg/dL** is normal, **100 to 125** is prediabetes, and **126 or more** (on two tests) suggests diabetes. **HbA1c below 5.7%** is normal, **5.7 to 6.4%** is prediabetes, and **6.5% or more** suggests diabetes. **Two hours after a meal**, a person without diabetes is usually **under 140 mg/dL**. A reading of **200 or more with symptoms** such as thirst and frequent urination suggests diabetes. **One abnormal reading is not a diagnosis**, so repeat it. **Sugar below 70 mg/dL** is low and needs quick sugar. **Confusion, fainting, or very high sugar with vomiting, fast breathing or drowsiness** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Normal and Prediabetes Ranges"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Normal",
+          "Prediabetes"
+        ],
+        "rows": [
+          [
+            "Fasting sugar (8 to 10 hours without food)",
+            "Below 100 mg/dL",
+            "100 to 125 mg/dL"
+          ],
+          [
+            "2 hours after a 75 g glucose drink (OGTT)",
+            "Below 140 mg/dL",
+            "140 to 199 mg/dL"
+          ],
+          [
+            "HbA1c (3-month average)",
+            "Below 5.7%",
+            "5.7 to 6.4%"
+          ],
+          [
+            "2 hours after a normal meal",
+            "Usually below 140 mg/dL",
+            "140 to 199 mg/dL is a warning"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Diabetes Ranges"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Diabetes level",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Fasting sugar",
+            "126 mg/dL or more",
+            "Needs confirming with a second test, unless you have symptoms"
+          ],
+          [
+            "2 hours after 75 g glucose (OGTT)",
+            "200 mg/dL or more",
+            "Done in some cases and in pregnancy"
+          ],
+          [
+            "HbA1c",
+            "6.5% or more",
+            "No fasting needed"
+          ],
+          [
+            "Random sugar with symptoms",
+            "200 mg/dL or more",
+            "Symptoms: thirst, frequent urination, weight loss, tiredness"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Targets If You Already Have Diabetes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Reading",
+          "Common target for most adults",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Before meals or fasting",
+            "About 80 to 130 mg/dL",
+            "Your doctor may set a different target"
+          ],
+          [
+            "1 to 2 hours after a meal",
+            "Below about 180 mg/dL",
+            "Targets are looser for older adults with other illnesses"
+          ],
+          [
+            "HbA1c",
+            "Often below 7%",
+            "Individual targets can be 6.5% to 8%"
+          ],
+          [
+            "Low sugar",
+            "Below 70 mg/dL",
+            "Treat at once and tell your doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Low Blood Sugar (Hypoglycaemia)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Below 70 mg/dL** is low. It is most common in people on insulin or some diabetes tablets, after a missed meal or hard exercise",
+          "**Signs:** sweating, shaking, hunger, fast heartbeat, headache, confusion, and in severe cases fainting",
+          "**What to do if awake and able to swallow:** take about 15 g of fast sugar, such as 3 glucose tablets or half a glass of juice or sugar water, and recheck in 15 minutes. Repeat if still low, then eat a snack",
+          "**If the person is drowsy or cannot swallow,** do not put food in the mouth. Call 108 or 112 for emergency help",
+          "**Low sugar in a person without diabetes** that happens repeatedly needs a doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Getting an Accurate Reading"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fasting means no food or sugary drinks for 8 to 10 hours.** Plain water is fine",
+          "**Do not change your diet for a day or two before** just to get a better result",
+          "**Home meters (glucometers) can differ** from the lab by up to about 15 percent. Wash and dry your hands first",
+          "**HbA1c can be misleading** in anaemia, thalassaemia trait, kidney disease and after recent blood loss or a transfusion. Ask your doctor",
+          "**Repeat an abnormal result** on another day, unless you have symptoms or a very high reading",
+          "**Test early if you have risk factors:** family history, belly fat, PCOS, high BP, or a past high reading. Indians develop diabetes at a younger age and lower weight, so testing from about 30 is sensible"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Fasting 110 is normal.\"",
+            "It is above 100, which is the prediabetes range. It is the stage where lifestyle can still reverse the trend"
+          ],
+          [
+            "\"I am thin, so I cannot have diabetes.\"",
+            "Indians can develop diabetes at a normal weight, especially with belly fat"
+          ],
+          [
+            "\"Prediabetes means I will definitely get diabetes.\"",
+            "Not necessarily. Weight loss, walking and diet can bring numbers back to normal"
+          ],
+          [
+            "\"I feel fine, so my sugar must be fine.\"",
+            "High sugar often has no symptoms for years"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Normal",
+            "Fasting below 100 and HbA1c below 5.7%",
+            "Test again every 1 to 3 years, or yearly if you have risk factors"
+          ],
+          [
+            "🟡 See a doctor",
+            "Fasting 100 or more, HbA1c 5.7% or more, symptoms like thirst and frequent urination, or repeated low sugar",
+            "Book a consultation for a repeat test and plan"
+          ],
+          [
+            "🔴 Urgent",
+            "Confusion, fainting, very high sugar with vomiting, fast deep breathing, drowsiness, or fruity-smelling breath",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your reports, tell you whether you need a repeat test, and plan diet and exercise. (See our guides on diabetes tests explained, prediabetes, checking sugar at home, the diabetes diet, and gestational diabetes.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Diabetes Association diagnostic criteria and standards of care, WHO diabetes guidance, Merck Manual diagnostic criteria table). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Got a sugar report you are not sure about? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Meri fasting sugar 108 hai. Kya yeh normal hai?\" Yeh India mein sabse zyada poochhe jaane wale sehat ke sawaalon mein se ek hai. Sugar report tabhi kaam ki hai jab aap jaanein ki **kaun sa number normal hai, kaun prediabetes aur kaun diabetes**. Is guide mein hai **mg/dL mein standard range**, **har test mein antar**, **low sugar**, aur **kab test dohrana ya doctor se milna chahiye**. Yeh adults ke liye hai. Bachchon aur pregnancy ke target alag hote hain."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Adults mein **fasting sugar 100 mg/dL se kam** normal hai, **100 se 125** prediabetes hai, aur **126 ya zyada** (do tests mein) diabetes ka sanket hai. **HbA1c 5.7% se kam** normal, **5.7 se 6.4%** prediabetes, aur **6.5% ya zyada** diabetes ka sanket hai. **Khaane ke 2 ghante baad** bina diabetes wale vyakti ka sugar aam taur par **140 mg/dL se kam** hota hai. **Pyaas aur baar-baar peshab jaise lakshan ke saath 200 ya zyada** reading diabetes ka sanket hai. **Ek abnormal reading nidaan nahi hai**, isliye use dohrayein. **70 mg/dL se kam sugar** low hai aur turant meethe ki zaroorat hai. **Uljhan, behoshi, ya bahut zyada sugar ke saath ulti, tez saans ya sustee** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Normal Aur Prediabetes Range"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Normal",
+          "Prediabetes"
+        ],
+        "rows": [
+          [
+            "Fasting sugar (8 se 10 ghante bina khaaye)",
+            "100 mg/dL se kam",
+            "100 se 125 mg/dL"
+          ],
+          [
+            "75 g glucose drink ke 2 ghante baad (OGTT)",
+            "140 mg/dL se kam",
+            "140 se 199 mg/dL"
+          ],
+          [
+            "HbA1c (3 mahine ka average)",
+            "5.7% se kam",
+            "5.7 se 6.4%"
+          ],
+          [
+            "Saamanya khaane ke 2 ghante baad",
+            "Aam taur par 140 mg/dL se kam",
+            "140 se 199 mg/dL chetavani hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Diabetes Range"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Diabetes ka star",
+          "Tippani"
+        ],
+        "rows": [
+          [
+            "Fasting sugar",
+            "126 mg/dL ya zyada",
+            "Lakshan na hon to doosre test se pakka karna zaroori"
+          ],
+          [
+            "75 g glucose ke 2 ghante baad (OGTT)",
+            "200 mg/dL ya zyada",
+            "Kuch maamlon aur pregnancy mein kiya jaata hai"
+          ],
+          [
+            "HbA1c",
+            "6.5% ya zyada",
+            "Fasting ki zaroorat nahi"
+          ],
+          [
+            "Lakshan ke saath random sugar",
+            "200 mg/dL ya zyada",
+            "Lakshan: pyaas, baar-baar peshab, wazan ghatna, thakaan"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Pehle Se Diabetes Hai To Target"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Reading",
+          "Zyadaatar adults ka aam target",
+          "Tippani"
+        ],
+        "rows": [
+          [
+            "Khaane se pehle ya fasting",
+            "Lagbhag 80 se 130 mg/dL",
+            "Doctor alag target tay kar sakte hain"
+          ],
+          [
+            "Khaane ke 1 se 2 ghante baad",
+            "Lagbhag 180 mg/dL se kam",
+            "Doosri beemariyon wale bujurgon ke liye target dheele hote hain"
+          ],
+          [
+            "HbA1c",
+            "Aksar 7% se kam",
+            "Vyaktigat target 6.5% se 8% ho sakte hain"
+          ],
+          [
+            "Low sugar",
+            "70 mg/dL se kam",
+            "Turant ilaaj karein aur doctor ko batayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Low Blood Sugar (Hypoglycaemia)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**70 mg/dL se kam** low hai. Yeh insulin ya kuch diabetes ki goliyan lene wale logon mein, meal chhootne ya tez exercise ke baad zyada hota hai",
+          "**Lakshan:** pasina, kaampna, bhookh, tez dhadkan, sir dard, uljhan, aur gambhir maamlon mein behoshi",
+          "**Agar hosh mein hai aur nigal sakta hai to:** lagbhag 15 g tez sugar lein, jaise 3 glucose tablet ya aadha glass juice ya cheeni ka paani, aur 15 minute baad dobara check karein. Ab bhi low ho to dohrayein, phir snack lein",
+          "**Agar vyakti sust hai ya nigal nahi sakta** to munh mein khaana na daalein. Emergency madad ke liye 108 ya 112 par call karein",
+          "**Bina diabetes wale vyakti mein baar-baar low sugar** ho to doctor ko dikhayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sahi Reading Kaise Paayein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fasting matlab 8 se 10 ghante bina khaaye ya meethe drink ke.** Saada paani theek hai",
+          "**Test se ek-do din pehle apna khaana na badlein** sirf behtar result ke liye",
+          "**Ghar ke glucometer** lab se lagbhag 15 pratishat tak alag ho sakte hain. Pehle haath dhokar sukhayein",
+          "**HbA1c bhram paida kar sakta hai** khoon ki kami, thalassaemia trait, kidney ki beemari aur haal ke khoon ke nuksaan ya transfusion ke baad. Doctor se poochhein",
+          "**Abnormal result dusre din dohrayein,** jab tak lakshan na hon ya reading bahut zyada na ho",
+          "**Jokhim hone par jaldi test karwayein:** parivaar mein history, pet par charbi, PCOS, high BP, ya pehle ki high reading. Indians ko kam umar aur kam wazan par diabetes hota hai, isliye lagbhag 30 saal se test karwana samajhdaari hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Fasting 110 normal hai.\"",
+            "Yeh 100 se upar hai, jo prediabetes ki range hai. Yeh woh avastha hai jahan jeevanshaili se abhi bhi rukh badla ja sakta hai"
+          ],
+          [
+            "\"Main patla hoon, mujhe diabetes nahi ho sakta.\"",
+            "Indians ko saamanya wazan par bhi diabetes ho sakta hai, khaaskar pet ki charbi ke saath"
+          ],
+          [
+            "\"Prediabetes matlab diabetes pakka hoga.\"",
+            "Zaroori nahi. Wazan kam karne, walk aur khaan-paan se number wapas normal ho sakte hain"
+          ],
+          [
+            "\"Main theek mehsoos karta hoon to sugar bhi theek hogi.\"",
+            "Zyada sugar mein saalon tak koi lakshan nahi hote"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Normal",
+            "Fasting 100 se kam aur HbA1c 5.7% se kam",
+            "Har 1 se 3 saal mein dobara test, jokhim hone par saal mein ek baar"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Fasting 100 ya zyada, HbA1c 5.7% ya zyada, pyaas aur baar-baar peshab jaise lakshan, ya baar-baar low sugar",
+            "Test dohrane aur plan ke liye consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Uljhan, behoshi, ulti ke saath bahut zyada sugar, tez gehri saans, sustee, ya fruity gandh wali saans",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki reports dekh sakti hai, bata sakti hai ki test dohrana hai ya nahi, aur khaan-paan aur exercise ka plan bana sakti hai. (Hamare diabetes tests samjhaye gaye, prediabetes, ghar par sugar check, diabetes diet, aur gestational diabetes par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Diabetes Association diagnostic criteria and standards of care, WHO diabetes guidance, Merck Manual diagnostic criteria table) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Sugar report samajh nahi aa rahi? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "white-discharge-leucorrhoea-normal-or-infection-when-to-see-doctor-guide",
+    "title": "White Discharge (Leucorrhoea): What Is Normal, What Is an Infection and When to See a Doctor",
+    "description": "Normal vs abnormal vaginal discharge: colour, smell and itching explained, common causes like yeast and bacterial vaginosis, safe hygiene, and warning signs.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🌸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many women worry about \"safed paani\" or white discharge, and many are told it is due to weakness, body heat or something they ate. Most of the time, **some discharge is a normal, healthy sign**. But a change in colour, smell, itching or pain can point to an infection that needs treatment. This guide explains **what is normal**, **what suggests infection**, **the common causes**, **safe hygiene**, and **when to see a doctor**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A **clear or milky white discharge with no strong smell, itching or pain** is usually normal. It varies with your cycle, increases around ovulation and in pregnancy, and is not caused by weakness or heat. A discharge that is **thick and curd-like with itching** often means a yeast infection. **Thin, grey and fishy-smelling** discharge often means bacterial vaginosis. **Yellow-green, frothy or foul** discharge can mean trichomoniasis or another infection. **Blood-stained discharge, bleeding after sex, pelvic pain, fever, or a bad smell** needs a doctor soon. **Do not use repeated over-the-counter creams or douche** without knowing the cause. **Severe lower belly pain with fever or heavy bleeding** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Normal vs Abnormal"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "What you see",
+          "Possible meaning",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Clear or white, mild or no smell, no itch",
+            "Normal. Changes with the cycle",
+            "No treatment. Keep clean and dry"
+          ],
+          [
+            "Clear, stretchy like egg white around mid-cycle",
+            "Normal ovulation discharge",
+            "Nothing needed"
+          ],
+          [
+            "Thick, white, curd-like, with itching or burning",
+            "Yeast infection (candida)",
+            "See a doctor for the right antifungal"
+          ],
+          [
+            "Thin, grey or white, fishy smell, little itch",
+            "Bacterial vaginosis",
+            "See a doctor. It needs antibiotics"
+          ],
+          [
+            "Yellow-green, frothy, foul smell, itching or burning",
+            "Trichomoniasis (a sexually transmitted infection)",
+            "See a doctor. The partner needs treatment too"
+          ],
+          [
+            "Yellow or pus-like, with pelvic pain or pain on passing urine",
+            "Cervical infection, such as chlamydia or gonorrhoea",
+            "See a doctor soon"
+          ],
+          [
+            "Blood-stained, brown, or bleeding after sex",
+            "Needs checking, including the cervix",
+            "See a doctor soon"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Times When More Discharge Is Normal"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Around ovulation,** about 10 to 16 days before the next period, when it turns clear and stretchy",
+          "**Before a period** and in the first days of a cycle",
+          "**In pregnancy,** when it increases because of hormones",
+          "**Sexual arousal** and after sex",
+          "**Before the first period** in girls, usually 1 to 2 years before menarche",
+          "**On hormonal pills or an IUD,** which can change the amount",
+          "**With stress and tiredness,** which can change the balance slightly without any infection"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Hygiene"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Wash the outside only** with plain water or a mild, unscented wash once or twice a day",
+          "**Do not douche** or put soap, antiseptic, herbs or creams inside the vagina. It upsets healthy bacteria",
+          "**Wear cotton underwear** and change it daily. Dry it fully, ideally in sunlight",
+          "**Wipe front to back** after the toilet",
+          "**Change pads every 4 to 6 hours** and avoid scented pads, sprays and wipes",
+          "**Avoid tight, synthetic clothes** for long hours, and change out of wet swimwear or sweaty clothes",
+          "**Keep sugar under control** if you have diabetes, since high sugar makes yeast infections common",
+          "**Do not treat yourself repeatedly** with anti-fungal creams. The wrong treatment can delay the real diagnosis"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"White discharge means weakness.\"",
+            "It does not. A normal discharge is not a sign of weakness or low blood"
+          ],
+          [
+            "\"It is caused by body heat or eating certain foods.\"",
+            "Food and heat do not cause it. Hormones, infections and hygiene do"
+          ],
+          [
+            "\"Washing inside with soap keeps it clean.\"",
+            "It removes healthy bacteria and can cause infection"
+          ],
+          [
+            "\"Every discharge needs a tonic or tablet.\"",
+            "A normal discharge needs no treatment. Infections need the right medicine"
+          ],
+          [
+            "\"Only married women get infections.\"",
+            "Yeast infection and bacterial vaginosis can happen at any age, even without sex"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Clear or white, no smell, itching or pain",
+            "No treatment. Keep up good hygiene"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Itching, burning, a bad smell, a colour change, bleeding between periods or after sex, discharge during pregnancy that changes, discharge in a young girl before puberty, or a problem that keeps returning",
+            "See a gynaecologist. A swab or other test may be needed"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe lower belly pain with fever, very heavy bleeding, foul discharge with fever after a delivery or abortion, or a possible forgotten tampon or cloth",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Colour, smell, amount and thickness** of the discharge, and **since when**",
+          "**Itching, burning, pain** on passing urine or during sex",
+          "**Your last period date,** and if there is any chance of pregnancy",
+          "**Medicines used,** including creams, antibiotics and hormonal pills",
+          "**Diabetes, new partner or unprotected sex,** which affect which tests are needed"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a gynaecologist can look at your symptoms, tell you whether a test or treatment is needed, and answer questions in private. (See our guides on irregular periods, PCOS, STI symptoms and safe sex, cervical cancer screening, and heavy periods.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ACOG patient guidance on vaginal infections, CDC STI treatment guidelines on vaginal discharge, NCBI Bookshelf on vaginitis, Cleveland Clinic on normal discharge). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a gynaecologist from home",
+        "text": "Discharge that looks or smells different? Consult a gynaecologist online from home, in private."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bahut si mahilayein \"safed paani\" ya white discharge se chinta karti hain, aur unhe aksar bataya jaata hai ki yeh kamzori, sharir ki garmi ya kuch khaane se hai. Zyadaatar **thoda discharge ek normal, swasth sanket hai**. Par rang, gandh, khujli ya dard mein badlav infection ka sanket ho sakta hai jise ilaaj chahiye. Is guide mein hai **kya normal hai**, **kya infection dikhata hai**, **aam kaaran**, **surakshit safai**, aur **doctor se kab milein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Saaf ya doodhiya safed discharge jismein tez gandh, khujli ya dard na ho** aam taur par normal hai. Yeh cycle ke saath badalta hai, ovulation ke aas-paas aur pregnancy mein badhta hai, aur kamzori ya garmi se nahi hota. **Mota, dahi jaisa discharge khujli ke saath** aksar yeast infection hota hai. **Patla, bhoora aur machhli jaisi gandh wala** discharge aksar bacterial vaginosis hota hai. **Peela-hara, jhaagdaar ya badbudar** discharge trichomoniasis ya doosra infection ho sakta hai. **Khoon ke dhabbe wala discharge, sambandh ke baad khoon, pet ke neeche dard, bukhar, ya buri gandh** ho to jaldi doctor se milein. **Karan jaane bina baar-baar bina parchi ki creams ya douche na karein.** **Bukhar ke saath pet ke neeche tez dard ya bahut zyada khoon** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Normal Vs Abnormal"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kya dikhta hai",
+          "Sambhavit matlab",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Saaf ya safed, halki ya koi gandh nahi, khujli nahi",
+            "Normal. Cycle ke saath badalta hai",
+            "Ilaaj nahi. Saaf aur sookha rakhein"
+          ],
+          [
+            "Cycle ke beech mein saaf, ande ki safedi jaisa khinchne wala",
+            "Normal ovulation discharge",
+            "Kuch nahi karna"
+          ],
+          [
+            "Mota, safed, dahi jaisa, khujli ya jalan ke saath",
+            "Yeast infection (candida)",
+            "Sahi antifungal ke liye doctor se milein"
+          ],
+          [
+            "Patla, bhoora ya safed, machhli jaisi gandh, halki khujli",
+            "Bacterial vaginosis",
+            "Doctor se milein. Antibiotic chahiye"
+          ],
+          [
+            "Peela-hara, jhaagdaar, badbu, khujli ya jalan",
+            "Trichomoniasis (yaun sanchaarit infection)",
+            "Doctor se milein. Partner ka bhi ilaaj chahiye"
+          ],
+          [
+            "Peela ya peep jaisa, pet ke neeche dard ya peshab mein dard ke saath",
+            "Cervix ka infection, jaise chlamydia ya gonorrhoea",
+            "Jaldi doctor se milein"
+          ],
+          [
+            "Khoon ke dhabbe wala, bhoora, ya sambandh ke baad khoon",
+            "Jaanch zaroori, cervix sahit",
+            "Jaldi doctor se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kab Zyada Discharge Normal Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ovulation ke aas-paas,** agle period se lagbhag 10 se 16 din pehle, jab woh saaf aur khinchne wala ho jaata hai",
+          "**Period se pehle** aur cycle ke shuruaati dinon mein",
+          "**Pregnancy mein,** hormone ke karan badh jaata hai",
+          "**Yaun uttejana** aur sambandh ke baad",
+          "**Ladkiyon mein pehle period se pehle,** aam taur par menarche se 1 se 2 saal pehle",
+          "**Hormonal goli ya IUD par,** jisse matra badal sakti hai",
+          "**Tanaav aur thakaan mein,** jisse bina infection ke santulan thoda badal sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Safai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sirf bahar se dhoyein** saade paani ya halke, bina khushboo wale wash se din mein ek ya do baar",
+          "**Douche na karein** aur yoni ke andar sabun, antiseptic, jadi-booti ya cream na daalein. Isse achhe bacteria bigad jaate hain",
+          "**Sooti underwear pahnein** aur roz badlein. Use poori tarah sukhayein, ho sake to dhoop mein",
+          "**Toilet ke baad aage se peeche** ki taraf poochhein",
+          "**Pad har 4 se 6 ghante mein badlein** aur khushboo wale pad, spray aur wipes se bachein",
+          "**Lambe samay tak tight, synthetic kapde** na pahnein, aur geele ya pasine wale kapde badlein",
+          "**Diabetes ho to sugar control mein rakhein,** kyunki zyada sugar se yeast infection aam ho jaata hai",
+          "**Baar-baar khud anti-fungal cream na lagayein.** Galat ilaaj asli nidaan mein deri kar sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Safed paani matlab kamzori.\"",
+            "Aisa nahi hai. Normal discharge kamzori ya khoon ki kami ka sanket nahi"
+          ],
+          [
+            "\"Yeh sharir ki garmi ya kuch khaane se hota hai.\"",
+            "Khaana aur garmi iska kaaran nahi. Hormone, infection aur safai karan hain"
+          ],
+          [
+            "\"Andar sabun se dhone se saaf rehta hai.\"",
+            "Isse achhe bacteria hat jaate hain aur infection ho sakta hai"
+          ],
+          [
+            "\"Har discharge ke liye tonic ya goli chahiye.\"",
+            "Normal discharge ko ilaaj nahi chahiye. Infection ko sahi dawai chahiye"
+          ],
+          [
+            "\"Sirf shaadi-shuda mahilaon ko infection hota hai.\"",
+            "Yeast infection aur bacterial vaginosis kisi bhi umar mein, bina sambandh ke bhi ho sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Saaf ya safed, gandh, khujli ya dard nahi",
+            "Ilaaj nahi. Achhi safai rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Khujli, jalan, buri gandh, rang badalna, period ke beech ya sambandh ke baad khoon, pregnancy mein badalta discharge, puberty se pehle ladki mein discharge, ya baar-baar lautne wali samasya",
+            "Gynaecologist se milein. Swab ya doosri jaanch ho sakti hai"
+          ],
+          [
+            "🔴 Turant",
+            "Bukhar ke saath pet ke neeche tez dard, bahut zyada khoon, delivery ya abortion ke baad bukhar ke saath badbudar discharge, ya tampon ya kapda andar rah jaane ka shak",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Discharge ka **rang, gandh, matra aur motapan**, aur **kab se**",
+          "**Khujli, jalan,** peshab ya sambandh mein dard",
+          "**Aakhri period ki tareekh,** aur pregnancy ki koi sambhavna",
+          "**Istemaal ki dawaiyan,** creams, antibiotic aur hormonal goliyan sahit",
+          "**Diabetes, naya partner ya bina suraksha ke sambandh,** jinse tay hota hai ki kaun si jaanch chahiye"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gynaecologist se chhoti **online consultation** aapke lakshan dekh sakti hai, bata sakti hai ki test ya ilaaj chahiye ya nahi, aur nijee taur par sawaalon ke jawab de sakti hai. (Hamare irregular period, PCOS, STI ke lakshan aur surakshit sambandh, cervical cancer screening, aur heavy period par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ACOG patient guidance on vaginal infections, CDC STI treatment guidelines on vaginal discharge, NCBI Bookshelf on vaginitis, Cleveland Clinic on normal discharge) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe gynaecologist se baat karein",
+        "text": "Discharge ka rang ya gandh alag hai? Ghar baithe gynaecologist se nijee taur par online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "late-or-missed-period-negative-pregnancy-test-causes-what-to-do-guide",
+    "title": "Late or Missed Period but a Negative Pregnancy Test: Causes and What to Do",
+    "description": "Period late but pregnancy test negative? Common causes, when to retest, why period-inducing tablets are unsafe, and when to see a doctor.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "📅",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A late period causes worry, whether you are hoping for a pregnancy or hoping you are not pregnant. A **negative test does not always settle it**, and a **late period is not always pregnancy**. This guide explains **what counts as late**, **why a test can be negative**, **the common causes of a late period**, **why period-inducing tablets are unsafe**, and **when to see a gynaecologist**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Most cycles last **21 to 35 days**, and a few days of variation is normal. A period is usually called **late once it is more than a week past the expected date**. A home test can be **negative if taken too early or with dilute urine**, so **retest with first-morning urine after 3 to 7 days**. If the test stays negative, common causes are **stress, weight change, hard exercise, PCOS, thyroid problems, breastfeeding, perimenopause, and some medicines**. **Do not take tablets to bring on a period** before pregnancy is ruled out, and never buy abortion pills without a doctor. **Missing 3 periods in a row** needs a check-up. **Severe one-sided belly pain, bleeding, shoulder-tip pain or fainting with a missed period** needs medical help now, because it may be an ectopic pregnancy."
+      },
+      {
+        "type": "heading",
+        "text": "Why a Pregnancy Test Can Be Negative"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Reason",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Tested too early",
+            "The pregnancy hormone (hCG) may not yet be high enough",
+            "Retest after 3 to 7 days, or a week after the missed date"
+          ],
+          [
+            "Dilute urine",
+            "Too much water makes the hormone weak in the sample",
+            "Use first-morning urine"
+          ],
+          [
+            "Ovulation came late",
+            "Pregnancy may be less advanced than you think",
+            "Retest later. Cycles can shift"
+          ],
+          [
+            "Faulty or expired kit",
+            "Test did not work",
+            "Check the date and follow the steps, or repeat with another brand"
+          ],
+          [
+            "Not pregnant",
+            "The delay has another cause",
+            "See the list of causes below"
+          ],
+          [
+            "Blood test (beta hCG)",
+            "Detects pregnancy earlier and more accurately",
+            "Ask your doctor if the doubt remains"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes of a Late Period"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Clues",
+          "Next step"
+        ],
+        "rows": [
+          [
+            "Stress, travel, poor sleep",
+            "A recent big change or worry",
+            "Often settles once routine returns"
+          ],
+          [
+            "Weight loss or gain, crash diets, hard exercise",
+            "Large change in weight or training",
+            "Gradual changes in diet and training"
+          ],
+          [
+            "PCOS",
+            "Irregular cycles for months, acne, extra hair, weight gain",
+            "See a gynaecologist for tests and plan"
+          ],
+          [
+            "Thyroid problems",
+            "Tiredness, weight change, hair fall, feeling cold or hot",
+            "Thyroid blood test"
+          ],
+          [
+            "Breastfeeding",
+            "Baby under 6 to 12 months",
+            "Periods can stay away. Pregnancy is still possible"
+          ],
+          [
+            "Nearing menopause",
+            "Age 40 or more, hot flushes, cycles changing",
+            "Discuss with your doctor"
+          ],
+          [
+            "Medicines",
+            "Emergency pills, hormonal pills, some mental health medicines",
+            "Tell your doctor"
+          ],
+          [
+            "High prolactin or other hormones",
+            "Milk-like discharge from breasts, headaches",
+            "Blood test and doctor review"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Do Now"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Count the days** from the first day of your last period and note your usual cycle length",
+          "**Take a test** with first-morning urine if you are 5 or more days late, or earlier if you are sure",
+          "**If negative and still no period,** retest after 3 to 7 days",
+          "**Look after yourself:** sleep, regular meals, gentle exercise, and manage stress",
+          "**See a doctor** if you are more than 2 weeks late with repeated negative tests, or in the situations listed below"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Period-Inducing Tablets: A Warning"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do not take \"periods ki goli\"** or hormone tablets to force a period before pregnancy is excluded. They can harm a pregnancy and are not a cure for the cause",
+          "**Never buy abortion pills from a chemist or online without a doctor.** Taking them with the wrong dates or an ectopic pregnancy can cause severe bleeding and be life-threatening",
+          "**Medical termination of pregnancy is legal in India** through registered doctors and centres, within the legal limits. Ask a gynaecologist in private",
+          "**Emergency contraceptive pills** can delay the next period by a few days. A period more than a week late after taking one needs a pregnancy test"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"If the test is negative, I cannot be pregnant.\"",
+            "An early test can be wrong. Retest after a few days"
+          ],
+          [
+            "\"A late period always means pregnancy.\"",
+            "Stress, PCOS, thyroid and many other things can delay it"
+          ],
+          [
+            "\"Papaya, ajwain or jaggery will bring on the period.\"",
+            "There is no proof. They can delay the right care, and some are unsafe in pregnancy"
+          ],
+          [
+            "\"Breastfeeding means I cannot get pregnant.\"",
+            "It lowers the chance but does not guarantee protection"
+          ],
+          [
+            "\"An irregular cycle is normal for a lifetime.\"",
+            "Occasional changes are normal. Months of irregular cycles need a check"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "One late period after stress or travel, a negative test, no other symptoms",
+            "Retest after a few days, rest, and watch the next cycle"
+          ],
+          [
+            "🟡 Book a consultation",
+            "More than 2 weeks late with negative tests, 3 missed periods, cycles shorter than 21 or longer than 35 days, acne and excess hair, milk-like discharge, weight changes, or trying for a baby",
+            "See a gynaecologist for tests"
+          ],
+          [
+            "🔴 Urgent",
+            "Pain on one side of the belly, bleeding with a positive test or missed period, shoulder-tip pain, fainting, or very heavy bleeding",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a gynaecologist can look at your cycle history, advise whether a blood test or ultrasound is needed, and answer your questions in private. (See our guides on irregular periods, PCOS, pregnancy tests, implantation bleeding, and the ovulation calculator tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ACOG guidance on menstrual cycles and amenorrhoea, NHS guidance on late periods and pregnancy tests, Indian Medical Termination of Pregnancy Act). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a gynaecologist from home",
+        "text": "Late period and not sure why? Consult a gynaecologist online from home, in private."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Period late hone par chinta hoti hai, chahe aap pregnancy chahti hon ya na chahti hon. **Negative test se hamesha baat saaf nahi hoti**, aur **late period hamesha pregnancy nahi hota**. Is guide mein hai **late kise kehte hain**, **test negative kyun ho sakta hai**, **late period ke aam kaaran**, **period laane wali goliyan asurakshit kyun hain**, aur **gynaecologist se kab milein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Zyadaatar cycle **21 se 35 din** ke hote hain, aur kuch din ka antar normal hai. Period aam taur par **tab late kehlata hai jab woh umeed ki tareekh se ek hafte se zyada ho jaye**. Home test **bahut jaldi ya patle peshab se karne par negative** aa sakta hai, isliye **3 se 7 din baad subah ke pehle peshab se dobara karein**. Test negative hi rahe to aam kaaran hain **tanaav, wazan mein badlav, tez exercise, PCOS, thyroid ki samasya, doodh pilana, perimenopause aur kuch dawaiyan**. **Pregnancy ko nakaarne se pehle period laane ki goli na lein**, aur doctor ke bina abortion ki goliyan kabhi na kharidein. **Lagatar 3 period miss hone par** check-up zaroori hai. **Period miss hone ke saath pet ke ek taraf tez dard, khoon, kandhe ke upar dard ya behoshi** ho to abhi medical madad lein, kyunki yeh ectopic pregnancy ho sakti hai."
+      },
+      {
+        "type": "heading",
+        "text": "Pregnancy Test Negative Kyun Ho Sakta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Iska matlab",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Bahut jaldi test kiya",
+            "Pregnancy hormone (hCG) abhi kaafi nahi badha ho sakta",
+            "3 se 7 din baad, ya miss hui tareekh ke ek hafte baad dobara karein"
+          ],
+          [
+            "Patla peshab",
+            "Zyada paani se sample mein hormone kamzor ho jaata hai",
+            "Subah ka pehla peshab lein"
+          ],
+          [
+            "Ovulation der se hua",
+            "Pregnancy aapke soch se kam badhi ho sakti hai",
+            "Baad mein dobara karein. Cycle khisak sakte hain"
+          ],
+          [
+            "Kharab ya expire kit",
+            "Test kaam nahi kiya",
+            "Date dekhein aur steps follow karein, ya doosre brand se dohrayein"
+          ],
+          [
+            "Pregnant nahi hain",
+            "Deri ka doosra kaaran hai",
+            "Neeche ke kaaranon ki list dekhein"
+          ],
+          [
+            "Blood test (beta hCG)",
+            "Pregnancy jaldi aur zyada sahi pakadta hai",
+            "Shak rahe to doctor se poochhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Late Period Ke Aam Kaaran"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Sanket",
+          "Agla kadam"
+        ],
+        "rows": [
+          [
+            "Tanaav, safar, kam neend",
+            "Haal ka bada badlav ya chinta",
+            "Routine wapas aane par aksar theek ho jaata hai"
+          ],
+          [
+            "Wazan ghatna ya badhna, crash diet, tez exercise",
+            "Wazan ya training mein bada badlav",
+            "Khaan-paan aur training mein dheere badlav"
+          ],
+          [
+            "PCOS",
+            "Mahino se anaiyamit cycle, muhaase, zyada baal, wazan badhna",
+            "Jaanch aur plan ke liye gynaecologist se milein"
+          ],
+          [
+            "Thyroid ki samasya",
+            "Thakaan, wazan mein badlav, baal jhadna, thand ya garmi lagna",
+            "Thyroid blood test"
+          ],
+          [
+            "Doodh pilana",
+            "Baby 6 se 12 mahine se chhota",
+            "Period na aana aam hai. Phir bhi pregnancy sambhav hai"
+          ],
+          [
+            "Menopause ke kareeb",
+            "40 ya zyada umar, garmi ki lahar, cycle badalna",
+            "Doctor se baat karein"
+          ],
+          [
+            "Dawaiyan",
+            "Emergency goli, hormonal goliyan, kuch mansik rog ki dawaiyan",
+            "Doctor ko batayein"
+          ],
+          [
+            "Zyada prolactin ya doosre hormone",
+            "Stan se doodh jaisa discharge, sir dard",
+            "Blood test aur doctor ki samiksha"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Abhi Kya Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Din ginein:** pichhle period ke pehle din se, aur apne aam cycle ki lambai note karein",
+          "**5 ya zyada din late hone par** subah ke pehle peshab se test karein, ya jaldi agar pakka ho",
+          "**Negative aur period abhi bhi nahi** to 3 se 7 din baad dobara karein",
+          "**Apna khayal rakhein:** neend, niyamit khaana, halki exercise, aur tanaav sambhalein",
+          "**Doctor se milein** agar 2 hafte se zyada late hain aur baar-baar negative test hain, ya neeche likhi sthitiyon mein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Period Laane Wali Goliyan: Chetavani"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**\"Periods ki goli\" ya hormone goliyan na lein** jab tak pregnancy na nakaari jaye. Yeh pregnancy ko nuksaan pahunchaa sakti hain aur wajah ka ilaaj nahi hain",
+          "**Doctor ke bina chemist ya online se abortion ki goliyan kabhi na kharidein.** Galat tareekh ya ectopic pregnancy mein inse bahut khoon behna aur jaan ka khatra ho sakta hai",
+          "**India mein medical termination of pregnancy kanooni hai,** registered doctors aur kendron ke through, kanooni seema ke andar. Gynaecologist se nijee taur par poochhein",
+          "**Emergency garbhnirodhak goli** agle period ko kuch din tak taal sakti hai. Goli ke baad period ek hafte se zyada late ho to pregnancy test karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Test negative hai to main pregnant nahi ho sakti.\"",
+            "Jaldi kiya test galat ho sakta hai. Kuch din baad dobara karein"
+          ],
+          [
+            "\"Period late matlab pregnancy.\"",
+            "Tanaav, PCOS, thyroid aur kai cheezein ise taal sakti hain"
+          ],
+          [
+            "\"Kachcha papita, ajwain ya gud se period aa jata hai.\"",
+            "Iska koi saboot nahi. Yeh sahi dekhbhal mein deri kar sakte hain, aur kuch pregnancy mein asurakshit hain"
+          ],
+          [
+            "\"Doodh pilane se main pregnant nahi ho sakti.\"",
+            "Mauka kam hota hai par suraksha ki guarantee nahi"
+          ],
+          [
+            "\"Anaiyamit cycle zindagi bhar normal hota hai.\"",
+            "Kabhi-kabhi ka badlav normal hai. Mahino ke anaiyamit cycle ki jaanch zaroori hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Tanaav ya safar ke baad ek late period, negative test, aur koi lakshan nahi",
+            "Kuch din baad dobara test karein, aaram karein, aur agle cycle par nazar rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Negative test ke saath 2 hafte se zyada late, 3 period miss, 21 se kam ya 35 din se zyada ke cycle, muhaase aur zyada baal, doodh jaisa discharge, wazan badlav, ya baby ki koshish",
+            "Jaanch ke liye gynaecologist se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Pet ke ek taraf dard, positive test ya period miss ke saath khoon, kandhe ke upar dard, behoshi, ya bahut zyada khoon",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gynaecologist se chhoti **online consultation** aapka cycle history dekh sakti hai, bata sakti hai ki blood test ya ultrasound chahiye ya nahi, aur nijee taur par aapke sawaalon ke jawab de sakti hai. (Hamare irregular period, PCOS, pregnancy test, implantation bleeding, aur ovulation calculator tool par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ACOG guidance on menstrual cycles and amenorrhoea, NHS guidance on late periods and pregnancy tests, Indian Medical Termination of Pregnancy Act) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe gynaecologist se baat karein",
+        "text": "Period late hai aur wajah pata nahi? Ghar baithe gynaecologist se nijee taur par online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "male-fertility-sperm-count-semen-analysis-how-to-improve-guide",
+    "title": "Male Fertility: Sperm Count, Semen Analysis and How to Improve It",
+    "description": "Trying for a baby? What a normal semen report looks like (WHO limits), what lowers sperm count, habits that help, myths to ignore, and when a man should get tested.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🧬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "When a couple struggles to conceive, the burden often falls on the woman, but **male factors play a part in about half of couples with fertility problems**. A simple semen test can answer a lot, yet many men delay it out of embarrassment. This guide explains **when to get tested**, **what a semen report shows**, **what can lower sperm quality**, **habits that help**, and **myths to ignore**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Doctors usually advise tests after **12 months of regular unprotected sex without pregnancy**, or **6 months if the woman is 35 or older**, or earlier if there is a known problem. The **semen analysis** is a simple, private test done after 2 to 5 days without ejaculation. The WHO's lower reference limits are **volume 1.4 mL, 16 million sperm per mL, 39 million in total, 42% total motility, 30% progressive motility and 4% normal shape**. These are **lower limits seen in men whose partners conceived**, not pass or fail scores, and one abnormal result should be **repeated**. **Smoking, alcohol, steroids and testosterone, obesity and heat** harm sperm, and most of these are fixable. **Sudden testicle pain or swelling** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "What a Semen Report Shows"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Measure",
+          "WHO lower limit",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Volume",
+            "1.4 mL or more",
+            "Very low volume can point to a blockage or hormone issue"
+          ],
+          [
+            "Sperm concentration",
+            "16 million per mL or more",
+            "Number of sperm in each mL"
+          ],
+          [
+            "Total sperm count",
+            "39 million per ejaculate or more",
+            "Concentration times volume"
+          ],
+          [
+            "Total motility",
+            "42% or more",
+            "Share of sperm that move"
+          ],
+          [
+            "Progressive motility",
+            "30% or more",
+            "Share that swim forward well"
+          ],
+          [
+            "Normal shape (morphology)",
+            "4% or more",
+            "Many sperm look abnormal even in fertile men"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How the Test Is Done"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Abstain from ejaculation for 2 to 5 days** before the test",
+          "**Collect the sample by masturbation** into the sterile container from the lab, and do not use lubricants, saliva or a regular condom",
+          "**Deliver it within about 30 to 60 minutes,** kept at body temperature, or collect at the lab",
+          "**A repeat test after 2 to 3 months** is often advised if the first is abnormal, since results change from sample to sample",
+          "**Take the report to a doctor** who can read it alongside your history and your partner's tests"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Can Lower Sperm Quality"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "How it affects sperm",
+          "Fixable?"
+        ],
+        "rows": [
+          [
+            "Smoking, vaping, hookah, tobacco",
+            "Lower count and movement, more damaged DNA",
+            "Yes, by quitting"
+          ],
+          [
+            "Heavy alcohol",
+            "Lowers testosterone and sperm quality",
+            "Yes"
+          ],
+          [
+            "Anabolic steroids and testosterone",
+            "Switch off the body's own sperm production, sometimes for months",
+            "Often recovers after stopping, but can take long"
+          ],
+          [
+            "Obesity and poor fitness",
+            "Hormone imbalance and lower counts",
+            "Often improves with weight loss"
+          ],
+          [
+            "Varicocele (enlarged scrotal veins)",
+            "Raises testicle temperature",
+            "A doctor can treat it if needed"
+          ],
+          [
+            "Infections and past mumps",
+            "Can damage testicles or block the tubes",
+            "Depends on the cause"
+          ],
+          [
+            "Heat (hot tubs, long laptop use on the lap, very hot work)",
+            "Raise testicular temperature",
+            "Yes, by reducing exposure"
+          ],
+          [
+            "Some medicines and chemicals",
+            "Can lower sperm",
+            "Ask your doctor before changing medicines"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Habits That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stop tobacco and vaping,** and cut alcohol right down",
+          "**Avoid steroids, testosterone and \"mass gainer\" products** unless a doctor prescribes them",
+          "**Reach a healthy weight** with walking, strength training and a balanced diet",
+          "**Sleep 7 to 8 hours** and manage stress",
+          "**Eat well:** vegetables, fruit, nuts, dal, eggs, fish or paneer, and less fried and processed food",
+          "**Keep the groin cool:** loose clothes, avoid hot baths and keep the laptop on a desk",
+          "**Time sex around the fertile window,** every 2 to 3 days across the cycle works well",
+          "**Do not rely on \"sperm booster\" capsules.** Evidence for most supplements is weak, and some products are unsafe"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Fertility problems are always the woman's problem.\"",
+            "Male factors are involved in about half of couples with difficulty"
+          ],
+          [
+            "\"Masturbation or frequent sex lowers sperm count permanently.\"",
+            "Normal activity does not cause lasting harm. Very long gaps are not better either"
+          ],
+          [
+            "\"A low count means I can never be a father.\"",
+            "Many men with low counts still conceive, and treatments exist"
+          ],
+          [
+            "\"Tight underwear is the main cause.\"",
+            "The evidence is weak. Smoking, steroids, weight and varicocele matter more"
+          ],
+          [
+            "\"One report decides everything.\"",
+            "Semen results vary. A repeat test is usual"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Trying for less than 12 months, healthy, partner under 35",
+            "Healthy habits and well-timed sex. Wait before testing"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Trying for 12 months or more (or 6 if the woman is 35 or older), a past testicle problem, mumps, surgery or chemotherapy, erectile or ejaculation problems, steroid use, or one abnormal semen report",
+            "See a doctor. Both partners should be checked together"
+          ],
+          [
+            "🔴 Urgent",
+            "Sudden severe testicle pain, swelling with fever, or a painful lump",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can explain your semen report in private, check for causes, and plan the next step with your partner's gynaecologist. (See our guides on low testosterone, erectile dysfunction, quitting smoking, gym supplements and steroids, and the ovulation calculator tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO laboratory manual for the examination of human semen, 6th edition (2021), NICE fertility guidance, PubMed reviews on lifestyle and male fertility). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Trying for a baby or worried about a semen report? Consult a general physician online from home, in private."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jab koi couple garbhdharan mein dikkat jhelta hai, to aksar zimmedari mahila par daal di jaati hai, par **fertility ki samasya waale lagbhag aadhe couples mein purush ke kaaran bhi hote hain**. Ek saral semen test bahut kuch bata sakta hai, phir bhi kai purush sharm ke karan ise taalte hain. Is guide mein hai **test kab karwayein**, **semen report kya dikhati hai**, **sperm ki quality kya ghata sakta hai**, **madad karne wali aadatein**, aur **jin myth ko andekha karein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Doctor aam taur par **12 mahine niyamit bina suraksha ke sambandh ke baad bhi pregnancy na hone par** jaanch ki salah dete hain, ya **mahila 35 ya zyada ki ho to 6 mahine**, ya pehle agar koi gyaat samasya ho. **Semen analysis** ek saral, nijee test hai jo 2 se 5 din ejaculation na karne ke baad hota hai. WHO ki lower reference limits hain **matra 1.4 mL, 16 million sperm prati mL, kul 39 million, 42% total motility, 30% progressive motility aur 4% normal aakar**. Yeh un purushon mein dikhne wali **nichli seemayein hain jinki partner ko pregnancy hui**, pass ya fail ke ank nahi, aur ek abnormal result ko **dohrana** chahiye. **Dhoomrapaan, sharab, steroid aur testosterone, motapa aur garmi** sperm ko nuksaan pahunchate hain, aur inmein zyadaatar sudhaare ja sakte hain. **Achanak testicle mein tez dard ya sujan** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Semen Report Kya Dikhati Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Naap",
+          "WHO ki nichli seema",
+          "Iska matlab"
+        ],
+        "rows": [
+          [
+            "Matra (volume)",
+            "1.4 mL ya zyada",
+            "Bahut kam matra rukawat ya hormone ki samasya dikha sakti hai"
+          ],
+          [
+            "Sperm concentration",
+            "16 million prati mL ya zyada",
+            "Har mL mein sperm ki sankhya"
+          ],
+          [
+            "Kul sperm count",
+            "39 million prati ejaculate ya zyada",
+            "Concentration ko matra se guna"
+          ],
+          [
+            "Total motility",
+            "42% ya zyada",
+            "Hilne wale sperm ka hissa"
+          ],
+          [
+            "Progressive motility",
+            "30% ya zyada",
+            "Aage achhi tarah tairne wale sperm ka hissa"
+          ],
+          [
+            "Normal aakar (morphology)",
+            "4% ya zyada",
+            "Fertile purushon mein bhi bahut sperm ka aakar alag dikhta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Test Kaise Hota Hai"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Test se pehle 2 se 5 din ejaculation na karein**",
+          "**Lab ke steril dabbe mein masturbation se sample lein,** aur lubricant, thook ya aam condom ka istemaal na karein",
+          "**Lagbhag 30 se 60 minute ke andar pahunchayein,** sharir ke taapmaan par rakhkar, ya lab mein hi sample lein",
+          "**Pehla result abnormal ho to 2 se 3 mahine baad dobara test** aksar kaha jaata hai, kyunki nateeje alag-alag sample mein badalte hain",
+          "**Report doctor ko dikhayein** jo aapki history aur partner ke tests ke saath padh sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sperm Ki Quality Kya Ghata Sakta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Sperm par asar",
+          "Kya sudhar sakta hai?"
+        ],
+        "rows": [
+          [
+            "Dhoomrapaan, vaping, hookah, tambaku",
+            "Kam count aur gati, zyada kharab DNA",
+            "Haan, chhodne se"
+          ],
+          [
+            "Zyada sharab",
+            "Testosterone aur sperm quality kam karti hai",
+            "Haan"
+          ],
+          [
+            "Anabolic steroid aur testosterone",
+            "Sharir ka apna sperm banana band kar dete hain, kabhi mahino ke liye",
+            "Rukne ke baad aksar theek hota hai, par der lag sakti hai"
+          ],
+          [
+            "Motapa aur kam fitness",
+            "Hormone ka asantulan aur kam count",
+            "Wazan ghatane se aksar sudhar"
+          ],
+          [
+            "Varicocele (scrotum ki naso ka phoolna)",
+            "Testicle ka taapmaan badhata hai",
+            "Zaroorat ho to doctor ilaaj kar sakte hain"
+          ],
+          [
+            "Infection aur pehle ka mumps",
+            "Testicle ko nuksaan ya nalikaon mein rukawat",
+            "Kaaran par nirbhar"
+          ],
+          [
+            "Garmi (hot tub, goad mein laptop, bahut garam kaam)",
+            "Testicle ka taapmaan badhati hai",
+            "Haan, kam sampark se"
+          ],
+          [
+            "Kuch dawaiyan aur rasayan",
+            "Sperm kam kar sakte hain",
+            "Dawai badalne se pehle doctor se poochhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Karne Wali Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tambaku aur vaping band karein,** aur sharab bahut kam karein",
+          "**Steroid, testosterone aur \"mass gainer\" products se bachein** jab tak doctor na likhe",
+          "**Swasth wazan paayein** walk, strength training aur santulit khaan-paan se",
+          "**7 se 8 ghante neend lein** aur tanaav sambhalein",
+          "**Achha khaayein:** sabzi, phal, dry fruits, dal, ande, machhli ya paneer, aur kam tala aur processed khaana",
+          "**Jaanghon ko thanda rakhein:** dheele kapde, garam paani ke tub se bachein aur laptop mez par rakhein",
+          "**Fertile window ke aas-paas sambandh rakhein,** cycle bhar mein har 2 se 3 din par karna achha rehta hai",
+          "**\"Sperm booster\" capsule par nirbhar na karein.** Zyadaatar supplement ke saboot kamzor hain, aur kuch products asurakshit hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Fertility ki samasya hamesha mahila ki hoti hai.\"",
+            "Dikkat wale lagbhag aadhe couples mein purush ke kaaran bhi hote hain"
+          ],
+          [
+            "\"Masturbation ya zyada sambandh se sperm count hamesha ke liye kam ho jaata hai.\"",
+            "Saamanya gatividhi se sthayi nuksaan nahi hota. Bahut lambe gap bhi behtar nahi hote"
+          ],
+          [
+            "\"Kam count matlab main kabhi pita nahi ban sakta.\"",
+            "Kam count wale kai purush phir bhi garbhdharan karate hain, aur ilaaj upalabdh hain"
+          ],
+          [
+            "\"Tight underwear sabse bada kaaran hai.\"",
+            "Saboot kamzor hain. Dhoomrapaan, steroid, wazan aur varicocele zyada mayne rakhte hain"
+          ],
+          [
+            "\"Ek report sab tay kar deti hai.\"",
+            "Semen ke nateeje badalte hain. Dobara test aam hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "12 mahine se kam se koshish, swasth, partner 35 se kam",
+            "Swasth aadatein aur sahi samay par sambandh. Test se pehle intezaar karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "12 mahine ya zyada se koshish (ya mahila 35 ya zyada ho to 6), testicle ki purani samasya, mumps, surgery ya chemotherapy, erectile ya ejaculation ki samasya, steroid istemaal, ya ek abnormal semen report",
+            "Doctor se milein. Dono partner ki jaanch saath honi chahiye"
+          ],
+          [
+            "🔴 Turant",
+            "Achanak testicle mein tez dard, bukhar ke saath sujan, ya dardnaak gaanth",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** nijee taur par aapki semen report samjha sakti hai, kaaran dekh sakti hai, aur partner ke gynaecologist ke saath agla kadam tay kar sakti hai. (Hamare low testosterone, erectile dysfunction, smoking chhodne, gym supplement aur steroid, aur ovulation calculator tool par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO laboratory manual for the examination of human semen, 6th edition (2021), NICE fertility guidance, PubMed reviews on lifestyle and male fertility) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Baby ki koshish kar rahe hain ya semen report ki chinta hai? Ghar baithe general physician se nijee taur par online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "stomach-pain-location-guide-what-your-belly-pain-could-mean",
+    "title": "Stomach Pain: What the Location of Your Belly Pain Could Mean",
+    "description": "Upper, lower, left, right or around the navel: a simple guide to what belly pain in each spot may mean, home care, and the warning signs that need urgent help.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🤢",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Pet mein dard hai\" is one of the commonest reasons people see a doctor or search online. Belly pain can come from the stomach, gut, liver, gallbladder, kidneys, bladder, womb or even the heart, so **where it hurts is a useful clue**. This guide explains **what pain in each area may mean**, **what you can do at home**, and **the warning signs that need a doctor or hospital at once**. It is a guide, not a diagnosis."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Most stomach aches are caused by **gas, indigestion, constipation, a stomach bug or period cramps** and settle in a day or two. **Pain high in the middle** often means acidity or gastritis. **Right upper pain** can come from the gallbladder or liver. **Lower right pain that starts around the navel and moves** can be **appendicitis**. **Lower pain with burning on passing urine** suggests a urine infection. **A woman with a missed period and one-sided pain** may have an ectopic pregnancy. **Severe or worsening pain, a hard tender belly, fever, repeated vomiting, blood in vomit or stool, black stools, yellow eyes, pain with chest pressure or sweating, or being unable to pass gas or stool** needs a hospital now."
+      },
+      {
+        "type": "heading",
+        "text": "Where It Hurts and What It May Mean"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Area of pain",
+          "Possible causes",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Upper middle (below the breastbone)",
+            "Acidity, gastritis, ulcer, reflux. Rarely a heart problem or pancreatitis",
+            "Burning, worse on an empty stomach or after spicy food. Chest pressure with sweating is an emergency"
+          ],
+          [
+            "Upper right",
+            "Gallstones or gallbladder inflammation, hepatitis, liver or bowel problems",
+            "Pain after fatty meals, sometimes with yellow eyes or fever"
+          ],
+          [
+            "Upper left",
+            "Gastritis, gas, spleen or pancreas problems",
+            "Severe pain with vomiting needs a check"
+          ],
+          [
+            "Around the navel",
+            "Early appendicitis, stomach bug, gas, worm infection",
+            "If it moves to the lower right, think appendix"
+          ],
+          [
+            "Lower right",
+            "Appendicitis, ovarian cyst, hernia, kidney stone, urine infection",
+            "Constant, increasing pain with fever and vomiting is urgent"
+          ],
+          [
+            "Lower left",
+            "Constipation, diverticulitis, ovarian cyst, urine infection",
+            "Check bowel habits and fever"
+          ],
+          [
+            "Lower middle (below the navel)",
+            "Urine infection, period cramps, bladder, womb or pregnancy problem",
+            "Burning urine or missed period are clues"
+          ],
+          [
+            "Back and side, spreading to the groin",
+            "Kidney stone or infection",
+            "Severe waves of pain and blood in urine"
+          ],
+          [
+            "All over the belly",
+            "Stomach infection, food poisoning, constipation, gas",
+            "A rigid, very tender belly needs urgent care"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What You Can Do at Home (Mild Pain)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Rest and sip fluids,** ORS, water or clear soups, especially if you have loose stools or vomiting",
+          "**Eat light and bland,** such as khichdi, banana, rice with curd, or toast, and avoid oily, spicy food and alcohol until better",
+          "**Use a warm pack** on the belly for cramps or gas",
+          "**Walk gently** after eating for gas and constipation",
+          "**Avoid painkillers like ibuprofen or diclofenac,** which can irritate the stomach. Paracetamol is safer for mild pain",
+          "**Do not take strong laxatives** or antibiotics on your own",
+          "**Check again in 24 hours.** If pain is getting worse, see a doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes and Quick Clues"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Clues",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Acidity or gastritis",
+            "Burning upper belly, sour taste, worse on empty stomach",
+            "Smaller meals, avoid triggers, see a doctor if frequent"
+          ],
+          [
+            "Gas and bloating",
+            "Cramping and relief after passing gas",
+            "Walking, light food, avoid fizzy drinks"
+          ],
+          [
+            "Constipation",
+            "Hard stools, straining, cramps in the lower left",
+            "Fluids, fibre, regular toilet time"
+          ],
+          [
+            "Stomach bug or food poisoning",
+            "Loose stools, vomiting, sometimes fever",
+            "ORS, rest, see a doctor if severe"
+          ],
+          [
+            "Period cramps",
+            "Lower belly pain before or during periods",
+            "Heat, rest, light exercise"
+          ],
+          [
+            "Urine infection",
+            "Burning urine, frequent urge, lower pain",
+            "See a doctor for a test and antibiotics"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"All stomach pain is gas.\"",
+            "Gas is common, but appendix, gallbladder and kidney problems can look similar early on"
+          ],
+          [
+            "\"A strong painkiller will fix it and show I am fine.\"",
+            "It can hide a serious problem and irritate the stomach"
+          ],
+          [
+            "\"Right-sided pain is always the appendix.\"",
+            "Many things cause it. The pattern, fever and tenderness matter"
+          ],
+          [
+            "\"If I pass stool, I cannot have a serious problem.\"",
+            "Many emergencies, including appendicitis, can still allow a bowel movement"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild",
+            "Cramping or burning pain for a few hours to a day, improving, with no fever",
+            "Rest, fluids, light food, and watch"
+          ],
+          [
+            "🟡 See a doctor",
+            "Pain for more than 2 days, recurring pain after meals, weight loss, pain with burning urine, a missed period, loose stools for more than 3 days, or pain in children, older people or diabetics",
+            "Book a consultation. Tests may be needed"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe or worsening pain, hard belly, fever, repeated vomiting, blood in vomit or stool, black stools, yellow eyes or skin, chest pressure or sweating, inability to pass gas or stool, one-sided pain with a missed period, or pain after an injury",
+            "Go to a hospital emergency now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Where** the pain is and **whether it moves**",
+          "**When it started,** whether it is constant or in waves, and how bad (out of 10)",
+          "**What makes it better or worse:** food, passing stool, lying down",
+          "**Other symptoms:** fever, vomiting, loose or hard stools, burning urine, yellow eyes",
+          "**Your last period date** and any chance of pregnancy, plus medicines and painkillers you took"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help you work out whether your pain is mild or needs tests, and tell you if you should go to a hospital. (See our guides on acidity and heartburn, gastritis, gallstones, appendicitis, constipation, and diarrhoea and ORS.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS and Mayo Clinic guidance on abdominal pain, ACG and general medical references on acute abdomen warning signs, WHO ORS guidance). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Belly pain that will not go away? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Pet mein dard hai\" doctor ke paas jaane ya online khojne ke sabse aam kaaranon mein se ek hai. Pet ka dard pet, aant, liver, gallbladder, kidney, bladder, bachchedani ya dil se bhi aa sakta hai, isliye **dard kahan hai yeh ek upyogi sanket hai**. Is guide mein hai **har jagah ke dard ka kya matlab ho sakta hai**, **ghar par kya kar sakte hain**, aur **kaun se chetavani ke sanket matlab turant doctor ya aspataal**. Yeh ek guide hai, nidaan nahi."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Zyadaatar pet dard **gas, apach, kabz, pet ke infection ya period ke dard** se hote hain aur ek-do din mein theek ho jaate hain. **Beech mein upar ka dard** aksar acidity ya gastritis hota hai. **Daayein upar ka dard** gallbladder ya liver se aa sakta hai. **Naabhi se shuru hokar neeche daayein jaane wala dard** **appendicitis** ho sakta hai. **Peshab mein jalan ke saath neeche ka dard** peshab ke infection ka sanket hai. **Period miss hone ke saath ek taraf ka dard** ectopic pregnancy ho sakti hai. **Tez ya badhta dard, sakht dukhta pet, bukhar, baar-baar ulti, ulti ya potty mein khoon, kaali potty, peeli aankhein, seene mein dabav ya pasine ke saath dard, ya gas ya potty na nikal paana** ho to abhi aspataal jayein."
+      },
+      {
+        "type": "heading",
+        "text": "Dard Kahan Hai Aur Iska Kya Matlab Ho Sakta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Dard ki jagah",
+          "Sambhavit kaaran",
+          "Jaanne layak"
+        ],
+        "rows": [
+          [
+            "Beech mein upar (seene ki haddi ke neeche)",
+            "Acidity, gastritis, ulcer, reflux. Kabhi dil ki samasya ya pancreatitis",
+            "Jalan, khaali pet ya teekha khaane ke baad zyada. Pasine ke saath seene ka dabav emergency hai"
+          ],
+          [
+            "Daayein upar",
+            "Gallstone ya gallbladder ki sujan, hepatitis, liver ya aant ki samasya",
+            "Tele khaane ke baad dard, kabhi peeli aankhein ya bukhar ke saath"
+          ],
+          [
+            "Baayein upar",
+            "Gastritis, gas, spleen ya pancreas ki samasya",
+            "Ulti ke saath tez dard mein jaanch karwayein"
+          ],
+          [
+            "Naabhi ke aas-paas",
+            "Shuruaati appendicitis, pet ka infection, gas, keede ka infection",
+            "Agar neeche daayein khisak jaye to appendix ke bare mein sochein"
+          ],
+          [
+            "Neeche daayein",
+            "Appendicitis, ovary ki cyst, hernia, kidney stone, peshab ka infection",
+            "Bukhar aur ulti ke saath lagatar badhta dard turant dekhbhal maangta hai"
+          ],
+          [
+            "Neeche baayein",
+            "Kabz, diverticulitis, ovary ki cyst, peshab ka infection",
+            "Potty ki aadat aur bukhar dekhein"
+          ],
+          [
+            "Neeche beech mein (naabhi ke neeche)",
+            "Peshab ka infection, period ka dard, bladder, bachchedani ya pregnancy ki samasya",
+            "Peshab mein jalan ya period miss hona sanket hain"
+          ],
+          [
+            "Peeth aur baghal se jaanghon tak failta",
+            "Kidney stone ya infection",
+            "Lahron mein tez dard aur peshab mein khoon"
+          ],
+          [
+            "Poore pet mein",
+            "Pet ka infection, food poisoning, kabz, gas",
+            "Sakht, bahut dukhta pet turant dekhbhal maangta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Kya Karein (Halka Dard)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aaram karein aur fluids ke ghoont lein,** ORS, paani ya saaf soup, khaaskar patle dast ya ulti ho to",
+          "**Halka aur saada khaayein,** jaise khichdi, kela, dahi-chawal, ya toast, aur theek hone tak tela, teekha aur sharab na lein",
+          "**Pet par garam sek** karein, dard ya gas ke liye",
+          "**Gas aur kabz ke liye** khaane ke baad dheere chalein",
+          "**Ibuprofen ya diclofenac jaisi dard ki goli na lein,** jo pet ko chidha sakti hain. Halke dard ke liye paracetamol zyada surakshit hai",
+          "**Tez julaab ya antibiotic khud na lein**",
+          "**24 ghante baad dobara dekhein.** Dard badh raha ho to doctor se milein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Kaaran Aur Tez Sanket"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Sanket",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Acidity ya gastritis",
+            "Upar pet mein jalan, khatta swaad, khaali pet mein zyada",
+            "Chhote meals, trigger se bachein, baar-baar ho to doctor se milein"
+          ],
+          [
+            "Gas aur pet phoolna",
+            "Aithan aur gas nikalne ke baad aaram",
+            "Chalna, halka khaana, fizzy drinks se bachein"
+          ],
+          [
+            "Kabz",
+            "Sakht potty, zor lagana, neeche baayein aithan",
+            "Fluids, fibre, niyamit toilet samay"
+          ],
+          [
+            "Pet ka infection ya food poisoning",
+            "Patle dast, ulti, kabhi bukhar",
+            "ORS, aaram, gambhir ho to doctor se milein"
+          ],
+          [
+            "Period ka dard",
+            "Period se pehle ya dauran neeche pet mein dard",
+            "Sek, aaram, halki exercise"
+          ],
+          [
+            "Peshab ka infection",
+            "Peshab mein jalan, baar-baar jaane ki iccha, neeche dard",
+            "Test aur antibiotic ke liye doctor se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Pet ka har dard gas hota hai.\"",
+            "Gas aam hai, par appendix, gallbladder aur kidney ki samasya shuru mein milti-julti dikh sakti hain"
+          ],
+          [
+            "\"Tez dard ki goli se theek ho jaye to sab theek hai.\"",
+            "Yeh kisi gambhir samasya ko chhupa sakti hai aur pet ko chidha sakti hai"
+          ],
+          [
+            "\"Daayein taraf ka dard hamesha appendix hota hai.\"",
+            "Kai cheezein ise karti hain. Pattern, bukhar aur dukhna mayne rakhte hain"
+          ],
+          [
+            "\"Potty ho rahi hai to gambhir samasya nahi.\"",
+            "Appendicitis jaisi kai emergency mein bhi potty ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka",
+            "Kuch ghante se ek din ka aithan ya jalan wala dard, behtar ho raha, bukhar nahi",
+            "Aaram, fluids, halka khaana, aur nazar rakhein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "2 din se zyada dard, khaane ke baad baar-baar dard, wazan ghatna, peshab mein jalan ke saath dard, period miss, 3 din se zyada patle dast, ya bachchon, bujurgon ya diabetes wale mein dard",
+            "Consultation lein. Jaanch ki zaroorat ho sakti hai"
+          ],
+          [
+            "🔴 Turant",
+            "Tez ya badhta dard, sakht pet, bukhar, baar-baar ulti, ulti ya potty mein khoon, kaali potty, peeli aankhein ya twacha, seene mein dabav ya pasina, gas ya potty na nikal paana, period miss ke saath ek taraf dard, ya chot ke baad dard",
+            "Abhi aspataal ke emergency mein jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Dard **kahan** hai aur **kya woh khisakta hai**",
+          "**Kab shuru hua,** lagatar hai ya lahron mein, aur kitna tez (10 mein se)",
+          "**Kya behtar ya bura karta hai:** khaana, potty jaana, lette rehna",
+          "**Doosre lakshan:** bukhar, ulti, patli ya sakht potty, peshab mein jalan, peeli aankhein",
+          "**Aakhri period ki tareekh** aur pregnancy ki sambhavna, aur jo dawaiyan aur dard ki goliyan li hon"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapko samajhne mein madad kar sakti hai ki dard halka hai ya jaanch maangta hai, aur bata sakti hai ki aspataal jaana chahiye ya nahi. (Hamare acidity aur heartburn, gastritis, gallstones, appendicitis, kabz, aur dast aur ORS par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS and Mayo Clinic guidance on abdominal pain, ACG and general medical references on acute abdomen warning signs, WHO ORS guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pet ka dard theek nahi ho raha? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "premature-ejaculation-causes-myths-treatment-guide",
+    "title": "Premature Ejaculation: Causes, Myths and Treatments That Work",
+    "description": "Ejaculating too quickly is common and treatable. What counts as premature, causes, myths, exercises, medicines, and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "💬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many men worry in silence about ejaculating sooner than they or their partner would like. Because the topic is awkward, it is surrounded by myths and by loud ads for \"sex clinics\" and \"power capsules\". The facts are reassuring: **premature ejaculation is common**, **it is usually treatable**, and **it is not a sign of weakness**. This guide explains **what it is**, **why it happens**, **what helps**, and **when to see a doctor**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Doctors call it premature ejaculation when a man **regularly ejaculates within about a minute of penetration** (or clearly sooner than before), **cannot delay it**, and **feels distress or avoids intimacy** because of it. Studies suggest it affects about **2 to 3 in every 10 men** at some point. A typical time for most men is **a few minutes**, but **there is no single \"right\" time**. It often improves with **behaviour techniques, pelvic floor exercises, a thicker or delay condom, numbing sprays, and medicines such as dapoxetine** prescribed by a doctor, along with **treating anxiety or erection problems**. It is **not caused by masturbation or \"weakness\"**. **Sudden new problems along with pain, blood in semen, or other illness** need a doctor."
+      },
+      {
+        "type": "heading",
+        "text": "Why It Happens"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "How it contributes",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Performance anxiety",
+            "Worry makes the body rush towards ejaculation",
+            "The commonest cause, especially in new relationships"
+          ],
+          [
+            "Early hurried habits",
+            "Learned pattern of finishing quickly",
+            "Can be retrained"
+          ],
+          [
+            "Erection problems",
+            "Rushing to finish before losing the erection",
+            "Treat the erection problem too"
+          ],
+          [
+            "Stress, depression, relationship tension",
+            "Affect arousal and control",
+            "Talk openly with your partner"
+          ],
+          [
+            "Prostate inflammation, thyroid or hormone problems",
+            "Medical causes in some men",
+            "A doctor can check"
+          ],
+          [
+            "Some medicines, drugs and alcohol",
+            "Can change ejaculation timing",
+            "Review with your doctor"
+          ],
+          [
+            "Genetic or biological sensitivity",
+            "Some men have a lifelong tendency",
+            "Medicines work well here"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Techniques You Can Try"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Method",
+          "How to do it",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Stop and start",
+            "Stimulate until close to climax, stop until the urge fades, then restart. Repeat 3 to 4 times",
+            "Practise alone first, then with a partner"
+          ],
+          [
+            "Squeeze technique",
+            "When close to climax, the man or partner firmly squeezes the head of the penis for a few seconds",
+            "It should not hurt. Practise gently"
+          ],
+          [
+            "Pelvic floor (Kegel) exercises",
+            "Tighten the muscles that stop urine flow, hold 3 to 5 seconds, relax. Do 10 repeats, 3 times a day",
+            "Results take 6 to 12 weeks"
+          ],
+          [
+            "Condoms",
+            "A thicker condom, or one with a mild numbing agent, may delay climax",
+            "Check for allergy"
+          ],
+          [
+            "Slow breathing and relaxation",
+            "Breathe slowly and relax the body during sex",
+            "Eases performance anxiety"
+          ],
+          [
+            "Communication",
+            "Agree on a plan with your partner and focus on pleasure, not only penetration",
+            "Reduces pressure"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Medical Treatment"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dapoxetine** is the medicine specifically licensed for premature ejaculation. It is taken before sex, only on a doctor's prescription",
+          "**Low-dose antidepressants (SSRIs)** are sometimes prescribed by doctors for this purpose. They can have side effects, so do not buy them yourself",
+          "**Numbing sprays or creams** reduce sensitivity. Use as directed and wash off or use a condom so the partner does not go numb",
+          "**Treating an erection problem,** anxiety or depression often improves the timing as well",
+          "**Counselling or couple therapy** helps when worry or relationship stress is part of the picture",
+          "**Avoid unregulated \"power capsules\", injections and sex clinic ads.** They can contain hidden drugs and cost a lot"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Masturbation causes premature ejaculation and weakness.\"",
+            "It does not. It is not linked to weakness"
+          ],
+          [
+            "\"It means I am physically weak.\"",
+            "Not at all. It is a common problem linked to anxiety and nerve sensitivity"
+          ],
+          [
+            "\"It only happens to young men.\"",
+            "It can occur at any age"
+          ],
+          [
+            "\"Nothing can be done.\"",
+            "Many men improve a lot with techniques, medicines and counselling"
+          ],
+          [
+            "\"Drinking alcohol before sex will fix it.\"",
+            "It can worsen erections and control"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Occasional",
+            "It happens now and then, with stress or a long gap, and does not bother you much",
+            "Relax, communicate, and try the techniques"
+          ],
+          [
+            "🟡 See a doctor",
+            "It happens most of the time, causes distress or relationship strain, comes with erection problems, low desire, pain, or weak urine stream, or you want medicine",
+            "Book a consultation. It is private and common"
+          ],
+          [
+            "🔴 Urgent",
+            "Pain, blood in the semen or urine, swelling of the testicle, fever, or sudden new sexual problems after an injury or illness",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician is private, can check for medical causes, and can suggest treatments that work, so you do not need to visit a so-called \"sex clinic\". (See our guides on erectile dysfunction, low testosterone, anxiety and panic attacks, stress, and safe sex and STIs.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (International Society for Sexual Medicine definition of premature ejaculation, PubMed reviews on aetiology and treatment, systematic reviews of dapoxetine and SSRIs for premature ejaculation). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want to talk about a sexual health problem in private? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bahut se purush chupchap chinta karte hain ki unka skhalan unki ya partner ki chaah se jaldi ho jaata hai. Vishay asahaj hone ke karan iske charon taraf myth aur \"sex clinic\" aur \"power capsule\" ke shor wale vigyapan hain. Tathya tasalli dene wale hain: **premature ejaculation aam hai**, **aam taur par ilaaj ho sakta hai**, aur **yeh kamzori ka sanket nahi hai**. Is guide mein hai **yeh kya hai**, **kyun hota hai**, **kya madad karta hai**, aur **doctor se kab milein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Doctor ise premature ejaculation tab kehte hain jab purush **aksar penetration ke lagbhag ek minute ke andar skhalit ho jaata hai** (ya pehle se saaf taur par jaldi), **ise rok nahi paata**, aur **isse pareshani hoti hai ya woh antarangta se bachta hai**. Studies batati hain ki yeh kisi samay lagbhag **har 10 mein se 2 se 3 purush** ko hota hai. Zyadaatar purushon ka aam samay **kuch minute** hota hai, par **koi ek \"sahi\" samay nahi hai**. Yeh aksar **vyavahar ki takneek, pelvic floor exercises, mota ya delay condom, sunn karne wale spray, aur doctor ki likhi dapoxetine jaisi dawaiyon** se behtar hota hai, saath hi **chinta ya erection ki samasya ka ilaaj** karne se. Yeh **masturbation ya \"kamzori\" se nahi hota**. **Achanak nayi samasya ke saath dard, semen mein khoon, ya doosri beemari** ho to doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Yeh Kyun Hota Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Kaise yogdaan deta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Performance ki chinta",
+            "Chinta se sharir skhalan ki taraf jaldi badhta hai",
+            "Sabse aam kaaran, khaaskar naye rishton mein"
+          ],
+          [
+            "Shuruaati jaldbaazi ki aadatein",
+            "Jaldi khatam karne ka seekha hua pattern",
+            "Dobara seekha ja sakta hai"
+          ],
+          [
+            "Erection ki samasya",
+            "Erection jaane se pehle jaldi khatam karna",
+            "Erection ki samasya ka bhi ilaaj karein"
+          ],
+          [
+            "Tanaav, udaasi, rishte ka tanaav",
+            "Uttejana aur niyantran ko prabhavit karte hain",
+            "Partner se khul kar baat karein"
+          ],
+          [
+            "Prostate ki sujan, thyroid ya hormone ki samasya",
+            "Kuch purushon mein medical kaaran",
+            "Doctor jaanch kar sakte hain"
+          ],
+          [
+            "Kuch dawaiyan, nashe aur sharab",
+            "Skhalan ka samay badal sakte hain",
+            "Doctor ke saath samiksha karein"
+          ],
+          [
+            "Aanuvanshik ya jaivik sanvedanshilta",
+            "Kuch purushon mein jeevan bhar ki pravriti",
+            "Yahan dawaiyan achhi kaam karti hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aap Kaun Si Takneek Aazma Sakte Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tareeka",
+          "Kaise karein",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Ruko aur shuru karo",
+            "Climax ke kareeb tak uttejana dein, urge kam hone tak rukein, phir shuru karein. 3 se 4 baar dohrayein",
+            "Pehle akele abhyas karein, phir partner ke saath"
+          ],
+          [
+            "Squeeze takneek",
+            "Climax ke kareeb purush ya partner kuch second ke liye ling ke sire ko mazbooti se dabaye",
+            "Dard nahi hona chahiye. Dheere abhyas karein"
+          ],
+          [
+            "Pelvic floor (Kegel) exercises",
+            "Peshab rokne wali masalon ko kasein, 3 se 5 second rokein, dheela karein. 10 baar, din mein 3 baar",
+            "Nateeje 6 se 12 hafte mein aate hain"
+          ],
+          [
+            "Condom",
+            "Mota condom, ya halke sunn karne wale padarth wala, climax taal sakta hai",
+            "Allergy dekhein"
+          ],
+          [
+            "Dheeri saans aur relaxation",
+            "Sambandh ke dauran dheere saans lein aur sharir dheela rakhein",
+            "Performance ki chinta kam karta hai"
+          ],
+          [
+            "Baat-cheet",
+            "Partner ke saath ek plan tay karein aur sirf penetration nahi, aanand par dhyan dein",
+            "Dabav kam hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Medical Ilaaj"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dapoxetine** woh dawai hai jise khaas taur par premature ejaculation ke liye manyata mili hai. Yeh sambandh se pehle li jaati hai, sirf doctor ki parchi par",
+          "**Kam matra ke antidepressant (SSRI)** kabhi doctor is kaam ke liye likhte hain. Inke side effect ho sakte hain, isliye khud na kharidein",
+          "**Sunn karne wale spray ya cream** sanvedanshilta kam karte hain. Nirdesh ke anusar lagayein aur dho dein ya condom ka istemaal karein taaki partner sunn na ho",
+          "**Erection ki samasya, chinta ya udaasi ka ilaaj** aksar samay ko bhi behtar karta hai",
+          "**Counselling ya couple therapy** madad karti hai jab chinta ya rishte ka tanaav kaaran ho",
+          "**Bina niyam ke \"power capsule\", injection aur sex clinic ke vigyapan se bachein.** Inmein chhupi dawaiyan ho sakti hain aur bahut mehnge hote hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Masturbation se premature ejaculation aur kamzori hoti hai.\"",
+            "Aisa nahi hota. Iska kamzori se koi sambandh nahi"
+          ],
+          [
+            "\"Iska matlab main sharirik taur par kamzor hoon.\"",
+            "Bilkul nahi. Yeh chinta aur naso ki sanvedanshilta se jodi aam samasya hai"
+          ],
+          [
+            "\"Yeh sirf jawan purushon ko hota hai.\"",
+            "Yeh kisi bhi umar mein ho sakta hai"
+          ],
+          [
+            "\"Kuch nahi ho sakta.\"",
+            "Kai purush takneek, dawai aur counselling se kaafi behtar ho jaate hain"
+          ],
+          [
+            "\"Sambandh se pehle sharab peene se theek ho jaata hai.\"",
+            "Isse erection aur niyantran bigad sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Kabhi-kabhi",
+            "Kabhi-kabhi tanaav ya lambe gap ke saath hota hai aur zyada pareshan nahi karta",
+            "Dheela rahein, baat karein aur takneek aazmayein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Zyadaatar samay hota hai, pareshani ya rishte mein tanaav, erection ki samasya, kam iccha, dard, ya kamzor peshab ki dhaar ke saath, ya aap dawai chahte hain",
+            "Consultation lein. Yeh nijee aur aam hai"
+          ],
+          [
+            "🔴 Turant",
+            "Dard, semen ya peshab mein khoon, testicle mein sujan, bukhar, ya chot ya beemari ke baad achanak nayi yaun samasya",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** nijee hai, medical kaaran dekh sakti hai, aur kaam karne wale ilaaj suggest kar sakti hai, isliye kisi tathakathit \"sex clinic\" jaane ki zaroorat nahi. (Hamare erectile dysfunction, low testosterone, chinta aur panic attack, tanaav, aur surakshit sambandh aur STI par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (International Society for Sexual Medicine definition of premature ejaculation, PubMed reviews on aetiology and treatment, systematic reviews of dapoxetine and SSRIs for premature ejaculation) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Yaun sehat ki samasya par nijee taur par baat karna chahte hain? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];

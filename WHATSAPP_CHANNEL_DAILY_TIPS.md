@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 60 ready daily tips
+# ProMedicoz WhatsApp Channel — 66 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -226,7 +226,25 @@ https://www.promedicoz.in/blog/best-time-to-exercise-empty-stomach-water-during-
 Day 60
 🚬 Hookah cigarette se halki nahi hoti. Ek session mein 100 se 200 guna dhuaan. Chhodne ke liye muft helpline 1800 112 356:
 https://www.promedicoz.in/blog/hookah-shisha-waterpipe-smoking-health-risks-myths-guide?utm_source=whatsapp&utm_medium=channel
+Day 61
+🩸 Fasting sugar 108 normal hai ya nahi? Normal, prediabetes aur diabetes ke saaf number, HbA1c aur low sugar ke sanket:
+https://www.promedicoz.in/blog/normal-blood-sugar-levels-chart-fasting-after-meals-hba1c-guide?utm_source=whatsapp&utm_medium=channel
+Day 62
+🌸 Safed paani (white discharge) kab normal hai aur kab infection? Rang, gandh aur khujli se kaise samjhein:
+https://www.promedicoz.in/blog/white-discharge-leucorrhoea-normal-or-infection-when-to-see-doctor-guide?utm_source=whatsapp&utm_medium=channel
+Day 63
+📅 Period late hai par pregnancy test negative? Kaaran, dobara test kab karein, aur period laane ki goli kyun na lein:
+https://www.promedicoz.in/blog/late-or-missed-period-negative-pregnancy-test-causes-what-to-do-guide?utm_source=whatsapp&utm_medium=channel
+Day 64
+🧬 Baby ki koshish mein sperm count aur semen report kaise samjhein, aur ise kaise sudharein:
+https://www.promedicoz.in/blog/male-fertility-sperm-count-semen-analysis-how-to-improve-guide?utm_source=whatsapp&utm_medium=channel
+Day 65
+🤢 Pet ke kis hisse mein dard hai? Dard ki jagah se kya pata chalta hai aur kab turant aspataal jayein:
+https://www.promedicoz.in/blog/stomach-pain-location-guide-what-your-belly-pain-could-mean?utm_source=whatsapp&utm_medium=channel
+Day 66
+💬 Jaldi skhalan (premature ejaculation) aam hai aur ilaaj ho sakta hai. Myth aur kaam karne wale tareeke:
+https://www.promedicoz.in/blog/premature-ejaculation-causes-myths-treatment-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 60: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 66: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

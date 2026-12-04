@@ -475,4 +475,10 @@ export const titlesHi = {
   "acidity-tablets-ppi-pantoprazole-omeprazole-long-term-use-guide": "Acidity Ki Goliyan (Pantoprazole, Omeprazole): Kya Lambe Samay Tak Lena Surakshit Hai?",
   "best-time-to-exercise-empty-stomach-water-during-workout-guide": "Exercise Ka Sabse Achha Samay: Subah Ya Shaam, Khaali Pet Aur Workout Ke Dauran Paani",
   "hookah-shisha-waterpipe-smoking-health-risks-myths-guide": "Hookah (Shisha): Sehat Ke Khatre, Myth Aur Yeh Surakshit Kash Kyun Nahi Hai",
+  "normal-blood-sugar-levels-chart-fasting-after-meals-hba1c-guide": "Normal Blood Sugar Level: Fasting, Khaane Ke Baad Aur HbA1c Chart",
+  "white-discharge-leucorrhoea-normal-or-infection-when-to-see-doctor-guide": "White Discharge (Safed Paani): Kya Normal Hai, Kab Infection Hai Aur Doctor Se Kab Milein",
+  "late-or-missed-period-negative-pregnancy-test-causes-what-to-do-guide": "Period Late Ya Miss Hai Par Pregnancy Test Negative: Kaaran Aur Kya Karein",
+  "male-fertility-sperm-count-semen-analysis-how-to-improve-guide": "Purush Fertility: Sperm Count, Semen Analysis Aur Ise Kaise Sudharein",
+  "stomach-pain-location-guide-what-your-belly-pain-could-mean": "Pet Dard: Dard Ki Jagah Se Kya Pata Chal Sakta Hai",
+  "premature-ejaculation-causes-myths-treatment-guide": "Premature Ejaculation (Jaldi Skhalan): Kaaran, Myth Aur Kaam Karne Wale Ilaaj",
 };
