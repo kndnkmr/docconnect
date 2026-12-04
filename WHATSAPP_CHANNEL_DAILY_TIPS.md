@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 39 ready daily tips
+# ProMedicoz WhatsApp Channel — 43 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block

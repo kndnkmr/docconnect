@@ -456,4 +456,8 @@ export const titlesHi = {
   "running-for-beginners-walk-run-plan-injury-prevention-guide": "Running Shuru Karein: Walk-Run Plan, Chot Se Bachav Aur Surakshit Rehne Ke Tareeke",
   "warm-up-cool-down-stretching-what-works-and-what-is-myth-guide": "Warm-Up, Cool-Down Aur Stretching: Kya Sach Mein Kaam Karta Hai Aur Kya Myth Hai",
   "heart-safety-young-gym-goers-sudden-cardiac-arrest-warning-signs-guide": "Young Gym Karne Walon Ke Liye Dil Ki Suraksha: Chetavani Ke Lakshan, Khatre Aur Emergency Mein Kya Karein",
+  "yoga-for-back-and-neck-pain-safe-poses-what-to-avoid-guide": "Kamar Aur Gardan Dard Ke Liye Yoga: Surakshit Asan, Kya Na Karein Aur Kab Rukein",
+  "surya-namaskar-how-to-do-benefits-who-should-avoid-guide": "Surya Namaskar: Kaise Karein, Sach Mein Kya Faayda Aur Kise Nahi Karna Chahiye",
+  "yoga-nidra-and-meditation-for-stress-and-sleep-how-to-start-guide": "Stress Aur Neend Ke Liye Yoga Nidra Aur Dhyan: Kaise Shuru Karein Aur Kya Ummeed Rakhein",
+  "yoga-for-period-pain-and-pcos-what-helps-and-what-to-avoid-guide": "Period Ke Dard Aur PCOS Ke Liye Yoga: Kya Madad Karta Hai, Kya Hype Hai Aur Doctor Se Kab Milein",
 };

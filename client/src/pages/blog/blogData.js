@@ -54493,5 +54493,1743 @@ export const articles = [
         "text": "Exercise ke dauraan behoshi, seene ka dard ya tez dhadkan hui, ya parivaar mein achanak maut ka itihaas hai? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "yoga-for-back-and-neck-pain-safe-poses-what-to-avoid-guide",
+    "title": "Yoga for Back and Neck Pain: Safe Poses, What to Avoid and When to Stop",
+    "description": "Can yoga help back and neck pain? What research shows, gentle poses to try, poses to avoid, and the warning signs that mean see a doctor first.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-07",
+    "readTime": "8 min",
+    "image": "🧘",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Back and neck pain are among the most common reasons people try yoga. Many feel better, but yoga can also make a sore back worse if the wrong pose is done too hard. This guide explains **what research shows**, gives **gentle poses to start with**, lists **poses to avoid**, and tells you **which warning signs mean see a doctor first**, not a yoga mat."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For **long-lasting low back pain without a serious cause**, a Cochrane review found that yoga is probably better than doing no exercise for pain and back function after about 3 months, though the improvement is **small**. It works about as well as other back exercises, so the best exercise is the one you will keep doing. For neck pain the evidence is weaker but encouraging. Move **slowly**, stay in the **comfortable range**, and stop if pain **shoots down the leg or arm**. **Numbness, weakness, loss of bladder or bowel control, fever or pain after an injury** needs a doctor first."
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Long-lasting low back pain",
+            "Small improvement in pain and function at about 3 months compared with no exercise",
+            "Moderate"
+          ],
+          [
+            "Compared with other back exercise",
+            "Results are similar, so yoga is one good choice among several",
+            "Moderate"
+          ],
+          [
+            "Neck pain",
+            "Some trials show less pain and better movement, but studies are fewer and smaller",
+            "Lower"
+          ],
+          [
+            "Sudden (acute) back pain",
+            "Little research. Gentle walking and normal movement usually come first",
+            "Limited"
+          ],
+          [
+            "Back pain from a slipped disc with leg pain",
+            "Needs a doctor to check first. Yoga is not a replacement for assessment",
+            "Not enough evidence"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Gentle Poses to Start With"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pose",
+          "How to do it",
+          "Hold"
+        ],
+        "rows": [
+          [
+            "Cat-cow (marjariasana)",
+            "On hands and knees, round the back as you breathe out, lift the chest as you breathe in",
+            "8 to 10 slow rounds"
+          ],
+          [
+            "Knees-to-chest (pawanmuktasana)",
+            "Lying on your back, hug one knee, then both, with a relaxed neck",
+            "20 to 30 seconds"
+          ],
+          [
+            "Bridge (setu bandhasana)",
+            "Lying down, knees bent, lift the hips slowly and lower with control",
+            "3 to 5 breaths, 3 times"
+          ],
+          [
+            "Child's pose (balasana)",
+            "Sit back on the heels, rest the forehead down. Place a pillow under the chest if needed",
+            "30 to 60 seconds"
+          ],
+          [
+            "Low cobra (bhujangasana)",
+            "Lying on the stomach, lift only the chest a little with hands light on the floor",
+            "3 to 5 breaths"
+          ],
+          [
+            "Gentle lying twist",
+            "On your back, knees bent, let both knees fall to one side, shoulders on the floor",
+            "20 seconds each side"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "For a Stiff Neck and Shoulders"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chin tucks:** sit tall, gently draw the chin straight back as if making a double chin, hold 5 seconds, repeat 10 times",
+          "**Shoulder rolls:** 10 slow circles forward and 10 backward",
+          "**Side neck stretch:** ear towards the shoulder, no pulling with the hand, 15 to 20 seconds each side",
+          "**Doorway chest stretch:** forearm on the door frame, step through gently, to open rounded shoulders",
+          "**Breaks from the screen:** stand and move every 30 to 45 minutes. This helps more than any single pose"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Poses and Habits to Avoid"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Avoid",
+          "Why",
+          "Safer option"
+        ],
+        "rows": [
+          [
+            "Deep forward folds with straight knees",
+            "Puts strain on the lower back and discs",
+            "Bend the knees and keep the back long"
+          ],
+          [
+            "Forceful or deep twisting",
+            "Can irritate the spine and discs",
+            "A gentle lying twist"
+          ],
+          [
+            "Headstand and shoulder stand",
+            "Heavy load on the neck. Risky with neck problems, high BP or glaucoma",
+            "Legs resting up a wall for a few minutes, if your doctor agrees"
+          ],
+          [
+            "Full wheel and deep backbends",
+            "Compresses the lower back",
+            "Bridge or low cobra"
+          ],
+          [
+            "Fast neck circles and neck cracking",
+            "Jerky movements can strain the neck",
+            "Slow, small movements"
+          ],
+          [
+            "Pushing through sharp pain",
+            "Pain is a signal, not a challenge",
+            "Stop, rest, try a smaller range"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Dull ache or stiffness that eases with movement",
+            "Gentle poses, walking, and good desk habits"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Pain lasting more than 2 to 4 weeks, pain that wakes you at night, pain going down a leg or arm, or tingling",
+            "See a doctor or physiotherapist before starting yoga"
+          ],
+          [
+            "🔴 Urgent",
+            "Weak legs, numbness around the groin or buttocks, loss of bladder or bowel control, fever with back pain, or pain after a fall or accident",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Where** the pain is, and whether it **travels** to the leg or arm",
+          "**When it started** and what you were doing",
+          "**What makes it better or worse** (sitting, bending, lying down)",
+          "Any **tingling, numbness or weakness**",
+          "**Yoga poses or exercise** you have already tried"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can tell whether your pain looks like a simple muscle strain, point out warning signs, and advise whether yoga or physiotherapy is a good next step. (See our guides on back pain, neck pain from phone use, cervical spondylosis, and yoga for beginners.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Cochrane review of yoga for chronic low back pain (2017, updated), NIH NCCIH, PubMed). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Back or neck pain that is not settling? Consult a general physician online from home before starting a new exercise."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Kamar aur gardan ka dard yoga shuru karne ki sabse aam wajah hai. Bahut se log behtar mehsoos karte hain, par galat asan zor se karne par dard badh bhi sakta hai. Is guide mein hai **research kya kehti hai**, **shuru karne ke halke asan**, **kin asan se bachna hai**, aur **kaun se lakshan matlab pehle doctor, yoga mat nahi**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Lambe samay se chalne wale kamar dard** (jiska koi gambhir kaaran nahi) mein Cochrane review ne paaya ki yoga bina exercise se behtar hai, lagbhag 3 mahine baad dard aur kamar ke kaam mein, par sudhaar **chhota** hai. Yeh doosri back exercise jitna hi kaam karta hai, isliye sabse achhi exercise wahi hai jo aap niyamit karein. Gardan dard mein saboot kam hain par ummeed jagaate hain. **Dheere** karein, **aaraam wali seema** mein rahein, aur dard **pair ya haath mein neeche jaaye** to rukein. **Sunn hona, kamzori, peshab ya potty par kaabu na rehna, bukhar ya chot ke baad dard** ho to pehle doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samasya",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Lambe samay ka kamar dard",
+            "Bina exercise ke muqable lagbhag 3 mahine mein dard aur kaam mein chhota sudhaar",
+            "Madhyam"
+          ],
+          [
+            "Doosri back exercise se tulna",
+            "Nateeje lagbhag ek jaise, yaani yoga kai achhe vikalpon mein se ek hai",
+            "Madhyam"
+          ],
+          [
+            "Gardan dard",
+            "Kuch trials mein dard kam aur harkat behtar, par studies kam aur chhoti hain",
+            "Kam"
+          ],
+          [
+            "Achanak (acute) kamar dard",
+            "Research kam hai. Pehle halka chalna aur saamanya harkat",
+            "Seemit"
+          ],
+          [
+            "Slipped disc se pair tak dard",
+            "Pehle doctor ko dikhana zaroori hai. Yoga jaanch ki jagah nahi leta",
+            "Saboot kaafi nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Shuru Karne Ke Halke Asan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Asan",
+          "Kaise karein",
+          "Kitni der"
+        ],
+        "rows": [
+          [
+            "Cat-cow (marjariasana)",
+            "Haath aur ghutno par, saans chhodte hue peeth gol karein, saans lete hue seena upar uthayein",
+            "8 se 10 dheere round"
+          ],
+          [
+            "Ghutne seene tak (pawanmuktasana)",
+            "Peeth ke bal lette, ek ghutna phir dono ghutne pakdein, gardan dheeli",
+            "20 se 30 second"
+          ],
+          [
+            "Bridge (setu bandhasana)",
+            "Lette hue, ghutne mude, kamar dheere uthayein aur kaabu se neeche laayein",
+            "3 se 5 saans, 3 baar"
+          ],
+          [
+            "Child's pose (balasana)",
+            "Edi par baithkar maathe ko neeche rakhein. Zaroorat ho to seene ke neeche takiya",
+            "30 se 60 second"
+          ],
+          [
+            "Low cobra (bhujangasana)",
+            "Pet ke bal lette, haath halke rakhkar sirf seena thoda uthayein",
+            "3 se 5 saans"
+          ],
+          [
+            "Halka lete hue twist",
+            "Peeth ke bal, ghutne mude, dono ghutne ek taraf girne dein, kandhe zameen par",
+            "Har taraf 20 second"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Akdi Gardan Aur Kandhon Ke Liye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chin tuck:** seedhe baithkar thuddi ko seedha peeche khinchein (jaise double chin banate hain), 5 second rukein, 10 baar",
+          "**Kandhe ghumana:** 10 dheere gol aage aur 10 peeche",
+          "**Gardan ka side stretch:** kaan kandhe ki taraf, haath se kheenche bina, har taraf 15 se 20 second",
+          "**Darwaze par seena stretch:** kohni darwaze ke frame par, dheere aage badhein, jhuke kandhe khulte hain",
+          "**Screen se break:** har 30 se 45 minute mein khade hokar chalein. Yeh kisi bhi ek asan se zyada kaam karta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kin Asan Aur Aadaton Se Bachein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Se bachein",
+          "Kyun",
+          "Surakshit vikalp"
+        ],
+        "rows": [
+          [
+            "Seedhe ghutno ke saath gehri aage jhukna",
+            "Kamar aur disc par zor padta hai",
+            "Ghutne mode aur peeth lambi rakhein"
+          ],
+          [
+            "Zor se ya gehra twist",
+            "Reedh aur disc ko pareshan kar sakta hai",
+            "Halka lete hue twist"
+          ],
+          [
+            "Sirsasana aur sarvangasana",
+            "Gardan par bhaari bojh. Gardan ki samasya, high BP ya glaucoma mein khatarnak",
+            "Doctor ki ijaazat se kuch minute pair deewar par"
+          ],
+          [
+            "Poora chakrasana aur gehre peeche jhukne wale asan",
+            "Kamar dab jaati hai",
+            "Bridge ya low cobra"
+          ],
+          [
+            "Gardan ko tezi se ghumana aur gardan chatkana",
+            "Jhatke se gardan par zor padta hai",
+            "Dheere aur chhote movements"
+          ],
+          [
+            "Tez dard ke baad bhi zor lagana",
+            "Dard ek sanket hai, chunauti nahi",
+            "Rukein, aaram karein, chhoti seema mein try karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Halka dard ya akdan jo harkat se kam hoti hai",
+            "Halke asan, chalna aur desk par achhi aadatein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "2 se 4 hafte se zyada dard, raat ko jagaane wala dard, pair ya haath tak jaata dard, ya jhanjhanahat",
+            "Yoga se pehle doctor ya physiotherapist se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Pair mein kamzori, kamar ya nitamb ke aas-paas sunn hona, peshab ya potty par kaabu na rehna, bukhar ke saath kamar dard, ya gir jaane ya haadse ke baad dard",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Dard **kahan** hai aur kya woh pair ya haath tak **jaata** hai",
+          "**Kab shuru hua** aur tab aap kya kar rahe the",
+          "**Kya se behtar ya bura** hota hai (baithna, jhukna, lette rehna)",
+          "Koi **jhanjhanahat, sunn hona ya kamzori**",
+          "Aapne **kaun se asan ya exercise** pehle try kiye"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** bata sakti hai ki dard saadhaaran masal ke khinchaav jaisa lagta hai ya nahi, khatre ke sanket batati hai, aur yoga ya physiotherapy agla achha kadam hai ya nahi. (Hamare back pain, phone se gardan dard, cervical spondylosis aur beginners ke yoga par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Cochrane review of yoga for chronic low back pain (2017, updated), NIH NCCIH, PubMed) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Kamar ya gardan dard theek nahi ho raha? Nayi exercise shuru karne se pehle ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "surya-namaskar-how-to-do-benefits-who-should-avoid-guide",
+    "title": "Surya Namaskar (Sun Salutation): How to Do It, What It Really Gives and Who Should Avoid It",
+    "description": "Surya Namaskar step by step for beginners, how hard it really is as exercise, how many rounds to start with, and who should modify or skip it.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-07",
+    "readTime": "8 min",
+    "image": "🌞",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Surya Namaskar is often called \"the one exercise for everything\". It is a flowing set of 12 poses, and it is popular because it needs no equipment and only a small space. This guide explains **how to do it step by step**, **what research shows about how hard it is**, **how many rounds to start with**, and **who should go slowly or avoid it**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Studies that measured the effort of Surya Namaskar found it is usually **light to moderate exercise**, around **3 to 4 METs** at a slow-to-fast pace, which is similar to **brisk walking**. A faster pace is harder, and one study found it reaches about 80% of maximum heart rate. It also stretches and strengthens many muscles. Start with **2 to 4 rounds** and slowly build up. It is **not a magic fat burner** and does not replace walking or medicines. **Skip or modify it** with uncontrolled BP, heart disease, a hernia, a disc problem or acute back pain, wrist injury, recent surgery, vertigo or pregnancy, and ask your doctor first."
+      },
+      {
+        "type": "heading",
+        "text": "The 12 Steps"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step and pose",
+          "Breath",
+          "Key tip"
+        ],
+        "rows": [
+          [
+            "1. Pranamasana (prayer pose)",
+            "Breathe normally",
+            "Stand tall, palms together at the chest"
+          ],
+          [
+            "2. Hasta uttanasana (raised arms)",
+            "Breathe in",
+            "Lift arms and lean back only slightly"
+          ],
+          [
+            "3. Padahastasana (forward fold)",
+            "Breathe out",
+            "Bend your knees as much as you need"
+          ],
+          [
+            "4. Ashwa sanchalanasana (lunge)",
+            "Breathe in",
+            "Right leg back, knee down is fine"
+          ],
+          [
+            "5. Parvatasana (mountain or downward dog)",
+            "Hold the breath briefly or breathe out",
+            "Hips up, heels need not touch the floor"
+          ],
+          [
+            "6. Ashtanga namaskara (knees, chest, chin)",
+            "Breathe out",
+            "Lower gently, do not drop"
+          ],
+          [
+            "7. Bhujangasana (cobra)",
+            "Breathe in",
+            "Lift only the chest, keep the elbows soft"
+          ],
+          [
+            "8. Parvatasana (mountain)",
+            "Breathe out",
+            "Return hips up"
+          ],
+          [
+            "9. Ashwa sanchalanasana (lunge, other leg)",
+            "Breathe in",
+            "Right foot forward, left leg back"
+          ],
+          [
+            "10. Padahastasana (forward fold)",
+            "Breathe out",
+            "Knees soft"
+          ],
+          [
+            "11. Hasta uttanasana (raised arms)",
+            "Breathe in",
+            "Rise slowly to avoid dizziness"
+          ],
+          [
+            "12. Pranamasana (prayer pose)",
+            "Breathe out",
+            "Pause, then begin the next round"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Many Rounds Should You Do?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Rounds",
+          "Pace"
+        ],
+        "rows": [
+          [
+            "Complete beginner",
+            "2 to 4 rounds",
+            "Slow, take a rest breath between rounds"
+          ],
+          [
+            "After 2 to 3 weeks",
+            "4 to 6 rounds",
+            "Smooth, with the breath matched to the movement"
+          ],
+          [
+            "Regular practice",
+            "6 to 12 rounds",
+            "Steady. Count a round as both legs"
+          ],
+          [
+            "Aim for the week",
+            "About 150 minutes of moderate activity in total, with other exercise too",
+            "Mix with walking and strength work"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What You Can Realistically Expect"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A good warm-up** for the whole body, and a way to stay supple",
+          "**Moderate effort** when done at a steady pace, so it can count towards weekly activity. It burns fewer calories than many people think, so do not rely on it alone for weight loss",
+          "**Better flexibility** in the back, hips and legs over weeks",
+          "**A short daily habit** that is easy to keep, even in 10 minutes",
+          "**Not proven** to cure diabetes, thyroid problems or BP. It can support a healthy routine, not replace treatment"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Careful"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "High BP not under control, heart disease",
+            "Bending, head-down positions and breath holding raise pressure and strain",
+            "Ask your doctor first. Go slowly and do not hold the breath"
+          ],
+          [
+            "Hernia, recent abdominal surgery",
+            "Strain on the belly and forward folds",
+            "Avoid until your doctor allows it"
+          ],
+          [
+            "Slipped disc, acute back pain, sciatica",
+            "Folds and backbends can aggravate it",
+            "Get assessed first. Avoid deep folds and cobra"
+          ],
+          [
+            "Wrist, shoulder or knee problems",
+            "Weight on the hands and deep lunges",
+            "Use a chair or a wall and shorten the range"
+          ],
+          [
+            "Vertigo, glaucoma, low BP",
+            "Head-down positions cause dizziness or eye pressure",
+            "Avoid or keep the head above the heart"
+          ],
+          [
+            "Pregnancy",
+            "Lying on the belly and deep folds are not suitable",
+            "Ask your doctor. A gentle prenatal class is a safer choice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Habits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Practise on an empty stomach** (2 to 3 hours after a meal) on a non-slip mat",
+          "**Warm up first** with a few minutes of easy movement",
+          "**Breathe through the nose** and avoid holding the breath",
+          "**Stop if you feel dizzy**, chest pain, or sharp pain. Sit down and rest",
+          "**Drink water** afterwards, and rest in a lying position for 2 to 3 minutes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Healthy and want a simple routine",
+            "Start with 2 to 4 rounds a day"
+          ],
+          [
+            "🟡 See a doctor",
+            "Long-standing BP, diabetes, back or joint problems, or pregnancy",
+            "Book a consultation before starting"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fainting, sudden breathlessness or severe pain during or after practice",
+            "Stop and get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can tell you whether Surya Namaskar suits your BP, back and joints, and what to change. (See our guides on yoga for beginners, warm-up and stretching, walking, and strength training at home.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Systematic review of the energy cost of yoga (PubMed), studies of Surya Namaskar intensity, WHO physical activity guidelines 2020). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure if Surya Namaskar is safe with your BP or back? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Surya Namaskar ko aksar \"har cheez ki ek exercise\" kaha jaata hai. Yeh 12 asan ka behta hua sequence hai, aur popular isliye hai ki ismein koi saamaan nahi chahiye aur kam jagah chalti hai. Is guide mein hai **kadam-dar-kadam kaise karein**, **research ke hisaab se yeh kitni mehnat hai**, **kitne round se shuru karein**, aur **kise dheere ya bilkul nahi karna chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Surya Namaskar ki mehnat napne wali studies mein yeh aam taur par **halki se madhyam exercise** mili, dheeme se tez speed par lagbhag **3 se 4 MET**, yaani **tez chalne** jaisi. Tez speed par zyada mehnat lagti hai aur ek study mein dil ki adhiktam gati ka lagbhag 80% mila. Yeh kai masalon ko stretch aur majboot bhi karta hai. **2 se 4 round** se shuru karein aur dheere badhayein. Yeh **fat jalane ka jaadu nahi hai** aur chalne ya dawa ki jagah nahi leta. **Na karein ya badal kar karein**: BP kaabu mein na ho, dil ki beemari, hernia, disc ki samasya ya achanak kamar dard, kalai ki chot, haal ki surgery, chakkar ya pregnancy mein pehle doctor se poochein."
+      },
+      {
+        "type": "heading",
+        "text": "12 Kadam"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kadam aur asan",
+          "Saans",
+          "Mukhya tip"
+        ],
+        "rows": [
+          [
+            "1. Pranamasana (namaste)",
+            "Saamanya saans",
+            "Seedhe khade, haath seene par joden"
+          ],
+          [
+            "2. Hasta uttanasana (haath upar)",
+            "Saans lein",
+            "Haath uthayein aur sirf thoda peeche jhukein"
+          ],
+          [
+            "3. Padahastasana (aage jhukna)",
+            "Saans chhodein",
+            "Jitna zaroori ho ghutne mode"
+          ],
+          [
+            "4. Ashwa sanchalanasana (lunge)",
+            "Saans lein",
+            "Daayan pair peeche, ghutna neeche rakhna theek hai"
+          ],
+          [
+            "5. Parvatasana (parvat ya downward dog)",
+            "Thodi der saans rokein ya chhodein",
+            "Kulhe upar, edi zameen par na bhi lage to theek"
+          ],
+          [
+            "6. Ashtanga namaskara (ghutne, seena, thuddi)",
+            "Saans chhodein",
+            "Dheere neeche aayein, girein nahi"
+          ],
+          [
+            "7. Bhujangasana (cobra)",
+            "Saans lein",
+            "Sirf seena uthayein, kohni dheeli"
+          ],
+          [
+            "8. Parvatasana (parvat)",
+            "Saans chhodein",
+            "Kulhe wapas upar"
+          ],
+          [
+            "9. Ashwa sanchalanasana (doosra pair)",
+            "Saans lein",
+            "Daayan pair aage, baayan peeche"
+          ],
+          [
+            "10. Padahastasana (aage jhukna)",
+            "Saans chhodein",
+            "Ghutne dheele"
+          ],
+          [
+            "11. Hasta uttanasana (haath upar)",
+            "Saans lein",
+            "Chakkar se bachne ke liye dheere uthein"
+          ],
+          [
+            "12. Pranamasana (namaste)",
+            "Saans chhodein",
+            "Ruk kar agla round shuru karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitne Round Karein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Round",
+          "Speed"
+        ],
+        "rows": [
+          [
+            "Bilkul naye",
+            "2 se 4 round",
+            "Dheere, rounds ke beech ek aaram ki saans"
+          ],
+          [
+            "2 se 3 hafte baad",
+            "4 se 6 round",
+            "Saans aur harkat ka mel, smooth"
+          ],
+          [
+            "Niyamit abhyas",
+            "6 se 12 round",
+            "Ek jaisi gati. Dono pair ka ek round ginein"
+          ],
+          [
+            "Hafte ka lakshya",
+            "Kul lagbhag 150 minute madhyam activity, doosri exercise ke saath",
+            "Chalna aur strength ke saath milayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aap Kya Ummeed Rakh Sakte Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Poore sharir ka achha warm-up** aur lachilapan banaye rakhne ka tareeka",
+          "**Madhyam mehnat** jab ek jaisi gati se ho, isliye hafte ki activity mein ginti hoti hai. Yeh logon ki soch se kam calorie jalata hai, isliye sirf isi par wazan ghatane ke liye nirbhar na rahein",
+          "**Behtar lachilapan** kamar, kulhe aur pairon mein kuch hafte mein",
+          "**Chhoti roz ki aadat** jo 10 minute mein bhi ho sakti hai",
+          "**Saabit nahi hai** ki yeh diabetes, thyroid ya BP theek karta hai. Yeh achhi routine ko sahara de sakta hai, ilaaj ki jagah nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Savdhaan Rehna Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "BP kaabu mein nahi, dil ki beemari",
+            "Jhukna, sir neeche rakhna aur saans rokna dabav aur zor badhate hain",
+            "Pehle doctor se poochein. Dheere karein aur saans na rokein"
+          ],
+          [
+            "Hernia, haal ki pet ki surgery",
+            "Pet par zor aur aage jhukna",
+            "Doctor ke kehne tak na karein"
+          ],
+          [
+            "Slipped disc, achanak kamar dard, sciatica",
+            "Jhukna aur peeche mudna dard badha sakte hain",
+            "Pehle jaanch karayein. Gehre fold aur cobra se bachein"
+          ],
+          [
+            "Kalai, kandhe ya ghutne ki samasya",
+            "Haathon par bojh aur gehre lunge",
+            "Kursi ya deewar ka sahara lein aur seema chhoti rakhein"
+          ],
+          [
+            "Chakkar, glaucoma, low BP",
+            "Sir neeche rakhne se chakkar ya aankh par dabav",
+            "Na karein ya sir dil se upar rakhein"
+          ],
+          [
+            "Pregnancy",
+            "Pet ke bal lette aur gehra jhukna theek nahi",
+            "Doctor se poochein. Halki prenatal class zyada surakshit hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Khaali pet** (khane ke 2 se 3 ghante baad) na phisalne wali mat par karein",
+          "**Pehle warm-up** karein, kuch minute halki harkat",
+          "**Naak se saans** lein aur saans rokein nahi",
+          "**Chakkar, seene mein dard ya tez dard** ho to rukein, baith kar aaram karein",
+          "**Baad mein paani** piyein aur 2 se 3 minute lette rahein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Swasth aur ek saral routine chahiye",
+            "Roz 2 se 4 round se shuru karein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Purana BP, diabetes, kamar ya jod ki samasya, ya pregnancy",
+            "Shuru karne se pehle consultation lein"
+          ],
+          [
+            "🔴 Turant",
+            "Abhyas ke dauran ya baad mein seene mein dard, behoshi, achanak saans phoolna ya tez dard",
+            "Rukein aur abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** bata sakti hai ki Surya Namaskar aapke BP, kamar aur jodon ke liye theek hai ya nahi, aur kya badalna chahiye. (Hamare beginners ke yoga, warm-up aur stretching, walking aur ghar par strength training par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Systematic review of the energy cost of yoga (PubMed), studies of Surya Namaskar intensity, WHO physical activity guidelines 2020) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pata nahi Surya Namaskar aapke BP ya kamar ke liye safe hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-nidra-and-meditation-for-stress-and-sleep-how-to-start-guide",
+    "title": "Yoga Nidra and Meditation for Stress and Sleep: How to Start and What to Expect",
+    "description": "Can yoga nidra and meditation really ease stress and help sleep? What research shows, a simple 10-minute practice, and when you need more than relaxation.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-07",
+    "readTime": "8 min",
+    "image": "🌙",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many people are tired, tense and sleeping badly, and are told to \"just meditate\". Yoga nidra (guided deep relaxation lying down) and simple meditation are easy to try at home, free of cost, and mostly safe. But they are not a cure for every kind of stress or insomnia. This guide explains **what research shows**, **how to start in 10 minutes**, **how to make it a habit**, and **when you need more than relaxation**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Reviews of trials suggest that yoga nidra and mindfulness meditation can **reduce stress and anxiety a little** and may **improve sleep quality**, but the studies are mostly small and the effects are **modest**. One trial of a guided 11-minute daily practice found small benefits for wellbeing compared with a waiting list. Try **10 to 20 minutes a day** for **4 to 8 weeks**. Treat it as **one part** of better sleep and stress care, not the only part. If you have **low mood for more than 2 weeks, panic attacks, thoughts of harming yourself, or insomnia for more than a month**, see a doctor. Meditation is generally safe, but a few people feel more anxious or low, and then should stop and get advice."
+      },
+      {
+        "type": "heading",
+        "text": "What Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Goal",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Everyday stress",
+            "Small to moderate improvement with mindfulness and relaxation practice",
+            "Moderate"
+          ],
+          [
+            "Anxiety and low mood",
+            "Small improvements in mild symptoms. Not a replacement for treatment of moderate or severe problems",
+            "Moderate"
+          ],
+          [
+            "Sleep quality",
+            "Yoga nidra and meditation may help people fall asleep and feel more rested, but many trials are small",
+            "Limited to moderate"
+          ],
+          [
+            "Insomnia lasting months",
+            "Needs a proper assessment. Cognitive behavioural therapy for insomnia (CBT-I) has the strongest evidence",
+            "Relaxation helps, but is not enough alone"
+          ],
+          [
+            "Blood pressure",
+            "Slight lowering in some studies, as part of a healthy lifestyle",
+            "Limited"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Simple 10-Minute Yoga Nidra"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Lie down on your back** on a mat or bed, arms slightly away from the body, and cover yourself if cool",
+          "**Settle (1 minute):** close your eyes and take 3 slow, deep breaths",
+          "**Set an intention (1 minute):** one short, positive line such as \"I am calm and safe\"",
+          "**Body scan (5 minutes):** move your attention slowly from the right foot up to the head, noticing each part without trying to change it",
+          "**Follow the breath (2 minutes):** notice the breath going in and out, and count backwards from 9 to 1 if your mind wanders",
+          "**Return (1 minute):** move fingers and toes, take a deep breath, and sit up slowly"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Other Easy Practices"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Practice",
+          "How to do it",
+          "Time"
+        ],
+        "rows": [
+          [
+            "Breath awareness",
+            "Sit comfortably and follow the natural breath. When the mind wanders, gently return",
+            "5 minutes"
+          ],
+          [
+            "Slow breathing",
+            "Breathe in for 4 counts and out for 6, relaxed and without strain",
+            "3 to 5 minutes"
+          ],
+          [
+            "Body scan at bedtime",
+            "Lying in bed, relax each body part from feet to head",
+            "5 to 10 minutes"
+          ],
+          [
+            "Mindful walking",
+            "Walk slowly and notice your feet, the air and sounds",
+            "10 minutes"
+          ],
+          [
+            "Humming breath (bhramari)",
+            "Hum softly as you breathe out. Stop if you feel dizzy",
+            "2 to 3 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Make It a Habit"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pick a fixed time:** after the evening walk or 30 minutes before bed works for many people",
+          "**Start small:** 5 minutes done daily beats 30 minutes done once",
+          "**Use a guided audio** in a language you understand. Keep the volume low",
+          "**Do not expect a \"blank mind\".** Noticing that your mind wandered and coming back is the practice itself",
+          "**If you fall asleep**, that is fine at night. For daytime practice, sit up or set a short timer",
+          "**Keep a simple note** of sleep time and mood for 2 weeks to see if it helps"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Habits That Help Sleep More Than Any Technique"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Same sleep and wake time** every day, including weekends",
+          "**No phone or screens in bed** for the last 30 to 60 minutes",
+          "**Tea, coffee and cola** only in the morning and early afternoon",
+          "**A cool, dark, quiet room**, and the bed used only for sleep",
+          "**Daily daylight and walking,** ideally in the morning",
+          "**Do not lie awake worrying.** If you cannot sleep after about 20 minutes, get up, do something calm and return when sleepy"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Everyday stress and a few bad nights",
+            "Practise daily, fix sleep habits, and keep walking"
+          ],
+          [
+            "🟡 See a doctor",
+            "Poor sleep for more than a month, low mood or worry for more than 2 weeks, loud snoring with daytime sleepiness, or meditation that makes you more anxious",
+            "Book a consultation. Thyroid, anaemia, sleep apnoea and depression can all look like stress"
+          ],
+          [
+            "🔴 Urgent",
+            "Thoughts of harming yourself, a panic attack with chest pain, or not being able to cope",
+            "Call 112 or Tele-MANAS (14416), or go to the nearest hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**How long** you have had trouble sleeping or feeling tense",
+          "**Sleep and wake time**, and how often you wake at night",
+          "**Tea, coffee, alcohol and medicines** you take",
+          "Any **snoring, breathing pauses, restless legs** or loss of interest in things",
+          "**What you have already tried**, including yoga or meditation"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check for common causes such as thyroid problems or anaemia, tell you if your sleep or mood needs further care, and suggest the next step. (See our guides on stress and burnout, anxiety and panic attacks, better sleep, and yoga for beginners.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NIH NCCIH on meditation and mindfulness, systematic reviews and trials of yoga nidra (PubMed)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Tired, tense or sleeping badly for weeks? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bahut se log thake, tanaav mein aur kharab neend wale hain, aur unhe kaha jaata hai \"bas dhyan karo\". Yoga nidra (lette hue guided gehra aaram) aur saral dhyan ghar par muft mein try karna aasaan hai aur zyadaatar surakshit hai. Par yeh har tarah ke stress ya insomnia ka ilaaj nahi hai. Is guide mein hai **research kya kehti hai**, **10 minute mein kaise shuru karein**, **aadat kaise banayein**, aur **kab aaram se zyada ki zaroorat hai**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Trials ke reviews batate hain ki yoga nidra aur mindfulness dhyan **stress aur chinta thodi kam** kar sakte hain aur **neend ki quality behtar** kar sakte hain, par studies zyadaatar chhoti hain aur asar **halka** hai. Ek trial mein roz 11 minute ke guided abhyas se intezaar-list ke muqable wellbeing mein chhota faayda mila. **Roz 10 se 20 minute**, **4 se 8 hafte** try karein. Ise behtar neend aur stress ki dekhbhal ka **ek hissa** maanein, akela upaay nahi. **2 hafte se zyada udaas mann, panic attack, khud ko nuksan pahunchane ke vichaar ya ek mahine se zyada insomnia** ho to doctor se milein. Dhyan aam taur par surakshit hai, par kuch logon ko zyada chinta ya udaasi mehsoos hoti hai, to rukein aur salah lein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshya",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Rozmarra ka stress",
+            "Mindfulness aur aaram ke abhyas se chhota se madhyam sudhaar",
+            "Madhyam"
+          ],
+          [
+            "Chinta aur udaas mann",
+            "Halke lakshanon mein chhota sudhaar. Madhyam ya gambhir samasya ke ilaaj ki jagah nahi",
+            "Madhyam"
+          ],
+          [
+            "Neend ki quality",
+            "Yoga nidra aur dhyan se neend aane aur taza mehsoos karne mein madad mil sakti hai, par kai trials chhote hain",
+            "Seemit se madhyam"
+          ],
+          [
+            "Mahino se chal rahi insomnia",
+            "Poori jaanch zaroori hai. Insomnia ke liye cognitive behavioural therapy (CBT-I) ke sabse mazboot saboot hain",
+            "Aaram madad karta hai par akela kaafi nahi"
+          ],
+          [
+            "Blood pressure",
+            "Kuch studies mein halki kami, swasth jeevanshaili ke hisse ke roop mein",
+            "Seemit"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "10 Minute Ka Saral Yoga Nidra"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Peeth ke bal lette** mat ya bistar par, haath sharir se thode door, thand ho to odh lein",
+          "**Shaant hon (1 minute):** aankhen band karein aur 3 dheeri gehri saans lein",
+          "**Sankalp (1 minute):** ek chhoti sakaaratmak line jaise \"main shaant aur surakshit hoon\"",
+          "**Body scan (5 minute):** dhyan ko dheere dayen pair se sir tak le jayein, har hisse ko bina badle mehsoos karein",
+          "**Saans ka dhyan (2 minute):** saans andar aur bahar jaate dekhein, mann bhatke to 9 se 1 tak ulti ginti karein",
+          "**Wapas aayein (1 minute):** ungliyan aur pair hilayein, gehri saans lein aur dheere uthein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doosre Aasaan Abhyas"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Abhyas",
+          "Kaise karein",
+          "Samay"
+        ],
+        "rows": [
+          [
+            "Saans par dhyan",
+            "Aaram se baithkar swabhavik saans ko dekhein. Mann bhatke to pyaar se wapas laayein",
+            "5 minute"
+          ],
+          [
+            "Dheeri saans",
+            "4 ginti saans lein aur 6 ginti mein chhodein, aaram se bina zor ke",
+            "3 se 5 minute"
+          ],
+          [
+            "Sone se pehle body scan",
+            "Bistar par lette pairon se sir tak har hissa dheela karein",
+            "5 se 10 minute"
+          ],
+          [
+            "Dhyan se chalna",
+            "Dheere chalein aur pairon, hawa aur aawazon ko mehsoos karein",
+            "10 minute"
+          ],
+          [
+            "Bhramari",
+            "Saans chhodte hue dheere gunguna. Chakkar aaye to rukein",
+            "2 se 3 minute"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ise Aadat Banayein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ek tay samay chunein:** shaam ki walk ke baad ya sone se 30 minute pehle kaafi logon ke liye theek rehta hai",
+          "**Chhota shuru karein:** roz 5 minute, ek baar ke 30 minute se behtar",
+          "**Guided audio** aisi bhasha mein lein jo aap samajhte hain. Awaaz dheemi rakhein",
+          "**\"Khaali mann\" ki ummeed na rakhein.** Mann bhatka yeh dekhna aur wapas aana hi abhyas hai",
+          "**Neend aa jaye** to raat mein theek hai. Din ke abhyas mein baith kar karein ya chhota timer lagayein",
+          "**Neend ka samay aur mood** 2 hafte tak likhein, dekhne ke liye ki madad mil rahi hai ya nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Neend Ke Liye Kisi Bhi Technique Se Zyada Kaam Karne Wali Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Roz ek hi sone aur uthne ka samay,** chhutti ke din bhi",
+          "**Aakhri 30 se 60 minute bistar mein phone ya screen nahi**",
+          "**Chai, coffee aur cola** sirf subah aur dopahar ke shuru mein",
+          "**Thanda, andhera, shaant kamra,** aur bistar sirf neend ke liye",
+          "**Roz dhoop aur walk,** behtar ho subah",
+          "**Let kar chinta na karein.** 20 minute baad bhi neend na aaye to uth kar kuch shaant karein aur neend aane par wapas aayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Rozmarra ka stress aur kuch kharab raatein",
+            "Roz abhyas karein, neend ki aadatein sudharein aur walk jaari rakhein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Ek mahine se zyada kharab neend, 2 hafte se zyada udaasi ya chinta, zor ke kharrate ke saath din mein neend, ya dhyan se chinta badhna",
+            "Consultation lein. Thyroid, khoon ki kami, sleep apnoea aur depression sab stress jaise lag sakte hain"
+          ],
+          [
+            "🔴 Turant",
+            "Khud ko nuksan pahunchane ke vichaar, seene mein dard ke saath panic attack, ya sambhal na paana",
+            "112 ya Tele-MANAS (14416) par call karein ya abhi nazdeeki aspatal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Neend ya tanaav ki dikkat **kitne samay se** hai",
+          "**Sone aur uthne ka samay** aur raat ko kitni baar neend khulti hai",
+          "**Chai, coffee, sharab aur dawaiyan** jo aap lete hain",
+          "Koi **kharrata, saans rukna, restless legs** ya cheezon mein ruchi kam hona",
+          "**Aapne kya pehle try kiya**, yoga ya dhyan sahit"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** thyroid ya khoon ki kami jaise aam kaaranon ko dekh sakti hai, bata sakti hai ki neend ya mood ko aage dekhbhal chahiye ya nahi, aur agla kadam suggest kar sakti hai. (Hamare stress aur burnout, chinta aur panic attack, behtar neend aur beginners ke yoga par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NIH NCCIH on meditation and mindfulness, systematic reviews and trials of yoga nidra (PubMed)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Hafton se thake, tanaav mein ya kharab neend? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-period-pain-and-pcos-what-helps-and-what-to-avoid-guide",
+    "title": "Yoga for Period Pain and PCOS: What Helps, What Is Hype and When to See a Doctor",
+    "description": "What research shows about yoga for period cramps and PCOS, gentle poses to try, what yoga cannot fix, and the signs that need a gynaecologist.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-07",
+    "readTime": "8 min",
+    "image": "🌸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Period cramps and PCOS (polycystic ovary syndrome) are very common, and many women are told \"do yoga and it will be cured\". Yoga can help, but it is not a cure, and some serious problems look like ordinary period pain. This guide explains **what research shows**, **gentle poses to try**, **what yoga cannot fix**, and **which signs mean see a gynaecologist**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Reviews of trials show that **exercise, including yoga, can reduce period pain** in women with ordinary (primary) cramps, though the studies are small and vary. For **PCOS**, a meta-analysis of small trials found that yoga may improve **menstrual regularity and signs of high male hormones** such as acne and excess hair, but the studies are short and not strong. Yoga is a **good addition to**, not a replacement for, **a healthy diet, regular exercise, weight care and medical treatment** where needed. **Pain that stops your daily life, very heavy bleeding, pain with intercourse, fever, or pain with a missed period** needs a doctor."
+      },
+      {
+        "type": "heading",
+        "text": "What Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Ordinary period cramps",
+            "Exercise, including yoga, can reduce pain intensity compared with doing nothing",
+            "Moderate. Studies vary in quality"
+          ],
+          [
+            "PCOS: irregular periods",
+            "Small trials suggest improvement with regular yoga over about 3 months",
+            "Low to moderate"
+          ],
+          [
+            "PCOS: acne, extra hair, hormones",
+            "Some improvement in signs and testosterone in small studies",
+            "Low"
+          ],
+          [
+            "PCOS: weight and sugar",
+            "Weight loss through diet and activity is the main treatment. Yoga helps stress and routine, and has a smaller effect on weight",
+            "Moderate"
+          ],
+          [
+            "Endometriosis, fibroids, infections",
+            "Yoga does not treat these. They need a doctor",
+            "Not applicable"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Gentle Poses for Period Cramps"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pose",
+          "How to do it",
+          "Hold"
+        ],
+        "rows": [
+          [
+            "Child's pose (balasana)",
+            "Sit back on the heels, knees wide, rest the forehead on a pillow",
+            "1 to 2 minutes"
+          ],
+          [
+            "Cat-cow (marjariasana)",
+            "On hands and knees, round and arch the back slowly with the breath",
+            "8 to 10 rounds"
+          ],
+          [
+            "Reclined butterfly (supta baddha konasana)",
+            "Lying on the back, soles together, knees falling open, with pillows under the knees",
+            "2 to 3 minutes"
+          ],
+          [
+            "Knees-to-chest (pawanmuktasana)",
+            "Hug the knees gently, rock slowly from side to side",
+            "30 to 60 seconds"
+          ],
+          [
+            "Low cobra (bhujangasana)",
+            "Lying on the stomach, lift only the chest a little. Skip it if it hurts",
+            "3 to 5 breaths"
+          ],
+          [
+            "Slow breathing",
+            "Breathe in for 4 and out for 6 with a warm pack on the lower belly",
+            "3 to 5 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Yoga and Lifestyle for PCOS"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Be regular:** 30 to 45 minutes of yoga 3 to 5 days a week, plus brisk walking. Results take **months, not days**",
+          "**Add other exercise too:** 150 minutes of moderate activity a week, and some strength work, which helps insulin",
+          "**Aim for gradual weight loss** of 5 to 10 percent if you are overweight. This often brings back regular periods",
+          "**Eat simply:** more vegetables, dal, whole grains and protein, less sugar, sweet drinks and fried food",
+          "**Sleep 7 to 8 hours** and manage stress. Poor sleep worsens insulin resistance",
+          "**Do not stop medicines** or skip follow-up scans and blood tests because you are doing yoga"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Avoid and What Is Myth"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim or habit",
+          "Fact",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "\"Yoga alone will cure PCOS.\"",
+            "PCOS is long-term and can be managed, not cured by one method",
+            "Combine yoga with diet, activity and medical care"
+          ],
+          [
+            "\"Never do yoga during periods.\"",
+            "Gentle yoga is fine and often helps cramps. Skip anything that hurts",
+            "Rest if you feel weak or have heavy bleeding"
+          ],
+          [
+            "Forceful breathing like kapalbhati",
+            "Not well studied, and not suitable in pregnancy or with high BP, heart disease or hernia",
+            "Prefer slow, gentle breathing"
+          ],
+          [
+            "Strong abdominal twists with severe cramps",
+            "Can make pain worse",
+            "Choose restful poses"
+          ],
+          [
+            "Online \"PCOS cure\" yoga programmes with a fee",
+            "No programme can promise a cure",
+            "Trust a gynaecologist and a qualified teacher"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Mild to moderate cramps in the first days of the period that ease with heat, rest and movement",
+            "Gentle yoga, a hot pack, and regular exercise"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Cycles longer than 35 days or fewer than 8 a year, new acne or hair growth, pain that makes you miss school or work, heavy bleeding, pain with intercourse, or trying for a baby",
+            "See a gynaecologist for a proper check and treatment"
+          ],
+          [
+            "🔴 Urgent",
+            "Soaking a pad every hour for a few hours, fainting, severe pain on one side of the belly, or pain with fever, or with a missed period",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Dates of your last 3 to 6 periods** and how long the cycle is",
+          "**How heavy** the bleeding is (pads or cloths used a day) and for how many days",
+          "**Where and when** the pain happens, and what helps",
+          "**Acne, hair growth, weight change** or darkening of the skin",
+          "**Medicines, and any plan to become pregnant**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a gynaecologist can look at your cycle and symptoms, decide if tests such as an ultrasound or blood tests are needed, and advise what to do alongside yoga. (See our guides on period pain, irregular periods, PCOS, and exercise and yoga.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Cochrane review on exercise for dysmenorrhoea, meta-analyses of yoga for dysmenorrhoea and PCOS (PubMed), WHO physical activity guidelines 2020). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a gynaecologist from home",
+        "text": "Painful or irregular periods? Consult a gynaecologist online from home for a simple plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Period ke dard aur PCOS (polycystic ovary syndrome) bahut aam hain, aur bahut si mahilaon se kaha jaata hai \"yoga karo, theek ho jayega\". Yoga madad kar sakta hai, par yeh ilaaj nahi hai, aur kuch gambhir samasyayen saadhaaran period ke dard jaisi dikhti hain. Is guide mein hai **research kya kehti hai**, **try karne ke halke asan**, **yoga kya theek nahi kar sakta**, aur **kaun se sanket matlab gynaecologist se milein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Trials ke reviews batate hain ki **exercise, yoga sahit, period ka dard kam kar sakti hai** un mahilaon mein jinhe saadhaaran (primary) cramps hote hain, par studies chhoti aur alag-alag hain. **PCOS** mein chhote trials ke meta-analysis ne paaya ki yoga se **period ki niyamitata aur mard hormone ke sanket** jaise munh par dane aur zyada baal sudhar sakte hain, par studies chhoti avadhi ki hain aur mazboot nahi. Yoga **swasth khaane, niyamit exercise, wazan ki dekhbhal aur zaroorat par medical ilaaj ka** achha **saath** hai, unki jagah nahi. **Rozmarra rokne wala dard, bahut zyada bleeding, sambandh mein dard, bukhar, ya period miss hone ke saath dard** ho to doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samasya",
+          "Studies kya dikhati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Saadhaaran period cramps",
+            "Exercise, yoga sahit, kuch na karne se dard ki tivrata kam kar sakti hai",
+            "Madhyam. Studies ki quality alag-alag"
+          ],
+          [
+            "PCOS: anaiyamit period",
+            "Chhote trials mein lagbhag 3 mahine niyamit yoga se sudhaar ka sanket",
+            "Kam se madhyam"
+          ],
+          [
+            "PCOS: dane, zyada baal, hormone",
+            "Chhoti studies mein sanket aur testosterone mein kuch sudhaar",
+            "Kam"
+          ],
+          [
+            "PCOS: wazan aur sugar",
+            "Mukhya ilaaj khaan-paan aur activity se wazan ghatana hai. Yoga stress aur routine mein madad karta hai, wazan par asar chhota",
+            "Madhyam"
+          ],
+          [
+            "Endometriosis, fibroid, infection",
+            "Yoga inka ilaaj nahi karta. Inke liye doctor zaroori hai",
+            "Lagu nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Period Ke Dard Ke Liye Halke Asan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Asan",
+          "Kaise karein",
+          "Kitni der"
+        ],
+        "rows": [
+          [
+            "Child's pose (balasana)",
+            "Edi par baithkar, ghutne chaude, maatha takiye par rakhein",
+            "1 se 2 minute"
+          ],
+          [
+            "Cat-cow (marjariasana)",
+            "Haath aur ghutno par, saans ke saath peeth dheere gol aur andar karein",
+            "8 se 10 round"
+          ],
+          [
+            "Reclined butterfly (supta baddha konasana)",
+            "Peeth ke bal, talve jude, ghutne khule, ghutno ke neeche takiye",
+            "2 se 3 minute"
+          ],
+          [
+            "Ghutne seene tak (pawanmuktasana)",
+            "Ghutne halke pakdein, dheere side to side hilein",
+            "30 se 60 second"
+          ],
+          [
+            "Low cobra (bhujangasana)",
+            "Pet ke bal, sirf seena thoda uthayein. Dard ho to chhod dein",
+            "3 se 5 saans"
+          ],
+          [
+            "Dheeri saans",
+            "4 ginti saans lein aur 6 mein chhodein, pet ke neeche garam sek ke saath",
+            "3 se 5 minute"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "PCOS Ke Liye Yoga Aur Jeevanshaili"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Niyamit rahein:** hafte mein 3 se 5 din 30 se 45 minute yoga, aur tez chalna. Nateeje **mahino mein aate hain, dino mein nahi**",
+          "**Doosri exercise bhi jodein:** hafte mein 150 minute madhyam activity aur thodi strength, jo insulin mein madad karti hai",
+          "**Dheere wazan ghatayein** 5 se 10 pratishat agar wazan zyada ho. Isse aksar period niyamit ho jaate hain",
+          "**Saral khayein:** zyada sabzi, dal, sabut anaaj aur protein, kam cheeni, meethe drink aur talla hua",
+          "**7 se 8 ghante neend** lein aur stress sambhalein. Kharab neend insulin resistance badhati hai",
+          "**Dawa na chhodein** aur follow-up scan ya blood test na chhodein sirf isliye ki aap yoga kar rahe hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Na Karein Aur Kya Myth Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava ya aadat",
+          "Sach",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "\"Sirf yoga se PCOS theek ho jayega.\"",
+            "PCOS lambe samay ki sthiti hai jise sambhala ja sakta hai, ek tareeke se theek nahi hota",
+            "Yoga ko khaan-paan, activity aur medical dekhbhal ke saath milayein"
+          ],
+          [
+            "\"Period mein yoga kabhi na karein.\"",
+            "Halka yoga theek hai aur aksar cramps mein madad karta hai. Jo dard de use chhod dein",
+            "Kamzori ya zyada bleeding ho to aaram karein"
+          ],
+          [
+            "Kapalbhati jaisi zor ki saans",
+            "Achhi tarah studied nahi, aur pregnancy, high BP, dil ki beemari ya hernia mein theek nahi",
+            "Dheeri, halki saans chunein"
+          ],
+          [
+            "Tez cramps mein pet ke zor wale twist",
+            "Dard badha sakte hain",
+            "Aaram dene wale asan chunein"
+          ],
+          [
+            "Fees wale online \"PCOS cure\" yoga programme",
+            "Koi programme ilaaj ka vaada nahi kar sakta",
+            "Gynaecologist aur yogya teacher par bharosa karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Period ke shuru ke dino mein halke se madhyam cramps jo sek, aaram aur harkat se kam hon",
+            "Halka yoga, garam sek aur niyamit exercise"
+          ],
+          [
+            "🟡 Consultation lein",
+            "35 din se lambe cycle ya saal mein 8 se kam period, naye dane ya baal, dard jo school ya kaam chhudwaye, zyada bleeding, sambandh mein dard, ya baby ki koshish",
+            "Poori jaanch aur ilaaj ke liye gynaecologist se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Kuch ghante tak har ghante pad bheegna, behoshi, pet ke ek taraf tez dard, ya bukhar ke saath dard, ya period miss hone ke saath dard",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pichhle 3 se 6 period ki tareekhein** aur cycle kitna lamba hai",
+          "Bleeding **kitni zyada** hai (din mein kitne pad ya kapde) aur kitne din",
+          "Dard **kahan aur kab** hota hai aur kya madad karta hai",
+          "**Dane, baal badhna, wazan mein badlav** ya twacha ka kaala hona",
+          "**Dawaiyan, aur pregnancy ki koi yojana**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gynaecologist se chhoti **online consultation** aapke cycle aur lakshan dekh sakti hai, tay kar sakti hai ki ultrasound ya blood test chahiye ya nahi, aur yoga ke saath kya karna hai batati hai. (Hamare period ke dard, anaiyamit period, PCOS aur exercise aur yoga par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Cochrane review on exercise for dysmenorrhoea, meta-analyses of yoga for dysmenorrhoea and PCOS (PubMed), WHO physical activity guidelines 2020) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe gynaecologist se baat karein",
+        "text": "Dardnaak ya anaiyamit period? Ghar baithe gynaecologist se online consult karein, ek saral plan ke liye."
+      }
+    ]
   }
 ];
