@@ -153,8 +153,7 @@ https://www.promedicoz.in/blog/exercise-during-pregnancy-safe-workouts-warning-s
 
 Day 36
 🏃 Bachchon ko roz kitna khelna chahiye aur screen kitni? Umar ke hisaab se WHO ki salah:
-
----
+https://www.promedicoz.in/blog/children-physical-activity-how-much-play-screen-time-by-age-guide?utm_source=whatsapp&utm_medium=channel
 Day 37
 👟 Running shuru karna chahte hain? 8 hafte ka halka walk-run plan, sahi joote, aur ghutne ya pindli ke dard se bachaav:
 https://www.promedicoz.in/blog/running-for-beginners-walk-run-plan-injury-prevention-guide?utm_source=whatsapp&utm_medium=channel
