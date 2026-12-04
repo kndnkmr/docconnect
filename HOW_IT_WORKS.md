@@ -1853,6 +1853,14 @@ category chips, Most Read / Most Loved / Start Here, read counts) is unchanged.
 
 ---
 
+## Admin → WhatsApp tab (channel posts, no repeats, phone reminder)
+WhatsApp has no official way to post to a channel from code (unofficial tools can get the number banned), so the admin taps Send; the site does the rest.
+- **What it offers:** the 45 ready tips (`client/src/pages/admin/whatsappTips.js`, same text as `WHATSAPP_CHANNEL_DAILY_TIPS.md`) in order, then the newest blog articles not yet sent. Message = emoji + title/hook + link tagged `utm_source=whatsapp`. Hinglish or English.
+- **Never a repeat:** the server (`models/ChannelPost.js`, one document) remembers every post by key (`tip:N`, `article:slug`) AND by blog slug, so an article sent on its own is not offered as a tip later and vice versa. Skipped posts are not offered again. The database refuses a duplicate (409) unless the admin confirms "Send again". "Undo last" puts a mis-tap back.
+- **Reminder:** `utils/channelPosts.js` `runChannelReminder` (every 10 min in `server.js`) pushes to admins at 8 AM IST and again at 6 PM IST if today is not marked posted. The push opens `/admin?tab=whatsapp`. Each admin device must tap "Turn on phone alerts" once.
+- **First time:** the tab asks "last day number you posted by hand" so earlier posts are never sent twice.
+- **Adding tips:** append to the END of `whatsappTips.js` and the markdown file (progress is remembered by day number).
+- Tests: `server/tests/channelPosts.test.js`, `client/tests/channelPicker.test.mjs`. The logic file is `channelPicker.js` because `WhatsAppPosts.jsx` differing only by case from another file breaks the lazy import on macOS.
 ## Backups & Restore
 
 **What's backed up:** every MongoDB collection (users, appointments, prescriptions, reports, reviews, messages, complaints, …), as Extended JSON so ids and dates restore exactly. Uploaded files (photos, QR codes, reports) already live in Cloudinary and aren't part of the database file.

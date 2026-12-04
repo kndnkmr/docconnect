@@ -369,6 +369,12 @@ export const adminAPI = {
   previewOldAppointments: () => API.get('/admin/old-appointments'),
   tidyOldAppointments: () => API.post('/admin/old-appointments/tidy', { confirm: true }),
   // Patients who may be stuck, grouped (Admin → Needs help)
+  // WhatsApp channel posts: what was sent (never repeat), mark posted / skip / undo / seed
+  getChannelPosts: () => API.get('/admin/channel-posts'),
+  markChannelPosted: (data) => API.post('/admin/channel-posts/posted', data),
+  skipChannelPost: (data) => API.post('/admin/channel-posts/skip', data),
+  undoChannelPost: () => API.post('/admin/channel-posts/undo'),
+  seedChannelPosts: (data) => API.post('/admin/channel-posts/seed', data),
   getNeedsHelp: () => API.get('/admin/needs-help'),
   // Hide an item from Needs help after checking with the patient (nothing is
   // deleted), bring it back, and list what is hidden.

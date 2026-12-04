@@ -113,6 +113,12 @@ router.post('/fix-email-index', fixEmailIndexAdmin);
 router.get('/db-check', require('../controllers/adminController').getDbCheck);
 router.post('/fix-slot-index', require('../controllers/adminController').fixSlotIndexAdmin);
 
+// WhatsApp channel: what was posted (no repeats) + undo/skip/seed — utils/channelPosts.js
+router.get('/channel-posts', require('../controllers/channelPostController').getChannelPosts);
+router.post('/channel-posts/posted', require('../controllers/channelPostController').markChannelPosted);
+router.post('/channel-posts/skip', require('../controllers/channelPostController').skipChannelPost);
+router.post('/channel-posts/undo', require('../controllers/channelPostController').undoChannelPost);
+router.post('/channel-posts/seed', require('../controllers/channelPostController').seedChannelPosts);
 // Database backups (nightly, encrypted, private) — utils/backup.js
 router.get('/backups', require('../controllers/adminController').getBackups);
 router.post('/backups/run', require('../controllers/adminController').runBackupNow);

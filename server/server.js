@@ -251,6 +251,10 @@ connectWithRetry()
     const { runPatientSignupDigest } = require('./utils/signupAlerts');
     setInterval(() => runPatientSignupDigest().catch((e) => console.error('[signup-digest]', e.message)), 10 * 60 * 1000);
 
+    // WhatsApp channel: phone reminder to the admin at 8 AM IST, again at 6 PM
+    // if today's post isn't marked as posted. utils/channelPosts.js.
+    const { runChannelReminder } = require('./utils/channelPosts');
+    setInterval(() => runChannelReminder().catch((e) => console.error('[channel-reminder]', e.message)), 10 * 60 * 1000);
     // Nightly encrypted database backup (~02:30 IST, catches up after a
     // restart; needs BACKUP_KEY + Cloudinary). See utils/backup.js.
     const { maybeRunNightly } = require('./utils/backup');

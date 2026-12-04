@@ -12,6 +12,8 @@ const HelpPatient = lazy(() => import('./admin/HelpPatient'));
 const PaymentHelp = lazy(() => import('./admin/PaymentHelp'));
 // "Needs help" — patients who may be stuck (grouped, with one-tap actions).
 const NeedsHelp = lazy(() => import('./admin/NeedsHelp'));
+// WhatsApp channel: today's post in three taps (never a repeat) + phone reminder.
+const WhatsAppPosts = lazy(() => import('./admin/WhatsAppPosts'));
 const Investigate = lazy(() => import('./admin/Investigate'));
 const NewPatientModal = lazy(() => import('./admin/HelpPatient').then((m) => ({ default: m.NewPatientModal })));
 // 🩺 Manage doctor (full profile control on their behalf) + "+ New doctor".
@@ -23,7 +25,11 @@ import BackupsCard from './admin/BackupsCard';
 import { profileChecklist, needsBetterPage } from '../utils/profileHelper';
 
 function AdminDashboard() {
-  const [activeTab, setActiveTab] = useState('stats');
+  // /admin?tab=whatsapp opens that tab (the phone reminder links there).
+  const [activeTab, setActiveTab] = useState(() => (new URLSearchParams(window.location.search).get('tab') === 'whatsapp' ? 'whatsapp' : 'stats'));
+  // Has today's WhatsApp channel post been sent? (red dot on the tab)
+  const [channelDone, setChannelDone] = useState(true);
+  useEffect(() => { adminAPI.getChannelPosts().then((r) => setChannelDone(!!r.data.postedToday)).catch(() => {}); }, []);
   const [stats, setStats] = useState(null);
   const [users, setUsers] = useState([]);
   const [appointments, setAppointments] = useState([]);
@@ -905,6 +911,7 @@ function AdminDashboard() {
     { key: 'announcements', label: 'Announcements', icon: '📣', onSelect: fetchAnnouncements },
     { key: 'complaints', label: 'Complaints', icon: '💬' },
     { key: 'reviews', label: 'Reviews', icon: '⭐' },
+    { key: 'whatsapp', label: 'WhatsApp', icon: '💬' },
     { key: 'blog', label: 'Blog Analytics', icon: '📈', onSelect: fetchBlogStats },
   ];
   const selectTab = (item) => {
@@ -943,7 +950,9 @@ function AdminDashboard() {
               ? complaints.filter((c) => c.status === 'open').length
               : item.key === 'stats'
                 ? duplicatePhones.length
-                : 0;
+                : item.key === 'whatsapp'
+                  ? (channelDone ? 0 : 1)
+                  : 0;
             return (
               <button
                 key={item.key}
@@ -1847,6 +1856,11 @@ function AdminDashboard() {
       )}
 
       {/* === MARKETING TAB === */}
+      {activeTab === 'whatsapp' && (
+        <Suspense fallback={<p className="text-sm text-gray-500">Loading…</p>}>
+          <WhatsAppPosts onChanged={(d) => setChannelDone(!!d.postedToday)} />
+        </Suspense>
+      )}
       {activeTab === 'marketing' && (
         <div>
           <div className="bg-white rounded-xl shadow-md p-6 mb-6">
