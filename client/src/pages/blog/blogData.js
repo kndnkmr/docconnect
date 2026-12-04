@@ -53078,5 +53078,1420 @@ export const articles = [
         "text": "Bachche ki activity, wazan ya screen time ki chinta hai? Ghar baithe paediatrician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "running-for-beginners-walk-run-plan-injury-prevention-guide",
+    "title": "Running for Beginners: A Walk-Run Plan, Injury Prevention and Safety",
+    "description": "Want to start running? A gentle 8-week walk-run plan, right shoes, avoiding knee and shin pain, heat and pollution, and when to see a doctor first.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-07",
+    "readTime": "8 min",
+    "image": "🏃",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Running is the cheapest exercise there is: shoes, a road and a little time. It is great for the heart, weight and mood. But many beginners start too fast, get sore knees or shins in two weeks, and quit. The good news is that **most running injuries come from doing too much too soon**, and that is easy to avoid. This guide gives you a **gentle 8-week walk-run plan**, simple rules to stay injury-free, tips for Indian heat and pollution, and the warning signs that mean stop."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Start with **walk-run intervals**, not a continuous run: for example **1 minute of easy running and 2 minutes of walking, repeated for about 24 minutes, 3 days a week**, and build up slowly over 8 weeks. Studies show that **a sudden jump in distance or time is the main cause of running injuries**, so increase gradually and keep rest days. **Recreational running does not appear to harm healthy knees** and may even protect them. Use **supportive shoes**, run in the **cooler hours**, **skip outdoor runs when the air quality is poor**, and **stop for chest pain, fainting or a sharp pain in one spot**. Get a **check-up first** if you are over 40, have BP, sugar or heart problems, or are very unfit."
+      },
+      {
+        "type": "heading",
+        "text": "A Gentle 8-Week Walk-Run Plan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Week",
+          "What to do each session",
+          "Days a week"
+        ],
+        "rows": [
+          [
+            "1",
+            "Run 1 minute, walk 2 minutes, repeat 8 times",
+            "3"
+          ],
+          [
+            "2",
+            "Run 2 minutes, walk 2 minutes, repeat 6 times",
+            "3"
+          ],
+          [
+            "3",
+            "Run 3 minutes, walk 2 minutes, repeat 5 times",
+            "3"
+          ],
+          [
+            "4",
+            "Run 5 minutes, walk 2 minutes, repeat 4 times",
+            "3"
+          ],
+          [
+            "5",
+            "Run 8 minutes, walk 2 minutes, repeat 3 times",
+            "3"
+          ],
+          [
+            "6",
+            "Run 12 minutes, walk 2 minutes, run 12 minutes",
+            "3"
+          ],
+          [
+            "7",
+            "Run 15 minutes, walk 2 minutes, run 10 minutes",
+            "3"
+          ],
+          [
+            "8",
+            "Run 25 to 30 minutes without stopping",
+            "3"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Run slowly.** You should be able to talk in short sentences. If you are gasping, slow down or walk",
+          "**Repeat a week** if it feels too hard. There is no race",
+          "**Keep rest days** between runs, as the body gets stronger during rest",
+          "**Warm up** with a 5 minute brisk walk and a few leg swings, and **cool down** with a 5 minute walk"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Staying Injury-Free"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Build up gradually.** Do not raise your weekly running time by more than about 10 percent. Too much too soon is the main cause of overuse injuries",
+          "**Good shoes:** supportive running shoes that fit well, with space for your toes. Replace them when the sole is worn, usually after 500 to 800 km",
+          "**Softer surfaces when you can:** a park track or compact dirt is kinder than hard concrete",
+          "**Strengthen your legs and hips** twice a week with squats, step-ups and bridges. Strong muscles protect the knees",
+          "**Listen to pain.** Mild muscle tiredness is normal. Sharp or growing pain is not",
+          "**Cross-train:** mix in walking, cycling or swimming so the same joints are not stressed every day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Problems"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "What it feels like",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Shin splints",
+            "Aching along the inner shin that eases with rest",
+            "Rest, cut distance, ice, return gradually with calf and hip strengthening"
+          ],
+          [
+            "Runner's knee",
+            "Dull pain around or behind the kneecap",
+            "Reduce running, strengthen thighs and hips, check your shoes"
+          ],
+          [
+            "Heel pain (plantar fasciitis)",
+            "Pain in the heel, worst with the first steps in the morning",
+            "Rest, calf stretches, supportive shoes. See our heel pain guide"
+          ],
+          [
+            "Stress fracture",
+            "Pain at one spot on a bone that worsens with running and aches at night",
+            "Stop running and see a doctor, as it needs proper rest"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Running in Indian Conditions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Heat:** run early in the morning or after sunset. Drink water before and after, and carry some on long runs. Stop if you feel dizzy, confused or stop sweating",
+          "**Air pollution:** in many cities the air quality is poor in winter mornings. When the AQI is in the poor range (above about 200), choose a gentle indoor workout or a short slow walk instead of a hard outdoor run",
+          "**Monsoon:** wet paths are slippery, so shorten your stride and watch for puddles and potholes",
+          "**Safety:** run on footpaths or tracks, face the traffic, wear bright or reflective clothes in the dark, and tell someone your route",
+          "**Stray dogs and traffic:** a park or ground is safer than a main road"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Running ruins your knees.\"",
+            "In healthy people, recreational running does not appear to raise the risk of knee arthritis and may lower it"
+          ],
+          [
+            "\"You must run every day to improve.\"",
+            "Three days a week with rest days is better and safer for a beginner"
+          ],
+          [
+            "\"No pain, no gain.\"",
+            "Sharp or worsening pain means stop. Aches that ease with rest are normal"
+          ],
+          [
+            "\"Heavy people should never run.\"",
+            "Many can, starting with walking and walk-run, at their own pace. Check with a doctor first if you are much above a healthy weight"
+          ],
+          [
+            "\"Running on an empty stomach burns more fat, so it is better.\"",
+            "A light snack is fine and helps you run better. Do what feels good, and avoid running very hungry or dizzy"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most healthy adults",
+            "No symptoms and no health problems",
+            "Start the walk-run plan slowly"
+          ],
+          [
+            "🟡 Check first",
+            "Over 40 and new to exercise, high BP, diabetes, heart problems, a family history of sudden death or early heart disease, asthma, or ongoing knee, hip or back pain",
+            "Book a consultation for a safe plan"
+          ],
+          [
+            "🔴 Stop and get help",
+            "Chest pain or pressure, fainting, a racing or uneven heartbeat, severe breathlessness, or sharp pain in one spot",
+            "Stop at once. Call 108 for chest pain or fainting"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Your **age, height and weight**, and your current activity",
+          "Any **BP, sugar, heart, asthma, knee or back problems** and your medicines",
+          "Any **family history** of heart disease or sudden death at a young age",
+          "What you **feel when you exercise**: chest discomfort, breathlessness, dizziness, joint pain",
+          "Your **goal**, such as a 5 km run, weight loss or better stamina"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your heart risk, BP and sugar, look at your weight and joints, and tell you whether running is safe for you and how to start. (See our guides on walking, strength training at home, warm-up and stretching, heel pain, and the free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO physical activity guidelines 2020, systematic reviews on running injuries and knee osteoarthritis (PubMed/PMC)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Planning to start running but unsure if it is safe for you? Consult a general physician online from home for a simple plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Running sabse sasti exercise hai: joote, ek sadak aur thoda samay. Yeh dil, wazan aur mood ke liye bahut achhi hai. Par kai beginners bahut tez shuru karte hain, do hafte mein ghutne ya pindli mein dard ho jaata hai, aur woh chhod dete hain. Achhi baat yeh hai ki **zyadaatar running chot jaldi se bahut zyada karne se hoti hain**, aur ise rokna aasaan hai. Yeh guide **8 hafte ka halka walk-run plan**, chot se bachne ke saral niyam, bharatiya garmi aur pradushan ke tips, aur woh chetavani ke lakshan deti hai jinmein ruk jaana chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "**Walk-run intervals** se shuru karein, lagaataar daudne se nahi: jaise **1 minute halki daud aur 2 minute walk, lagbhag 24 minute tak dohrayein, hafte mein 3 din**, aur 8 hafton mein dheere badhaayein. Studies dikhati hain ki **doori ya samay mein achanak badhotri running chot ka mukhya kaaran hai**, isliye dheere badhaayein aur aaram ke din rakhein. **Healthy ghutno ko recreational running se nuksaan hota nahi dikhta** aur yeh unhe bachaa bhi sakti hai. **Sahara dene waale joote** pahnein, **thandi ghadiyon** mein daudein, **hawa kharaab ho to bahar na daudein**, aur **seene mein dard, behoshi ya ek jagah tez dard par ruk jaayein**. Agar aap 40 se upar hain, BP, sugar ya dil ki samasya hai, ya bahut unfit hain to **pehle check-up karwayein**."
+      },
+      {
+        "type": "heading",
+        "text": "8 Hafte Ka Halka Walk-Run Plan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Hafta",
+          "Har session mein kya karein",
+          "Hafte mein din"
+        ],
+        "rows": [
+          [
+            "1",
+            "1 minute daudein, 2 minute chalein, 8 baar dohrayein",
+            "3"
+          ],
+          [
+            "2",
+            "2 minute daudein, 2 minute chalein, 6 baar dohrayein",
+            "3"
+          ],
+          [
+            "3",
+            "3 minute daudein, 2 minute chalein, 5 baar dohrayein",
+            "3"
+          ],
+          [
+            "4",
+            "5 minute daudein, 2 minute chalein, 4 baar dohrayein",
+            "3"
+          ],
+          [
+            "5",
+            "8 minute daudein, 2 minute chalein, 3 baar dohrayein",
+            "3"
+          ],
+          [
+            "6",
+            "12 minute daudein, 2 minute chalein, 12 minute daudein",
+            "3"
+          ],
+          [
+            "7",
+            "15 minute daudein, 2 minute chalein, 10 minute daudein",
+            "3"
+          ],
+          [
+            "8",
+            "25 se 30 minute bina ruke daudein",
+            "3"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dheere daudein.** Aap chhote vaakya bol saken. Haanfne lagein to dheere karein ya chalein",
+          "**Mushkil lage to ek hafta dohrayein.** Koi daud nahi hai",
+          "**Daudon ke beech aaram ke din rakhein**, kyunki sharir aaram mein majboot hota hai",
+          "**Warm-up** 5 minute ki tez walk aur kuch pair ke jhoole se karein, aur **cool-down** 5 minute ki walk se"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chot Se Bachne Ke Tareeke"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dheere badhaayein.** Hafte ka daudne ka samay lagbhag 10 pratishat se zyada na badhaayein. Jaldi bahut zyada karna overuse chot ka mukhya kaaran hai",
+          "**Achhe joote:** sahara dene waale, achhe se fit hone waale running shoes, ungliyon ke liye jagah ke saath. Sole ghis jaaye to badlein, aam taur par 500 se 800 km ke baad",
+          "**Jab ho sake naram sataha:** park track ya kasi hui mitti sakht concrete se behtar hai",
+          "**Pair aur kulhe majboot karein** hafte mein do baar squat, step-up aur bridge se. Majboot masal ghutno ko bachaati hain",
+          "**Dard ki sunein.** Halki masal ki thakaan samanya hai. Tez ya badhta hua dard nahi",
+          "**Cross-train karein:** chalna, cycling ya tairaki milayein taaki roz wahi jod par bojh na pade"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Samasyayein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samasya",
+          "Kaisa lagta hai",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Shin splints",
+            "Pindli ke andar ke hisse mein dard jo aaram se kam hota hai",
+            "Aaram, doori kam, baraf, aur pindli tatha kulhe majboot karte hue dheere wapas aayein"
+          ],
+          [
+            "Runner's knee",
+            "Ghutne ki katori ke aas-paas ya peeche halka dard",
+            "Running kam karein, jaanghein aur kulhe majboot karein, joote dekhein"
+          ],
+          [
+            "Edi ka dard (plantar fasciitis)",
+            "Edi mein dard, subah ke pehle kadmon par sabse zyada",
+            "Aaram, pindli ka stretch, sahara dene waale joote. Hamaari edi dard guide dekhein"
+          ],
+          [
+            "Stress fracture",
+            "Haddi par ek jagah dard jo daudne se badhta hai aur raat ko dukhta hai",
+            "Daudna band karein aur doctor se milein, ise poora aaram chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bharatiya Halaat Mein Running"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Garmi:** subah jaldi ya suryast ke baad daudein. Pehle aur baad mein paani peeyein, aur lambi daud mein saath rakhein. Chakkar, uljhan ya paseena band hone par ruk jaayein",
+          "**Pradushan:** kai shehron mein sardiyon ki subah hawa kharaab hoti hai. AQI kharaab seema (lagbhag 200 se upar) mein ho to bahar tez daud ki jagah halka indoor workout ya chhoti dheemi walk chunein",
+          "**Barsaat:** geele raaste phisalne hote hain, isliye kadam chhote rakhein aur gaddhe dekhein",
+          "**Suraksha:** footpath ya track par daudein, gaadiyon ke saamne chalein, andhere mein chamakdaar kapde pahnein, aur kisi ko apna raasta batayein",
+          "**Awaara kutte aur traffic:** badi sadak se park ya maidan zyada surakshit hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Running se ghutne kharaab ho jaate hain.\"",
+            "Swasth logon mein recreational running se ghutne ke arthritis ka khatra badhta nahi dikhta aur ghat bhi sakta hai"
+          ],
+          [
+            "\"Sudhaar ke liye roz daudna zaroori hai.\"",
+            "Beginner ke liye aaram ke dinon ke saath hafte mein teen din behtar aur surakshit hai"
+          ],
+          [
+            "\"Dard nahi to faayda nahi.\"",
+            "Tez ya badhta dard matlab ruk jaayein. Aaram se kam hone wala dard samanya hai"
+          ],
+          [
+            "\"Bhaari log kabhi na daudein.\"",
+            "Kai log chalne aur walk-run se, apni raftaar se shuru kar sakte hain. Healthy wazan se kaafi upar hon to pehle doctor se poochhein"
+          ],
+          [
+            "\"Khaali pet daudne se zyada charbi jalti hai, isliye behtar hai.\"",
+            "Halka snack theek hai aur behtar daudne mein madad karta hai. Jo achha lage karein, aur bahut bhookhe ya chakkar mein na daudein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pehle Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar swasth adults",
+            "Koi lakshan nahi aur koi sehat samasya nahi",
+            "Walk-run plan dheere shuru karein"
+          ],
+          [
+            "🟡 Pehle jaanch karwayein",
+            "40 se upar aur exercise mein naye, high BP, diabetes, dil ki samasya, parivaar mein achanak maut ya kam umar mein dil ki beemari, asthma, ya ghutne, kulhe ya kamar ka dard",
+            "Surakshit plan ke liye consultation lein"
+          ],
+          [
+            "🔴 Ruk jaayein aur madad lein",
+            "Seene mein dard ya dabaav, behoshi, tez ya aniyamit dhadkan, bahut saans phoolna, ya ek jagah tez dard",
+            "Turant ruk jaayein. Seene ke dard ya behoshi mein 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Aapki **umar, height aur wazan**, aur abhi ki activity",
+          "Koi **BP, sugar, dil, asthma, ghutne ya kamar ki samasya** aur aapki dawaiyan",
+          "Parivaar mein **dil ki beemari ya kam umar mein achanak maut** ka itihaas",
+          "Exercise karte waqt aap **kya mehsoos karte hain**: seene mein takleef, saans phoolna, chakkar, jod ka dard",
+          "Aapka **lakshya**, jaise 5 km ki daud, wazan ghatana ya behtar stamina"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke dil ka khatra, BP aur sugar jaanch sakti hai, wazan aur jodon ko dekh sakti hai, aur bata sakti hai ki aapke liye running surakshit hai ya nahi aur kaise shuru karein. (Hamaare guide dekhein: walk, ghar par strength training, warm-up aur stretching, edi ka dard, aur free Healthy Weight Check tool.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO physical activity guidelines 2020, running chot aur ghutne ke osteoarthritis par systematic reviews (PubMed/PMC)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Running shuru karna chahte hain par pakka nahi ki aapke liye surakshit hai? Ghar baithe general physician se online consult karein, ek saral plan ke liye."
+      }
+    ]
+  },
+  {
+    "slug": "warm-up-cool-down-stretching-what-works-and-what-is-myth-guide",
+    "title": "Warm-Up, Cool-Down and Stretching: What Actually Works (and What Is Myth)",
+    "description": "Does stretching prevent soreness or injury? What research says, a 5-minute dynamic warm-up, a simple cool-down and a gentle stretching routine.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-07",
+    "readTime": "7 min",
+    "image": "🤸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Almost everyone has been told: \"stretch before you exercise or you will pull a muscle\". But research has a more interesting answer. Some of what we do before and after exercise really helps, and some of it is just habit. This guide separates the two, gives you a **5-minute warm-up** that works, a **simple cool-down**, and a **gentle stretching routine** you can do on its own to feel looser, especially if you sit all day."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A **warm-up** of 5 to 10 minutes of light movement that slowly raises your heart rate is useful, and **moving (dynamic) stretches** such as leg swings and arm circles fit best before exercise. Reviews of studies found that **stretching before or after exercise does not prevent muscle soreness**, and **stretching right before exercise does not seem to cut injury risk much**. Long **holding (static) stretches** are still great for **flexibility**, but do them **after exercise or on a separate occasion**, not just before a sprint or a heavy lift. A **cool-down** of 5 minutes of slow walking helps your heart rate settle and prevents dizziness. **Never stretch to the point of sharp pain.**"
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies show",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "Stretching before exercise prevents injury",
+            "No clear useful reduction in injury risk from stretching before exercise alone",
+            "Mostly myth"
+          ],
+          [
+            "Stretching prevents muscle soreness",
+            "Stretching before or after exercise does not protect against soreness (DOMS)",
+            "Myth"
+          ],
+          [
+            "A warm-up helps",
+            "Raising body temperature and heart rate gradually prepares muscles and joints, and feels better",
+            "Useful"
+          ],
+          [
+            "Dynamic stretching is good before exercise",
+            "It does not hurt, and may help performance",
+            "Useful"
+          ],
+          [
+            "Static stretching improves flexibility",
+            "Regular holds, done in a separate session, increase range of motion over weeks",
+            "True, for flexibility"
+          ],
+          [
+            "Long static stretches right before power sports are best",
+            "Very long holds just before sprints or jumps can temporarily reduce power",
+            "Avoid just before"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A 5-Minute Warm-Up"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**1 minute:** marching on the spot or an easy walk, arms swinging",
+          "**1 minute:** arm circles forward and backward, then shoulder rolls",
+          "**1 minute:** leg swings, front to back, 10 each leg, holding a wall for balance",
+          "**1 minute:** gentle bodyweight squats and hip circles",
+          "**1 minute:** a faster walk or light jog, building to the pace you will exercise at",
+          "**Then start your workout** at an easy effort for the first few minutes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Simple Cool-Down"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**3 to 5 minutes of slow walking** until your breathing and heartbeat settle",
+          "**Do not stop suddenly** after hard exercise, or lie down straight away. Sudden stopping can make you dizzy",
+          "**Drink water** and have a snack if you need one",
+          "**Add gentle stretching** afterwards if you like. It feels good and helps flexibility, even though it will not prevent soreness"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Gentle Stretching Routine for Flexibility"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stretch",
+          "How to do it",
+          "Hold"
+        ],
+        "rows": [
+          [
+            "Calf stretch",
+            "Hands on a wall, one leg back with the heel down, lean forward",
+            "20 to 30 seconds each leg"
+          ],
+          [
+            "Front thigh (quadriceps)",
+            "Standing, pull one heel towards your hip, keeping knees together",
+            "20 to 30 seconds each leg"
+          ],
+          [
+            "Back of thigh (hamstring)",
+            "Sitting on the floor, one leg straight, lean forward gently",
+            "20 to 30 seconds each leg"
+          ],
+          [
+            "Hip flexor",
+            "Half-kneeling, tuck your tailbone and gently push the hips forward",
+            "20 to 30 seconds each side"
+          ],
+          [
+            "Chest and shoulders",
+            "Hands clasped behind your back, lift slightly and open the chest",
+            "20 seconds"
+          ],
+          [
+            "Neck",
+            "Ear towards the shoulder, gently, with no pulling",
+            "15 to 20 seconds each side"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Rules for Safe Stretching"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stretch warm muscles.** A short walk first is better than stretching cold",
+          "**Mild pull, not pain.** Back off if it hurts, and never bounce",
+          "**Breathe normally.** Do not hold your breath",
+          "**Both sides equally,** and do them regularly, a few days a week, for results over weeks",
+          "**Be careful with a fresh injury,** recent surgery, or if you have a joint problem or osteoporosis. Ask a doctor or physiotherapist first"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"If I do not stretch, I will pull a muscle.\"",
+            "Skipping static stretches before exercise is unlikely to cause injury. A proper warm-up matters more"
+          ],
+          [
+            "\"Stretching after a workout stops me feeling sore.\"",
+            "It feels pleasant, but studies show it does not prevent soreness"
+          ],
+          [
+            "\"The deeper the stretch, the better.\"",
+            "A gentle pull held steadily works. Pushing into pain can cause strains"
+          ],
+          [
+            "\"A cool-down is a waste of time.\"",
+            "It helps the heart rate settle and prevents dizziness, and costs only 5 minutes"
+          ],
+          [
+            "\"Only athletes need to warm up.\"",
+            "Anyone starting a walk, run, gym session or sport benefits from a few minutes of easy movement first"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most people",
+            "Healthy, a little stiff from sitting",
+            "Use the warm-up before exercise and stretch on most days"
+          ],
+          [
+            "🟡 See a doctor",
+            "Stiffness that does not improve, pain that wakes you at night, a joint that clicks and locks, or a muscle that keeps getting strained",
+            "Book a consultation or see a physiotherapist"
+          ],
+          [
+            "🔴 Urgent",
+            "A sudden pop or tear with swelling or a limb you cannot use, numbness, or weakness after a stretch or fall",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Where** you feel tight or painful, and **since when**",
+          "**What you do** all day (desk job, standing, heavy work) and your exercise",
+          "Any **past injuries or surgery**",
+          "**What helps and what makes it worse**",
+          "Any **numbness, weakness or night pain**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check stiffness, aches or repeated strains, tell you what is safe to stretch, and advise on physiotherapy if needed. (See our guides on healthy desk work, protecting your spine, running for beginners, strength training at home, and heel pain.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Systematic reviews of stretching and warm-up (BMJ/Cochrane, PubMed), WHO physical activity guidelines 2020). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Stiff, sore or getting repeated strains? Consult a general physician online from home for a simple plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Lagbhag sabhi ne suna hai: \"exercise se pehle stretch karo nahi to masal kheench jaayegi\". Par research ka jawaab zyada dilchasp hai. Exercise se pehle aur baad mein jo hum karte hain, uska kuch hissa sach mein madad karta hai aur kuch sirf aadat hai. Yeh guide dono ko alag karti hai, ek kaam karne wala **5 minute ka warm-up**, ek **saral cool-down**, aur ek **halka stretching routine** deti hai jo aap akele bhi kar sakte hain taaki sharir dheela mehsoos ho, khaaskar agar aap din bhar baithe rehte hain."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "5 se 10 minute ki **halki harkat ka warm-up** jo dheere dil ki dhadkan badhaaye upyogi hai, aur **chalti hui (dynamic) stretches** jaise pair ke jhoole aur haath ke gole exercise se pehle sabse achhe baithte hain. Studies ke reviews mein paaya gaya ki **exercise se pehle ya baad stretching masal ki dukhan nahi rokti**, aur **exercise se theek pehle stretching chot ka khatra zyada kam nahi karti**. Lambi **rokne wali (static) stretches** **lachak** ke liye abhi bhi bahut achhi hain, par unhe **exercise ke baad ya alag samay** par karein, daud ya bhaari uthaane se theek pehle nahi. **5 minute ki dheemi walk ka cool-down** dil ki dhadkan ko sthir karta hai aur chakkar se bachaata hai. **Tez dard tak kabhi stretch na karein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya dikhati hain",
+          "Nirnay"
+        ],
+        "rows": [
+          [
+            "Exercise se pehle stretching chot rokti hai",
+            "Sirf exercise se pehle stretching se chot ke khatre mein koi spasht upyogi kami nahi",
+            "Zyadaatar myth"
+          ],
+          [
+            "Stretching masal ki dukhan rokti hai",
+            "Exercise se pehle ya baad stretching dukhan (DOMS) se nahi bachaati",
+            "Myth"
+          ],
+          [
+            "Warm-up madad karta hai",
+            "Sharir ka taapmaan aur dhadkan dheere badhne se masal aur jod taiyaar hote hain, aur achha lagta hai",
+            "Upyogi"
+          ],
+          [
+            "Exercise se pehle dynamic stretching achhi hai",
+            "Isse nuksaan nahi aur performance mein madad mil sakti hai",
+            "Upyogi"
+          ],
+          [
+            "Static stretching se lachak badhti hai",
+            "Alag session mein niyamit holds se hafton mein harkat ka daayra badhta hai",
+            "Sach, lachak ke liye"
+          ],
+          [
+            "Power wale khel se theek pehle lambi static stretch sabse achhi hai",
+            "Daud ya koodne se theek pehle bahut lambi holds se thodi der ke liye taakat kam ho sakti hai",
+            "Theek pehle na karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "5 Minute Ka Warm-Up"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**1 minute:** jagah par march ya aaram ki walk, haath jhoolte hue",
+          "**1 minute:** haath ke gole aage aur peeche, phir kandhe ghumana",
+          "**1 minute:** pair ke jhoole, aage se peeche, har pair 10 baar, santulan ke liye deewar pakad kar",
+          "**1 minute:** halke bodyweight squat aur kulhe ghumana",
+          "**1 minute:** tez walk ya halki daud, us raftaar tak jis par aap exercise karenge",
+          "**Phir apni exercise shuru karein** pehle kuch minute aasaan mehnat se"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Saral Cool-Down"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**3 se 5 minute dheemi walk** jab tak saans aur dhadkan sthir na ho jaayein",
+          "**Tez exercise ke baad achanak na rukein** ya turant let na jaayein. Achanak rukne se chakkar aa sakta hai",
+          "**Paani peeyein** aur zaroorat ho to snack lein",
+          "**Baad mein halki stretching jodein** agar achha lage. Yeh achha lagta hai aur lachak mein madad karti hai, bhale hi dukhan nahi rokegi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lachak Ke Liye Halka Stretching Routine"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stretch",
+          "Kaise karein",
+          "Kitni der rokein"
+        ],
+        "rows": [
+          [
+            "Pindli ka stretch",
+            "Haath deewar par, ek pair peeche edi neeche rakhkar, aage jhukein",
+            "Har pair 20 se 30 second"
+          ],
+          [
+            "Jaangh ka agla hissa (quadriceps)",
+            "Khade hokar ek edi ko kulhe ki taraf kheenchein, ghutne saath rakhein",
+            "Har pair 20 se 30 second"
+          ],
+          [
+            "Jaangh ka pichla hissa (hamstring)",
+            "Zameen par baithkar ek pair seedha, dheere se aage jhukein",
+            "Har pair 20 se 30 second"
+          ],
+          [
+            "Hip flexor",
+            "Aadhe ghutne par, tailbone andar karein aur dheere kulhe aage dhakelein",
+            "Har taraf 20 se 30 second"
+          ],
+          [
+            "Seena aur kandhe",
+            "Peeche haath mila kar, thoda upar uthayein aur seena kholein",
+            "20 second"
+          ],
+          [
+            "Gardan",
+            "Kaan ko kandhe ki taraf dheere, kheenche bina",
+            "Har taraf 15 se 20 second"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Stretching Ke Niyam"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Garam masal ko stretch karein.** Pehle chhoti walk thandi masal ko stretch karne se behtar hai",
+          "**Halka khinchaav, dard nahi.** Dard ho to peeche hatein, aur kabhi uchhalein nahi",
+          "**Saamanya saans lein.** Saans na rokein",
+          "**Dono taraf barabar,** aur niyamit karein, hafte mein kai din, hafton mein parinaam ke liye",
+          "**Taazi chot, haal ki surgery, jod ki samasya ya osteoporosis ho to savdhaan rahein.** Pehle doctor ya physiotherapist se poochhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Stretch nahi karunga to masal kheench jaayegi.\"",
+            "Exercise se pehle static stretch chhodne se chot hone ki sambhaavna kam hai. Sahi warm-up zyada zaroori hai"
+          ],
+          [
+            "\"Workout ke baad stretching se dukhan nahi hoti.\"",
+            "Achha lagta hai, par studies dikhati hain ki yeh dukhan ko nahi rokti"
+          ],
+          [
+            "\"Jitna gehra stretch, utna behtar.\"",
+            "Sthir pakda hua halka khinchaav kaam karta hai. Dard mein dhakelne se masal kheench sakti hai"
+          ],
+          [
+            "\"Cool-down samay ki barbaadi hai.\"",
+            "Yeh dhadkan sthir karta hai aur chakkar se bachaata hai, aur sirf 5 minute lagte hain"
+          ],
+          [
+            "\"Sirf khiladiyon ko warm-up chahiye.\"",
+            "Walk, daud, gym ya khel shuru karne wale har kisi ko pehle kuch minute aasaan harkat se faayda hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar log",
+            "Swasth, baithne se thodi jakdan",
+            "Exercise se pehle warm-up karein aur zyadaatar din stretch karein"
+          ],
+          [
+            "🟡 Doctor se milein",
+            "Jakdan jo theek na ho, raat ko jagaane wala dard, jod jo atakta aur latch hota hai, ya masal jo baar-baar kheench jaati hai",
+            "Consultation lein ya physiotherapist se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Achanak pop ya phatna soojan ke saath ya haath-pair istemaal na kar paana, sunn hona, ya stretch ya girne ke baad kamzori",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Kahan** jakdan ya dard mehsoos hota hai, aur **kab se**",
+          "**Din bhar aap kya karte hain** (desk job, khade rehna, bhaari kaam) aur aapki exercise",
+          "Koi **pichhli chot ya surgery**",
+          "**Kya madad karta hai aur kya badhata hai**",
+          "Koi **sunn hona, kamzori ya raat ka dard**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** jakdan, dard ya baar-baar kheenchne ko dekh sakti hai, bata sakti hai ki kya stretch karna surakshit hai, aur zaroorat ho to physiotherapy ki salah de sakti hai. (Hamaare guide dekhein: desk par swasth rehna, reedh ki suraksha, beginners ke liye running, ghar par strength training, aur edi ka dard.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Stretching aur warm-up par systematic reviews (BMJ/Cochrane, PubMed), WHO physical activity guidelines 2020) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Jakdan, dard ya baar-baar masal kheench rahi hai? Ghar baithe general physician se online consult karein, ek saral plan ke liye."
+      }
+    ]
+  },
+  {
+    "slug": "heart-safety-young-gym-goers-sudden-cardiac-arrest-warning-signs-guide",
+    "title": "Heart Safety for Young Gym-Goers: Warning Signs, Risks and What to Do in an Emergency",
+    "description": "Sudden collapse during a workout is rare but serious. Why it happens in the young, warning signs, who needs a heart check, and hands-only CPR.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-07",
+    "readTime": "8 min",
+    "image": "🫀",
+    "content": [
+      {
+        "type": "intro",
+        "text": "News of a fit young person collapsing during a workout frightens everyone. Many young men and women now ask: \"Is it safe for me to go to the gym?\" The calm, honest answer is **yes for almost everyone**. Regular exercise protects the heart and lowers the risk of heart disease. But a small number of people carry a **hidden heart condition**, and hard exercise can bring it out. This guide explains **why this happens, the warning signs not to ignore, who should get a heart check, how to train smartly, and what to do if someone collapses**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Sudden cardiac arrest in young people who exercise is **rare**, roughly **1 in 50,000 to 100,000 young athletes a year**, and it is usually caused by a **heart condition the person did not know about**, such as a thickened heart muscle, an inherited rhythm problem, or inflammation of the heart after a viral illness. **Steroids, stimulant or very high-caffeine pre-workout powders, extreme heat and dehydration** add to the risk. **Do not ignore**: **fainting or near-fainting during exercise, chest pain or pressure, a racing or uneven heartbeat, or unusual breathlessness**, and tell your doctor if a **close relative died suddenly before 50**. **Do not train when you have a fever or viral illness.** If someone collapses and is not breathing normally, **call 108 or 112, push hard and fast in the middle of the chest (100 to 120 a minute), and use an AED if there is one.**"
+      },
+      {
+        "type": "heading",
+        "text": "Why It Happens in Young People"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "What it is",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Thickened heart muscle (hypertrophic cardiomyopathy)",
+            "An inherited condition where the heart wall is too thick",
+            "One of the more common causes in the young. It often runs in families"
+          ],
+          [
+            "Inherited rhythm disorders",
+            "Problems of the heart's electrical system, such as long QT syndrome",
+            "May cause fainting or palpitations, or no symptoms at all"
+          ],
+          [
+            "Heart artery problems present from birth",
+            "A coronary artery that starts in an unusual place",
+            "Can cause chest pain or fainting during hard exercise"
+          ],
+          [
+            "Myocarditis",
+            "Inflammation of the heart muscle, usually after a viral illness",
+            "Training hard while sick or too soon after illness raises the risk"
+          ],
+          [
+            "Blocked arteries (coronary artery disease)",
+            "Fatty build-up in heart arteries",
+            "More common after 35 or with smoking, high BP, high sugar or cholesterol, or a strong family history"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Raises the Risk"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Anabolic steroids and performance-enhancing drugs.** These can thicken the heart and upset its rhythm",
+          "**Stimulants:** very high-caffeine pre-workout powders, \"fat burners\" and large amounts of energy drinks can trigger dangerous heart rhythms in susceptible people",
+          "**Training while ill,** especially with fever, or returning to hard exercise too soon after a viral illness",
+          "**Extreme exertion, heat and dehydration,** especially without enough water or rest",
+          "**Smoking, tobacco and heavy alcohol**",
+          "**Untreated high BP, high sugar or high cholesterol,** and being very overweight, which also raise the risk after about 35",
+          "**Ignoring symptoms** and pushing through chest pain or dizziness"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs: Do Not Push Through"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sign",
+          "What it could mean",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Fainting or near-fainting during or just after exercise",
+            "A heart rhythm or structure problem",
+            "Stop exercising and see a doctor before you train again"
+          ],
+          [
+            "Chest pain, pressure or tightness",
+            "Heart strain or blocked artery",
+            "Stop. If it does not settle in minutes, call 108"
+          ],
+          [
+            "A racing, pounding or uneven heartbeat",
+            "A rhythm problem",
+            "Stop, sit down, and get it checked"
+          ],
+          [
+            "Breathlessness or tiredness much worse than usual for the effort",
+            "Heart or lung problem, or recent illness",
+            "Rest and see a doctor"
+          ],
+          [
+            "Dizziness or unexplained fatigue for days",
+            "Many causes, including the heart",
+            "Pause hard training and get checked"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Training Smartly"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Build up gradually.** Do not jump from nothing to extreme workouts, and do not copy challenges you see online",
+          "**Warm up for 5 to 10 minutes** and **cool down** slowly. Do not stop suddenly after hard effort",
+          "**Do not train with a fever, body ache or chest cold.** Rest until you feel well and return slowly",
+          "**Avoid steroids and unknown supplements.** Be careful with pre-workout and fat-burner products",
+          "**Drink water, and rest in heat.** Avoid hard training in the midday sun or a hot, airless gym",
+          "**Listen to your body.** Stop for chest pain, dizziness or a strange heartbeat, and do not \"push through\"",
+          "**Do not train alone** on very hard days, and keep your phone with you",
+          "**Know your numbers:** check BP, sugar and cholesterol, especially after 30 or with family history"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Get a Heart Check First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Most young people",
+            "No symptoms, no family history, no health problems",
+            "Exercise regularly and follow the habits above. Routine heart screening for everyone is not proven to help"
+          ],
+          [
+            "🟡 Get checked first",
+            "Fainting or chest pain on exertion, palpitations, a close relative with sudden death or an inherited heart disease before 50, known heart murmur, high BP or sugar, smoking, or steroid or stimulant use",
+            "Book a consultation. You may need an ECG, an echo and a doctor's plan"
+          ],
+          [
+            "🔴 Stop and get help",
+            "Chest pain, fainting, a very fast or irregular heartbeat or severe breathlessness during exercise",
+            "Stop at once. Call 108 for chest pain or fainting"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If Someone Collapses: Hands-Only CPR"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check:** shout and tap their shoulder. If they do not respond and are not breathing normally (only gasping), it is an emergency",
+          "**Call 108 or 112** or ask someone to call, and ask someone to bring an AED if the gym has one",
+          "**Push hard and fast** in the centre of the chest, with the heel of one hand and the other hand on top, arms straight, pressing down about 5 to 6 cm",
+          "**Keep a rate of 100 to 120 a minute,** about the beat of a fast song, and let the chest rise fully between presses",
+          "**Do not stop** until the ambulance team arrives, the person starts to breathe normally, or an AED is ready. Follow its voice instructions",
+          "**Take turns** every 2 minutes if there is someone to help, so you do not tire"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Young fit people cannot have heart problems.\"",
+            "Hidden heart conditions can exist in fit, young people. Fitness does not rule them out"
+          ],
+          [
+            "\"So the gym is dangerous.\"",
+            "For almost everyone, regular exercise protects the heart. The risk is rare and mostly reducible"
+          ],
+          [
+            "\"Protein shakes and pre-workout powders are always safe.\"",
+            "Some products have high stimulants. Steroids are risky for the heart"
+          ],
+          [
+            "\"If I feel okay, I can ignore palpitations or dizziness.\"",
+            "These can be early warnings. Do not push through them"
+          ],
+          [
+            "\"CPR can only be done by doctors.\"",
+            "Anyone can do hands-only CPR, and starting quickly saves lives"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Any **fainting, chest pain, palpitations or breathlessness** during exercise, and how often",
+          "**Family history** of sudden death, heart disease or an inherited heart condition",
+          "Your **supplements, pre-workout powders, steroids, tobacco and alcohol**",
+          "Your **BP, sugar and cholesterol** results, if you have them",
+          "**Recent illness** such as fever or a viral infection, and how your training has been"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your symptoms and family history, check BP and sugar, and tell you whether you need an ECG or a heart specialist before you train hard. (See our guides on heart attack warning signs, strength training at home, running for beginners, warm-up and stretching, and exercise with diabetes or BP.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Reviews of sudden cardiac death in athletes (NIH/PMC, Mayo Clinic, Merck Manual), American Heart Association and Red Cross hands-only CPR guidance). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Had fainting, chest pain or palpitations during exercise, or a family history of sudden death? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Kisi fit jawaan ke workout ke dauraan girne ki khabar sabko daraati hai. Kai jawaan log ab poochhte hain: \"Kya mere liye gym jaana surakshit hai?\" Shaant aur eemaandaar jawaab hai: **lagbhag sabke liye haan**. Niyamit exercise dil ko bachaati hai aur dil ki beemari ka khatra kam karti hai. Par kuch logon mein **chhupi hui dil ki samasya** hoti hai, aur tez exercise use saamne la sakti hai. Yeh guide batati hai ki **aisa kyun hota hai, kaun se chetavani ke lakshan andekhe na karein, kise dil ki jaanch karwani chahiye, samajhdaari se training kaise karein, aur koi gir jaaye to kya karein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Turant jawaab",
+        "text": "Exercise karne wale jawaan logon mein achanak cardiac arrest **durlabh** hai, lagbhag **har saal 50,000 se 1,00,000 mein se 1 jawaan khiladi**, aur yeh aam taur par us **dil ki samasya** se hota hai jiske bare mein vyakti ko pata nahi tha, jaise mota dil ka masal, virasat mein mili dhadkan ki samasya, ya viral beemari ke baad dil ki soojan. **Steroid, stimulant ya bahut zyada caffeine wale pre-workout powder, bahut garmi aur paani ki kami** khatra badhaate hain. **Andekha na karein**: **exercise ke dauraan behoshi ya behoshi jaisa lagna, seene mein dard ya dabaav, tez ya aniyamit dhadkan, ya asaamaanya saans phoolna**, aur doctor ko batayein agar **kisi kareebi rishtedaar ki 50 se pehle achanak maut hui**. **Bukhaar ya viral beemari mein training na karein.** Agar koi gir jaaye aur saamanya saans na le raha ho, to **108 ya 112 call karein, seene ke beech mein tez aur zor se dabaayein (ek minute mein 100 se 120), aur AED ho to istemaal karein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Jawaan Logon Mein Aisa Kyun Hota Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Yeh kya hai",
+          "Jaanne layak"
+        ],
+        "rows": [
+          [
+            "Mota dil ka masal (hypertrophic cardiomyopathy)",
+            "Virasat mein milne wali sthiti jisme dil ki deewar bahut moti hoti hai",
+            "Jawaan logon mein aam kaaranon mein se ek. Aksar parivaar mein chalti hai"
+          ],
+          [
+            "Virasat mein mili dhadkan ki bimariyan",
+            "Dil ke electrical system ki samasyayein, jaise long QT syndrome",
+            "Behoshi ya dhadkan tez lagna ho sakta hai, ya koi lakshan nahi"
+          ],
+          [
+            "Janm se dil ki nas ki samasya",
+            "Ek coronary nas jo asaamaanya jagah se shuru hoti hai",
+            "Tez exercise mein seene ka dard ya behoshi ho sakti hai"
+          ],
+          [
+            "Myocarditis",
+            "Dil ke masal ki soojan, aam taur par viral beemari ke baad",
+            "Beemar hone par ya beemari ke turant baad tez training karne se khatra badhta hai"
+          ],
+          [
+            "Band nasein (coronary artery disease)",
+            "Dil ki nason mein charbi ka jamna",
+            "35 ke baad ya smoking, high BP, high sugar ya cholesterol, ya majboot parivaarik itihaas ke saath zyada aam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Khatra Kya Badhaata Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Anabolic steroid aur performance badhaane wali dawaiyan.** Yeh dil ko mota kar sakti hain aur dhadkan bigaad sakti hain",
+          "**Stimulants:** bahut zyada caffeine wale pre-workout powder, \"fat burner\" aur bade maatra mein energy drinks kamzor logon mein khatarnaak dhadkan shuru kar sakte hain",
+          "**Beemar hone par training,** khaaskar bukhaar mein, ya viral beemari ke baad bahut jaldi tez exercise par laut-na",
+          "**Bahut zyada mehnat, garmi aur paani ki kami,** khaaskar bina kaafi paani ya aaram ke",
+          "**Smoking, tambaaku aur bahut sharab**",
+          "**Bina ilaaj ka high BP, high sugar ya cholesterol,** aur bahut zyada wazan, jo lagbhag 35 ke baad bhi khatra badhaate hain",
+          "**Lakshanon ko andekha karna** aur seene ke dard ya chakkar ke bawajood zor lagana"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chetavani Ke Lakshan: Zor Na Lagayein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshan",
+          "Iska matlab kya ho sakta hai",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Exercise ke dauraan ya turant baad behoshi ya behoshi jaisa lagna",
+            "Dil ki dhadkan ya banawat ki samasya",
+            "Exercise band karein aur dobara training se pehle doctor se milein"
+          ],
+          [
+            "Seene mein dard, dabaav ya jakdan",
+            "Dil par zor ya band nas",
+            "Ruk jaayein. Kuch minute mein na ruke to 108 call karein"
+          ],
+          [
+            "Tez, dhadakta ya aniyamit dil ki dhadkan",
+            "Dhadkan ki samasya",
+            "Ruk jaayein, baith jaayein, aur jaanch karwayein"
+          ],
+          [
+            "Mehnat ke hisaab se saans phoolna ya thakaan saamaanya se bahut zyada",
+            "Dil ya phephde ki samasya, ya haal ki beemari",
+            "Aaram karein aur doctor se milein"
+          ],
+          [
+            "Chakkar ya kai dinon tak bina wajah thakaan",
+            "Kai kaaran, dil bhi shaamil",
+            "Tez training rokein aur jaanch karwayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Samajhdaari Se Training"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dheere badhaayein.** Kuch na karne se achanak tez workout par na kudein, aur online dikhne wali challenge ki nakal na karein",
+          "**5 se 10 minute warm-up karein** aur dheere **cool-down** karein. Tez mehnat ke baad achanak na rukein",
+          "**Bukhaar, badan dard ya seene ke zukaam mein training na karein.** Theek hone tak aaram karein aur dheere laut-ein",
+          "**Steroid aur anjaan supplement se bachein.** Pre-workout aur fat-burner products mein savdhaan rahein",
+          "**Paani peeyein, aur garmi mein aaram karein.** Tez dhoop ya garam, bina hawa waale gym mein tez training na karein",
+          "**Apne sharir ki sunein.** Seene ke dard, chakkar ya ajeeb dhadkan par ruk jaayein, \"zor na lagayein\"",
+          "**Bahut tez dinon mein akele training na karein,** aur phone saath rakhein",
+          "**Apne numbers jaanein:** BP, sugar aur cholesterol jaanch karwayein, khaaskar 30 ke baad ya parivaar mein itihaas ho to"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Pehle Dil Ki Jaanch Karwani Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar jawaan log",
+            "Koi lakshan nahi, parivaar mein koi itihaas nahi, koi sehat samasya nahi",
+            "Niyamit exercise karein aur upar ki aadatein apnayein. Sabke liye niyamit dil ki screening ka faayda saabit nahi hua hai"
+          ],
+          [
+            "🟡 Pehle jaanch karwayein",
+            "Mehnat par behoshi ya seene ka dard, dhadkan tez lagna, kareebi rishtedaar ki 50 se pehle achanak maut ya virasat ki dil ki beemari, dil ka murmur, high BP ya sugar, smoking, ya steroid ya stimulant ka istemaal",
+            "Consultation lein. Aapko ECG, echo aur doctor ka plan chahiye ho sakta hai"
+          ],
+          [
+            "🔴 Ruk jaayein aur madad lein",
+            "Exercise ke dauraan seene ka dard, behoshi, bahut tez ya aniyamit dhadkan ya bahut saans phoolna",
+            "Turant ruk jaayein. Seene ke dard ya behoshi mein 108 call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Koi Gir Jaaye: Hands-Only CPR"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Dekhein:** chillayein aur kandhe thapthapayein. Agar jawaab na dein aur saamanya saans na le rahe hon (sirf haanf rahe hon) to yeh emergency hai",
+          "**108 ya 112 call karein** ya kisi se karwayein, aur kisi ko AED laane ko kahein agar gym mein ho",
+          "**Tez aur zor se dabaayein** seene ke beech mein, ek haath ki hatheli se aur doosra haath upar, haath seedhe, lagbhag 5 se 6 cm dabaate hue",
+          "**Ek minute mein 100 se 120 ki raftaar rakhein,** ek tez gaane ki dhun ke jitna, aur dabaane ke beech seena poori tarah upar aane dein",
+          "**Tab tak na rukein** jab tak ambulance team na aa jaaye, vyakti saamanya saans lene na lage, ya AED taiyaar na ho. Uski aawaaz ke nirdesh follow karein",
+          "**Baari-baari karein** har 2 minute mein, agar madad karne wala koi ho, taaki aap thak na jaayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Sach"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Sach"
+        ],
+        "rows": [
+          [
+            "\"Jawaan fit logon ko dil ki samasya nahi ho sakti.\"",
+            "Fit, jawaan logon mein bhi chhupi dil ki samasyayein ho sakti hain. Fitness unhe khaarij nahi karti"
+          ],
+          [
+            "\"To gym khatarnaak hai.\"",
+            "Lagbhag sabke liye niyamit exercise dil ko bachaati hai. Khatra durlabh hai aur zyadaatar kam kiya ja sakta hai"
+          ],
+          [
+            "\"Protein shake aur pre-workout powder hamesha surakshit hain.\"",
+            "Kuch products mein zyada stimulant hote hain. Steroid dil ke liye khatarnaak hain"
+          ],
+          [
+            "\"Agar main theek hoon to dhadkan tez lagna ya chakkar andekha kar sakta hoon.\"",
+            "Yeh shuruaati chetavani ho sakti hai. Inke bawajood zor na lagayein"
+          ],
+          [
+            "\"CPR sirf doctor kar sakte hain.\"",
+            "Koi bhi hands-only CPR kar sakta hai, aur jaldi shuru karna jaan bachaata hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Exercise ke dauraan koi **behoshi, seene ka dard, tez dhadkan ya saans phoolna**, aur kitni baar",
+          "**Parivaar mein** achanak maut, dil ki beemari ya virasat ki dil ki samasya ka itihaas",
+          "Aapke **supplement, pre-workout powder, steroid, tambaaku aur sharab**",
+          "Agar hain to aapke **BP, sugar aur cholesterol** ke nateeje",
+          "Haal ki **beemari** jaise bukhaar ya viral infection, aur aapki training kaisi rahi"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke lakshan aur parivaarik itihaas dekh sakti hai, BP aur sugar jaanch sakti hai, aur bata sakti hai ki tez training se pehle aapko ECG ya dil ke visheshagya ki zaroorat hai ya nahi. (Hamaare guide dekhein: heart attack ke chetavani lakshan, ghar par strength training, beginners ke liye running, warm-up aur stretching, aur diabetes ya BP mein exercise.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Khiladiyon mein achanak cardiac maut par reviews (NIH/PMC, Mayo Clinic, Merck Manual), American Heart Association aur Red Cross hands-only CPR guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Exercise ke dauraan behoshi, seene ka dard ya tez dhadkan hui, ya parivaar mein achanak maut ka itihaas hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];

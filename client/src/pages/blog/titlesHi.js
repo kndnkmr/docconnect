@@ -453,4 +453,7 @@ export const titlesHi = {
   "exercise-with-diabetes-high-bp-heart-disease-safe-guide": "Diabetes, High BP Ya Dil Ki Beemari Mein Exercise: Surakshit Tareeka",
   "exercise-during-pregnancy-safe-workouts-warning-signs-guide": "Pregnancy Mein Exercise: Kya Surakshit Hai, Kya Na Karein Aur Kab Rukein",
   "children-physical-activity-how-much-play-screen-time-by-age-guide": "Bachchon Ko Kitna Khelna Chahiye: Umar Ke Hisaab Se Khel, Exercise Aur Screen Time",
+  "running-for-beginners-walk-run-plan-injury-prevention-guide": "Running Shuru Karein: Walk-Run Plan, Chot Se Bachav Aur Surakshit Rehne Ke Tareeke",
+  "warm-up-cool-down-stretching-what-works-and-what-is-myth-guide": "Warm-Up, Cool-Down Aur Stretching: Kya Sach Mein Kaam Karta Hai Aur Kya Myth Hai",
+  "heart-safety-young-gym-goers-sudden-cardiac-arrest-warning-signs-guide": "Young Gym Karne Walon Ke Liye Dil Ki Suraksha: Chetavani Ke Lakshan, Khatre Aur Emergency Mein Kya Karein",
 };
