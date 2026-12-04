@@ -64988,5 +64988,2713 @@ export const articles = [
         "text": "Yaun sehat ki samasya par nijee taur par baat karna chahte hain? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "cholesterol-lipid-profile-chart-ldl-hdl-triglycerides-normal-levels-guide",
+    "title": "Cholesterol and Lipid Profile Chart: Normal LDL, HDL and Triglyceride Levels",
+    "description": "Normal cholesterol numbers in mg/dL: total, LDL, HDL, triglycerides, Indian risk targets, fasting rules, how to improve your lipid profile and when to treat.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🫀",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A lipid profile report has several numbers and it is easy to feel lost: total cholesterol, LDL, HDL, triglycerides, VLDL, non-HDL. This guide gives **the standard ranges in mg/dL**, explains **what each number means**, covers **Indian risk-based targets**, and tells you **what to do if your numbers are high**. It is for adults. Children's ranges differ."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For most adults, **total cholesterol below 200**, **LDL below 100**, **HDL 40 or more in men and 50 or more in women**, **triglycerides below 150** and **non-HDL below 130 mg/dL** are healthy. **LDL 160 or more, triglycerides 200 or more, or total cholesterol 240 or more** is high. **Your own LDL target depends on your heart risk**: below 100 for low and moderate risk, below 70 for high risk, and about 50 for people who already have heart disease or are at very high risk, as per Indian lipid guidelines. Indians often have **high triglycerides and low HDL even with a normal LDL**. **Fasting is usually not needed.** **Chest pain, breathlessness on effort, or a family history of early heart attack with high cholesterol** needs a doctor soon."
+      },
+      {
+        "type": "heading",
+        "text": "Lipid Profile Ranges"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Desirable",
+          "Borderline to high"
+        ],
+        "rows": [
+          [
+            "Total cholesterol",
+            "Below 200 mg/dL",
+            "200 to 239 borderline. 240 or more high"
+          ],
+          [
+            "LDL (\"bad\") cholesterol",
+            "Below 100 mg/dL for most. Lower if you have heart disease",
+            "130 to 159 borderline high. 160 to 189 high. 190 or more very high"
+          ],
+          [
+            "HDL (\"good\") cholesterol",
+            "40 or more in men, 50 or more in women. 60 or more is best",
+            "Below 40 in men or 50 in women is low"
+          ],
+          [
+            "Triglycerides",
+            "Below 150 mg/dL",
+            "150 to 199 borderline. 200 to 499 high. 500 or more very high"
+          ],
+          [
+            "Non-HDL cholesterol (total minus HDL)",
+            "Below 130 mg/dL",
+            "160 or more is high"
+          ],
+          [
+            "VLDL",
+            "Roughly triglycerides divided by 5",
+            "A calculated value that adds little"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "LDL Targets by Risk (Indian Guidance)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Your risk",
+          "Who this includes",
+          "LDL goal"
+        ],
+        "rows": [
+          [
+            "Low to moderate",
+            "Healthy, 0 to 1 risk factors",
+            "Below 100 mg/dL"
+          ],
+          [
+            "High",
+            "Diabetes with other risks, several risk factors, kidney disease",
+            "Below 70 mg/dL"
+          ],
+          [
+            "Very high",
+            "Heart attack, stent or bypass, stroke, blocked arteries",
+            "About 50 mg/dL or lower, as your cardiologist decides"
+          ],
+          [
+            "Very high LDL",
+            "LDL 190 or more, or family history of early heart disease",
+            "Needs a check for familial hypercholesterolaemia"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Getting the Test Right"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fasting is usually not required.** A non-fasting test is fine for most people. A fasting sample of 9 to 12 hours is used if triglycerides are very high or your doctor asks",
+          "**Eat and live normally** for a few days before. Do not drastically change your diet only to get a good report",
+          "**Avoid hard exercise and alcohol** the day before",
+          "**Repeat after changes:** recheck 6 to 12 weeks after starting a lifestyle plan or medicine",
+          "**How often:** every 4 to 6 years if normal and low risk, yearly if you have diabetes, BP, a family history or take medicine",
+          "**Ask your doctor about Lp(a),** a genetic cholesterol particle, measured once in a lifetime"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Improve Your Numbers"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Goal",
+          "What helps",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Lower LDL",
+            "Less fried food, bakery items and ghee or vanaspati in excess. More oats, dal, beans, vegetables, fruit and nuts",
+            "Saturated and trans fats matter more than egg yolk or cholesterol in food"
+          ],
+          [
+            "Lower triglycerides",
+            "Cut sugar, sweets, sweet drinks, refined flour and alcohol. Lose belly fat",
+            "Triglycerides respond quickly to these changes"
+          ],
+          [
+            "Raise HDL",
+            "Walk or exercise 150 minutes a week, stop smoking, keep a healthy weight",
+            "Supplements to raise HDL do not help"
+          ],
+          [
+            "All numbers",
+            "Sleep 7 to 8 hours, manage stress, and keep a healthy weight",
+            "Weight loss of 5 to 10 percent helps all numbers"
+          ],
+          [
+            "Medicines",
+            "Statins lower LDL and heart attack risk in those who need them",
+            "Do not stop on your own. See our statins guide"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thin people cannot have high cholesterol.\"",
+            "They can. Genes, diet and inactivity all matter"
+          ],
+          [
+            "\"Eggs and ghee in any amount are bad.\"",
+            "Moderation matters. For most people one egg a day is fine, while very high ghee, fried food and bakery fat is the problem"
+          ],
+          [
+            "\"Cholesterol medicines are for life, so avoid them.\"",
+            "For people at high risk, they save lives. The decision is based on risk, not only the number"
+          ],
+          [
+            "\"Normal LDL means my heart is safe.\"",
+            "Indians often have high triglycerides and low HDL, which also raise risk"
+          ],
+          [
+            "\"Cholesterol causes symptoms.\"",
+            "Usually none, until a heart attack or stroke"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "All numbers in range and you are low risk",
+            "Healthy habits and a repeat test in a few years"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Any number high, LDL 190 or more, diabetes, BP, smoking, family history of early heart disease, or you are over 40 and have never been tested",
+            "See a doctor for a risk check and plan"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain or pressure, breathlessness, sweating, pain spreading to the arm or jaw, or sudden weakness or speech trouble",
+            "Call 108 or 112 now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can read your lipid profile, work out your heart risk, and set a target and plan. (See our guides on cholesterol explained, statins, high BP, heart attack warning signs, and the heart-healthy diet.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Lipid Association of India consensus statements (LDL-C goals and management of triglycerides and HDL), US NCEP ATP III reference ranges, PubMed reviews on Indian atherogenic dyslipidaemia). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Got a lipid report you do not understand? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Lipid profile report mein kai number hote hain aur kho jaana aasaan hai: total cholesterol, LDL, HDL, triglycerides, VLDL, non-HDL. Is guide mein hai **mg/dL mein standard range**, **har number ka matlab**, **Indian jokhim par aadharit target**, aur **number zyada hon to kya karein**. Yeh adults ke liye hai. Bachchon ki range alag hoti hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Zyadaatar adults ke liye **total cholesterol 200 se kam**, **LDL 100 se kam**, **HDL purushon mein 40 ya zyada aur mahilaon mein 50 ya zyada**, **triglycerides 150 se kam** aur **non-HDL 130 mg/dL se kam** swasth hain. **LDL 160 ya zyada, triglycerides 200 ya zyada, ya total cholesterol 240 ya zyada** high hai. **Aapka LDL target aapke dil ke jokhim par nirbhar karta hai**: kam aur madhyam jokhim mein 100 se kam, high jokhim mein 70 se kam, aur jinhe pehle se dil ki beemari ya bahut zyada jokhim hai unke liye lagbhag 50, Indian lipid guidelines ke anusar. Indians mein aksar **LDL normal hone par bhi triglycerides zyada aur HDL kam** hota hai. **Fasting aam taur par zaroori nahi.** **Seene mein dard, mehnat par saans phoolna, ya zyada cholesterol ke saath kam umar mein heart attack ki parivarik history** ho to jaldi doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Lipid Profile Ki Range"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Achhi range",
+          "Seema se upar"
+        ],
+        "rows": [
+          [
+            "Total cholesterol",
+            "200 mg/dL se kam",
+            "200 se 239 seema par. 240 ya zyada high"
+          ],
+          [
+            "LDL (\"kharab\") cholesterol",
+            "Zyadaatar ke liye 100 mg/dL se kam. Dil ki beemari ho to aur kam",
+            "130 se 159 seema par high. 160 se 189 high. 190 ya zyada bahut high"
+          ],
+          [
+            "HDL (\"achha\") cholesterol",
+            "Purushon mein 40 ya zyada, mahilaon mein 50 ya zyada. 60 ya zyada sabse achha",
+            "Purushon mein 40 se kam ya mahilaon mein 50 se kam low hai"
+          ],
+          [
+            "Triglycerides",
+            "150 mg/dL se kam",
+            "150 se 199 seema par. 200 se 499 high. 500 ya zyada bahut high"
+          ],
+          [
+            "Non-HDL cholesterol (total minus HDL)",
+            "130 mg/dL se kam",
+            "160 ya zyada high hai"
+          ],
+          [
+            "VLDL",
+            "Lagbhag triglycerides ko 5 se bhaag",
+            "Ganit se nikaala maan, zyada kaam ka nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jokhim Ke Anusar LDL Target (Indian Guidance)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Aapka jokhim",
+          "Kaun is mein aata hai",
+          "LDL lakshya"
+        ],
+        "rows": [
+          [
+            "Kam se madhyam",
+            "Swasth, 0 se 1 jokhim karak",
+            "100 mg/dL se kam"
+          ],
+          [
+            "High",
+            "Diabetes ke saath doosre jokhim, kai jokhim karak, kidney ki beemari",
+            "70 mg/dL se kam"
+          ],
+          [
+            "Bahut high",
+            "Heart attack, stent ya bypass, stroke, band naliyan",
+            "Lagbhag 50 mg/dL ya kam, jaisa cardiologist tay karein"
+          ],
+          [
+            "Bahut zyada LDL",
+            "LDL 190 ya zyada, ya kam umar mein dil ki beemari ki parivarik history",
+            "Familial hypercholesterolaemia ki jaanch chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Test Sahi Tareeke Se Karwayein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fasting aam taur par zaroori nahi.** Zyadaatar logon ke liye bina fasting ka test theek hai. Triglycerides bahut zyada hon ya doctor kahein to 9 se 12 ghante ka fasting sample liya jaata hai",
+          "**Pehle ke kuch din saamanya khayein aur rahein.** Sirf achhi report ke liye khaan-paan achanak na badlein",
+          "**Pehle din tez exercise aur sharab se bachein**",
+          "**Badlav ke baad dobara test:** jeevanshaili ya dawai shuru karne ke 6 se 12 hafte baad",
+          "**Kitni baar:** normal aur kam jokhim ho to har 4 se 6 saal, diabetes, BP, parivarik history ya dawai par ho to saal mein ek baar",
+          "**Doctor se Lp(a) ke bare mein poochhein,** ek aanuvanshik cholesterol kan, jise jeevan mein ek baar naapa jaata hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Apne Number Kaise Sudharein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshya",
+          "Kya madad karta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "LDL kam karna",
+            "Tala khaana, bakery ka saamaan aur zyada ghee ya vanaspati kam karein. Zyada oats, dal, beans, sabzi, phal aur dry fruits",
+            "Ande ki zardi ya khaane ke cholesterol se zyada saturated aur trans fat mayne rakhte hain"
+          ],
+          [
+            "Triglycerides kam karna",
+            "Cheeni, mithai, meethe drinks, maida aur sharab kam karein. Pet ki charbi ghatayein",
+            "Triglycerides in badlavon par jaldi asar dikhate hain"
+          ],
+          [
+            "HDL badhana",
+            "Hafte mein 150 minute walk ya exercise, smoking chhodna, swasth wazan",
+            "HDL badhane ke supplement kaam nahi karte"
+          ],
+          [
+            "Sabhi number",
+            "7 se 8 ghante neend, tanaav sambhalna, swasth wazan",
+            "5 se 10 pratishat wazan ghatane se sabhi number behtar hote hain"
+          ],
+          [
+            "Dawaiyan",
+            "Statin jinhe zaroorat hai unmein LDL aur heart attack ka khatra kam karti hain",
+            "Khud na rokein. Hamari statins guide dekhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Patle logon ko cholesterol zyada nahi hota.\"",
+            "Ho sakta hai. Gene, khaana aur kam activity sab mayne rakhte hain"
+          ],
+          [
+            "\"Ande aur ghee kisi bhi matra mein kharab hain.\"",
+            "Santulan mayne rakhta hai. Zyadaatar logon ke liye din mein ek anda theek hai, jabki bahut zyada ghee, tala aur bakery ka fat samasya hai"
+          ],
+          [
+            "\"Cholesterol ki dawai umr bhar leni padti hai, isliye na lein.\"",
+            "Jinhe zyada jokhim hai unki jaan bachati hai. Faisla jokhim par hota hai, sirf number par nahi"
+          ],
+          [
+            "\"LDL normal hai to mera dil surakshit hai.\"",
+            "Indians mein aksar zyada triglycerides aur kam HDL hota hai, jo jokhim bhi badhata hai"
+          ],
+          [
+            "\"Cholesterol ke lakshan dikhte hain.\"",
+            "Aam taur par nahi, jab tak heart attack ya stroke na ho"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Sabhi number range mein aur aap kam jokhim par hain",
+            "Swasth aadatein aur kuch saal baad dobara test"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Koi bhi number high, LDL 190 ya zyada, diabetes, BP, smoking, kam umar mein dil ki beemari ki parivarik history, ya 40 se upar aur kabhi test nahi karwaya",
+            "Jokhim ki jaanch aur plan ke liye doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Seene mein dard ya dabav, saans phoolna, pasina, dard jo haath ya jabde tak jaye, ya achanak kamzori ya bolne mein dikkat",
+            "Abhi 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki lipid profile padh sakti hai, dil ka jokhim nikaal sakti hai, aur target aur plan tay kar sakti hai. (Hamare cholesterol samjhaye gaye, statins, high BP, heart attack ke chetavani sanket, aur dil ke liye achhi diet par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Lipid Association of India consensus statements (LDL-C goals and management of triglycerides and HDL), US NCEP ATP III reference ranges, PubMed reviews on Indian atherogenic dyslipidaemia) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Lipid report samajh nahi aa rahi? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "normal-haemoglobin-levels-by-age-gender-low-hb-how-to-raise-guide",
+    "title": "Normal Haemoglobin Levels: Ranges for Men, Women and Pregnancy, and How to Raise Low Hb",
+    "description": "Normal haemoglobin in g/dL for men, women and pregnancy, mild to severe anaemia, common causes, foods and tips to raise Hb, and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "7 min",
+    "image": "🩸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"My haemoglobin is 10.5. Is that dangerous?\" Low Hb is extremely common in India, especially among women, yet many people do not know **what the numbers mean**. This guide gives **the standard Hb ranges**, explains **mild, moderate and severe anaemia**, lists **common causes**, and shows **practical ways to raise Hb**. It is for adults. Children have age-based limits, so ask your paediatrician."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "The WHO defines anaemia as **haemoglobin below 13 g/dL in men** and **below 12 g/dL in non-pregnant women**, and **below 11 g/dL in pregnancy** (10.5 in the second trimester). Typical lab \"normal\" ranges are about **13.5 to 17.5 for men** and **12 to 15.5 for women**. **Iron deficiency is the commonest cause in India**, followed by **low vitamin B12 or folate** and **blood loss** from heavy periods, piles or worms. Mild anaemia can be fixed with food and iron tablets, but **the cause must be found, especially in men and after menopause**. **Severe breathlessness at rest, chest pain, fainting, a very fast heartbeat, or Hb below 7** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Normal Haemoglobin and Anaemia Cut-offs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Anaemia if Hb is below",
+          "Typical normal range"
+        ],
+        "rows": [
+          [
+            "Men (adult)",
+            "13.0 g/dL",
+            "13.5 to 17.5 g/dL"
+          ],
+          [
+            "Women (non-pregnant)",
+            "12.0 g/dL",
+            "12.0 to 15.5 g/dL"
+          ],
+          [
+            "Pregnancy, first and third trimester",
+            "11.0 g/dL",
+            "11 to 14 g/dL"
+          ],
+          [
+            "Pregnancy, second trimester",
+            "10.5 g/dL",
+            "10.5 to 14 g/dL"
+          ],
+          [
+            "Children",
+            "Depends on age",
+            "Ask your paediatrician"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Severe Is It? (Women, Non-Pregnant)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Hb",
+          "What it usually means"
+        ],
+        "rows": [
+          [
+            "Mild",
+            "11.0 to 11.9 g/dL",
+            "Often tiredness only, or no symptoms. Treat with diet and iron"
+          ],
+          [
+            "Moderate",
+            "8.0 to 10.9 g/dL",
+            "Tiredness, breathlessness on effort, palpitations. Needs a cause and treatment"
+          ],
+          [
+            "Severe",
+            "Below 8.0 g/dL",
+            "Needs prompt medical care. Below 7 may need a transfusion"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes of Low Hb"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Clues",
+          "Test or next step"
+        ],
+        "rows": [
+          [
+            "Iron deficiency",
+            "Tiredness, pale skin, hair fall, craving ice or mud",
+            "CBC and ferritin"
+          ],
+          [
+            "Vitamin B12 or folate lack",
+            "Tingling, soreness of the tongue, vegetarian diet",
+            "Vitamin B12 and folate levels"
+          ],
+          [
+            "Blood loss",
+            "Heavy periods, piles, black stools, ulcers, worms",
+            "Look for the source of bleeding"
+          ],
+          [
+            "Pregnancy and breastfeeding",
+            "Higher needs for iron",
+            "Iron and folic acid as advised"
+          ],
+          [
+            "Thalassaemia trait",
+            "Low Hb with very small red cells that does not respond to iron",
+            "Haemoglobin electrophoresis"
+          ],
+          [
+            "Chronic illness",
+            "Kidney disease, infection, inflammation",
+            "Doctor assessment"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Raise Haemoglobin"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat iron-rich foods daily:** dal, rajma, chana, soya, green leafy vegetables, ragi, til, dates, jaggery in small amounts, eggs, fish and meat",
+          "**Add vitamin C** such as lemon, amla, guava or orange with meals to improve iron absorption from plant foods",
+          "**Avoid tea and coffee with meals.** Have them an hour before or after",
+          "**Cook in an iron kadhai** now and then. It adds a little iron",
+          "**Take iron tablets only as advised,** after a test, since the wrong dose or cause is a common problem. See our guide on iron, vitamin D and calcium tablets",
+          "**Treat the cause:** deworming, treating heavy periods, piles or ulcers",
+          "**Pregnant women:** the government provides free iron and folic acid tablets. Take them regularly",
+          "**Recheck Hb** after 4 to 8 weeks of treatment"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When Hb Is High"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Common reasons:** dehydration, smoking, living at high altitude, lung disease, sleep apnoea, and testosterone or steroid use",
+          "**A rare cause** is a bone marrow condition called polycythaemia",
+          "**See a doctor** if Hb is above about 17 in women or 18 in men, or if you have headaches, red face, itching after a bath, or dizziness"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Anaemia in women is normal.\"",
+            "It is common, but it is not normal. It can be treated"
+          ],
+          [
+            "\"Jaggery and beetroot alone fix anaemia.\"",
+            "They help a little. Moderate or severe anaemia needs iron tablets and a cause check"
+          ],
+          [
+            "\"Iron tablets always cause black stools and that is dangerous.\"",
+            "Dark green or black stools are usual with iron. Sticky, tarry, foul-smelling stools can mean bleeding"
+          ],
+          [
+            "\"Only women get anaemia.\"",
+            "Men also, and in men it can signal bleeding that needs checking"
+          ],
+          [
+            "\"Milk is a good source of iron.\"",
+            "It has very little iron and calcium can block iron absorption"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Hb in the normal range, or mild low Hb in a woman with a clear reason",
+            "Diet changes and a recheck in 1 to 3 months"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Hb below 12 (women) or 13 (men), tiredness that does not settle, heavy periods, pregnancy, a man or post-menopausal woman with low Hb, black stools, or a vegetarian diet with tingling",
+            "See a doctor for tests and treatment"
+          ],
+          [
+            "🔴 Urgent",
+            "Breathless at rest, chest pain, fainting, a very fast heartbeat, vomiting blood, black tarry stools, or Hb below 7",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can read your blood report, find the likely cause, and plan treatment and follow-up tests. (See our guides on anaemia causes, iron deficiency in women, anaemia in pregnancy, understanding the CBC report, and vitamin B12 deficiency.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO guideline on haemoglobin cut-offs to define anaemia (2024), NCBI Bookshelf clinical references on anaemia, Ministry of Health Anaemia Mukt Bharat programme). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Low Hb and always tired? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Meri haemoglobin 10.5 hai. Kya yeh khatarnak hai?\" India mein kam Hb bahut aam hai, khaaskar mahilaon mein, phir bhi bahut se log nahi jaante ki **number ka kya matlab hai**. Is guide mein hai **standard Hb range**, **halka, madhyam aur gambhir anaemia ka matlab**, **aam kaaran**, aur **Hb badhane ke vyavaharik tareeke**. Yeh adults ke liye hai. Bachchon ki seemayein umar ke anusar hoti hain, isliye bachchon ke doctor se poochhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "WHO anaemia ko **purushon mein 13 g/dL se kam** aur **garbhvati nahi mahilaon mein 12 g/dL se kam**, aur **pregnancy mein 11 g/dL se kam** (doosri timaahi mein 10.5) haemoglobin ke roop mein paribhashit karta hai. Aam lab ki \"normal\" range **purushon ke liye lagbhag 13.5 se 17.5** aur **mahilaon ke liye 12 se 15.5** hai. **India mein sabse aam kaaran iron ki kami** hai, uske baad **vitamin B12 ya folate ki kami** aur **khoon behna**, jaise zyada period, piles ya keede se. Halka anaemia khaane aur iron ki goli se theek ho sakta hai, par **wajah dhoondhna zaroori hai, khaaskar purushon aur menopause ke baad**. **Aaram mein bahut saans phoolna, seene mein dard, behoshi, bahut tez dhadkan, ya Hb 7 se kam** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Normal Haemoglobin Aur Anaemia Ki Seema"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samooh",
+          "Anaemia agar Hb se kam",
+          "Aam normal range"
+        ],
+        "rows": [
+          [
+            "Purush (adult)",
+            "13.0 g/dL",
+            "13.5 se 17.5 g/dL"
+          ],
+          [
+            "Mahila (garbhvati nahi)",
+            "12.0 g/dL",
+            "12.0 se 15.5 g/dL"
+          ],
+          [
+            "Pregnancy, pehli aur teesri timaahi",
+            "11.0 g/dL",
+            "11 se 14 g/dL"
+          ],
+          [
+            "Pregnancy, doosri timaahi",
+            "10.5 g/dL",
+            "10.5 se 14 g/dL"
+          ],
+          [
+            "Bachche",
+            "Umar par nirbhar",
+            "Bachchon ke doctor se poochhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitna Gambhir Hai? (Mahila, Garbhvati Nahi)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Star",
+          "Hb",
+          "Aam taur par matlab"
+        ],
+        "rows": [
+          [
+            "Halka",
+            "11.0 se 11.9 g/dL",
+            "Aksar sirf thakaan, ya koi lakshan nahi. Khaane aur iron se ilaaj"
+          ],
+          [
+            "Madhyam",
+            "8.0 se 10.9 g/dL",
+            "Thakaan, mehnat par saans phoolna, dhadkan tez. Wajah aur ilaaj chahiye"
+          ],
+          [
+            "Gambhir",
+            "8.0 g/dL se kam",
+            "Turant medical dekhbhal chahiye. 7 se kam par transfusion ki zaroorat ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kam Hb Ke Aam Kaaran"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Sanket",
+          "Test ya agla kadam"
+        ],
+        "rows": [
+          [
+            "Iron ki kami",
+            "Thakaan, peeli twacha, baal jhadna, barf ya mitti khaane ki iccha",
+            "CBC aur ferritin"
+          ],
+          [
+            "Vitamin B12 ya folate ki kami",
+            "Jhanjhanahat, jeebh mein jalan, shakahari khaana",
+            "Vitamin B12 aur folate level"
+          ],
+          [
+            "Khoon behna",
+            "Zyada period, piles, kaali potty, ulcer, keede",
+            "Khoon behne ka strot dhoondhein"
+          ],
+          [
+            "Pregnancy aur doodh pilana",
+            "Iron ki zyada zaroorat",
+            "Salah ke anusar iron aur folic acid"
+          ],
+          [
+            "Thalassaemia trait",
+            "Kam Hb aur bahut chhoti red cells jo iron se nahi sudharti",
+            "Haemoglobin electrophoresis"
+          ],
+          [
+            "Purani beemari",
+            "Kidney ki beemari, infection, sujan",
+            "Doctor ki jaanch"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Haemoglobin Kaise Badhayein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Roz iron wale khaane khaayein:** dal, rajma, chana, soya, hari patte wali sabzi, ragi, til, khajoor, thoda gud, ande, machhli aur maans",
+          "**Vitamin C jodein,** jaise nimbu, amla, amrood ya santra khaane ke saath, taaki paudhon se iron achhe se absorb ho",
+          "**Khaane ke saath chai ya coffee na lein.** Unhe ek ghanta pehle ya baad mein lein",
+          "**Kabhi-kabhi loha ki kadhai** mein pakayein. Isse thoda iron milta hai",
+          "**Iron ki goli sirf salah par lein,** test ke baad, kyunki galat matra ya kaaran aam samasya hai. Hamari iron, vitamin D aur calcium goliyon ki guide dekhein",
+          "**Wajah ka ilaaj karein:** keedon ki dawai, zyada period, piles ya ulcer ka ilaaj",
+          "**Garbhvati mahilayein:** sarkar muft iron aur folic acid ki goliyan deti hai. Niyamit lein",
+          "**4 se 8 hafte ke ilaaj ke baad Hb dobara check karein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jab Hb Zyada Ho"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aam kaaran:** paani ki kami, dhoomrapaan, ooncha pahadi ilaaka, phephde ki beemari, sleep apnoea, aur testosterone ya steroid ka istemaal",
+          "**Dulabh kaaran** bone marrow ki polycythaemia naam ki sthiti hai",
+          "**Doctor se milein** agar Hb mahilaon mein lagbhag 17 se upar ya purushon mein 18 se upar ho, ya sir dard, laal chehra, nahaane ke baad khujli, ya chakkar ho"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Mahilaon mein anaemia normal hai.\"",
+            "Yeh aam hai par normal nahi. Iska ilaaj ho sakta hai"
+          ],
+          [
+            "\"Sirf gud aur chukandar se anaemia theek ho jata hai.\"",
+            "Yeh thodi madad karte hain. Madhyam ya gambhir anaemia mein iron ki goli aur wajah ki jaanch chahiye"
+          ],
+          [
+            "\"Iron ki goli se kaali potty hamesha khatarnak hai.\"",
+            "Iron se gehri hari ya kaali potty aam hai. Chipchipi, tar jaisi, badbu wali potty khoon behne ka sanket ho sakti hai"
+          ],
+          [
+            "\"Sirf mahilaon ko anaemia hota hai.\"",
+            "Purushon ko bhi hota hai, aur unmein yeh khoon behne ka sanket ho sakta hai jise jaanch chahiye"
+          ],
+          [
+            "\"Doodh iron ka achha strot hai.\"",
+            "Ismein iron bahut kam hota hai aur calcium iron ke absorb hone mein rukawat dalta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Hb normal range mein, ya saaf kaaran ke saath mahila mein halka kam Hb",
+            "Khaan-paan mein badlav aur 1 se 3 mahine mein dobara jaanch"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Hb 12 (mahila) ya 13 (purush) se kam, thakaan jo theek na ho, zyada period, pregnancy, kam Hb wale purush ya menopause ke baad ki mahila, kaali potty, ya shakahari khaane ke saath jhanjhanahat",
+            "Jaanch aur ilaaj ke liye doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Aaram mein saans phoolna, seene mein dard, behoshi, bahut tez dhadkan, khoon ki ulti, kaali chipchipi potty, ya Hb 7 se kam",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki blood report padh sakti hai, sambhavit kaaran dhoondh sakti hai, aur ilaaj aur follow-up test ki yojana bana sakti hai. (Hamare anaemia ke kaaran, mahilaon mein iron ki kami, pregnancy mein anaemia, CBC report samajhne, aur vitamin B12 ki kami par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO guideline on haemoglobin cut-offs to define anaemia (2024), NCBI Bookshelf clinical references on anaemia, Ministry of Health Anaemia Mukt Bharat programme) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Kam Hb aur hamesha thakan? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "uti-urine-infection-burning-urine-women-men-treatment-prevention-guide",
+    "title": "Urine Infection (UTI): Burning Urine, Symptoms, Treatment and Prevention",
+    "description": "Burning while passing urine, frequent urge, lower belly pain? UTI symptoms in women and men, tests, treatment, antibiotic cautions, prevention and when it is urgent.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🚽",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A urine infection, or UTI, is one of the most common reasons women see a doctor, and it can also affect men, children and older people. The burning and constant urge are miserable, and many people reach for leftover antibiotics or \"alkalising\" syrups. This guide explains **the symptoms**, **how it is diagnosed and treated**, **why self-treatment can go wrong**, **how to prevent it**, and **when it becomes urgent**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "The usual signs of a bladder infection are **burning while passing urine, passing urine very often in small amounts, a strong urge, lower belly pain, and cloudy or strong-smelling urine**. A simple UTI in a healthy woman is treated with **a short course of antibiotics chosen by a doctor**, after a urine test when needed. **Alkalising syrups and home remedies may ease burning but do not cure the infection.** **Do not use leftover antibiotics.** Wrong antibiotics fail and add to resistance. **Fever, chills, back or side pain, or vomiting** suggests the infection has reached the kidneys. **Men, pregnant women, children, people with diabetes and anyone with blood in urine** should see a doctor. **High fever with shaking chills, severe back pain, confusion or very little urine** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Symptoms",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Bladder infection (lower UTI)",
+            "Burning, frequent urge, small amounts, lower belly pain, cloudy or smelly urine, sometimes a little blood",
+            "Most common. Needs a doctor but is usually mild"
+          ],
+          [
+            "Kidney infection (upper UTI)",
+            "Fever, chills, back or side pain, nausea, vomiting, feeling very unwell",
+            "More serious. See a doctor the same day"
+          ],
+          [
+            "In men",
+            "Similar symptoms, often with a weak stream or pain in the groin",
+            "Always needs a doctor to check the prostate and urine"
+          ],
+          [
+            "In young children",
+            "Fever with no other cause, irritability, poor feeding, wetting",
+            "Needs a doctor"
+          ],
+          [
+            "In older adults",
+            "Confusion, falls or sudden weakness, with or without burning",
+            "Can be a hidden UTI. Needs checking"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Diagnosis and Treatment"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**See a doctor.** A simple urine routine test, which looks for pus cells, is often the first step",
+          "**A urine culture** identifies the germ and the antibiotics that work. It is most useful if symptoms keep returning, if you are pregnant, or if you are a man",
+          "**Take the antibiotic your doctor prescribes,** for the full course, even if you feel better in 2 days",
+          "**Drink fluids** and pass urine regularly. Hot water bottle on the lower belly can ease pain",
+          "**Go back** if there is no improvement in 2 to 3 days, or if fever or back pain appears",
+          "**Pain relief** with paracetamol within the daily limit is fine. Avoid ibuprofen if you have kidney problems"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Self-Treatment Goes Wrong"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Leftover or shared antibiotics** are the wrong drug or dose and let resistant germs grow",
+          "**Stopping early** lets the infection return, often stronger",
+          "**Alkalising syrups** (citrate mixtures) can reduce burning but do not kill germs. Use them only with a doctor's advice",
+          "**Not every burning urine is a UTI.** It can also be an STI, vaginal infection, stones or an irritated bladder",
+          "**Pregnancy:** an untreated UTI can affect the baby and the mother's kidneys. Test and treat early",
+          "**Diabetes:** infections are more common and can be more serious"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Prevent UTIs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Habit",
+          "What to do",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Drink enough water",
+            "Pale yellow urine through the day",
+            "Flushes bacteria out"
+          ],
+          [
+            "Do not hold urine",
+            "Go when you need to, and empty fully",
+            "Stale urine lets germs multiply"
+          ],
+          [
+            "Wipe front to back",
+            "After using the toilet, especially for girls and women",
+            "Stops germs from the bowel reaching the urethra"
+          ],
+          [
+            "Pass urine after sex",
+            "Within 30 minutes",
+            "Flushes out germs"
+          ],
+          [
+            "Stay clean, avoid irritants",
+            "Skip douches, scented washes and talc. Wear cotton underwear",
+            "Protects normal bacteria"
+          ],
+          [
+            "Keep sugar controlled",
+            "If you have diabetes",
+            "High sugar feeds infection"
+          ],
+          [
+            "Cranberry and D-mannose",
+            "Some women use them, but evidence is mixed",
+            "Do not rely on them or replace treatment"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"UTI is caused by spicy food or body heat.\"",
+            "It is caused by bacteria entering the urinary tract"
+          ],
+          [
+            "\"Drinking lots of water alone cures it.\"",
+            "It helps, but most proper infections need antibiotics"
+          ],
+          [
+            "\"UTIs mean poor hygiene.\"",
+            "They can happen to anyone. Women are prone because of anatomy"
+          ],
+          [
+            "\"If burning goes away, the infection is gone.\"",
+            "It may still be there. Finish the prescribed course"
+          ],
+          [
+            "\"Only women get UTIs.\"",
+            "Men, children and older people also get them"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild and new",
+            "Burning for a day with no fever in a healthy woman",
+            "Drink fluids. See a doctor within 1 to 2 days, since it usually needs antibiotics"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Burning for more than a day, blood in urine, a man, a child, pregnancy, diabetes, recurring UTIs (2 in 6 months or 3 in a year), or symptoms after a catheter",
+            "See a doctor for a urine test and plan"
+          ],
+          [
+            "🔴 Urgent",
+            "Fever with shaking chills, severe back or side pain, vomiting, confusion, very little urine, or a pregnant woman with fever",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can assess your symptoms, advise a urine test, and prescribe the right treatment. (See our guides on kidney infection, blood in urine, kidney stones, using antibiotics wisely, and STI symptoms.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS and CDC guidance on urinary tract infections, IDSA guideline on uncomplicated cystitis, WHO and ICMR advice on antibiotic resistance). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Burning urine that will not settle? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Peshab ka infection, ya UTI, mahilaon ke doctor ke paas jaane ke sabse aam kaaranon mein se ek hai, aur yeh purushon, bachchon aur bujurgon ko bhi ho sakta hai. Jalan aur baar-baar peshab ki iccha takleefdeh hoti hai, aur kai log bachi hui antibiotic ya \"alkalising\" syrup le lete hain. Is guide mein hai **lakshan**, **nidaan aur ilaaj kaise hota hai**, **khud ilaaj galat kyun ho sakta hai**, **bachaav kaise karein**, aur **kab yeh turant maamla ban jaata hai**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Bladder infection ke aam sanket hain **peshab karte samay jalan, baar-baar thoda-thoda peshab, tez iccha, pet ke neeche dard, aur gadla ya tez gandh wala peshab**. Swasth mahila mein saral UTI ka ilaaj **doctor dwara chuni gayi antibiotic ke chhote course** se hota hai, zaroorat par peshab ki jaanch ke baad. **Alkalising syrup aur gharelu nuskhe jalan kam kar sakte hain par infection theek nahi karte.** **Bachi hui antibiotic na lein.** Galat antibiotic kaam nahi karti aur resistance badhati hai. **Bukhar, kaampkapi, peeth ya baghal mein dard, ya ulti** ka matlab infection kidney tak pahunch gaya ho sakta hai. **Purush, garbhvati mahilayein, bachche, diabetes wale log aur peshab mein khoon wale sabhi** doctor se milein. **Kaampkapi ke saath tez bukhar, peeth mein tez dard, uljhan ya bahut kam peshab** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Lakshan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kism",
+          "Lakshan",
+          "Iska matlab"
+        ],
+        "rows": [
+          [
+            "Bladder infection (nichla UTI)",
+            "Jalan, baar-baar iccha, thoda peshab, pet ke neeche dard, gadla ya badbu wala peshab, kabhi thoda khoon",
+            "Sabse aam. Doctor chahiye par aam taur par halka"
+          ],
+          [
+            "Kidney infection (upri UTI)",
+            "Bukhar, kaampkapi, peeth ya baghal mein dard, ji machlana, ulti, bahut bimaar lagna",
+            "Zyada gambhir. Usi din doctor se milein"
+          ],
+          [
+            "Purushon mein",
+            "Milte-julte lakshan, aksar kamzor dhaar ya jaangh mein dard ke saath",
+            "Prostate aur peshab ki jaanch ke liye hamesha doctor chahiye"
+          ],
+          [
+            "Chhote bachchon mein",
+            "Bina aur kaaran ka bukhar, chidchidapan, kam doodh peena, bistar geela karna",
+            "Doctor chahiye"
+          ],
+          [
+            "Bujurgon mein",
+            "Uljhan, girna ya achanak kamzori, jalan ke saath ya bina",
+            "Chhupa UTI ho sakta hai. Jaanch zaroori"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Nidaan Aur Ilaaj"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Doctor se milein.** Saral peshab routine test, jo pus cells dekhta hai, aksar pehla kadam hai",
+          "**Urine culture** germ aur kaam karne wali antibiotic bata deta hai. Yeh khaaskar tab kaam ka hai jab lakshan baar-baar lautein, aap pregnant hon, ya purush hon",
+          "**Doctor ki likhi antibiotic poora course lein,** chaahe 2 din mein theek lage",
+          "**Fluids piyein** aur niyamit peshab karein. Pet ke neeche garam paani ki bottle dard mein aaram degi",
+          "**Dobara dikhayein** agar 2 se 3 din mein sudhar na ho, ya bukhar ya peeth ka dard shuru ho",
+          "**Dard ke liye** roz ki seema ke andar paracetamol theek hai. Kidney ki samasya ho to ibuprofen se bachein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Khud Ilaaj Galat Kyun Ho Sakta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bachi ya baanti hui antibiotic** galat dawai ya matra hoti hai aur resistant germ badhne deti hai",
+          "**Jaldi band karne** se infection lautta hai, aksar zyada majboot hoke",
+          "**Alkalising syrup** (citrate mixture) jalan kam kar sakte hain par germ nahi maarte. Sirf doctor ki salah se lein",
+          "**Har peshab ki jalan UTI nahi hoti.** Yeh STI, yoni ka infection, pathri ya chidhe hue bladder se bhi ho sakti hai",
+          "**Pregnancy mein:** bina ilaaj ka UTI baby aur maa ki kidney ko prabhavit kar sakta hai. Jaldi jaanch aur ilaaj karein",
+          "**Diabetes mein:** infection zyada aam aur zyada gambhir ho sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "UTI Se Bachaav Kaise Karein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Aadat",
+          "Kya karein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Kaafi paani piyein",
+            "Din bhar halka peela peshab",
+            "Bacteria ko bahar bahata hai"
+          ],
+          [
+            "Peshab na rokein",
+            "Zaroorat par jayein aur poora khaali karein",
+            "Purana peshab germ badhne deta hai"
+          ],
+          [
+            "Aage se peeche poochhein",
+            "Toilet ke baad, khaaskar ladkiyon aur mahilaon mein",
+            "Aant ke germ mutra nali tak nahi pahunchte"
+          ],
+          [
+            "Sambandh ke baad peshab karein",
+            "30 minute ke andar",
+            "Germ bahar nikal jaate hain"
+          ],
+          [
+            "Safai rakhein, chidane wali cheezon se bachein",
+            "Douche, khushboo wale wash aur talc na lein. Sooti underwear pahnein",
+            "Normal bacteria ki raksha"
+          ],
+          [
+            "Sugar control mein rakhein",
+            "Agar diabetes hai",
+            "Zyada sugar infection ko poshan deti hai"
+          ],
+          [
+            "Cranberry aur D-mannose",
+            "Kuch mahilayein lete hain, par saboot mile-jule hain",
+            "Ilaaj ki jagah ya akele par nirbhar na rahein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"UTI teekhe khaane ya sharir ki garmi se hota hai.\"",
+            "Yeh bacteria ke mutra nali mein pravesh karne se hota hai"
+          ],
+          [
+            "\"Sirf zyada paani peene se theek ho jata hai.\"",
+            "Madad karta hai, par zyadaatar asli infection mein antibiotic chahiye"
+          ],
+          [
+            "\"UTI matlab kharab safai.\"",
+            "Kisi ko bhi ho sakta hai. Mahilayein sharir ki banawat ke karan zyada sambhavit hain"
+          ],
+          [
+            "\"Jalan chali gayi to infection chala gaya.\"",
+            "Abhi bhi ho sakta hai. Likha hua course poora karein"
+          ],
+          [
+            "\"UTI sirf mahilaon ko hota hai.\"",
+            "Purushon, bachchon aur bujurgon ko bhi hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka aur naya",
+            "Swasth mahila ko ek din ki jalan, bukhar nahi",
+            "Fluids piyein. 1 se 2 din mein doctor se milein, kyunki aam taur par antibiotic chahiye"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Ek din se zyada jalan, peshab mein khoon, purush, bachcha, pregnancy, diabetes, baar-baar UTI (6 mahine mein 2 ya saal mein 3), ya catheter ke baad lakshan",
+            "Peshab ki jaanch aur plan ke liye doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Kaampkapi ke saath bukhar, peeth ya baghal mein tez dard, ulti, uljhan, bahut kam peshab, ya pregnant mahila ko bukhar",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke lakshan dekh sakti hai, peshab ki jaanch ki salah de sakti hai, aur sahi ilaaj likh sakti hai. (Hamare kidney infection, peshab mein khoon, kidney stones, antibiotic samajhdaari se lene, aur STI ke lakshan par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS and CDC guidance on urinary tract infections, IDSA guideline on uncomplicated cystitis, WHO and ICMR advice on antibiotic resistance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Peshab ki jalan theek nahi ho rahi? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "swollen-feet-legs-edema-causes-when-to-worry-guide",
+    "title": "Swollen Feet and Legs (Oedema): Causes, Home Care and When to Worry",
+    "description": "Why feet and ankles swell: heat, pregnancy, veins, heart, kidney, liver and thyroid causes, medicines, home tips, and the signs that need urgent care.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🦶",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Swollen feet are common after a long day or in hot weather, and usually harmless. But sometimes they are the first sign of a problem in the **heart, kidneys, liver, veins or thyroid**. This guide explains **the common causes**, **clues that help you tell the harmless from the serious**, **safe home care**, and **when to see a doctor or go to hospital**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Swelling of **both feet at the end of the day** that goes down overnight is often due to **standing, sitting for long, heat, salt, or pregnancy**. **Swelling that stays, is getting worse, or spreads up the legs** needs a check for **heart failure, kidney disease, liver disease, a low thyroid, or venous problems**. Some medicines, such as **amlodipine, painkillers (NSAIDs) and steroids**, can also cause it. **Swelling in only one leg that is painful, red or warm** may be a **blood clot (DVT)** and is an emergency. **Swelling with breathlessness, chest pain, very little urine, or sudden swelling of the face** needs medical help now."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Typical clues",
+          "What it needs"
+        ],
+        "rows": [
+          [
+            "Long standing or sitting, heat, travel",
+            "Both feet, worse by evening, better after rest and leg raising",
+            "Movement, elevation, light salt"
+          ],
+          [
+            "Pregnancy",
+            "Both ankles, in the later months",
+            "Rest, leg raising. Sudden or facial swelling needs urgent checking"
+          ],
+          [
+            "Weak leg veins",
+            "Heaviness, visible veins, brownish skin near the ankle",
+            "Compression, exercise. See a doctor"
+          ],
+          [
+            "Heart failure",
+            "Both legs, breathless on lying flat or on stairs, tiredness, weight gain",
+            "Doctor review, ECG and tests"
+          ],
+          [
+            "Kidney disease",
+            "Puffy eyes in the morning, foamy urine, swollen feet",
+            "Urine and kidney tests"
+          ],
+          [
+            "Liver disease",
+            "Swollen legs and belly, yellow eyes",
+            "Liver tests and scan"
+          ],
+          [
+            "Low thyroid",
+            "Puffy face, tiredness, weight gain, constipation",
+            "Thyroid test"
+          ],
+          [
+            "Medicines",
+            "Swelling that began after starting a tablet",
+            "Do not stop on your own. Ask your doctor"
+          ],
+          [
+            "Blood clot (DVT) or infection (cellulitis)",
+            "One leg, painful, red, warm, sometimes with fever",
+            "Emergency or same-day care"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Tell What Kind of Swelling It Is"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "If yes",
+          "What it may suggest"
+        ],
+        "rows": [
+          [
+            "Is it in both legs or only one?",
+            "One leg",
+            "Clot, infection or local injury"
+          ],
+          [
+            "Does a finger press leave a dent?",
+            "Yes (pitting)",
+            "Fluid, such as heart, kidney, liver or vein cause"
+          ],
+          [
+            "Is it worse by evening and better in the morning?",
+            "Yes",
+            "Gravity-related or venous swelling"
+          ],
+          [
+            "Are you short of breath or tiring easily?",
+            "Yes",
+            "Heart or lung cause"
+          ],
+          [
+            "Is your face or the area around your eyes puffy?",
+            "Yes",
+            "Kidney, thyroid or allergic cause"
+          ],
+          [
+            "Is the skin red, hot and painful?",
+            "Yes",
+            "Infection or clot. Urgent"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Home Care"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Raise the legs above heart level** for 15 to 20 minutes, 2 to 3 times a day",
+          "**Walk and move,** and avoid standing or sitting without a break. Flex the ankles every half hour on long journeys",
+          "**Cut down on salt,** pickles, papad and packaged food",
+          "**Wear comfortable footwear,** and avoid tight socks or stockings with a tight band",
+          "**Compression stockings** can help vein-related swelling, but check with a doctor first, because they are not safe with some artery problems",
+          "**Keep a healthy weight** and manage sugar and BP",
+          "**Do not take water tablets (diuretics) on your own.** They can disturb salts and kidneys"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Swollen feet always mean weak heart.\"",
+            "Not always. Heat, standing and pregnancy are common, harmless causes"
+          ],
+          [
+            "\"Swelling is only a problem of old age.\"",
+            "It can happen at any age and for many reasons"
+          ],
+          [
+            "\"Drinking less water will reduce swelling.\"",
+            "Fluid restriction is only for specific illnesses, on a doctor's advice"
+          ],
+          [
+            "\"Massage will remove any swelling.\"",
+            "Do not massage a painful, red or one-sided swollen leg, since a clot may be present"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Both feet slightly swollen in the evening or in the heat, better after rest",
+            "Move more, elevate, reduce salt and watch"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Swelling lasting more than 1 to 2 weeks, getting worse, puffy face or eyes, foamy urine, breathlessness on stairs, weight gain, or swelling after starting a medicine",
+            "See a doctor for BP, urine, kidney, liver, thyroid and heart checks"
+          ],
+          [
+            "🔴 Urgent",
+            "One leg swollen, painful, red or warm, breathlessness, chest pain, coughing blood, very little urine, sudden swelling of the face or lips, or swelling in pregnancy with severe headache or visual changes",
+            "Go to a hospital emergency now"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**One leg or both,** and whether the swelling goes down overnight",
+          "**Press test:** does a dent stay for a few seconds?",
+          "**Other symptoms:** breathlessness, tiredness, puffy eyes, foamy urine, weight gain, belly swelling",
+          "**Medicines and supplements** you take, and any new ones in recent weeks",
+          "**BP, sugar and weight** readings if you have them"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at the pattern of your swelling, advise the right tests, and tell you whether you need a heart, kidney or vein specialist. (See our guides on varicose veins, DVT, heart failure, kidney function tests, and the thyroid.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS and Mayo Clinic guidance on leg swelling and oedema, clinical references on heart, kidney and venous causes of oedema (NCBI Bookshelf)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Swollen feet that will not settle? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Pairon ki sujan lambe din ke baad ya garmi mein aam hai, aur aam taur par nuksaan rahit hai. Par kabhi-kabhi yeh **dil, kidney, liver, nason ya thyroid** ki samasya ka pehla sanket hota hai. Is guide mein hai **aam kaaran**, **nuksaan rahit aur gambhir ko alag karne wale sanket**, **surakshit ghar ki dekhbhal**, aur **doctor se milna ya aspataal kab jaana hai**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Din ke ant mein dono pairon ki sujan** jo raat bhar mein utar jaye aksar **khade rehne, lambe samay baithne, garmi, namak ya pregnancy** ke karan hoti hai. **Jo sujan rukti hai, badhti hai ya taangon mein upar failti hai** use **heart failure, kidney ki beemari, liver ki beemari, thyroid ki kami ya nason ki samasya** ke liye check karwana chahiye. Kuch dawaiyan jaise **amlodipine, dard ki goliyan (NSAID) aur steroid** bhi ise kar sakti hain. **Sirf ek taang mein sujan jo dardnaak, laal ya garam ho** woh **khoon ka thakka (DVT)** ho sakta hai aur emergency hai. **Saans phoolna, seene mein dard, bahut kam peshab, ya chehre ki achanak sujan ke saath sujan** ho to abhi medical madad lein."
+      },
+      {
+        "type": "heading",
+        "text": "Aam Kaaran"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Aam sanket",
+          "Kya chahiye"
+        ],
+        "rows": [
+          [
+            "Lambe samay khade ya baithe rehna, garmi, safar",
+            "Dono pair, shaam ko zyada, aaram aur pair upar karne par behtar",
+            "Harkat, pair upar rakhna, kam namak"
+          ],
+          [
+            "Pregnancy",
+            "Dono takhne, baad ke mahino mein",
+            "Aaram, pair upar. Achanak ya chehre ki sujan turant jaanch maangti hai"
+          ],
+          [
+            "Pairon ki kamzor nasein",
+            "Bhaaripan, dikhti nasein, takhne ke paas bhoori twacha",
+            "Compression, exercise. Doctor se milein"
+          ],
+          [
+            "Heart failure",
+            "Dono pair, let kar ya seedhi par saans phoolna, thakaan, wazan badhna",
+            "Doctor ki samiksha, ECG aur jaanch"
+          ],
+          [
+            "Kidney ki beemari",
+            "Subah aankhon ke aas-paas sujan, jhaagdaar peshab, pairon ki sujan",
+            "Peshab aur kidney ki jaanch"
+          ],
+          [
+            "Liver ki beemari",
+            "Taangon aur pet ki sujan, peeli aankhein",
+            "Liver ki jaanch aur scan"
+          ],
+          [
+            "Thyroid ki kami",
+            "Sujha chehra, thakaan, wazan badhna, kabz",
+            "Thyroid test"
+          ],
+          [
+            "Dawaiyan",
+            "Goli shuru karne ke baad shuru hui sujan",
+            "Khud na rokein. Doctor se poochhein"
+          ],
+          [
+            "Khoon ka thakka (DVT) ya infection (cellulitis)",
+            "Ek taang, dardnaak, laal, garam, kabhi bukhar ke saath",
+            "Emergency ya usi din dekhbhal"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaise Pehchanein Ki Sujan Kis Kism Ki Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Agar haan",
+          "Kya sanket ho sakta hai"
+        ],
+        "rows": [
+          [
+            "Dono taangon mein hai ya sirf ek mein?",
+            "Ek taang",
+            "Thakka, infection ya sthaniya chot"
+          ],
+          [
+            "Ungli se dabane par gaddha rehta hai?",
+            "Haan (pitting)",
+            "Paani, jaise dil, kidney, liver ya nason ka kaaran"
+          ],
+          [
+            "Shaam ko zyada, subah behtar?",
+            "Haan",
+            "Gurutwakarshan ya nason se jude sujan"
+          ],
+          [
+            "Kya saans phoolti hai ya jaldi thakte hain?",
+            "Haan",
+            "Dil ya phephde ka kaaran"
+          ],
+          [
+            "Kya chehra ya aankhon ke aas-paas sujan hai?",
+            "Haan",
+            "Kidney, thyroid ya allergy ka kaaran"
+          ],
+          [
+            "Kya twacha laal, garam aur dardnaak hai?",
+            "Haan",
+            "Infection ya thakka. Turant"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Ghar Ki Dekhbhal"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Taangon ko dil ke star se upar rakhein** din mein 2 se 3 baar 15 se 20 minute",
+          "**Chalte-phirte rahein,** aur bina vishraam ke khade ya baithe na rahein. Lambe safar mein har aadhe ghante mein takhne hilayein",
+          "**Namak, achaar, papad aur packaged khaana kam karein**",
+          "**Aaramdayak joote pahnein,** aur kasi hui moze ya band wale stockings se bachein",
+          "**Compression stockings** nason ki sujan mein madad kar sakti hain, par pehle doctor se poochhein, kyunki kuch dhamni ki samasyaon mein yeh surakshit nahi",
+          "**Swasth wazan rakhein** aur sugar aur BP sambhalein",
+          "**Khud paani ki goliyan (diuretic) na lein.** Yeh namak aur kidney ko bigaad sakti hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Pairon ki sujan hamesha kamzor dil ka sanket hai.\"",
+            "Hamesha nahi. Garmi, khade rehna aur pregnancy aam, nuksaan rahit kaaran hain"
+          ],
+          [
+            "\"Sujan sirf budhape ki samasya hai.\"",
+            "Yeh kisi bhi umar mein, kai kaarano se ho sakti hai"
+          ],
+          [
+            "\"Kam paani peene se sujan kam hogi.\"",
+            "Paani par rok sirf khaas beemariyon mein, doctor ki salah par hoti hai"
+          ],
+          [
+            "\"Malish se koi bhi sujan utar jaati hai.\"",
+            "Dardnaak, laal ya ek taraf ki sujan wali taang ki malish na karein, kyunki thakka ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Shaam ya garmi mein dono pair halke sujhe, aaram se behtar",
+            "Zyada chalein, pair upar rakhein, namak kam karein aur dekhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "1 se 2 hafte se zyada sujan, badhna, sujha chehra ya aankhein, jhaagdaar peshab, seedhi par saans phoolna, wazan badhna, ya dawai shuru karne ke baad sujan",
+            "BP, peshab, kidney, liver, thyroid aur dil ki jaanch ke liye doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Ek taang sujhi, dardnaak, laal ya garam, saans phoolna, seene mein dard, khoon ki khaansi, bahut kam peshab, chehre ya hothon ki achanak sujan, ya pregnancy mein sujan ke saath tez sir dard ya nazar mein badlav",
+            "Abhi aspataal ke emergency mein jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Consult Se Pehle, Yeh Note Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ek taang ya dono,** aur kya sujan raat bhar mein utar jaati hai",
+          "**Dabane ka test:** kya gaddha kuch second tak rehta hai?",
+          "**Doosre lakshan:** saans phoolna, thakaan, sujhi aankhein, jhaagdaar peshab, wazan badhna, pet ki sujan",
+          "**Dawaiyan aur supplement** jo aap lete hain, aur pichhle hafton mein koi nayi",
+          "**BP, sugar aur wazan** ki readings agar hon"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki sujan ka pattern dekh sakti hai, sahi jaanch ki salah de sakti hai, aur bata sakti hai ki dil, kidney ya nason ke specialist ki zaroorat hai ya nahi. (Hamare varicose veins, DVT, heart failure, kidney function test, aur thyroid par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS and Mayo Clinic guidance on leg swelling and oedema, clinical references on heart, kidney and venous causes of oedema (NCBI Bookshelf)) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pairon ki sujan theek nahi ho rahi? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "vitamin-d-calcium-iron-tablets-dose-timing-mistakes-guide",
+    "title": "Vitamin D, Calcium and Iron Tablets: Dose, Best Time and Common Mistakes",
+    "description": "How to take vitamin D, calcium and iron tablets correctly: timing, what to avoid together, side effects, black stools, overdose risks, and who should not take them.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Vitamin D sachets of 60,000 IU, calcium with vitamin D tablets, and iron-folic acid are among the most common medicines in India. Many people take them without knowing **the right dose**, **the best time**, **what to avoid taking together**, or **the risks of too much**. This guide answers the questions we hear most. It is for adults. Children's doses depend on weight and must come from a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Vitamin D** is best taken **with a meal that has some fat**. High-dose courses (such as 60,000 IU weekly) are for **treating a proven low level, for a set time, on a doctor's advice**, and long-term intake without supervision should stay under about **4,000 IU a day**. **Calcium** works better in **doses of about 500 mg or less at a time**, and calcium carbonate is best **with food**. **Iron** is best on an **empty stomach or with vitamin C**, not with tea, coffee, milk or calcium, and some trials suggest **every-other-day dosing** is absorbed better and causes less stomach upset. **Iron and calcium must be taken at least 4 hours apart from levothyroxine (thyroid tablet).** **Black stools** are usual with iron, but **tarry, sticky, foul-smelling stools** can mean bleeding. **Keep iron tablets away from children, since an overdose is dangerous.** **Persistent vomiting, severe constipation, great thirst, confusion or blood in vomit or stools** needs a doctor now."
+      },
+      {
+        "type": "heading",
+        "text": "At a Glance"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Supplement",
+          "Best time",
+          "Avoid taking with"
+        ],
+        "rows": [
+          [
+            "Vitamin D",
+            "With your biggest meal, which has some fat",
+            "Nothing major. Does not need a gap from other tablets"
+          ],
+          [
+            "Calcium carbonate",
+            "With meals, in doses of about 500 mg or less",
+            "Iron, thyroid tablet. Keep at least 4 hours apart"
+          ],
+          [
+            "Calcium citrate",
+            "Any time, with or without food",
+            "Iron, thyroid tablet. Keep at least 4 hours apart"
+          ],
+          [
+            "Iron",
+            "Empty stomach if tolerated, or with a vitamin C food. Alternate days may work better",
+            "Tea, coffee, milk, calcium, antacids and thyroid tablet"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Vitamin D"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Why it is low:** limited sun exposure, indoor work, dark skin, covering clothes, pollution, and little dietary vitamin D",
+          "**Test first:** a blood test for 25-OH vitamin D tells whether you are low and how much to give",
+          "**Typical need for most adults** is around 600 to 800 IU a day. Treatment courses use higher doses for a set number of weeks, as your doctor decides",
+          "**Take with a meal** that has some fat, such as ghee on roti, milk, curd or eggs",
+          "**Sunlight helps:** 10 to 15 minutes of midday sun on arms and legs a few times a week, without sunburn",
+          "**Too much is harmful:** it can raise blood calcium and cause nausea, constipation, thirst, confusion and kidney stones. Do not repeat strong sachets without a recheck"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Calcium"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Food first.** Adults need about 1,000 mg a day (more after 50 in women). Milk, curd, paneer, ragi, til, almonds and green leafy vegetables help",
+          "**Supplements fill the gap,** not replace food. Total intake above about 2,000 to 2,500 mg a day is unnecessary",
+          "**Split the dose.** The body absorbs about 500 mg or less at a time",
+          "**Calcium carbonate** needs stomach acid, so take it with food. **Calcium citrate** can be taken any time and suits people on acidity medicines",
+          "**Side effects:** gas, bloating and constipation. Drink water and eat fibre",
+          "**Ask your doctor first** if you have had kidney stones, kidney disease, or high calcium"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Iron"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Take it only if you are low.** Get a blood count and ferritin test first, especially in men and women after menopause, where low iron needs a cause found",
+          "**Better absorption:** with a vitamin C food or drink, such as lemon water, and away from tea, coffee, milk and calcium by at least 2 hours",
+          "**Alternate-day dosing** (one tablet every other day) was absorbed better in trials in iron-deficient women. Ask your doctor if it suits you",
+          "**Side effects:** nausea, constipation, stomach pain and dark stools. Taking it with a light meal helps if it upsets the stomach",
+          "**Black stools are common** with iron. See a doctor if stools are tarry, sticky and foul-smelling, or if you vomit blood",
+          "**Pregnancy:** the government gives free iron and folic acid tablets. Take them regularly as advised",
+          "**Safety:** iron overdose is one of the commonest poisonings in young children. Keep tablets out of reach"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Mistakes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Mistake",
+          "Why it matters",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Taking calcium or iron with the thyroid tablet",
+            "They block absorption, so thyroid control worsens",
+            "Take the thyroid tablet on an empty stomach, and others 4 hours later"
+          ],
+          [
+            "Taking iron with tea or milk",
+            "Absorption drops a lot",
+            "Take it with water or lemon water"
+          ],
+          [
+            "Repeating vitamin D sachets without a test",
+            "Risk of too much",
+            "Recheck the level after the course"
+          ],
+          [
+            "Taking big calcium doses at once",
+            "Poorly absorbed, more side effects",
+            "Split into smaller doses with meals"
+          ],
+          [
+            "Taking iron without knowing the cause",
+            "May hide bleeding or overload the body",
+            "Get tests and find the cause"
+          ],
+          [
+            "Stopping early",
+            "Hb and levels need weeks to months to recover",
+            "Complete the course and recheck"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"More vitamin D is always better.\"",
+            "Too much can be toxic. Dose and duration matter"
+          ],
+          [
+            "\"Calcium tablets give strong bones on their own.\"",
+            "Bones also need vitamin D, protein, exercise and enough food calcium"
+          ],
+          [
+            "\"Iron tablets always cause dangerous black stools.\"",
+            "Dark stools are common and harmless. Tarry foul stools are not"
+          ],
+          [
+            "\"Multivitamins can replace a proper diet.\"",
+            "They do not. Real food gives more"
+          ],
+          [
+            "\"If a little is good, taking two tablets is better.\"",
+            "Extra does not help and can harm"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Healthy adult taking a doctor-advised supplement correctly",
+            "Follow the schedule and recheck as advised"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Kidney disease or stones, thyroid tablets, heart disease, pregnancy, stomach upset or constipation that will not settle, low levels that do not improve, or you want to start high doses",
+            "See a doctor. A blood test usually helps"
+          ],
+          [
+            "🔴 Urgent",
+            "Persistent vomiting, severe weakness, great thirst, confusion, black tarry stools, vomiting blood, or a child who swallowed iron tablets",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your reports, decide which supplements you really need, and set the dose and timing. (See our guides on vitamin D deficiency in India, anaemia, iron deficiency in women, vitamin B12, bone health, and whether you need supplements.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Randomised trials of alternate-day versus daily oral iron (Lancet Haematology, Haematology), drug interaction references for levothyroxine with calcium and iron, Endocrine Society and NIH guidance on vitamin D). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure how to take your supplements? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "60,000 IU vitamin D sachet, calcium aur vitamin D ki goliyan, aur iron-folic acid India mein sabse aam dawaiyon mein hain. Bahut se log inhe bina jaane lete hain ki **sahi matra**, **sahi samay**, **kya saath nahi lena**, ya **zyada lene ke khatre** kya hain. Is guide mein hum sabse zyada poochhe jaane wale sawaalon ke jawab dete hain. Yeh adults ke liye hai. Bachchon ki matra wazan par nirbhar hoti hai aur doctor se leni chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Vitamin D** ko **thodi charbi wale khaane ke saath** lena behtar hai. Zyada matra ke course (jaise hafte mein 60,000 IU) **jaanch mein sabit kam level ke ilaaj ke liye, tay samay ke liye, doctor ki salah par** hote hain, aur nigrani ke bina lambe samay ke liye matra lagbhag **roz 4,000 IU se kam** rehni chahiye. **Calcium** **ek baar mein lagbhag 500 mg ya kam ki matra** mein behtar kaam karta hai, aur calcium carbonate **khaane ke saath** behtar hai. **Iron** **khaali pet ya vitamin C ke saath** behtar hai, chai, coffee, doodh ya calcium ke saath nahi, aur kuch trials batate hain ki **ek din chhod kar lena** behtar absorb hota hai aur pet kam kharab karta hai. **Iron aur calcium levothyroxine (thyroid ki goli) se kam se kam 4 ghante door lein.** Iron se **kaali potty** aam hai, par **chipchipi, tar jaisi, badbu wali potty** khoon behne ka sanket ho sakti hai. **Iron ki goliyan bachchon se door rakhein, kyunki overdose khatarnak hai.** **Lagatar ulti, bahut kabz, bahut pyaas, uljhan ya ulti ya potty mein khoon** ho to abhi doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Ek Nazar Mein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Supplement",
+          "Sahi samay",
+          "Kiske saath na lein"
+        ],
+        "rows": [
+          [
+            "Vitamin D",
+            "Apne sabse bade meal ke saath, jismein thodi charbi ho",
+            "Koi bada nahi. Doosri goliyon se gap ki zaroorat nahi"
+          ],
+          [
+            "Calcium carbonate",
+            "Khaane ke saath, lagbhag 500 mg ya kam ki matra mein",
+            "Iron, thyroid ki goli. Kam se kam 4 ghante ka gap"
+          ],
+          [
+            "Calcium citrate",
+            "Kisi bhi samay, khaane ke saath ya bina",
+            "Iron, thyroid ki goli. Kam se kam 4 ghante ka gap"
+          ],
+          [
+            "Iron",
+            "Sahan ho to khaali pet, ya vitamin C wale khaane ke saath. Ek din chhod kar behtar ho sakta hai",
+            "Chai, coffee, doodh, calcium, antacid aur thyroid ki goli"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Vitamin D"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kam kyun hota hai:** kam dhoop, ghar ke andar kaam, gehri twacha, dhake kapde, pradushan, aur khaane mein kam vitamin D",
+          "**Pehle test karein:** 25-OH vitamin D ka blood test batata hai ki aap kam hain ya nahi aur kitna dena hai",
+          "**Zyadaatar adults ki aam zaroorat** roz lagbhag 600 se 800 IU hai. Ilaaj ke course mein doctor ke anusar kuch hafton ke liye zyada matra hoti hai",
+          "**Khaane ke saath lein** jismein thodi charbi ho, jaise roti par ghee, doodh, dahi ya ande",
+          "**Dhoop madad karti hai:** dopahar ki 10 se 15 minute ki dhoop haathon aur pairon par hafte mein kai baar, jalne ke bina",
+          "**Zyada nuksaandeh hai:** yeh khoon mein calcium badha sakta hai aur ji machlana, kabz, pyaas, uljhan aur kidney stone la sakta hai. Jaanch ke bina tez sachet dobara na lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Calcium"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle khaana.** Adults ko roz lagbhag 1,000 mg chahiye (50 ke baad mahilaon ko zyada). Doodh, dahi, paneer, ragi, til, badam aur hari patte wali sabzi madad karte hain",
+          "**Supplement kami poori karte hain,** khaane ki jagah nahi lete. Roz 2,000 se 2,500 mg se upar ki kul matra zaroori nahi",
+          "**Matra baant dein.** Sharir ek baar mein lagbhag 500 mg ya kam hi absorb karta hai",
+          "**Calcium carbonate** ko pet ke acid ki zaroorat hoti hai, isliye khaane ke saath lein. **Calcium citrate** kisi bhi samay liya ja sakta hai aur acidity ki dawai wale logon ko suit karta hai",
+          "**Side effect:** gas, pet phoolna aur kabz. Paani aur fibre lein",
+          "**Pehle doctor se poochhein** agar aapko kidney stone, kidney ki beemari, ya zyada calcium raha hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Iron"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tabhi lein jab aap kam hon.** Pehle blood count aur ferritin test karwayein, khaaskar purushon aur menopause ke baad ki mahilaon mein, jahan kam iron ki wajah dhoondhna zaroori hai",
+          "**Behtar absorption:** vitamin C wale khaane ya drink, jaise nimbu paani, ke saath, aur chai, coffee, doodh aur calcium se kam se kam 2 ghante door",
+          "**Ek din chhod kar lena** iron ki kami wali mahilaon ke trials mein behtar absorb hua. Doctor se poochhein ki aapko suit karta hai ya nahi",
+          "**Side effect:** ji machlana, kabz, pet dard aur gehri potty. Pet kharab ho to halke khaane ke saath lena madad karta hai",
+          "**Kaali potty aam hai** iron ke saath. Potty chipchipi, tar jaisi aur badbu wali ho, ya khoon ki ulti ho, to doctor se milein",
+          "**Pregnancy mein:** sarkar muft iron aur folic acid ki goliyan deti hai. Salah ke anusar niyamit lein",
+          "**Suraksha:** iron ka overdose chhote bachchon mein sabse aam zehar mein se ek hai. Goliyan pahunch se door rakhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Galtiyan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Galti",
+          "Kyun mayne rakhti hai",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Thyroid ki goli ke saath calcium ya iron lena",
+            "Yeh absorption rokte hain, isliye thyroid control bigadta hai",
+            "Thyroid ki goli khaali pet lein, baaki 4 ghante baad"
+          ],
+          [
+            "Chai ya doodh ke saath iron lena",
+            "Absorption bahut gir jaata hai",
+            "Paani ya nimbu paani ke saath lein"
+          ],
+          [
+            "Jaanch ke bina vitamin D sachet dohrana",
+            "Zyada hone ka khatra",
+            "Course ke baad level dobara check karein"
+          ],
+          [
+            "Ek saath bahut calcium lena",
+            "Kam absorb hota hai, side effect zyada",
+            "Chhoti matra mein baant kar khaane ke saath lein"
+          ],
+          [
+            "Wajah jaane bina iron lena",
+            "Khoon behna chhup sakta hai ya sharir mein zyada ho sakta hai",
+            "Jaanch karwayein aur wajah dhoondhein"
+          ],
+          [
+            "Jaldi band kar dena",
+            "Hb aur level badhne mein hafte se mahine lagte hain",
+            "Course poora karein aur dobara jaanch karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Zyada vitamin D hamesha behtar hai.\"",
+            "Bahut zyada zehreela ho sakta hai. Matra aur avadhi mayne rakhti hain"
+          ],
+          [
+            "\"Calcium ki goliyan akele majboot haddi deti hain.\"",
+            "Haddiyon ko vitamin D, protein, exercise aur khaane ka calcium bhi chahiye"
+          ],
+          [
+            "\"Iron se kaali potty hamesha khatarnak hai.\"",
+            "Gehri potty aam aur nuksaan rahit hai. Chipchipi, badbu wali potty nahi"
+          ],
+          [
+            "\"Multivitamin poori diet ki jagah le sakta hai.\"",
+            "Nahi le sakta. Asli khaana zyada deta hai"
+          ],
+          [
+            "\"Thoda achha hai to do goli behtar.\"",
+            "Zyada se faayda nahi hota aur nuksaan ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Swasth adult jo doctor ki salah wala supplement sahi tareeke se le raha hai",
+            "Samay-sarini maanein aur salah ke anusar dobara jaanch karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Kidney ki beemari ya stone, thyroid ki goli, dil ki beemari, pregnancy, pet ki takleef ya kabz jo theek na ho, level jo na sudhare, ya aap zyada matra shuru karna chahte hain",
+            "Doctor se milein. Blood test aksar madad karta hai"
+          ],
+          [
+            "🔴 Turant",
+            "Lagatar ulti, bahut kamzori, bahut pyaas, uljhan, kaali chipchipi potty, khoon ki ulti, ya bachche ne iron ki goliyan nigal li hon",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki reports dekh sakti hai, tay kar sakti hai ki aapko sach mein kaun se supplement chahiye, aur matra aur samay tay kar sakti hai. (Hamare India mein vitamin D ki kami, anaemia, mahilaon mein iron ki kami, vitamin B12, haddiyon ki sehat, aur kya supplement ki zaroorat hai par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Randomised trials of alternate-day versus daily oral iron (Lancet Haematology, Haematology), drug interaction references for levothyroxine with calcium and iron, Endocrine Society and NIH guidance on vitamin D) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pata nahi supplement kaise lein? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "cetirizine-allergy-tablets-cough-syrups-safe-use-drowsiness-guide",
+    "title": "Cetirizine, Allergy Tablets and Cough Syrups: Safe Use, Drowsiness and Children",
+    "description": "Cetirizine and allergy tablets: drowsiness, driving, pregnancy, cough syrup facts, India's rule on cold syrup combinations for under-4s, and safer home care.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "8 min",
+    "image": "🤧",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A sneezing fit, a blocked nose, an itchy rash or a nagging cough: cetirizine, \"cold tablets\" and cough syrups are the first things many people reach for. Most are safe when used properly, but they can make you **drowsy**, interact with other medicines, and **are not suitable for young children**. This guide explains **how allergy tablets work**, **which cause sleepiness**, **what cough syrups really do**, **what India's rules say about children**, and **when to see a doctor**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Antihistamines** such as cetirizine, levocetirizine, loratadine and fexofenadine relieve **sneezing, runny nose, itchy eyes and hives**. **Older ones** (chlorpheniramine, diphenhydramine, hydroxyzine) cause **marked sleepiness** and are found in many cough and cold syrups. Newer ones are less sedating, but **cetirizine can still make some people drowsy**, so avoid driving or machines until you know how it affects you, and **avoid alcohol**. The usual adult dose of cetirizine is **10 mg once a day**, and levocetirizine is **5 mg once a day**. **Most cough syrups do not shorten a cough**, and **codeine-containing syrups are habit-forming and need a prescription**. **In India, cold syrups containing chlorpheniramine with phenylephrine must not be used in children under 4 years.** **Swelling of the lips, face or tongue, wheeze, or trouble breathing** after any medicine is an emergency."
+      },
+      {
+        "type": "heading",
+        "text": "Allergy Tablets (Antihistamines)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Examples",
+          "Sleepiness"
+        ],
+        "rows": [
+          [
+            "Older (first-generation)",
+            "Chlorpheniramine, diphenhydramine, hydroxyzine, promethazine",
+            "Marked. Impairs driving and thinking. Often in cough and cold mixtures"
+          ],
+          [
+            "Newer, mildly sedating",
+            "Cetirizine, levocetirizine",
+            "Some people feel sleepy"
+          ],
+          [
+            "Newer, non-sedating",
+            "Loratadine, desloratadine, fexofenadine",
+            "Little to none for most people"
+          ],
+          [
+            "Best for",
+            "Allergic rhinitis, itchy eyes, hives, insect bites",
+            "Not helpful for a cold, which is not an allergy"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Using Them Safely"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Take the dose on the label or prescription** and do not double up if symptoms continue",
+          "**Try it at night first** if you worry about sleepiness. Avoid driving or operating machines until you know your response",
+          "**Avoid alcohol and sleeping pills** with antihistamines. They add to drowsiness",
+          "**Do not combine two antihistamines.** Cold tablets often contain one already",
+          "**Older adults** are sensitive to the older drugs, which can cause confusion, dry mouth, constipation and trouble passing urine. Newer ones are safer",
+          "**Pregnancy and breastfeeding:** ask your doctor. Some options are preferred",
+          "**Kidney or liver disease:** the dose may need to be lower",
+          "**Long-term use:** for hay fever or hives that keep returning, see a doctor for the cause and a plan"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cough Syrups: What They Really Do"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type of syrup",
+          "What it claims",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Cough suppressant (dextromethorphan, codeine)",
+            "Calms a dry cough",
+            "Modest effect. Codeine is habit-forming and restricted. Do not use it in a wet, chesty cough"
+          ],
+          [
+            "Expectorant (guaifenesin, ambroxol)",
+            "Loosens phlegm",
+            "Little proof it shortens a cough"
+          ],
+          [
+            "Antihistamine mixtures",
+            "Dry up a runny nose",
+            "Cause sleepiness. Not for young children"
+          ],
+          [
+            "Decongestant mixtures (phenylephrine)",
+            "Clear a blocked nose",
+            "Can raise BP and heart rate. Avoid in BP and heart disease"
+          ],
+          [
+            "Honey in warm water",
+            "Soothes a cough",
+            "Helpful in people over 1 year. Never under 1 year"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Children and Cough Syrups"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**In India, fixed-dose cold syrups containing chlorpheniramine plus phenylephrine are not to be used in children under 4 years,** and labels must carry this warning",
+          "**Cough and cold are usually viral** and settle by themselves in 7 to 10 days. Fluids, rest and saline nose drops help most",
+          "**Do not give adult syrups or tablets to children,** and do not guess the dose. Children's doses depend on weight and age and must come from a doctor",
+          "**Use only licensed pharmacy products** and check the label and batch. Contaminated syrups have caused child deaths in recent years",
+          "**See a doctor first** for a young child with cough, especially under 2 years, or with fast breathing, wheeze or fever"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Home Care That Works"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "Try",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Blocked or runny nose",
+            "Saline nose drops or spray, warm fluids, rest, a humidified room",
+            "Avoid steam inhalation, which can scald"
+          ],
+          [
+            "Dry irritating cough",
+            "Warm fluids, honey (over 1 year), lozenges for adults",
+            "Avoid smoke and dust"
+          ],
+          [
+            "Wet cough with phlegm",
+            "Fluids, rest, warm water",
+            "Do not suppress it. It clears the chest"
+          ],
+          [
+            "Itchy eyes or hives",
+            "Cool compress, avoid the trigger, an antihistamine if needed",
+            "See a doctor if swelling or wheeze appears"
+          ],
+          [
+            "Hay fever season",
+            "Keep windows closed, wash face and hair after being outdoors",
+            "A nasal steroid spray is often best, on a doctor's advice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Cetirizine is a cold medicine.\"",
+            "It treats allergy, not infection. It may reduce sneezing and a runny nose in a cold but does not shorten it"
+          ],
+          [
+            "\"A strong cough syrup will cure my cough.\"",
+            "Most coughs settle by themselves. Syrups may only soothe"
+          ],
+          [
+            "\"Cough syrups are safe for babies if the dose is small.\"",
+            "Do not give them to young children without a doctor"
+          ],
+          [
+            "\"If it makes me sleepy, it is working better.\"",
+            "Sleepiness is a side effect, not a sign of strength"
+          ],
+          [
+            "\"I can take any antihistamine every day for years.\"",
+            "Long-term daily use needs a diagnosis and review"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild",
+            "Seasonal sneezing or an itchy rash, no breathing problem",
+            "A newer antihistamine, avoiding the trigger, and saline nose drops"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Cough for more than 2 to 3 weeks, symptoms returning every season, daily tablets for months, pregnancy, children under 4, BP or heart disease, glaucoma or enlarged prostate, or you take many medicines",
+            "See a doctor. The cause needs checking"
+          ],
+          [
+            "🔴 Urgent",
+            "Swelling of lips, face or tongue, wheeze, trouble breathing, a fast pulse with dizziness, coughing blood, or a child with fast breathing",
+            "Get medical help now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can find out whether your symptoms are an allergy or an infection, suggest a safe medicine, and tell you when a cough needs tests. (See our guides on allergic rhinitis, cough that will not go away, cough and cold in children, skin allergies and hives, and anaphylaxis.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (CDSCO and Ministry of Health notification on chlorpheniramine with phenylephrine for children below 4 years, NHS and Mayo Clinic guidance on antihistamines and cough remedies, WHO advice on honey for cough). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Allergy or a cough that will not settle? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Chheenkon ka daura, band naak, khujli wala daana ya na jaane wali khaansi: cetirizine, \"cold ki goliyan\" aur cough syrup bahut se logon ki pehli pasand hain. Zyadaatar sahi tareeke se lene par surakshit hain, par inse **neend aa sakti hai**, doosri dawaiyon se takraav ho sakta hai, aur **yeh chhote bachchon ke liye theek nahi**. Is guide mein hai **allergy ki goliyan kaise kaam karti hain**, **kinse neend aati hai**, **cough syrup asal mein kya karte hain**, **bachchon ke bare mein India ke niyam**, aur **doctor se kab milein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Antihistamine** jaise cetirizine, levocetirizine, loratadine aur fexofenadine **chheenk, behti naak, khujli wali aankhein aur daane** mein aaram dete hain. **Purani** (chlorpheniramine, diphenhydramine, hydroxyzine) **bahut neend** laati hain aur kai cough aur cold syrup mein hoti hain. Nayi kam sust karti hain, par **cetirizine bhi kuch logon ko neend la sakti hai**, isliye jab tak pata na chale gaadi ya machine na chalayein, aur **sharab se bachein**. Cetirizine ki aam adult matra **10 mg din mein ek baar** aur levocetirizine **5 mg din mein ek baar** hai. **Zyadaatar cough syrup khaansi ko chhota nahi karte**, aur **codeine wale syrup lat laga sakte hain aur parchi chahiye**. **India mein chlorpheniramine aur phenylephrine wale cold syrup 4 saal se chhote bachchon mein nahi diye jaane chahiye.** Kisi bhi dawai ke baad **hothon, chehre ya jeebh ki sujan, seeti, ya saans mein takleef** emergency hai."
+      },
+      {
+        "type": "heading",
+        "text": "Allergy Ki Goliyan (Antihistamine)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kism",
+          "Udaharan",
+          "Neend"
+        ],
+        "rows": [
+          [
+            "Purani (first-generation)",
+            "Chlorpheniramine, diphenhydramine, hydroxyzine, promethazine",
+            "Bahut. Gaadi chalane aur sochne mein dikkat. Aksar cough aur cold ke mishran mein"
+          ],
+          [
+            "Nayi, halki sust",
+            "Cetirizine, levocetirizine",
+            "Kuch logon ko neend aati hai"
+          ],
+          [
+            "Nayi, bina sust",
+            "Loratadine, desloratadine, fexofenadine",
+            "Zyadaatar logon ko kam ya nahi"
+          ],
+          [
+            "Kis ke liye achhi",
+            "Allergic rhinitis, khujli wali aankhein, daane, keede ke kaate",
+            "Sardi-zukam mein madad nahi, kyunki woh allergy nahi hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Istemaal"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Label ya parchi ki matra lein** aur lakshan jaari rahe to matra dugna na karein",
+          "**Pehle raat ko try karein** agar neend ki chinta ho. Jab tak asar na pata chale gaadi ya machine na chalayein",
+          "**Antihistamine ke saath sharab aur neend ki goli se bachein.** Yeh neend badhate hain",
+          "**Do antihistamine saath na lein.** Cold ki goliyon mein aksar ek pehle se hoti hai",
+          "**Bujurg** purani dawaiyon ke prati sanvedanshil hote hain, jinse uljhan, munh sookhna, kabz aur peshab mein dikkat ho sakti hai. Nayi zyada surakshit hain",
+          "**Pregnancy aur doodh pilane mein:** doctor se poochhein. Kuch vikalp behtar hote hain",
+          "**Kidney ya liver ki beemari:** matra kam karni pad sakti hai",
+          "**Lambe samay ka istemaal:** baar-baar lautne wale hay fever ya daano ke liye wajah aur plan ke liye doctor se milein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cough Syrup: Asal Mein Kya Karte Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Syrup ki kism",
+          "Kya daava karta hai",
+          "Jaanne layak"
+        ],
+        "rows": [
+          [
+            "Khaansi rokne wala (dextromethorphan, codeine)",
+            "Sookhi khaansi shaant karta hai",
+            "Mamooli asar. Codeine lat laga sakta hai aur pratibandhit hai. Geeli, balgam wali khaansi mein na lein"
+          ],
+          [
+            "Expectorant (guaifenesin, ambroxol)",
+            "Balgam dheela karta hai",
+            "Khaansi chhoti karne ka saboot kam"
+          ],
+          [
+            "Antihistamine mishran",
+            "Behti naak sukhate hain",
+            "Neend laate hain. Chhote bachchon ke liye nahi"
+          ],
+          [
+            "Decongestant mishran (phenylephrine)",
+            "Band naak kholte hain",
+            "BP aur dhadkan badha sakte hain. BP aur dil ki beemari mein na lein"
+          ],
+          [
+            "Garam paani mein shahad",
+            "Khaansi mein aaram",
+            "1 saal se bade logon ke liye madadgaar. 1 saal se chhote ko kabhi nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bachche Aur Cough Syrup"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**India mein chlorpheniramine aur phenylephrine wale fixed-dose cold syrup 4 saal se chhote bachchon mein nahi diye jaane chahiye,** aur label par yeh chetavani honi chahiye",
+          "**Khaansi-zukam aam taur par viral hote hain** aur 7 se 10 din mein apne aap theek ho jaate hain. Fluids, aaram aur saline nose drops sabse zyada madad karte hain",
+          "**Bachchon ko adults ke syrup ya goliyan na dein,** aur matra andaze se na dein. Bachchon ki matra wazan aur umar par nirbhar hoti hai aur doctor se leni chahiye",
+          "**Sirf licensed pharmacy ke products lein** aur label aur batch dekhein. Milawati syrup se pichhle saalon mein bachchon ki maut hui hain",
+          "**Pehle doctor se milein** chhote bachche ki khaansi mein, khaaskar 2 saal se kam, ya tez saans, seeti ya bukhar ke saath"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Ki Dekhbhal Jo Kaam Karti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samasya",
+          "Aazmayein",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Band ya behti naak",
+            "Saline nose drops ya spray, garam fluids, aaram, nami wala kamra",
+            "Bhaap lene se bachein, jisse jalna ho sakta hai"
+          ],
+          [
+            "Sookhi chidchidi khaansi",
+            "Garam fluids, shahad (1 saal se bade), adults ke liye lozenge",
+            "Dhuen aur dhool se bachein"
+          ],
+          [
+            "Balgam wali geeli khaansi",
+            "Fluids, aaram, garam paani",
+            "Ise rokein nahi. Yeh seena saaf karti hai"
+          ],
+          [
+            "Khujli wali aankhein ya daane",
+            "Thanda sek, trigger se bachein, zaroorat ho to antihistamine",
+            "Sujan ya seeti ho to doctor se milein"
+          ],
+          [
+            "Hay fever ka mausam",
+            "Khidkiyan band rakhein, bahar se aakar chehra aur baal dhoyein",
+            "Naak ka steroid spray aksar behtar, doctor ki salah par"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Cetirizine ek cold ki dawai hai.\"",
+            "Yeh allergy ka ilaaj karti hai, infection ka nahi. Sardi mein chheenk aur behti naak kam kar sakti hai par use chhota nahi karti"
+          ],
+          [
+            "\"Tez cough syrup meri khaansi theek kar dega.\"",
+            "Zyadaatar khaansi apne aap theek hoti hai. Syrup sirf aaram de sakte hain"
+          ],
+          [
+            "\"Thodi matra mein cough syrup bachchon ke liye surakshit hai.\"",
+            "Chhote bachchon ko doctor ke bina na dein"
+          ],
+          [
+            "\"Neend aa rahi hai to dawai behtar kaam kar rahi hai.\"",
+            "Neend ek side effect hai, taakat ka sanket nahi"
+          ],
+          [
+            "\"Main saalon tak roz koi bhi antihistamine le sakta hoon.\"",
+            "Roz ke lambe istemaal ke liye nidaan aur samiksha chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka",
+            "Mausami chheenk ya khujli wala daana, saans ki samasya nahi",
+            "Nayi antihistamine, trigger se bachna aur saline nose drops"
+          ],
+          [
+            "🟡 Consultation lein",
+            "2 se 3 hafte se zyada khaansi, har mausam lakshan lautna, mahino se roz ki goliyan, pregnancy, 4 saal se chhote bachche, BP ya dil ki beemari, glaucoma ya badha prostate, ya aap kai dawaiyan lete hain",
+            "Doctor se milein. Wajah ki jaanch zaroori"
+          ],
+          [
+            "🔴 Turant",
+            "Hothon, chehre ya jeebh ki sujan, seeti, saans mein takleef, chakkar ke saath tez nabz, khoon ki khaansi, ya tez saans wala bachcha",
+            "Abhi medical madad lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** pata laga sakti hai ki aapke lakshan allergy ke hain ya infection ke, surakshit dawai suggest kar sakti hai, aur bata sakti hai ki khaansi ko kab jaanch chahiye. (Hamare allergic rhinitis, na jaane wali khaansi, bachchon mein khaansi-zukam, skin allergy aur daane, aur anaphylaxis par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (CDSCO and Ministry of Health notification on chlorpheniramine with phenylephrine for children below 4 years, NHS and Mayo Clinic guidance on antihistamines and cough remedies, WHO advice on honey for cough) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Allergy ya khaansi theek nahi ho rahi? Ghar baithe general physician se online consult karein."
+      }
+    ]
   }
 ];

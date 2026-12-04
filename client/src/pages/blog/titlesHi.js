@@ -481,4 +481,10 @@ export const titlesHi = {
   "male-fertility-sperm-count-semen-analysis-how-to-improve-guide": "Purush Fertility: Sperm Count, Semen Analysis Aur Ise Kaise Sudharein",
   "stomach-pain-location-guide-what-your-belly-pain-could-mean": "Pet Dard: Dard Ki Jagah Se Kya Pata Chal Sakta Hai",
   "premature-ejaculation-causes-myths-treatment-guide": "Premature Ejaculation (Jaldi Skhalan): Kaaran, Myth Aur Kaam Karne Wale Ilaaj",
+  "cholesterol-lipid-profile-chart-ldl-hdl-triglycerides-normal-levels-guide": "Cholesterol Aur Lipid Profile Chart: Normal LDL, HDL Aur Triglyceride Level",
+  "normal-haemoglobin-levels-by-age-gender-low-hb-how-to-raise-guide": "Normal Haemoglobin Level: Purush, Mahila Aur Pregnancy Ki Range, Aur Kam Hb Kaise Badhayein",
+  "uti-urine-infection-burning-urine-women-men-treatment-prevention-guide": "Peshab Ka Infection (UTI): Jalan, Lakshan, Ilaaj Aur Bachaav",
+  "swollen-feet-legs-edema-causes-when-to-worry-guide": "Pairon Aur Taangon Ki Sujan (Edema): Kaaran, Ghar Par Dekhbhal Aur Kab Chinta Karein",
+  "vitamin-d-calcium-iron-tablets-dose-timing-mistakes-guide": "Vitamin D, Calcium Aur Iron Ki Goliyan: Matra, Sahi Samay Aur Aam Galtiyan",
+  "cetirizine-allergy-tablets-cough-syrups-safe-use-drowsiness-guide": "Cetirizine, Allergy Ki Goliyan Aur Cough Syrup: Surakshit Istemaal, Neend Aur Bachche",
 };

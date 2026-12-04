@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 66 ready daily tips
+# ProMedicoz WhatsApp Channel — 72 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -244,7 +244,25 @@ https://www.promedicoz.in/blog/stomach-pain-location-guide-what-your-belly-pain-
 Day 66
 💬 Jaldi skhalan (premature ejaculation) aam hai aur ilaaj ho sakta hai. Myth aur kaam karne wale tareeke:
 https://www.promedicoz.in/blog/premature-ejaculation-causes-myths-treatment-guide?utm_source=whatsapp&utm_medium=channel
+Day 67
+🫀 Cholesterol report mein LDL, HDL aur triglycerides ke normal number kya hain? Indian risk ke hisaab se target:
+https://www.promedicoz.in/blog/cholesterol-lipid-profile-chart-ldl-hdl-triglycerides-normal-levels-guide?utm_source=whatsapp&utm_medium=channel
+Day 68
+🩸 Normal haemoglobin kitna hona chahiye? Purush, mahila aur pregnancy ki range aur Hb badhane ke tareeke:
+https://www.promedicoz.in/blog/normal-haemoglobin-levels-by-age-gender-low-hb-how-to-raise-guide?utm_source=whatsapp&utm_medium=channel
+Day 69
+🚽 Peshab mein jalan? UTI ke lakshan, ilaaj aur bachaav. Bachi hui antibiotic kabhi na lein:
+https://www.promedicoz.in/blog/uti-urine-infection-burning-urine-women-men-treatment-prevention-guide?utm_source=whatsapp&utm_medium=channel
+Day 70
+🦶 Pairon mein sujan kab normal hai aur kab dil, kidney ya liver ka sanket? Kab turant doctor ko dikhayein:
+https://www.promedicoz.in/blog/swollen-feet-legs-edema-causes-when-to-worry-guide?utm_source=whatsapp&utm_medium=channel
+Day 71
+💊 Vitamin D, calcium aur iron ki goliyan kab aur kaise lein? Thyroid ki goli ke saath galti na karein:
+https://www.promedicoz.in/blog/vitamin-d-calcium-iron-tablets-dose-timing-mistakes-guide?utm_source=whatsapp&utm_medium=channel
+Day 72
+🤧 Cetirizine se neend kyun aati hai? Cough syrup bachchon ko kab na dein? Surakshit istemaal:
+https://www.promedicoz.in/blog/cetirizine-allergy-tablets-cough-syrups-safe-use-drowsiness-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 66: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 72: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.
