@@ -10,6 +10,9 @@
 //   slotPassedOpen   slot ended 2h+ ago (last 30 days) but still pending/confirmed
 //   paidCancelled    cancelled after being paid / claimed (last 60 days), refund not checked
 //   noPhone          patient accounts with no mobile number
+// An admin can dismiss items in notConfirmed / unpaidSoon / unpaidWaiting /
+// slotPassedOpen and noPhone after checking with the patient (see
+// controllers/needsHelpController.js).
 // The automatic reminders (journeyReminders.js, paymentFollowUp.js) usually
 // fire first; this list is for what's left.
 
@@ -17,6 +20,10 @@ const Appointment = require('../models/Appointment');
 const User = require('../models/User');
 const { slotWindowMs } = require('./slots');
 
+// Groups an admin may hide after checking with the patient. Money cases
+// (paymentDisputed, paymentWaiting, paidCancelled) are deliberately NOT here:
+// they need a real resolution (payment help / refund checked).
+const DISMISSIBLE = ['notConfirmed', 'unpaidSoon', 'unpaidWaiting', 'slotPassedOpen'];
 const H = 60 * 60 * 1000;
 const DAY = 24 * H;
 const LIMIT = 100;
@@ -80,6 +87,20 @@ function classify(appointments, now) {
   return groups;
 }
 
+// Pure: remove appointments an admin dismissed FROM THIS GROUP. A dismissal
+// only covers the problem it was made for, so if the same appointment later
+// lands in a different group it shows up again.
+function dropDismissed(groups) {
+  const out = { ...groups };
+  for (const key of DISMISSIBLE) {
+    if (!Array.isArray(out[key])) continue;
+    out[key] = out[key].filter((apt) => {
+      const d = apt && apt.needsHelpDismissed;
+      return !(d && d.at && d.group === key);
+    });
+  }
+  return out;
+}
 async function buildNeedsHelp(now = Date.now()) {
   const [open, claimed, cancelled, noPhone] = await Promise.all([
     // Open appointments from 30 days ago to a month ahead.
@@ -101,14 +122,16 @@ async function buildNeedsHelp(now = Date.now()) {
       role: 'patient',
       isDeleted: { $ne: true },
       $or: [{ phone: { $exists: false } }, { phone: null }, { phone: '' }],
+      // not hidden by an admin (a missing or null value matches)
+      'needsHelpDismissed.at': null,
     }).select('name email patientId createdAt').sort({ createdAt: -1 }).limit(LIMIT),
   ]);
 
-  const groups = classify([...open, ...claimed, ...cancelled], now);
+  const groups = dropDismissed(classify([...open, ...claimed, ...cancelled], now));
   groups.noPhone = noPhone;
   const counts = Object.fromEntries(Object.entries(groups).map(([k, v]) => [k, v.length]));
   const total = Object.values(counts).reduce((a, b) => a + b, 0);
   return { groups, counts, total, generatedAt: new Date(now) };
 }
 
-module.exports = { buildNeedsHelp, classify };
+module.exports = { buildNeedsHelp, classify, dropDismissed, DISMISSIBLE };

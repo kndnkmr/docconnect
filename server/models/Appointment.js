@@ -219,6 +219,15 @@ const appointmentSchema = new mongoose.Schema({
   // Open while paymentStatus is still 'patient_claimed'; a new claim clears it.
   paymentDisputedAt: { type: Date, default: null },
   paymentDisputeNote: { type: String, default: '' },
+  // Admin hid this appointment from Admin > Needs help (internal). `group` is
+  // the list it was dismissed from; it comes back if a DIFFERENT problem
+  // appears later. Stripped from every non-admin response (toJSON below).
+  needsHelpDismissed: {
+    group: { type: String, default: '' },
+    at: { type: Date, default: null },
+    by: { type: mongoose.Schema.Types.ObjectId, ref: 'User', default: null },
+    note: { type: String, default: '' },
+  },
   // Prescription follow-up: the doctor said none is needed; the doctor was
   // nudged once; the patient last tapped "Ask my doctor for the prescription".
   rxNotNeeded: { type: Boolean, default: false },
@@ -376,7 +385,7 @@ const appointmentSchema = new mongoose.Schema({
   // they are never included when an appointment is sent to a patient or doctor.
   // (Admin reads them through the Investigate endpoint, which uses toObject.)
   toJSON: {
-    transform: (doc, ret) => { delete ret.events; delete ret.paymentDisputeNote; return ret; }
+    transform: (doc, ret) => { delete ret.events; delete ret.paymentDisputeNote; delete ret.needsHelpDismissed; return ret; }
   }
 });
 

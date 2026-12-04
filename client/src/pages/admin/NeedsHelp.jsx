@@ -9,7 +9,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import toast from 'react-hot-toast';
 import { adminAPI } from '../../services/api';
-import { GROUPS, waLink, ago, messageFor } from '../../utils/needsHelp';
+import { GROUPS, DISMISSIBLE_GROUPS, waLink, ago, messageFor } from '../../utils/needsHelp';
 import TidyOld from './TidyOld';
 
 const TONES = {
@@ -35,6 +35,9 @@ export default function NeedsHelp({ onConfirm, onPaymentHelp, onInvestigate, onH
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [busyId, setBusyId] = useState('');
+  // Items an admin hid after checking with the patient (loaded when opened).
+  const [dismissedOpen, setDismissedOpen] = useState(false);
+  const [dismissed, setDismissed] = useState(null);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -50,6 +53,53 @@ export default function NeedsHelp({ onConfirm, onPaymentHelp, onInvestigate, onH
   }, [onCountChange]);
 
   useEffect(() => { load(); }, [load, refreshKey]);
+  const loadDismissed = useCallback(async () => {
+    try {
+      const { data: d } = await adminAPI.getDismissedNeedsHelp();
+      setDismissed(d);
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Could not load the dismissed list');
+    }
+  }, []);
+  const toggleDismissed = () => {
+    const next = !dismissedOpen;
+    setDismissedOpen(next);
+    if (next) loadDismissed();
+  };
+  // Hides one item from this list (nothing is deleted or changed). Needs a
+  // short note so the reason is on record.
+  const dismiss = async ({ kind, id, group, name }) => {
+    const what = kind === 'patient' ? `${name || 'this patient'}` : `${name || 'this patient'}'s appointment`;
+    const note = window.prompt(
+      `Hide ${what} from "Needs help"?\n\nNothing is deleted or cancelled; it just stops showing here (you can restore it from "Dismissed" below). Add a short note, e.g. "Spoke to him, he does not want to proceed":`,
+      ''
+    );
+    if (note === null) return;
+    setBusyId(id);
+    try {
+      const { data: r } = await adminAPI.dismissNeedsHelp({ kind, id, group, note });
+      toast.success(r.message);
+      load();
+      if (dismissedOpen) loadDismissed();
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Could not dismiss');
+    } finally {
+      setBusyId('');
+    }
+  };
+  const restore = async ({ kind, id }) => {
+    setBusyId(id);
+    try {
+      const { data: r } = await adminAPI.restoreNeedsHelp({ kind, id });
+      toast.success(r.message);
+      load();
+      loadDismissed();
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'Could not restore');
+    } finally {
+      setBusyId('');
+    }
+  };
 
   const refundChecked = async (apt) => {
     const note = window.prompt(`Refund checked for ${apt.patient?.name || 'this patient'}? Add a short note (e.g. "Doctor refunded by UPI 6 Aug"):`, '');
@@ -124,6 +174,9 @@ export default function NeedsHelp({ onConfirm, onPaymentHelp, onInvestigate, onH
           {groupKey === 'paidCancelled' && (
             <button type="button" disabled={busyId === apt._id} onClick={() => refundChecked(apt)} className="px-2.5 py-1.5 bg-gray-800 text-white rounded-lg text-xs font-semibold hover:bg-gray-900 disabled:opacity-60">✓ Refund checked</button>
           )}
+          {DISMISSIBLE_GROUPS.includes(groupKey) && (
+            <button type="button" disabled={busyId === apt._id} onClick={() => dismiss({ kind: 'appointment', id: apt._id, group: groupKey, name: p.name })} className="px-2.5 py-1.5 border border-gray-300 text-gray-600 rounded-lg text-xs font-medium hover:bg-gray-50 disabled:opacity-60" title="Hide from this list after checking with the patient">✕ Dismiss</button>
+          )}
           {groupKey !== 'unpaidSoon' && <WaButton phone={d.phone} text={messageFor(groupKey, apt, 'doctor')} label="WhatsApp doctor" />}
           {['unpaidSoon', 'unpaidWaiting', 'slotPassedOpen', 'paidCancelled', 'paymentDisputed'].includes(groupKey) && <WaButton phone={p.phone} text={messageFor(groupKey, apt, 'patient')} label="WhatsApp patient" />}
         </div>
@@ -138,7 +191,10 @@ export default function NeedsHelp({ onConfirm, onPaymentHelp, onInvestigate, onH
         {u.patientId && <span className="text-gray-500 ml-1">{u.patientId}</span>}
         {u.email && <span className="text-gray-500 text-xs ml-1">· {u.email}</span>}
       </div>
-      <button type="button" onClick={() => onHelpPatient(u._id)} className="px-2.5 py-1.5 bg-purple-600 text-white rounded-lg text-xs font-semibold hover:bg-purple-700 whitespace-nowrap">🤝 Help patient</button>
+      <div className="flex flex-wrap gap-1.5 justify-end">
+        <button type="button" onClick={() => onHelpPatient(u._id)} className="px-2.5 py-1.5 bg-purple-600 text-white rounded-lg text-xs font-semibold hover:bg-purple-700 whitespace-nowrap">🤝 Help patient</button>
+        <button type="button" disabled={busyId === u._id} onClick={() => dismiss({ kind: 'patient', id: u._id, name: u.name })} className="px-2.5 py-1.5 border border-gray-300 text-gray-600 rounded-lg text-xs font-medium hover:bg-gray-50 whitespace-nowrap disabled:opacity-60" title="Hide from this list after checking with the patient">✕ Dismiss</button>
+      </div>
     </div>
   );
 
@@ -176,6 +232,41 @@ export default function NeedsHelp({ onConfirm, onPaymentHelp, onInvestigate, onH
             );
           })}
           <p className="text-[11px] text-gray-400">Updated {new Date(data.generatedAt).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' })}</p>
+          {/* Items hidden after checking with the patient: shown only on request, each can be restored. */}
+          <div className="pt-1">
+            <button type="button" onClick={toggleDismissed} className="text-sm text-gray-600 hover:underline" aria-expanded={dismissedOpen}>
+              {dismissedOpen ? '▾ Hide dismissed items' : '▸ Dismissed items'}
+            </button>
+            {dismissedOpen && (
+              <div className="mt-2 border border-gray-200 rounded-xl overflow-hidden">
+                {!dismissed && <p className="px-3 py-2 text-sm text-gray-500">Loading…</p>}
+                {dismissed && dismissed.patients.length === 0 && dismissed.appointments.length === 0 && (
+                  <p className="px-3 py-2 text-sm text-gray-500">Nothing is dismissed.</p>
+                )}
+                {dismissed && dismissed.patients.map((u) => (
+                  <div key={`p${u._id}`} className="px-3 py-2.5 flex items-center justify-between gap-2 text-sm border-t first:border-t-0 border-gray-100">
+                    <div className="min-w-0">
+                      <span className="font-semibold text-gray-800">{u.name}</span>
+                      {u.patientId && <span className="text-gray-500 ml-1">{u.patientId}</span>}
+                      <div className="text-xs text-gray-500">No mobile number · dismissed {ago(u.at)} ago{u.note ? ` · "${u.note}"` : ''}</div>
+                    </div>
+                    <button type="button" disabled={busyId === u._id} onClick={() => restore({ kind: 'patient', id: u._id })} className="px-2.5 py-1.5 border border-gray-300 text-gray-700 rounded-lg text-xs font-medium hover:bg-gray-50 whitespace-nowrap disabled:opacity-60">↩ Restore</button>
+                  </div>
+                ))}
+                {dismissed && dismissed.appointments.map((a) => (
+                  <div key={`a${a._id}`} className="px-3 py-2.5 flex items-center justify-between gap-2 text-sm border-t first:border-t-0 border-gray-100">
+                    <div className="min-w-0">
+                      <span className="font-semibold text-gray-800">{a.patient?.name || 'Unknown'}</span>
+                      {a.patient?.patientId && <span className="text-gray-500 ml-1">{a.patient.patientId}</span>}
+                      <span className="text-gray-500"> → Dr. {a.doctor?.name || '?'}</span>
+                      <div className="text-xs text-gray-500">{day(a.date)} · {a.timeSlot} · dismissed {ago(a.at)} ago{a.note ? ` · "${a.note}"` : ''}</div>
+                    </div>
+                    <button type="button" disabled={busyId === a._id} onClick={() => restore({ kind: 'appointment', id: a._id })} className="px-2.5 py-1.5 border border-gray-300 text-gray-700 rounded-lg text-xs font-medium hover:bg-gray-50 whitespace-nowrap disabled:opacity-60">↩ Restore</button>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
       )}
     </div>

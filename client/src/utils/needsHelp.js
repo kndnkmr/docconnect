@@ -14,6 +14,11 @@ export const GROUPS = [
   { key: 'noPhone', tone: 'gray', icon: '⚪', title: 'Patients with no mobile number', note: 'add it via Help patient' },
 ];
 
+// Groups an admin may hide after checking with the patient (mirrors the
+// server's DISMISSIBLE). Money cases (payment disputes, refunds) are not here:
+// they need a real resolution. The "no mobile number" list is dismissed per
+// patient and handled separately.
+export const DISMISSIBLE_GROUPS = ['notConfirmed', 'unpaidSoon', 'unpaidWaiting', 'slotPassedOpen'];
 // wa.me needs digits only, with country code. '' if there's no usable number.
 export function waLink(phone, text) {
   let digits = String(phone || '').replace(/\D/g, '');

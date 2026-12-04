@@ -135,3 +135,103 @@ test('refund checked: only cancelled appointments; records admin + note', async 
   await pay.adminRefundChecked({ params: { id: 'a1' }, body: {}, user: { _id: 'admin1' } }, res2);
   assert.strictEqual(res2.statusCode, 400);
 });
+
+// ---------------------------------------------------------------------------
+// Dismiss / restore (admin hides an item after checking with the patient)
+// ---------------------------------------------------------------------------
+const nh = require('../controllers/needsHelpController');
+const { dropDismissed, DISMISSIBLE } = require('../utils/needsHelp');
+const ID = '507f1f77bcf86cd799439011';
+const mkRes = () => ({ statusCode: 200, status(c) { this.statusCode = c; return this; }, json(b) { this.body = b; return this; } });
+const chain = (val) => { const p = Promise.resolve(val); for (const k of ['select', 'populate', 'limit', 'sort', 'skip', 'lean']) p[k] = () => chain(val); return p; };
+
+test('dropDismissed hides only items dismissed from the SAME group', () => {
+  const hidden = { _id: 'h', needsHelpDismissed: { group: 'notConfirmed', at: new Date(), note: 'x' } };
+  const otherGroup = { _id: 'o', needsHelpDismissed: { group: 'unpaidSoon', at: new Date() } };
+  const plain = { _id: 'p' };
+  const groups = { notConfirmed: [hidden, otherGroup, plain], slotPassedOpen: [hidden], paymentDisputed: [hidden] };
+  const out = dropDismissed(groups);
+  assert.deepStrictEqual(out.notConfirmed.map((a) => a._id), ['o', 'p']); // 'o' was dismissed from a different group, so it shows
+  assert.deepStrictEqual(out.slotPassedOpen.map((a) => a._id), ['h']); // dismissed from notConfirmed, not this group
+  assert.deepStrictEqual(out.paymentDisputed.map((a) => a._id), ['h']); // money groups are never filtered
+  assert.deepStrictEqual(DISMISSIBLE, ['notConfirmed', 'unpaidSoon', 'unpaidWaiting', 'slotPassedOpen']);
+});
+
+test('dismiss patient: sets the hidden-flag, scoped to non-deleted patients', async () => {
+  let filter; let update;
+  User.updateOne = async (f, u) => { filter = f; update = u; return { matchedCount: 1 }; };
+  const res = mkRes();
+  await nh.dismissNeedsHelp({ body: { kind: 'patient', id: ID, note: '  Spoke to him, does not want to proceed  ' }, user: { _id: 'admin1' } }, res);
+  assert.strictEqual(res.statusCode, 200);
+  assert.strictEqual(filter.role, 'patient');
+  assert.deepStrictEqual(filter.isDeleted, { $ne: true });
+  assert.strictEqual(update.$set['needsHelpDismissed.note'], 'Spoke to him, does not want to proceed');
+  assert.strictEqual(update.$set['needsHelpDismissed.by'], 'admin1');
+  assert.ok(update.$set['needsHelpDismissed.at'] instanceof Date);
+  User.updateOne = async () => ({ matchedCount: 0 });
+  const missing = mkRes();
+  await nh.dismissNeedsHelp({ body: { kind: 'patient', id: ID }, user: { _id: 'admin1' } }, missing);
+  assert.strictEqual(missing.statusCode, 404);
+});
+
+test('dismiss rejects bad input: object ids (injection), unknown kind, no id', async () => {
+  User.updateOne = async () => { throw new Error('must not be called'); };
+  Appointment.findById = () => { throw new Error('must not be called'); };
+  for (const body of [{ kind: 'patient', id: { $ne: null } }, { kind: 'patient', id: 'abc' }, { kind: 'nope', id: ID }, { kind: 'patient' }]) {
+    const res = mkRes();
+    await nh.dismissNeedsHelp({ body, user: { _id: 'admin1' } }, res);
+    assert.strictEqual(res.statusCode, 400, JSON.stringify(body));
+  }
+});
+
+test('dismiss appointment: allowed groups save + log; money groups are refused', async () => {
+  const apt = { _id: ID, events: [], saved: 0, async save() { this.saved += 1; } };
+  Appointment.findById = async () => apt;
+  const res = mkRes();
+  await nh.dismissNeedsHelp({ body: { kind: 'appointment', id: ID, group: 'notConfirmed', note: 'Patient cancelled by phone' }, user: { _id: 'admin1' } }, res);
+  assert.strictEqual(res.statusCode, 200);
+  assert.strictEqual(apt.needsHelpDismissed.group, 'notConfirmed');
+  assert.strictEqual(apt.needsHelpDismissed.note, 'Patient cancelled by phone');
+  assert.strictEqual(apt.events.at(-1).action, 'needs_help_dismissed');
+  assert.strictEqual(apt.saved, 1);
+  for (const group of ['paymentDisputed', 'paymentWaiting', 'paidCancelled', undefined]) {
+    const r = mkRes();
+    await nh.dismissNeedsHelp({ body: { kind: 'appointment', id: ID, group }, user: { _id: 'admin1' } }, r);
+    assert.strictEqual(r.statusCode, 400, String(group));
+  }
+  assert.strictEqual(apt.saved, 1, 'refused requests did not save anything');
+});
+
+test('restore appointment and patient clear the hidden-flag', async () => {
+  const apt = { _id: ID, events: [], needsHelpDismissed: { group: 'notConfirmed', at: new Date() }, async save() {} };
+  Appointment.findById = async () => apt;
+  const res = mkRes();
+  await nh.restoreNeedsHelp({ body: { kind: 'appointment', id: ID }, user: { _id: 'admin1' } }, res);
+  assert.strictEqual(res.statusCode, 200);
+  assert.strictEqual(apt.needsHelpDismissed.at, null);
+  assert.strictEqual(apt.events.at(-1).action, 'needs_help_restored');
+  let update;
+  User.updateOne = async (f, u) => { update = u; return { matchedCount: 1 }; };
+  const res2 = mkRes();
+  await nh.restoreNeedsHelp({ body: { kind: 'patient', id: ID }, user: { _id: 'admin1' } }, res2);
+  assert.strictEqual(update.$set['needsHelpDismissed.at'], null);
+});
+
+test('dismissed list returns only minimal, hand-picked fields', async () => {
+  User.find = () => chain([{ _id: 'u1', name: 'Asha', patientId: 'PT000001', phone: '+91999', password: 'secret', needsHelpDismissed: { at: new Date('2026-12-05'), note: 'n1' } }]);
+  Appointment.find = () => chain([{ _id: 'a1', date: new Date('2026-12-06'), timeSlot: '10:00 AM', patient: { name: 'Ravi', patientId: 'PT000002', email: 'x@y.z' }, doctor: { name: 'Pooja', phone: '+91888' }, needsHelpDismissed: { group: 'slotPassedOpen', at: new Date('2026-12-05'), note: 'n2', by: 'admin1' } }]);
+  const res = mkRes();
+  await nh.getDismissedNeedsHelp({}, res);
+  assert.strictEqual(res.statusCode, 200);
+  assert.deepStrictEqual(Object.keys(res.body.patients[0]).sort(), ['_id', 'at', 'name', 'note', 'patientId']);
+  assert.deepStrictEqual(res.body.appointments[0].patient, { name: 'Ravi', patientId: 'PT000002' });
+  assert.deepStrictEqual(res.body.appointments[0].doctor, { name: 'Pooja' });
+  assert.strictEqual(res.body.appointments[0].group, 'slotPassedOpen');
+});
+
+test('the dismissal note is never in an appointment sent to patients or doctors', () => {
+  const apt = new Appointment({ needsHelpDismissed: { group: 'notConfirmed', at: new Date(), note: 'private admin note' } });
+  const json = JSON.parse(JSON.stringify(apt));
+  assert.strictEqual(json.needsHelpDismissed, undefined);
+  assert.ok(!JSON.stringify(json).includes('private admin note'));
+});

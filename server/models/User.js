@@ -487,6 +487,17 @@ const userSchema = new mongoose.Schema({
     default: [],
   },
 
+  // --- Admin "Needs help" dismissal (internal) ---
+  // An admin can hide a patient from Admin > Needs help after checking with
+  // them (e.g. "spoke to him, he does not want to proceed"). Internal only:
+  // every path is select:false so it is never returned to the patient, and it
+  // changes nothing about the account. Restorable from the same screen.
+  needsHelpDismissed: {
+    at: { type: Date, default: null, select: false },
+    by: { type: mongoose.Schema.Types.ObjectId, ref: 'User', default: null, select: false },
+    note: { type: String, default: '', select: false },
+  },
+
   // --- Last Login Info (for security/audit) ---
   lastLoginAt: {
     type: Date,

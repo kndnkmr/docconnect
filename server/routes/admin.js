@@ -15,6 +15,11 @@ router.use(authorize('admin'));
 
 // GET /api/admin/needs-help - patients who may be stuck (see utils/needsHelp.js)
 router.get('/needs-help', require('../controllers/adminController').getNeedsHelp);
+// Hide an item from Needs help after checking with the patient (nothing is
+// deleted or changed), bring it back, and list what is currently hidden.
+router.post('/needs-help/dismiss', require('../controllers/needsHelpController').dismissNeedsHelp);
+router.post('/needs-help/restore', require('../controllers/needsHelpController').restoreNeedsHelp);
+router.get('/needs-help/dismissed', require('../controllers/needsHelpController').getDismissedNeedsHelp);
 
 // GET /api/admin/stats - Overview numbers
 router.get('/stats', getStats);

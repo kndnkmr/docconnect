@@ -370,6 +370,12 @@ export const adminAPI = {
   tidyOldAppointments: () => API.post('/admin/old-appointments/tidy', { confirm: true }),
   // Patients who may be stuck, grouped (Admin → Needs help)
   getNeedsHelp: () => API.get('/admin/needs-help'),
+  // Hide an item from Needs help after checking with the patient (nothing is
+  // deleted), bring it back, and list what is hidden.
+  // data = { kind: 'patient' | 'appointment', id, group?, note? }
+  dismissNeedsHelp: (data) => API.post('/admin/needs-help/dismiss', data),
+  restoreNeedsHelp: (data) => API.post('/admin/needs-help/restore', data),
+  getDismissedNeedsHelp: () => API.get('/admin/needs-help/dismissed'),
 
   // Paid-then-cancelled: record that the refund was checked. Body: { note? }
   refundChecked: (id, data = {}) => API.put(`/admin/appointments/${id}/refund-checked`, data),

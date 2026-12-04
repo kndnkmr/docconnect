@@ -38,3 +38,14 @@ test('waiting for payment: the WhatsApp text asks the patient to pay from the da
   const apt = { patient: { name: 'Usha' }, doctor: { name: 'Pooja' }, date: '2026-11-25T00:00:00Z', timeSlot: '12:30 PM - 1:00 PM' };
   assert.match(messageFor('unpaidWaiting', apt, 'patient'), /confirmed your appointment.*complete the payment/);
 });
+
+// Items an admin may hide after checking with the patient.
+import { DISMISSIBLE_GROUPS } from '../src/utils/needsHelp.js';
+test('dismissible groups are real groups and never money cases', () => {
+  const keys = GROUPS.map((g) => g.key);
+  for (const g of DISMISSIBLE_GROUPS) assert.ok(keys.includes(g), `${g} is a real group`);
+  for (const money of ['paymentDisputed', 'paymentWaiting', 'paidCancelled']) {
+    assert.ok(!DISMISSIBLE_GROUPS.includes(money), `${money} must be resolved, not dismissed`);
+  }
+  assert.equal(new Set(DISMISSIBLE_GROUPS).size, DISMISSIBLE_GROUPS.length);
+});
