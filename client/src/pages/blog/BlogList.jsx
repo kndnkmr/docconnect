@@ -18,6 +18,7 @@ import { useLang } from '../../context/LangContext';
 import VoiceSearch, { isVoiceSupported } from '../../components/VoiceSearch';
 import { searchArticles } from '../../utils/blogSearch';
 import { KITCHEN_SLUGS } from './kitchenArticles';
+import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { getContinue, getSaved } from '../../utils/blogReading';
 // Fetch-ahead helpers, themselves loaded after the list has shown (the map of
 // all article files is ~12 KB; the list's first paint shouldn't wait for it).
@@ -258,6 +259,7 @@ function BlogList() {
           </Link>
         )}
 
+        {isDefault && <WhatsAppChannelCard lang={hi ? 'hi' : 'en'} variant="list" />}
         {isDefault && saved.length > 0 && (
           <section className="mb-5" aria-label={t.saved}>
             <h2 className="text-base font-bold text-gray-900 mb-2">{t.saved}</h2>
