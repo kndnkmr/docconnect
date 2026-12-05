@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 84 ready daily tips
+# ProMedicoz WhatsApp Channel — 89 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -298,7 +298,22 @@ https://www.promedicoz.in/blog/reels-short-videos-attention-span-reading-patienc
 Day 84
 🚿 Hard water se skin aur baal rukhe? Water softener kab kaam karta hai, sodium ki savdhani aur apna paani kaise test karein:
 https://www.promedicoz.in/blog/hard-water-softener-skin-hair-india-cities-hardness-guide?utm_source=whatsapp&utm_medium=channel
+Day 85
+🐕 Kutte ne kaata ya kharonch di? 15 minute sabun-paani se dhoyein, aur teeka kab aur kaise lagwayein:
+https://www.promedicoz.in/blog/dog-bite-first-aid-rabies-vaccine-schedule-india-what-to-do-guide?utm_source=whatsapp&utm_medium=channel
+Day 86
+🌿 Ashwagandha stress aur neend ke liye? Fayde, side effects, liver ka khatra aur kise nahi lena chahiye:
+https://www.promedicoz.in/blog/ashwagandha-benefits-side-effects-liver-safety-who-should-avoid-guide?utm_source=whatsapp&utm_medium=channel
+Day 87
+🥚 Roz kitne ande khana surakshit hai? Cholesterol, protein aur zardi ke myths:
+https://www.promedicoz.in/blog/how-many-eggs-per-day-safe-cholesterol-protein-egg-yolk-myths-guide?utm_source=whatsapp&utm_medium=channel
+Day 88
+🐟 Fish oil capsule ki zaroorat hai? Kise fayda, kya khatre, aur machhli ya alsi se omega-3 kaise lein:
+https://www.promedicoz.in/blog/omega-3-fish-oil-capsules-benefits-who-needs-indian-sources-vegetarian-guide?utm_source=whatsapp&utm_medium=channel
+Day 89
+👶 IVF ya IUI? Fertility specialist se kab milein, umra se chances aur clinic se kya poochhein:
+https://www.promedicoz.in/blog/ivf-vs-iui-when-to-see-fertility-specialist-success-rate-age-cost-india-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 84: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 89: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

@@ -499,4 +499,9 @@ export const titlesHi = {
   "nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide": "Nicotine Pouch, Snuff Aur Khaini: Kya Yeh Surakshit Hain Aur Kaise Chhodein",
   "reels-short-videos-attention-span-reading-patience-memory-guide": "Reels Aur Short Videos: Kya Yeh Hamara Dhyan, Padhna, Sabr Aur Yaaddasht Kharab Kar Rahe Hain?",
   "hard-water-softener-skin-hair-india-cities-hardness-guide": "Hard Water Aur Water Softener: Skin Aur Baalon Par Asar, Aur Bharat Ke Shehron Mein Paani Ki Kathorta",
+  "dog-bite-first-aid-rabies-vaccine-schedule-india-what-to-do-guide": "Kutte Ka Kaatna Ya Kharonch: First Aid, Rabies Vaccine Ka Schedule Aur India Mein Kya Karein",
+  "ashwagandha-benefits-side-effects-liver-safety-who-should-avoid-guide": "Ashwagandha: Stress Aur Neend Ke Fayde, Side Effects, Liver Ki Suraksha Aur Kise Nahi Lena Chahiye",
+  "how-many-eggs-per-day-safe-cholesterol-protein-egg-yolk-myths-guide": "Roz Kitne Ande Khana Surakshit Hai? Cholesterol, Protein, Zardi Aur Aam Myths",
+  "omega-3-fish-oil-capsules-benefits-who-needs-indian-sources-vegetarian-guide": "Omega-3 Aur Fish Oil Capsule: Kya Aapko Zaroorat Hai? Fayde, Khatre Aur Bharatiya Khane Ke Sources",
+  "ivf-vs-iui-when-to-see-fertility-specialist-success-rate-age-cost-india-guide": "IVF vs IUI: Fertility Specialist Se Kab Milein, Umra Ke Hisaab Se Success Rate Aur Ilaaj Se Pehle Kya Poochhein",
 };

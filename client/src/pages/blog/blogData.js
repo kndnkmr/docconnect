@@ -73066,5 +73066,2220 @@ export const articles = [
         "text": "Skin ya baalon ki dikkat theek nahi ho rahi? Ghar baithe doctor se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "dog-bite-first-aid-rabies-vaccine-schedule-india-what-to-do-guide",
+    "title": "Dog Bite or Scratch: First Aid, Rabies Vaccine Schedule and What to Do in India",
+    "description": "Dog or animal bite? Wash for 15 minutes, know the 3 exposure categories, when immunoglobulin is needed, the vaccine schedule and home-remedy myths.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🐕",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A street dog nips your child, a pet puppy scratches you while playing, or a monkey or cat bites. The first question is always the same: **do I need the rabies vaccine?** Rabies is almost always fatal once symptoms start, yet it is **fully preventable** if you act quickly. This guide explains **first aid, the three exposure categories, when rabies immunoglobulin is needed, the vaccine schedule** and **the myths that put people at risk**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Wash the wound right away with soap and running water for at least 15 minutes,** then **go to a doctor or anti-rabies clinic the same day**. Do not wait to see whether the animal falls ill. **A bite that breaks the skin, a scratch that bleeds, or saliva on a wound or on the lips, mouth or eyes needs the vaccine.** **Deep or bleeding bites, and bites on the face, head, neck or hands, usually also need rabies immunoglobulin** placed in and around the wound. **Do not apply chilli, turmeric, oil, lime or herbs, and do not tie or stitch the wound tightly.** The vaccine is given over several visits, so **complete the full course** as advised. Government hospitals in India usually provide the vaccine. **Any bite from a bat, or any bite with signs like fever, confusion or fear of water, needs urgent hospital care.**"
+      },
+      {
+        "type": "heading",
+        "text": "Step-by-Step First Aid"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Wash at once** under running water with plain soap for **15 minutes**. This alone lowers the amount of virus in the wound",
+          "**Rinse well,** then apply an antiseptic such as povidone iodine if available",
+          "**Do not rub hard, suck the wound, or put chilli, turmeric, oil or herbs on it**",
+          "**Do not bandage tightly or stitch the wound** unless a doctor decides it is needed",
+          "**Go to a doctor or anti-rabies clinic today.** Do not wait for the next day",
+          "**Note details:** the animal (pet or stray), whether it was provoked, and whether it has been vaccinated"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Three Exposure Categories"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What happened",
+          "Treatment"
+        ],
+        "rows": [
+          [
+            "I",
+            "Touching or feeding the animal, or licks on intact skin",
+            "Wash. No vaccine needed if the history is reliable"
+          ],
+          [
+            "II",
+            "Small scratches or nibbles on uncovered skin, no bleeding",
+            "Wash and start the rabies vaccine"
+          ],
+          [
+            "III",
+            "Bites or scratches that bleed, licks on broken skin, or saliva on the mouth, lips or eyes",
+            "Wash, vaccine and rabies immunoglobulin into the wound"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Vaccine and Immunoglobulin"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Rabies vaccine** teaches the body to fight the virus. It is given as a **course over about 1 to 4 weeks**, on set days counted from the first dose",
+          "**Your doctor chooses the schedule.** In India, common schedules use visits on **day 0, 3, 7** with an additional dose later (day 14 or day 28 depending on the method). **Do not miss a date**",
+          "**Rabies immunoglobulin (RIG)** gives ready-made antibodies to protect the wound area while the vaccine starts working. It is given **once, as early as possible,** for category III bites",
+          "**If you start late, still go.** The vaccine is worth taking even after a delay, but the earlier the better",
+          "**A past vaccination course** means a shorter schedule after a new bite. Tell the doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Should We Wait and Watch the Dog?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many people are told to watch a pet dog for 10 days. **Do not delay the vaccine for this.** Start treatment on day 0. If a healthy, known dog or cat is still well after 10 days, the doctor may stop the course. For **stray dogs, wild animals, monkeys and bats,** complete the full treatment."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Chilli, turmeric or oil on the wound prevents rabies.\"",
+            "No. They do not kill the virus and can harm the wound. Wash with soap and water"
+          ],
+          [
+            "\"Only stray dogs carry rabies.\"",
+            "Pets that are not vaccinated can also carry it. Cats, monkeys and bats can too"
+          ],
+          [
+            "\"A small scratch is harmless.\"",
+            "Even a small scratch with saliva can pass the virus. See a doctor"
+          ],
+          [
+            "\"The vaccine is given in the stomach with 14 injections.\"",
+            "No. Modern vaccines are a few injections in the arm or thigh"
+          ],
+          [
+            "\"If the dog looks healthy, I am safe.\"",
+            "A dog can pass the virus a few days before it looks ill"
+          ],
+          [
+            "\"Once I feel fine after a few doses, I can stop.\"",
+            "Finish the full course. Stopping early leaves you unprotected"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Prevention"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vaccinate pet dogs and cats every year**",
+          "**Teach children not to tease, feed or run from stray dogs**",
+          "**Never touch a sick, strange-acting or injured animal,** and avoid playing with monkeys",
+          "**People at high risk,** such as vets and animal handlers, can take the vaccine in advance. Ask a doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Same day",
+            "Any bite, scratch or lick on broken skin, from any animal",
+            "Wash for 15 minutes and go to a doctor today for the vaccine"
+          ],
+          [
+            "🟡 Urgent",
+            "Deep or bleeding bite, bite on face, head, neck or hands, a young child, or a bite by a stray or wild animal",
+            "Go to a hospital now for the vaccine and immunoglobulin"
+          ],
+          [
+            "🔴 Emergency",
+            "Fever, headache, confusion, fear of water or air, drooling, or odd behaviour after an earlier bite",
+            "Go to a hospital immediately"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** can help you decide the next step, check whether you need the vaccine, and plan the dates for a full course. For a fresh deep bite, go to a hospital without waiting. (See our guides on first aid for cuts and wounds and tetanus.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO rabies fact sheet and position paper, NCDC National Rabies Control Programme guidelines on post-exposure prophylaxis, MoHFW standard treatment guidelines). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Bitten or scratched by an animal? Consult a doctor online for the next step."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aawara kutte ne bachche ko kaata, pet puppy ne khelte hue kharonch di, ya bandar ya billi ne kaata. Pehla sawaal hamesha wahi hota hai: **kya mujhe rabies ka teeka lagwana chahiye?** Rabies ke lakshan shuru hone ke baad lagbhag hamesha jaanleva hota hai, lekin jaldi kadam uthane par yeh **poori tarah roka ja sakta hai**. Yeh guide batata hai **first aid, teen exposure category, rabies immunoglobulin kab chahiye, vaccine ka schedule** aur **woh myths jo logon ko khatre mein daalte hain**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ghav ko turant sabun aur behte paani se kam se kam 15 minute dhoyein,** phir **usi din doctor ya anti-rabies clinic jayein**. Jaanwar ke beemar hone ka intezaar na karein. **Skin phaadne wala kaata, khoon wali kharonch, ya ghav, hont, munh ya aankh par laar lagna ho to teeka lagwana zaroori hai.** **Gehre ya khoon wale kaate, aur chehre, sar, gardan ya haath par kaate mein aam taur par rabies immunoglobulin bhi** ghav ke andar aur aaspaas lagaya jata hai. **Ghav par mirch, haldi, tel, nimbu ya jadi-booti na lagayein, aur ghav ko kasna ya silwana nahi.** Teeka kai visit mein lagta hai, isliye **poora course** salah ke anusar karein. India mein sarkari aspataalon mein aam taur par teeka milta hai. **Chamgadad ka kaata, ya bukhar, bhram ya paani se dar jaise lakshan hon to turant aspataal jayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "First Aid Ke Kadam"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Turant dhoyein:** behte paani mein saada sabun se **15 minute**. Isse ghav mein virus ki matra kam hoti hai",
+          "**Achhe se kullaa karein,** phir agar ho to povidone iodine jaisa antiseptic lagayein",
+          "**Zor se na ragdein, ghav ko choosein nahi, aur mirch, haldi, tel ya jadi-booti na lagayein**",
+          "**Tight bandage ya silai na karein** jab tak doctor zaroori na samjhe",
+          "**Aaj hi doctor ya anti-rabies clinic jayein.** Agle din ka intezaar na karein",
+          "**Yaad rakhein:** jaanwar (pet ya aawara), kya use chheda gaya tha, aur kya use teeka laga tha"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Teen Exposure Category"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "Kya hua",
+          "Ilaaj"
+        ],
+        "rows": [
+          [
+            "I",
+            "Jaanwar ko chhoona ya khilana, ya sahi skin par chaatna",
+            "Dhoyein. Bharosemand history ho to teeka zaroori nahi"
+          ],
+          [
+            "II",
+            "Khuli skin par chhoti kharonch ya halka kaatna, khoon nahi",
+            "Dhoyein aur rabies ka teeka shuru karein"
+          ],
+          [
+            "III",
+            "Khoon wala kaata ya kharonch, kati skin par chaatna, ya munh, hont ya aankh par laar",
+            "Dhoyein, teeka aur ghav mein rabies immunoglobulin"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Teeka Aur Immunoglobulin"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Rabies ka teeka** sharir ko virus se ladna sikhata hai. Yeh **lagbhag 1 se 4 hafte ke course** mein diya jata hai, pehli dose se gine gaye tay dinon par",
+          "**Schedule doctor tay karte hain.** India mein aam schedule mein **din 0, 3, 7** ki visit ke saath baad mein ek aur dose (tareeke ke hisaab se din 14 ya din 28) hoti hai. **Koi date na chhodein**",
+          "**Rabies immunoglobulin (RIG)** teeka asar karna shuru kare tab tak ghav ke aaspaas taiyaar antibodies se suraksha deta hai. Yeh category III ke kaate mein **ek baar, jitni jaldi ho sake** diya jata hai",
+          "**Der se pahunche to bhi jayein.** Der ke baad bhi teeka lena faydemand hai, lekin jitni jaldi, utna behtar",
+          "**Pehle teeka course** liya ho to naye kaate ke baad chhota schedule hota hai. Doctor ko batayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Kutte Ko 10 Din Dekhna Chahiye?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kai logon ko pet kutte ko 10 din dekhne ko kaha jata hai. **Isi wajah se teeka na taalein.** Din 0 se ilaaj shuru karein. Agar jaana-pehchana swasth kutta ya billi 10 din baad bhi theek rahe to doctor course rok sakte hain. **Aawara kutte, jungli jaanwar, bandar aur chamgadad** ke kaate mein poora ilaaj karein."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Ghav par mirch, haldi ya tel lagane se rabies nahi hota.\"",
+            "Nahi. Yeh virus ko nahi maarte aur ghav ko nuksaan pahuncha sakte hain. Sabun aur paani se dhoyein"
+          ],
+          [
+            "\"Rabies sirf aawara kutton mein hota hai.\"",
+            "Bina teeke ke pet bhi ise la sakte hain. Billi, bandar aur chamgadad bhi"
+          ],
+          [
+            "\"Chhoti kharonch se kuch nahi hota.\"",
+            "Laar ke saath chhoti kharonch bhi virus de sakti hai. Doctor se milein"
+          ],
+          [
+            "\"Teeka pet mein 14 injection ka lagta hai.\"",
+            "Nahi. Aaj ke teeke haath ya jaangh mein kuch injection hain"
+          ],
+          [
+            "\"Kutta swasth dikhe to main surakshit hoon.\"",
+            "Kutta beemar dikhne se kuch din pehle bhi virus phaila sakta hai"
+          ],
+          [
+            "\"Kuch dose ke baad theek lag raha hai, rok doon?\"",
+            "Poora course lein. Beech mein rokne se suraksha adhoori rehti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bachav"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pet kutte aur billi ko har saal teeka lagwayein**",
+          "**Bachchon ko sikhayein ki aawara kutton ko na chheden, na khilayein, na unse bhagein**",
+          "**Beemar, ajeeb vyavhar wale ya ghayal jaanwar ko na chhuein,** aur bandaron se na khelein",
+          "**Zyada jokhim wale log,** jaise pashu chikitsak aur pashu sambhalne wale, pehle se teeka le sakte hain. Doctor se poochhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Usi din",
+            "Kisi bhi jaanwar ka kaata, kharonch, ya kati skin par chaatna",
+            "15 minute dhoyein aur aaj hi teeke ke liye doctor ke paas jayein"
+          ],
+          [
+            "🟡 Jaldi",
+            "Gehra ya khoon wala kaata, chehre, sar, gardan ya haath par kaata, chhota bachcha, ya aawara ya jungli jaanwar ka kaata",
+            "Teeka aur immunoglobulin ke liye abhi aspataal jayein"
+          ],
+          [
+            "🔴 Emergency",
+            "Pehle kaate ke baad bukhar, sar dard, bhram, paani ya hawa se dar, laar tapakna, ya ajeeb vyavhar",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "**Online consultation** se agla kadam tay karne, teeke ki zaroorat dekhne aur poore course ki dates banane mein madad mil sakti hai. Taaza gehre kaate mein intezaar na karein, seedhe aspataal jayein. (Hamare chot aur ghav ki first aid aur tetanus ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO rabies fact sheet and position paper, NCDC National Rabies Control Programme guidelines on post-exposure prophylaxis, MoHFW standard treatment guidelines) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Kisi jaanwar ne kaata ya kharonch di? Agle kadam ke liye doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "ashwagandha-benefits-side-effects-liver-safety-who-should-avoid-guide",
+    "title": "Ashwagandha: Benefits for Stress and Sleep, Side Effects, Liver Safety and Who Should Avoid It",
+    "description": "What ashwagandha can and cannot do for stress, sleep and energy, usual side effects, rare liver injury, medicine interactions, and who should avoid it.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🌿",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Ashwagandha is one of the most searched herbal supplements in India. People take it for **stress, sleep, energy, muscle gain, thyroid, fertility and weight**. It is sold as capsules, powder and tablets, often with big claims. So what does the evidence show, and is it safe for everyone? This guide explains **what it may help, what is unproven, side effects, the rare liver risk, and who should avoid it**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Some studies suggest ashwagandha extract may help with stress and sleep,** mostly in trials of about 1 to 3 months. Evidence for **anxiety, muscle gain, testosterone and fertility is weaker or unclear**. It is **not a treatment for thyroid disease, diabetes or infertility**. **Common side effects are mild:** upset stomach, loose stools, nausea and drowsiness. **Rare cases of liver injury have been reported, including in India.** **Avoid it in pregnancy and breastfeeding, and talk to a doctor first if you have thyroid, liver or autoimmune disease, take sedatives, thyroid, diabetes or blood pressure medicines, or have surgery planned.** **Stop it and see a doctor if you notice yellow eyes or skin, dark urine, severe itching, or pain in the upper right abdomen.** Choose a **reliable brand**, follow the label, and do not use it for long periods without advice."
+      },
+      {
+        "type": "heading",
+        "text": "What Is It Used For and What Does Evidence Say?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Stress",
+            "Some trials found lower stress scores and cortisol",
+            "Moderate. Small, short trials"
+          ],
+          [
+            "Sleep",
+            "May help sleep quality, mostly in people with poor sleep",
+            "Moderate. Small trials"
+          ],
+          [
+            "Anxiety",
+            "Results mixed. Not a replacement for treatment",
+            "Low to moderate"
+          ],
+          [
+            "Muscle strength and energy",
+            "Small gains in some trials",
+            "Low. Mostly small studies"
+          ],
+          [
+            "Testosterone and male fertility",
+            "Small studies show changes, not proven to help having a baby",
+            "Low"
+          ],
+          [
+            "Thyroid, diabetes, weight loss",
+            "Not proven. It can affect thyroid hormones",
+            "Very low or unsafe to self-treat"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Usual:** upset stomach, loose stools, nausea, and drowsiness",
+          "**Possible:** headache, giddiness and a mild rash",
+          "**Rare but serious:** liver injury. Cases include people with no earlier liver disease, and some were serious",
+          "**Thyroid:** it may raise thyroid hormone levels. Tell your doctor if you take thyroid medicine",
+          "**Sedation:** it may add to the effect of sleeping or anxiety tablets"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid It or Ask a Doctor First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Who",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Pregnant or breastfeeding",
+            "Safety not established. Possible risk to pregnancy",
+            "Avoid"
+          ],
+          [
+            "Liver disease or high liver enzymes",
+            "Possible liver harm",
+            "Avoid unless your doctor agrees"
+          ],
+          [
+            "Thyroid disease or thyroid medicine",
+            "May change thyroid hormone levels",
+            "Ask your doctor and check levels"
+          ],
+          [
+            "Diabetes or blood pressure medicine",
+            "May lower sugar or pressure further",
+            "Ask your doctor and monitor"
+          ],
+          [
+            "Sedatives or sleeping tablets",
+            "Extra drowsiness",
+            "Ask your doctor"
+          ],
+          [
+            "Autoimmune disease or transplant",
+            "May affect immune activity",
+            "Avoid unless your doctor agrees"
+          ],
+          [
+            "Surgery planned",
+            "May add to anaesthesia effects",
+            "Tell your surgeon and stop as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Use It More Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ask yourself why you want it.** For constant stress, poor sleep or low mood, also look at the cause. See our guides on better sleep and stress",
+          "**Choose a known brand** that lists the extract amount and the part of the plant used. Quality varies widely",
+          "**Follow the label dose.** Studies used extract amounts of a few hundred milligrams a day. Do not take more because it is \"natural\"",
+          "**Try one supplement at a time** so you can tell which one caused a problem",
+          "**Take a break or stop** after about 2 to 3 months unless your doctor advises otherwise",
+          "**Report any new symptoms,** especially stomach pain, dark urine or yellow eyes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Herbal means completely safe.\"",
+            "Not always. Herbal products can harm the liver and interact with medicines"
+          ],
+          [
+            "\"Ashwagandha cures thyroid problems.\"",
+            "No. It can change thyroid hormone levels and should not replace treatment"
+          ],
+          [
+            "\"It boosts testosterone and guarantees fertility.\"",
+            "Evidence is limited. See a doctor for infertility"
+          ],
+          [
+            "\"More dose means more benefit.\"",
+            "Not proven. Higher doses may add side effects"
+          ],
+          [
+            "\"It is safe in pregnancy because it is Ayurvedic.\"",
+            "Safety is not established. Avoid it in pregnancy"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy, want help with stress, and have no medicines",
+            "Talk to a doctor, use a reliable brand, and limit the duration"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Constant stress or poor sleep for weeks, you take regular medicines, or you have thyroid, liver or autoimmune disease",
+            "See a doctor before starting"
+          ],
+          [
+            "🔴 Urgent",
+            "Yellow eyes or skin, dark urine, severe itching, upper right abdominal pain, or severe vomiting",
+            "Stop it and go to a hospital"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your medicines, check whether a supplement is suitable, and look for causes behind stress, poor sleep or tiredness, such as anaemia, thyroid problems or low vitamin B12. (See our guides on stress, insomnia and thyroid tablets.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (US NIH Office of Dietary Supplements and NCCIH ashwagandha fact sheets, LiverTox (NIH) entry on ashwagandha, published case series of ashwagandha-related liver injury from India). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Planning to take a supplement? Check with a doctor online first."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Ashwagandha India mein sabse zyada search hone wale herbal supplement mein se ek hai. Log ise **stress, neend, takat, muscle banane, thyroid, fertility aur weight** ke liye lete hain. Yeh capsule, powder aur tablet mein bikta hai, aksar bade daavon ke saath. To saboot kya kehte hain, aur kya yeh sabke liye surakshit hai? Yeh guide batata hai **kya madad kar sakta hai, kya sabit nahi, side effects, liver ka durlabh khatra, aur kise nahi lena chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Kuch studies batati hain ki ashwagandha extract stress aur neend mein madad kar sakta hai,** zyadatar 1 se 3 mahine ke trials mein. **Anxiety, muscle gain, testosterone aur fertility** ke saboot kamzor ya aspasht hain. Yeh **thyroid, diabetes ya infertility ka ilaaj nahi hai**. **Aam side effects halke hain:** pet kharab, patle dast, ji machlana aur neend. **Liver ko nuksaan ke durlabh kuch case India mein bhi report hue hain.** **Garbhavastha aur stanpan mein na lein, aur thyroid, liver ya autoimmune bimari ho, neend ya thyroid, diabetes ya BP ki dawa leni ho, ya operation hona ho to pehle doctor se baat karein.** **Aankh ya skin peeli, gehra peshab, tez khujli, ya pet ke upar dayein hisse mein dard ho to ise band karein aur doctor se milein.** **Bharosemand brand** lein, label ke anusar lein, aur salah ke bina lambe samay tak na lein."
+      },
+      {
+        "type": "heading",
+        "text": "Kis Liye Use Hota Hai Aur Saboot Kya Kehte Hain?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Stress",
+            "Kuch trials mein stress score aur cortisol kam mila",
+            "Madhyam. Chhote, kam avadhi ke trials"
+          ],
+          [
+            "Neend",
+            "Kharab neend wale logon mein neend ki quality behtar ho sakti hai",
+            "Madhyam. Chhote trials"
+          ],
+          [
+            "Anxiety",
+            "Nateeje mile-jule. Ilaaj ki jagah nahi",
+            "Kam se madhyam"
+          ],
+          [
+            "Muscle strength aur takat",
+            "Kuch trials mein chhote fayde",
+            "Kam. Zyadatar chhote studies"
+          ],
+          [
+            "Testosterone aur male fertility",
+            "Chhote studies mein badlav, bachche mein madad sabit nahi",
+            "Kam"
+          ],
+          [
+            "Thyroid, diabetes, weight loss",
+            "Sabit nahi. Thyroid hormone par asar daal sakta hai",
+            "Bahut kam, khud ilaaj surakshit nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aam:** pet kharab, patle dast, ji machlana aur neend aana",
+          "**Sambhav:** sar dard, chakkar aur halka rash",
+          "**Durlabh lekin gambhir:** liver ko nuksaan. Kuch case mein pehle se liver ki bimari nahi thi, aur kuch gambhir the",
+          "**Thyroid:** yeh thyroid hormone ka star badha sakta hai. Thyroid ki dawa leni ho to doctor ko batayein",
+          "**Neend:** yeh neend ya anxiety ki goliyon ka asar badha sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Nahi Lena Chahiye Ya Pehle Doctor Se Poochhein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaun",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Garbhavati ya stanpan",
+            "Suraksha sabit nahi. Garbh ko khatra ho sakta hai",
+            "Na lein"
+          ],
+          [
+            "Liver ki bimari ya badhe liver enzymes",
+            "Liver ko nuksaan ho sakta hai",
+            "Doctor ki ijazat ke bina na lein"
+          ],
+          [
+            "Thyroid ki bimari ya thyroid dawa",
+            "Thyroid hormone ka star badal sakta hai",
+            "Doctor se poochhein, level check karein"
+          ],
+          [
+            "Diabetes ya BP ki dawa",
+            "Sugar ya BP aur kam kar sakta hai",
+            "Doctor se poochhein, monitor karein"
+          ],
+          [
+            "Neend ya sedative ki dawa",
+            "Zyada neend",
+            "Doctor se poochhein"
+          ],
+          [
+            "Autoimmune bimari ya transplant",
+            "Immune activity par asar",
+            "Doctor ki ijazat ke bina na lein"
+          ],
+          [
+            "Operation hona ho",
+            "Anaesthesia ke asar mein jud sakta hai",
+            "Surgeon ko batayein, salah par band karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zyada Surakshit Tareeke Se Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Khud se poochhein ki kyun chahiye.** Lagataar stress, kharab neend ya udaas mann mein kaaran bhi dekhein. Hamare behtar neend aur stress ke guide dekhein",
+          "**Jaana-pehchana brand lein** jo extract ki matra aur paudhe ka hissa likhta ho. Quality bahut alag hoti hai",
+          "**Label ki dose lein.** Studies mein extract kuch sau milligram roz tha. \"Prakritik\" hai isliye zyada na lein",
+          "**Ek samay mein ek hi supplement lein** taaki samajh aaye ki kisse dikkat hui",
+          "**Lagbhag 2 se 3 mahine baad break lein** ya band karein, jab tak doctor aur salah na dein",
+          "**Koi naya lakshan batayein,** khaaskar pet dard, gehra peshab ya peeli aankhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Herbal matlab poori tarah surakshit.\"",
+            "Hamesha nahi. Herbal cheezein liver ko nuksaan aur dawaon se takraav kar sakti hain"
+          ],
+          [
+            "\"Ashwagandha thyroid theek kar deta hai.\"",
+            "Nahi. Yeh thyroid hormone ka star badal sakta hai aur ilaaj ki jagah nahi le sakta"
+          ],
+          [
+            "\"Yeh testosterone badhata hai aur fertility pakki karta hai.\"",
+            "Saboot seemit hain. Infertility mein doctor se milein"
+          ],
+          [
+            "\"Zyada dose matlab zyada fayda.\"",
+            "Sabit nahi. Zyada dose se side effects badh sakte hain"
+          ],
+          [
+            "\"Ayurvedic hai isliye garbhavastha mein surakshit.\"",
+            "Suraksha sabit nahi. Garbhavastha mein na lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain, stress mein madad chahte hain aur koi dawa nahi lete",
+            "Doctor se baat karein, bharosemand brand lein, aur avadhi seemit rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Hafton se stress ya kharab neend, roz ki dawa leni hai, ya thyroid, liver ya autoimmune bimari hai",
+            "Shuru karne se pehle doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Aankh ya skin peeli, gehra peshab, tez khujli, pet ke upar dayein hisse mein dard, ya tez ulti",
+            "Ise band karein aur aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki dawaon ki jaanch kar sakti hai, bata sakti hai ki supplement theek hai ya nahi, aur stress, kharab neend ya thakaan ke peeche anaemia, thyroid ya kam vitamin B12 jaise kaaran dhoondh sakti hai. (Hamare stress, insomnia aur thyroid tablet ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (US NIH Office of Dietary Supplements and NCCIH ashwagandha fact sheets, LiverTox (NIH) entry on ashwagandha, published case series of ashwagandha-related liver injury from India) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Supplement lene ka soch rahe hain? Pehle doctor se online poochh lein."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-eggs-per-day-safe-cholesterol-protein-egg-yolk-myths-guide",
+    "title": "How Many Eggs a Day Are Safe? Cholesterol, Protein, Egg Yolk and Common Myths",
+    "description": "Is an egg a day safe? Egg nutrients, what studies show on cholesterol and heart risk, yolk versus white, who should limit eggs, and food safety.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🥚",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Eggs are cheap, easy to cook and full of nutrients, yet many families worry: **are eggs bad for cholesterol, should I skip the yolk, and how many are too many?** Advice has changed over the years. This guide explains **what an egg contains, what research shows about heart health, who should be careful, and how to cook and store eggs safely**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**For most healthy adults, one whole egg a day fits in a balanced diet.** Large reviews of studies found that **eating eggs was linked with no change, or only a small change, in heart disease risk** in the general population. These studies show an association and cannot prove cause. **One egg has about 6 grams of protein and about 70 calories,** along with vitamin B12, choline, vitamin D, selenium and lutein. **The yolk holds most of the vitamins and minerals,** so skipping it is not needed for healthy people. **People with diabetes, high LDL cholesterol or heart disease** should follow their doctor's advice, and some do better with **fewer yolks a week**. **What you eat with the egg matters:** butter, bacon, sausage and deep frying add more saturated fat than the egg does. **Cook eggs fully,** and keep them in the fridge. **Egg allergy, a rash, swelling or breathing trouble after eating eggs needs a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is in One Egg?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nutrient (1 large egg)",
+          "Approx. amount",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Protein",
+            "About 6 g",
+            "Muscle, repair and fullness"
+          ],
+          [
+            "Calories",
+            "About 70",
+            "Light, filling food"
+          ],
+          [
+            "Cholesterol",
+            "About 185 mg, in the yolk",
+            "This is why eggs were once limited"
+          ],
+          [
+            "Vitamin B12 and choline",
+            "Good source",
+            "Nerves, blood and the brain"
+          ],
+          [
+            "Vitamin D",
+            "Small amount",
+            "Bones and immunity"
+          ],
+          [
+            "Lutein and zeaxanthin",
+            "Present in the yolk",
+            "Eye health"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Do Eggs Raise Cholesterol and Heart Risk?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Older advice told people to cut eggs because yolks contain cholesterol. We now know that **for most people, the cholesterol we eat has a smaller effect on blood cholesterol than saturated fat and trans fat do**. In some people, eggs raise LDL a little, but they also raise HDL. Many reviews of studies found **no clear increase in heart disease** with an egg a day in healthy people. Results are less clear for **people with diabetes**, where some studies show higher risk with more eggs."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Who",
+          "Usual advice",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Healthy adult",
+            "About 1 egg a day is fine",
+            "Keep the rest of the diet balanced"
+          ],
+          [
+            "High LDL or heart disease",
+            "Often 3 to 4 yolks a week or as your doctor advises",
+            "Egg whites have no cholesterol"
+          ],
+          [
+            "Diabetes",
+            "Often a few eggs a week, as advised",
+            "Watch the whole diet"
+          ],
+          [
+            "Athletes and growing children",
+            "Eggs are a good protein source",
+            "Follow the doctor for a child's diet"
+          ],
+          [
+            "Older adults",
+            "Eggs help with protein and B12",
+            "Soft cooked is easy to eat"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Yolk, White, Boiled, Fried: What Is Best?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Whole egg** gives the most nutrients. The white gives mostly protein, the yolk gives vitamins, minerals and fat",
+          "**Boiled or poached** adds no extra fat and is the lightest option",
+          "**Omelette or bhurji** in a little oil is fine. Use less butter and less salt",
+          "**Deep fried eggs and eggs with bacon or sausage** add more saturated fat and salt",
+          "**Brown and white eggs** have the same nutrition. The shell colour depends on the hen",
+          "**Raw eggs** carry a risk of salmonella and are not more nutritious. Do not drink raw eggs"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Egg Safety"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Buy clean, uncracked eggs** and discard any cracked egg",
+          "**Store in the fridge,** especially in hot weather",
+          "**Cook until the white and yolk are firm,** and avoid raw or runny eggs for pregnant women, young children, older adults and people with weak immunity",
+          "**Wash your hands and tools** after touching raw egg",
+          "**Use boiled eggs within a few days** and do not leave cooked eggs out for hours"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Eggs always raise cholesterol.\"",
+            "For most healthy people, the effect is small. Saturated fat matters more"
+          ],
+          [
+            "\"Only the white is healthy.\"",
+            "The yolk holds most vitamins and minerals. Some people need to limit it"
+          ],
+          [
+            "\"Brown eggs are healthier.\"",
+            "The shell colour does not change nutrition"
+          ],
+          [
+            "\"Raw eggs give more protein.\"",
+            "Cooked eggs give more usable protein and are safer"
+          ],
+          [
+            "\"Eggs are heating in summer.\"",
+            "There is no good proof. Eat in normal amounts and keep them cool"
+          ],
+          [
+            "\"Eggs cause acne or weight gain.\"",
+            "Not by themselves. Total diet and calories matter"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy and want to know how many eggs to eat",
+            "One egg a day is usually fine in a balanced diet"
+          ],
+          [
+            "🟡 Book a consultation",
+            "High cholesterol, diabetes, heart disease, kidney disease, or a family history of early heart disease",
+            "Ask a doctor how many eggs suit you"
+          ],
+          [
+            "🔴 Urgent",
+            "Swelling of lips or face, hives or breathing trouble after eating eggs, or severe vomiting and fever after eating raw eggs",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your lipid profile, sugar and diet, and tell you how many eggs suit you. (See our guides on cholesterol, protein needs and healthy breakfasts.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (systematic reviews and meta-analyses of egg intake and cardiovascular disease (published in peer-reviewed journals, indexed on PubMed), food composition data, FSSAI food safety guidance). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure what to eat with high cholesterol or sugar? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Ande sasste hain, pakane mein aasan hain aur poshan se bhare hain, phir bhi kai parivaar chinta karte hain: **kya ande cholesterol ke liye kharab hain, kya zardi chhod deni chahiye, aur kitne zyada hain?** Salah saalon mein badli hai. Yeh guide batata hai **ande mein kya hota hai, dil ki sehat par research kya kehti hai, kise savdhan rehna chahiye, aur ande surakshit tareeke se kaise pakayein aur rakhein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zyadatar swasth vayskon ke liye roz ek poora anda santulit diet mein theek hai.** Studies ke bade reviews mein **ande khane ka dil ki bimari ke khatre par koi badlav ya sirf chhota badlav** mila. Yeh studies sambandh dikhati hain, kaaran sabit nahi karti. **Ek ande mein lagbhag 6 gram protein aur lagbhag 70 calorie** hoti hai, saath mein vitamin B12, choline, vitamin D, selenium aur lutein. **Zyadatar vitamin aur mineral zardi mein hote hain,** isliye swasth logon ko ise chhodna zaroori nahi. **Diabetes, high LDL cholesterol ya dil ki bimari** mein doctor ki salah maanein, kuch logon ko **hafte mein kam zardi** behtar hoti hai. **Ande ke saath kya khate hain yeh bhi matter karta hai:** makkhan, bacon, sausage aur deep fry ande se zyada saturated fat dete hain. **Ande poori tarah pakayein,** aur fridge mein rakhein. **Ande se allergy, rash, sujan ya saans ki takleef** ho to doctor se milein."
+      },
+      {
+        "type": "heading",
+        "text": "Ek Ande Mein Kya Hota Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Poshak tatva (1 bada anda)",
+          "Lagbhag matra",
+          "Kyun zaroori"
+        ],
+        "rows": [
+          [
+            "Protein",
+            "Lagbhag 6 g",
+            "Muscle, marammat aur pet bharne ke liye"
+          ],
+          [
+            "Calorie",
+            "Lagbhag 70",
+            "Halka, pet bharne wala khana"
+          ],
+          [
+            "Cholesterol",
+            "Lagbhag 185 mg, zardi mein",
+            "Isi wajah se ande kabhi seemit kiye gaye the"
+          ],
+          [
+            "Vitamin B12 aur choline",
+            "Achha source",
+            "Nasen, khoon aur dimaag"
+          ],
+          [
+            "Vitamin D",
+            "Thodi matra",
+            "Haddiyan aur immunity"
+          ],
+          [
+            "Lutein aur zeaxanthin",
+            "Zardi mein maujood",
+            "Aankhon ki sehat"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Ande Cholesterol Aur Dil Ka Khatra Badhate Hain?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Purani salah mein ande kam karne ko kaha jata tha kyunki zardi mein cholesterol hota hai. Ab hum jaante hain ki **zyadatar logon ke liye khane wale cholesterol ka khoon ke cholesterol par asar saturated fat aur trans fat se kam hota hai**. Kuch logon mein ande LDL thoda badhate hain, lekin HDL bhi badhate hain. Kai reviews mein swasth logon mein roz ek ande se **dil ki bimari mein koi saaf badhat nahi** mili. **Diabetes** wale logon mein nateeje kam saaf hain, kuch studies mein zyada ande ke saath khatra zyada dikha."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaun",
+          "Aam salah",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Swasth vayask",
+            "Roz lagbhag 1 anda theek",
+            "Baaki diet santulit rakhein"
+          ],
+          [
+            "High LDL ya dil ki bimari",
+            "Aksar hafte mein 3 se 4 zardi ya doctor ki salah",
+            "Ande ki safedi mein cholesterol nahi hota"
+          ],
+          [
+            "Diabetes",
+            "Aksar hafte mein kuch ande, salah ke anusar",
+            "Poori diet par dhyan dein"
+          ],
+          [
+            "Khiladi aur badhte bachche",
+            "Ande achha protein source hain",
+            "Bachche ki diet mein doctor ki salah lein"
+          ],
+          [
+            "Buzurg",
+            "Ande protein aur B12 mein madad karte hain",
+            "Naram ubla anda khana aasan hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zardi, Safedi, Ubla, Fry: Kya Behtar?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Poora anda** sabse zyada poshan deta hai. Safedi zyadatar protein, zardi vitamin, mineral aur fat deti hai",
+          "**Ubla ya poached** mein extra fat nahi hota aur yeh sabse halka vikalp hai",
+          "**Omelette ya bhurji** thode tel mein theek hai. Makkhan aur namak kam rakhein",
+          "**Deep fry ande aur bacon ya sausage ke saath** zyada saturated fat aur namak dete hain",
+          "**Bhoore aur safed ande** ka poshan same hota hai. Chhilke ka rang murgi par nirbhar hai",
+          "**Kachche ande** mein salmonella ka khatra hai aur woh zyada poshtik nahi hote. Kachcha anda na peeyein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ande Ki Suraksha"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Saaf, bina tute ande lein** aur tuta anda phenk dein",
+          "**Fridge mein rakhein,** khaaskar garmi mein",
+          "**Safedi aur zardi pakne tak pakayein,** aur garbhavati mahila, chhote bachche, buzurg aur kamzor immunity walon ko kachche ya adhpake ande se bachayein",
+          "**Kachche ande ko chhoone ke baad haath aur auzaar dhoyein**",
+          "**Uble ande kuch din mein khayein** aur pake ande ghanton bahar na rakhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Ande hamesha cholesterol badhate hain.\"",
+            "Zyadatar swasth logon mein asar chhota hota hai. Saturated fat zyada matter karta hai"
+          ],
+          [
+            "\"Sirf safedi sehatmand hai.\"",
+            "Zyadatar vitamin aur mineral zardi mein hote hain. Kuch logon ko ise seemit karna hota hai"
+          ],
+          [
+            "\"Bhoore ande zyada sehatmand hain.\"",
+            "Chhilke ka rang poshan nahi badalta"
+          ],
+          [
+            "\"Kachche ande se zyada protein milta hai.\"",
+            "Pake ande se zyada upyogi protein milta hai aur woh surakshit hain"
+          ],
+          [
+            "\"Garmi mein ande garam hote hain.\"",
+            "Iska achha saboot nahi. Aam matra mein khayein aur thanda rakhein"
+          ],
+          [
+            "\"Ande se muhanse ya motapa hota hai.\"",
+            "Akele nahi. Poori diet aur calorie matter karte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur jaanna chahte hain kitne ande khayein",
+            "Santulit diet mein roz ek anda aam taur par theek hai"
+          ],
+          [
+            "🟡 Consultation lein",
+            "High cholesterol, diabetes, dil ya kidney ki bimari, ya kam umra mein dil ki bimari ka parivarik itihas",
+            "Doctor se poochhein ki aapke liye kitne ande theek hain"
+          ],
+          [
+            "🔴 Turant",
+            "Ande ke baad hont ya chehre par sujan, chakatte ya saans ki takleef, ya kachche ande ke baad tez ulti aur bukhar",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka lipid profile, sugar aur diet dekh kar bata sakti hai ki aapke liye kitne ande theek hain. (Hamare cholesterol, protein ki zaroorat aur sehatmand nashte ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (systematic reviews and meta-analyses of egg intake and cardiovascular disease (published in peer-reviewed journals, indexed on PubMed), food composition data, FSSAI food safety guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "High cholesterol ya sugar mein kya khayein, pata nahi? Doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "omega-3-fish-oil-capsules-benefits-who-needs-indian-sources-vegetarian-guide",
+    "title": "Omega-3 and Fish Oil Capsules: Do You Need Them? Benefits, Risks and Indian Food Sources",
+    "description": "Do fish oil capsules protect the heart? What research shows, who may benefit, bleeding and rhythm risks, Indian and vegetarian omega-3 sources.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🐟",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Omega-3 and fish oil capsules are everywhere: pharmacies, gyms and online ads promise **a healthy heart, sharper brain, better skin and fewer joint aches**. Many people start them on their own, or buy them for their parents. But **do fish oil capsules really work, who needs them, and are there risks?** This guide explains **the types of omega-3, what research shows, who may benefit, side effects, and good food sources, including vegetarian ones**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Eating fish about twice a week is linked with better heart health. Over-the-counter fish oil capsules have not been shown to prevent heart attacks in people who are generally healthy.** **High-dose prescription omega-3 can lower very high triglycerides,** but that is a medical treatment decided by a doctor. **Doses above about 1 gram a day of EPA and DHA have been linked with a higher chance of atrial fibrillation (an irregular heartbeat) in some studies,** and **high doses may add to bleeding with blood thinners.** **Flaxseed, walnuts and chia give ALA, which the body converts only a little into EPA and DHA.** **Algae oil** is a vegetarian source of DHA and EPA. **Do not take fish oil in place of treatment for high cholesterol or heart disease.** **Chest pain, palpitations, black stools or unusual bleeding while taking supplements need a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "Types of Omega-3"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Found in",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "EPA and DHA",
+            "Fatty fish, fish oil, algae oil",
+            "The forms most studied for heart and brain"
+          ],
+          [
+            "ALA",
+            "Flaxseed, walnuts, chia, mustard oil",
+            "Plant form. Only a small part turns into EPA and DHA"
+          ],
+          [
+            "Omega-6",
+            "Sunflower, corn and soybean oils",
+            "Also needed. Balance the diet rather than avoid it"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Does eating fish help the heart?",
+            "Eating fish about twice a week is linked with lower heart risk",
+            "Moderate to good"
+          ],
+          [
+            "Do capsules prevent heart attacks in healthy people?",
+            "Large trials found little or no benefit",
+            "Good"
+          ],
+          [
+            "Do they lower triglycerides?",
+            "Yes, at high prescription doses, which a doctor decides",
+            "Good"
+          ],
+          [
+            "Do they help joint pain, mood or the brain?",
+            "Small or mixed benefits",
+            "Low"
+          ],
+          [
+            "Do they affect heart rhythm?",
+            "Higher doses linked with more atrial fibrillation in some studies",
+            "Moderate"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who May Benefit?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**People with very high triglycerides,** under a doctor's care and with prescription-strength omega-3",
+          "**People who rarely eat fish or seafood.** Food is the first choice. A supplement may be considered with advice",
+          "**Pregnant women** are often advised to include DHA from fish or a supplement. Ask your doctor for the dose and the right type",
+          "**Vegetarians** may think about algae oil if they want DHA and EPA, after discussing with a doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Risks and Side Effects"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Common:** fishy burps, bad taste, nausea, loose stools",
+          "**Bleeding:** high doses can add to the effect of aspirin, clopidogrel or warfarin. Tell your doctor",
+          "**Heart rhythm:** higher doses may raise the risk of atrial fibrillation in some people",
+          "**Quality:** supplements vary in strength and freshness. Rancid oil smells strongly fishy",
+          "**Allergy:** people with fish or shellfish allergy should check labels with a doctor",
+          "**Before surgery:** tell your surgeon you take fish oil"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Indian Food Sources"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "Type",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Sardine (mathi), mackerel (bangda), salmon, hilsa",
+            "EPA and DHA",
+            "Bake, steam or grill. Prefer these over deep frying"
+          ],
+          [
+            "Flaxseed (alsi), chia, walnut (akhrot)",
+            "ALA",
+            "Grind flaxseed. A spoonful in curd, dal or roti dough"
+          ],
+          [
+            "Mustard oil, soybean oil",
+            "Some ALA",
+            "Use in normal amounts"
+          ],
+          [
+            "Algae oil capsules",
+            "DHA and EPA",
+            "Vegetarian option. Check with your doctor"
+          ],
+          [
+            "Eggs fortified with omega-3",
+            "Small DHA",
+            "Amounts vary by brand"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Choose and Use Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Start with food:** fish twice a week and a spoon of ground flaxseed or a few walnuts most days",
+          "**Do not self-treat high cholesterol or heart disease with capsules.** Get your lipid profile and heart risk checked",
+          "**Check the label for EPA and DHA in milligrams,** not just \"fish oil 1000 mg\"",
+          "**Choose a trusted brand** and store capsules in a cool, dark place",
+          "**Tell your doctor** if you take blood thinners, blood pressure medicines or will have surgery",
+          "**Do not take extra high doses** hoping for more benefit"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Everyone over 40 needs fish oil.\"",
+            "No. Healthy people have not been shown to benefit from capsules"
+          ],
+          [
+            "\"Fish oil cures cholesterol.\"",
+            "It does not lower LDL. High-dose prescription forms lower triglycerides"
+          ],
+          [
+            "\"Flaxseed gives the same as fish oil.\"",
+            "Not quite. The body converts little ALA into EPA and DHA"
+          ],
+          [
+            "\"More capsules mean a healthier heart.\"",
+            "High doses may increase the risk of an irregular heartbeat or bleeding"
+          ],
+          [
+            "\"Fish oil is natural so it cannot harm.\"",
+            "It can interact with medicines and affect bleeding"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy and want to improve your diet",
+            "Eat fish twice a week, or add flaxseed and walnuts"
+          ],
+          [
+            "🟡 Book a consultation",
+            "High cholesterol or triglycerides, heart disease, diabetes, you take blood thinners, you are pregnant, or you want to start supplements",
+            "Ask a doctor first"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fast or irregular heartbeat, fainting, black stools, or bleeding that will not stop",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your lipid profile, medicines and diet, and tell you whether a supplement is needed. (See our guides on the lipid profile chart, cholesterol and heart-healthy eating.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Heart Association science advisory on omega-3 fatty acids, NIH Office of Dietary Supplements omega-3 fact sheet, published meta-analyses of omega-3 supplements and heart disease and atrial fibrillation). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Planning to buy fish oil capsules? Check with a doctor online first."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Omega-3 aur fish oil capsule har jagah hain: dawakhane, gym aur online ads **swasth dil, tez dimaag, behtar skin aur kam jodon ke dard** ka vaada karte hain. Kai log khud shuru kar dete hain, ya mata-pita ke liye kharid lete hain. Lekin **kya fish oil capsule sach mein kaam karte hain, kise zaroorat hai, aur kya khatre hain?** Yeh guide batata hai **omega-3 ke prakar, research kya kehti hai, kise fayda ho sakta hai, side effects, aur achhe khane ke sources, shakahari bhi**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Hafte mein lagbhag do baar machhli khana behtar dil ki sehat se juda hai. Bina parche ke milne wale fish oil capsule aam swasth logon mein heart attack ko rokte sabit nahi hue hain.** **High-dose prescription omega-3 bahut zyada triglycerides kam kar sakta hai,** lekin yeh doctor dwara tay hone wala ilaaj hai. **Roz lagbhag 1 gram EPA aur DHA se zyada dose kuch studies mein atrial fibrillation (aniyamit dhadkan) ke zyada khatre se jude hain,** aur **zyada dose khoon patla karne wali dawaon ke saath bleeding badha sakti hai.** **Alsi, akhrot aur chia ALA dete hain, jise sharir EPA aur DHA mein thoda hi badalta hai.** **Algae oil** DHA aur EPA ka shakahari source hai. **High cholesterol ya dil ki bimari ke ilaaj ki jagah fish oil na lein.** **Supplement ke dauran seene mein dard, dhadkan tez, kale mal ya asaamanya bleeding ho to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Omega-3 Ke Prakar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Kahan milta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "EPA aur DHA",
+            "Chikni machhli, fish oil, algae oil",
+            "Dil aur dimaag ke liye sabse zyada padhe gaye roop"
+          ],
+          [
+            "ALA",
+            "Alsi, akhrot, chia, sarson ka tel",
+            "Paudhon wala roop. Thoda hi EPA aur DHA mein badalta hai"
+          ],
+          [
+            "Omega-6",
+            "Sunflower, makka aur soybean tel",
+            "Yeh bhi zaroori. Bachne ke bajaye diet santulit rakhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Kya machhli khana dil ke liye achha hai?",
+            "Hafte mein lagbhag do baar machhli khana kam dil ke khatre se juda hai",
+            "Madhyam se achha"
+          ],
+          [
+            "Kya capsule swasth logon mein heart attack rokte hain?",
+            "Bade trials mein kam ya koi fayda nahi mila",
+            "Achha"
+          ],
+          [
+            "Kya triglycerides kam karte hain?",
+            "Haan, high prescription dose par, jo doctor tay karte hain",
+            "Achha"
+          ],
+          [
+            "Kya jodon ke dard, mood ya dimaag mein madad?",
+            "Chhote ya mile-jule fayde",
+            "Kam"
+          ],
+          [
+            "Kya dhadkan par asar padta hai?",
+            "Zyada dose kuch studies mein zyada atrial fibrillation se jude",
+            "Madhyam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Fayda Ho Sakta Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bahut zyada triglycerides wale log,** doctor ki dekhrekh mein aur prescription-strength omega-3 ke saath",
+          "**Jo log kam machhli ya seafood khate hain.** Pehli pasand khana hai. Salah ke saath supplement soch sakte hain",
+          "**Garbhavati mahilaon** ko aksar machhli ya supplement se DHA lene ko kaha jata hai. Doctor se dose aur sahi prakar poochhein",
+          "**Shakahari log** DHA aur EPA chahein to doctor se baat karke algae oil soch sakte hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Khatre Aur Side Effects"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aam:** machhli jaisi dakar, kharab swaad, ji machlana, patle dast",
+          "**Bleeding:** zyada dose aspirin, clopidogrel ya warfarin ka asar badha sakti hai. Doctor ko batayein",
+          "**Dhadkan:** zyada dose kuch logon mein atrial fibrillation ka khatra badha sakti hai",
+          "**Quality:** supplement ki taaqat aur taazgi alag hoti hai. Sadi hui oil se tez machhli ki badboo aati hai",
+          "**Allergy:** machhli ya shellfish se allergy ho to label doctor se check karwayein",
+          "**Operation se pehle:** surgeon ko batayein ki aap fish oil lete hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bharatiya Khane Ke Sources"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khana",
+          "Prakar",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Sardine (mathi), mackerel (bangda), salmon, hilsa",
+            "EPA aur DHA",
+            "Bake, bhaap ya grill karein. Deep fry se bachein"
+          ],
+          [
+            "Alsi, chia, akhrot",
+            "ALA",
+            "Alsi pees kar lein. Dahi, dal ya aate mein ek chamach"
+          ],
+          [
+            "Sarson ka tel, soybean tel",
+            "Kuch ALA",
+            "Aam matra mein use karein"
+          ],
+          [
+            "Algae oil capsule",
+            "DHA aur EPA",
+            "Shakahari vikalp. Doctor se poochhein"
+          ],
+          [
+            "Omega-3 fortified ande",
+            "Thoda DHA",
+            "Brand ke hisaab se matra alag"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaise Chunein Aur Surakshit Tareeke Se Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Khane se shuru karein:** hafte mein do baar machhli aur zyadatar dinon mein ek chamach pisi alsi ya kuch akhrot",
+          "**High cholesterol ya dil ki bimari ka khud ilaaj capsule se na karein.** Lipid profile aur dil ka khatra check karwayein",
+          "**Label par EPA aur DHA milligram mein dekhein,** sirf \"fish oil 1000 mg\" nahi",
+          "**Bharosemand brand lein** aur capsule thandi, andheri jagah rakhein",
+          "**Doctor ko batayein** agar khoon patla karne wali ya BP ki dawa leni ho ya operation hona ho",
+          "**Zyada fayde ki umeed mein extra high dose na lein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"40 ke baad sabko fish oil chahiye.\"",
+            "Nahi. Swasth logon mein capsule ka fayda sabit nahi hua"
+          ],
+          [
+            "\"Fish oil cholesterol theek karta hai.\"",
+            "Yeh LDL kam nahi karta. High-dose prescription roop triglycerides kam karte hain"
+          ],
+          [
+            "\"Alsi aur fish oil ek jaise hain.\"",
+            "Bilkul nahi. Sharir ALA ko thoda hi EPA aur DHA mein badalta hai"
+          ],
+          [
+            "\"Zyada capsule matlab behtar dil.\"",
+            "Zyada dose se aniyamit dhadkan ya bleeding ka khatra badh sakta hai"
+          ],
+          [
+            "\"Fish oil prakritik hai isliye nuksaan nahi karta.\"",
+            "Yeh dawaon ke saath takra sakta hai aur bleeding par asar daal sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur diet behtar karna chahte hain",
+            "Hafte mein do baar machhli khayein, ya alsi aur akhrot jodein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "High cholesterol ya triglycerides, dil ki bimari, diabetes, khoon patla karne ki dawa, garbhavastha, ya supplement shuru karna ho",
+            "Pehle doctor se poochhein"
+          ],
+          [
+            "🔴 Turant",
+            "Seene mein dard, tez ya aniyamit dhadkan, behoshi, kale mal, ya na rukne wala bleeding",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka lipid profile, dawaen aur diet dekh kar bata sakti hai ki supplement ki zaroorat hai ya nahi. (Hamare lipid profile chart, cholesterol aur dil ke liye achhe khane ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Heart Association science advisory on omega-3 fatty acids, NIH Office of Dietary Supplements omega-3 fact sheet, published meta-analyses of omega-3 supplements and heart disease and atrial fibrillation) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Fish oil capsule kharidne ka soch rahe hain? Pehle doctor se online poochh lein."
+      }
+    ]
+  },
+  {
+    "slug": "ivf-vs-iui-when-to-see-fertility-specialist-success-rate-age-cost-india-guide",
+    "title": "IVF vs IUI: When to See a Fertility Specialist, Success Rates by Age and What to Ask Before Treatment",
+    "description": "When to see a fertility specialist, first tests, how IUI and IVF differ, how success changes with age, and what to ask a clinic before treatment.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-10",
+    "readTime": "9 min",
+    "image": "👶",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Not getting pregnant can be stressful and confusing. Friends suggest IVF, a clinic ad promises results, and the costs are unclear. This guide explains **when infertility is defined, which tests come first, the difference between ovulation medicines, IUI and IVF, how age changes the chances, and what to ask a clinic before you commit**. It is general education. Your treatment depends on your own tests and age."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**See a doctor after 12 months of trying without pregnancy if the woman is under 35, and after 6 months if she is 35 or older.** Go sooner if periods are very irregular or absent, there is known endometriosis, fibroids or blocked tubes, earlier pelvic infection, or a known male factor problem. **Both partners should be tested:** the woman for ovulation, hormones, uterus and tubes, and the man for a **semen analysis**. **Many couples do not need IVF.** Treating ovulation problems, thyroid, PCOS or sperm issues may be enough. **IUI places washed sperm in the uterus** and has a lower success per cycle. **IVF fertilises eggs in a laboratory** and is advised for blocked tubes, severe male factor, older age, or after other treatments have failed. **Chances fall with the woman's age,** especially after 35 and again after 40. **Success rates quoted by clinics vary, so ask how they measure it, as a pregnancy or a live birth.** **Pain, heavy bleeding, or bloating with weight gain during treatment need urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "When Should You See a Specialist?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "When to see a doctor",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Woman under 35",
+            "After 12 months of trying",
+            "Most healthy couples conceive within a year"
+          ],
+          [
+            "Woman 35 or older",
+            "After 6 months",
+            "Egg numbers and quality fall with age"
+          ],
+          [
+            "Woman 40 or older",
+            "Right away",
+            "Time matters more"
+          ],
+          [
+            "Very irregular or absent periods, PCOS, thyroid",
+            "Before trying or early on",
+            "Ovulation may be the problem"
+          ],
+          [
+            "Known endometriosis, fibroids, or a past pelvic infection",
+            "Early",
+            "These can affect tubes and the uterus"
+          ],
+          [
+            "Man with a known low sperm count, or past surgery or injury",
+            "Early",
+            "Male factors account for a large share"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The First Tests"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Semen analysis** for the man. It is simple, cheap and often missed",
+          "**Ovulation check** with cycle history and blood hormones such as thyroid and prolactin",
+          "**AMH and ultrasound** to estimate egg reserve. They guide the plan, but do not predict pregnancy alone",
+          "**HSG or ultrasound for tubes and uterus** to see if the tubes are open",
+          "**Basic health checks:** blood sugar, haemoglobin and infection screening"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ovulation Medicines, IUI and IVF Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "What it is",
+          "Who it suits"
+        ],
+        "rows": [
+          [
+            "Ovulation medicine and timed intercourse",
+            "Tablets or injections help the ovary release an egg",
+            "Irregular ovulation, PCOS, early tries"
+          ],
+          [
+            "IUI",
+            "Washed sperm is placed in the uterus near ovulation",
+            "Mild male factor, unexplained infertility, open tubes"
+          ],
+          [
+            "IVF",
+            "Eggs are collected, fertilised in a lab, and an embryo is placed in the uterus",
+            "Blocked tubes, severe male factor, older age, failed IUI"
+          ],
+          [
+            "ICSI (with IVF)",
+            "A single sperm is injected into each egg",
+            "Low sperm count or poor sperm quality"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Do Success Rates Change With Age?"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Age of the woman is the strongest factor.** Published clinic reports suggest that IVF with the woman's own eggs gives a live birth in **roughly half of cycles, or somewhat less, under 35**, with a steady fall after 35 and a big drop after 40 and **below 10 percent after 42**. Figures from national registries are often lower than those on clinic websites. **IUI success per cycle is much lower than IVF,** often in the range of 5 to 15 percent in studies. These numbers are **general ranges, not promises**, and depend on the cause of infertility and the clinic."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Woman age",
+          "Chance trend with own eggs",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Under 35",
+            "Highest",
+            "Best time to start tests"
+          ],
+          [
+            "35 to 37",
+            "Starting to fall",
+            "Do not wait"
+          ],
+          [
+            "38 to 40",
+            "Lower",
+            "Often needs IVF sooner"
+          ],
+          [
+            "Over 40",
+            "Much lower",
+            "Donor eggs may be discussed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Ask a Clinic"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ask for the live birth rate per cycle in your age group,** not only the pregnancy rate",
+          "**Ask for an itemised cost** that lists medicines, scans, egg collection, lab work, embryo freezing and each extra transfer",
+          "**Ask about the risks:** ovarian hyperstimulation, multiple pregnancy and cycle cancellation",
+          "**Ask how many embryos they transfer.** Transferring one at a time lowers the risk of twins",
+          "**Ask whether the clinic is registered** under the ART (Regulation) Act 2021 in India, and who will be your doctor",
+          "**Take your time and get a second opinion** if you are being pushed toward IVF straight away"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Things You Can Do While Trying"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Have intercourse every 2 to 3 days** across the cycle, rather than only timing ovulation",
+          "**Take folic acid** as your doctor advises before conception",
+          "**Quit smoking, tobacco and alcohol.** They lower fertility in both partners",
+          "**Keep a healthy weight,** and manage thyroid and diabetes",
+          "**The man should avoid heat on the testicles,** steroids and testosterone products. See our guide on male fertility",
+          "**Manage stress and sleep.** Counselling helps many couples"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"IVF always works.\"",
+            "Success depends mostly on the woman's age and the cause. Many cycles do not end in a baby"
+          ],
+          [
+            "\"Infertility is only a woman's problem.\"",
+            "About as many cases involve the male partner, alone or with the female partner"
+          ],
+          [
+            "\"IVF babies are not normal.\"",
+            "Most children born through IVF are healthy. Risks are slightly higher with multiple births"
+          ],
+          [
+            "\"You need IVF if you have PCOS.\"",
+            "Many women with PCOS conceive with lifestyle change or ovulation medicines"
+          ],
+          [
+            "\"Bed rest after embryo transfer improves success.\"",
+            "There is no proof. Normal light activity is fine"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Fine for now",
+            "Trying for under a year and under 35, with regular periods",
+            "Keep trying, take folic acid, and keep healthy habits"
+          ],
+          [
+            "🟡 Book a consultation",
+            "12 months of trying (6 months if 35 or older), irregular periods, known PCOS, fibroids or low sperm count",
+            "See a gynaecologist or a fertility specialist, and test both partners"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe lower abdominal pain, heavy bleeding, fainting, or rapid bloating and breathlessness during treatment",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a gynaecologist can review your cycles, plan the first tests, and tell you whether you need a fertility specialist yet. (See our guides on ovulation, PCOS and male fertility.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO definition of infertility, ICMR guidance on infertility and assisted reproduction, the Assisted Reproductive Technology (Regulation) Act 2021 of India, ESHRE and ASRM patient information on IUI and IVF). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Trying for a baby and worried? Consult a gynaecologist online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Garbh na thehrna tanav aur uljhan bhara ho sakta hai. Dost IVF ki salah dete hain, clinic ke ad nateeje ka vaada karte hain, aur kharch saaf nahi hota. Yeh guide batata hai **infertility kab maani jati hai, pehle kaun si jaanch hoti hain, ovulation ki dawa, IUI aur IVF mein fark, umra se chances kaise badalte hain, aur clinic se kya poochhna chahiye**. Yeh general jaankari hai. Aapka ilaaj aapki jaanch aur umra par nirbhar karta hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Mahila ki umra 35 se kam ho to 12 mahine koshish ke baad, aur 35 ya zyada ho to 6 mahine baad doctor se milein.** Agar maahwari bahut aniyamit ya band hai, endometriosis, fibroid ya band tubes jaane-pehchane hain, pehle pelvic infection hua ho, ya purush mein koi dikkat pata ho to jaldi milein. **Dono partner ki jaanch hoti hai:** mahila ki ovulation, hormone, garbhashay aur tubes ki, aur purush ki **semen analysis**. **Kai couple ko IVF ki zaroorat nahi padti.** Ovulation ki dikkat, thyroid, PCOS ya sperm ki samasya ke ilaaj se kaam ban sakta hai. **IUI mein dhule hue sperm garbhashay mein rakhe jate hain** aur har cycle mein success kam hoti hai. **IVF mein anda laboratory mein fertilise hota hai** aur band tubes, gambhir purush samasya, badi umra, ya doosre ilaaj fail hone par salah di jati hai. **Mahila ki umra ke saath chances ghatte hain,** khaaskar 35 ke baad aur phir 40 ke baad. **Clinic ke bataye success rate alag hote hain, isliye poochhein ki woh pregnancy ginte hain ya live birth.** **Ilaaj ke dauran dard, zyada bleeding, ya bloating ke saath wajan badhna turant dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Specialist Se Kab Milein?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Doctor se kab milein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Mahila 35 se kam",
+            "12 mahine koshish ke baad",
+            "Zyadatar swasth couple saal bhar mein garbh dharan kar lete hain"
+          ],
+          [
+            "Mahila 35 ya zyada",
+            "6 mahine baad",
+            "Umra ke saath anda ginti aur quality ghatati hai"
+          ],
+          [
+            "Mahila 40 ya zyada",
+            "Turant",
+            "Samay zyada matter karta hai"
+          ],
+          [
+            "Bahut aniyamit ya band maahwari, PCOS, thyroid",
+            "Koshish se pehle ya jaldi",
+            "Ovulation ki samasya ho sakti hai"
+          ],
+          [
+            "Endometriosis, fibroid, ya purana pelvic infection",
+            "Jaldi",
+            "Yeh tubes aur garbhashay ko prabhavit kar sakte hain"
+          ],
+          [
+            "Purush mein kam sperm count, ya purani surgery ya chot",
+            "Jaldi",
+            "Purush kaaran ka bada hissa hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pehli Jaanch"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Semen analysis** purush ke liye. Yeh aasan, sasti hai aur aksar chhoot jati hai",
+          "**Ovulation ki jaanch** maahwari ke itihas aur thyroid, prolactin jaise blood hormone se",
+          "**AMH aur ultrasound** anda reserve ka andaza dene ke liye. Yeh yojana batate hain, akele garbh ki bhavishyavani nahi",
+          "**Tubes aur garbhashay ke liye HSG ya ultrasound** yeh dekhne ke liye ki tubes khuli hain ya nahi",
+          "**Basic jaanch:** blood sugar, haemoglobin aur infection screening"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ovulation Ki Dawa, IUI Aur IVF Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Vikalp",
+          "Yeh kya hai",
+          "Kise suit karta hai"
+        ],
+        "rows": [
+          [
+            "Ovulation ki dawa aur samay par sambandh",
+            "Goli ya injection se ovary anda chhodti hai",
+            "Aniyamit ovulation, PCOS, shuruati koshish"
+          ],
+          [
+            "IUI",
+            "Dhule hue sperm ovulation ke aas-paas garbhashay mein rakhe jate hain",
+            "Halki purush samasya, unexplained infertility, khuli tubes"
+          ],
+          [
+            "IVF",
+            "Anda nikala jata hai, lab mein fertilise hota hai, aur embryo garbhashay mein rakha jata hai",
+            "Band tubes, gambhir purush samasya, badi umra, IUI fail"
+          ],
+          [
+            "ICSI (IVF ke saath)",
+            "Har ande mein ek sperm daala jata hai",
+            "Kam sperm count ya kharab sperm quality"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Umra Ke Saath Success Rate Kaise Badalta Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Mahila ki umra sabse bada kaarak hai.** Prakashit clinic reports ke anusar mahila ke apne ande ke saath IVF mein live birth **35 se kam umra mein lagbhag aadhe cycle mein, ya thoda kam** hota hai, 35 ke baad dheere-dheere girta hai, 40 ke baad bada giraavat aata hai aur **42 ke baad 10 pratishat se neeche** ho sakta hai. Rashtriya registry ke aankde aksar clinic websites se kam hote hain. **IUI ki success har cycle mein IVF se bahut kam hoti hai,** studies mein aksar 5 se 15 pratishat. Yeh **aam daayre hain, vaade nahi,** aur kaaran aur clinic par nirbhar karte hain."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Mahila ki umra",
+          "Apne ande ke saath chances",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "35 se kam",
+            "Sabse zyada",
+            "Jaanch shuru karne ka sabse achha samay"
+          ],
+          [
+            "35 se 37",
+            "Ghatna shuru",
+            "Intezaar na karein"
+          ],
+          [
+            "38 se 40",
+            "Kam",
+            "Aksar jaldi IVF ki zaroorat"
+          ],
+          [
+            "40 se upar",
+            "Bahut kam",
+            "Donor eggs par baat ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Clinic Se Kya Poochhein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Apni umra ke varg mein har cycle ka live birth rate poochhein,** sirf pregnancy rate nahi",
+          "**Vistrit kharch likhwayein:** dawaen, scan, anda nikalna, lab, embryo freezing aur har extra transfer",
+          "**Khatre poochhein:** ovarian hyperstimulation, judwa ya zyada bachche aur cycle cancel hona",
+          "**Poochhein ki kitne embryo daalte hain.** Ek baar mein ek embryo daalne se judwa bachchon ka khatra kam hota hai",
+          "**Poochhein ki clinic India ke ART (Regulation) Act 2021 ke tahat registered hai ya nahi,** aur aapka doctor kaun hoga",
+          "**Jaldbaazi na karein aur doosri raay lein** agar seedhe IVF ke liye dabav ho raha ho"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Koshish Ke Dauran Kya Kar Sakte Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Poore cycle mein har 2 se 3 din mein sambandh rakhein,** sirf ovulation ke samay nahi",
+          "**Garbh se pehle doctor ki salah ke anusar folic acid lein**",
+          "**Dhoomrapan, tambaku aur sharab chhodein.** Yeh dono partner ki fertility ghatate hain",
+          "**Wajan santulit rakhein,** aur thyroid aur diabetes ko control mein rakhein",
+          "**Purush testicles ko garmi se bachayein,** steroid aur testosterone products se bachein. Hamara male fertility ka guide dekhein",
+          "**Tanav aur neend sambhalein.** Counselling kai couple ki madad karti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"IVF hamesha kaam karta hai.\"",
+            "Success zyadatar mahila ki umra aur kaaran par nirbhar hai. Kai cycle mein bachcha nahi hota"
+          ],
+          [
+            "\"Infertility sirf mahila ki samasya hai.\"",
+            "Lagbhag utne hi cases mein purush shamil hota hai, akele ya mahila ke saath"
+          ],
+          [
+            "\"IVF se paida bachche saamanya nahi hote.\"",
+            "IVF se paida zyadatar bachche swasth hote hain. Judwa ya zyada bachchon mein khatra thoda zyada hai"
+          ],
+          [
+            "\"PCOS ho to IVF zaroori hai.\"",
+            "PCOS wali kai mahilayen jeevanshaili badlav ya ovulation ki dawa se garbhvati ho jati hain"
+          ],
+          [
+            "\"Embryo transfer ke baad bed rest se success badhti hai.\"",
+            "Iska saboot nahi. Saamanya halki gatividhi theek hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Abhi theek",
+            "Saal se kam se koshish, umra 35 se kam, maahwari niyamit",
+            "Koshish jaari rakhein, folic acid lein aur achhi aadatein rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "12 mahine ki koshish (35 ya zyada ho to 6 mahine), aniyamit maahwari, PCOS, fibroid ya kam sperm count",
+            "Gynaecologist ya fertility specialist se milein aur dono ki jaanch karwayein"
+          ],
+          [
+            "🔴 Turant",
+            "Pet ke neeche tez dard, zyada bleeding, behoshi, ya ilaaj ke dauran tezi se bloating aur saans phoolna",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gynaecologist se chhoti **online consultation** aapke cycle dekh sakti hai, pehli jaanch tay kar sakti hai, aur bata sakti hai ki abhi fertility specialist ki zaroorat hai ya nahi. (Hamare ovulation, PCOS aur male fertility ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO definition of infertility, ICMR guidance on infertility and assisted reproduction, the Assisted Reproductive Technology (Regulation) Act 2021 of India, ESHRE and ASRM patient information on IUI and IVF) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Garbh ke liye koshish kar rahe hain aur chinta hai? Ghar baithe gynaecologist se online consult karein."
+      }
+    ]
   }
 ];
