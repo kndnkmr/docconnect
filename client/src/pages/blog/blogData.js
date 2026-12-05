@@ -82554,5 +82554,2296 @@ export const articles = [
         "text": "Sthayi garbhnirodh ka soch rahe hain? Shak door karne ke liye doctor se online baat karein."
       }
     ]
+  },
+  {
+    "slug": "millets-ragi-jowar-bajra-benefits-sugar-iron-calcium-how-to-eat-guide",
+    "title": "Millets (Ragi, Jowar, Bajra): Benefits for Sugar, Iron and Calcium, Thyroid Myth and How to Eat Them",
+    "description": "Are millets healthier than rice? Ragi, jowar and bajra nutrition, effect on blood sugar, the thyroid worry, who should be careful, and easy ways to eat them.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🌾",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Millets such as **ragi, jowar and bajra** have moved from village kitchens to supermarket shelves, with claims that they **control sugar, fix anaemia, build bones and help weight loss**. Some of this is true and some is hype. This guide explains **what millets really offer, what they cannot do, the thyroid worry, who should be careful, and how to include them in a normal Indian diet**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Millets are whole grains with more fibre, minerals and a lower glycaemic index than polished rice or refined wheat.** **Ragi is rich in calcium (about 360 mg per 100 g of raw grain in Indian food tables), bajra is rich in iron (about 6 mg per 100 g), and jowar is gluten-free with good fibre.** **A 2021 review found millets have an average glycaemic index about a third lower than rice and refined wheat,** but **the effect depends on how they are processed and cooked, portion size still matters, and millets are not a cure for diabetes.** **Phytates in millets reduce mineral absorption, and soaking, fermenting or sprouting improves it.** **The thyroid worry is real only in extreme cases:** millets contain natural goitrogens, which matter mostly with low iodine and very high, exclusive millet intake. **With iodised salt and a mixed diet, normal portions are fine, and people with thyroid disease should keep taking their medicine.** **Switch gradually, because a sudden jump in fibre can cause gas and bloating.** **People with advanced kidney disease should ask a doctor about portions.** **Severe weakness, pale skin or breathlessness is not fixed by millets and needs a blood test.**"
+      },
+      {
+        "type": "heading",
+        "text": "Millet Nutrition Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Grain (raw, per 100 g)",
+          "Standout nutrient",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Ragi (finger millet)",
+            "Calcium about 360 mg, plus fibre",
+            "Good for bones. Dark in colour. Works in roti, dosa, porridge"
+          ],
+          [
+            "Bajra (pearl millet)",
+            "Iron about 6 mg, plus fibre and protein",
+            "Warming in winter. Good for iron intake"
+          ],
+          [
+            "Jowar (sorghum)",
+            "Fibre and protein",
+            "Gluten-free. Easy to digest as roti"
+          ],
+          [
+            "Polished white rice",
+            "Iron below 1 mg, little fibre",
+            "Fast-digesting starch"
+          ],
+          [
+            "Whole wheat",
+            "Fibre and protein, contains gluten",
+            "Closer to millets than to polished rice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Millets Can and Cannot Do"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "Reality",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Lower blood sugar rise than rice",
+            "Often true on average, but varies by type, grinding and cooking",
+            "Moderate"
+          ],
+          [
+            "Cures diabetes",
+            "No. They can fit in a diabetes diet but portions and medicines still matter",
+            "Strong evidence against the claim"
+          ],
+          [
+            "Fixes anaemia",
+            "Bajra helps iron intake, but iron deficiency often needs tests and iron tablets",
+            "Moderate"
+          ],
+          [
+            "Builds strong bones",
+            "Ragi adds calcium, along with vitamin D, protein and exercise",
+            "Moderate"
+          ],
+          [
+            "Helps weight loss",
+            "Fibre fills you up, but calories still count",
+            "Low to moderate"
+          ],
+          [
+            "Better for the heart",
+            "Whole grains are linked with better heart health",
+            "Moderate"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Thyroid Question"
+      },
+      {
+        "type": "paragraph",
+        "text": "Millets contain natural compounds that can interfere with iodine use, called **goitrogens**. The concern appears mainly where **iodine intake is low and millets are the main food every day**. In people who use **iodised salt, eat a mixed diet and have normal portions (for example, one or two millet rotis a day alongside wheat and rice)**, there is no good evidence that millets cause thyroid disease. **If you have hypothyroidism,** keep taking your tablet on an empty stomach as advised, and ask your doctor before making millets your only grain. Cooking, soaking and fermenting reduce goitrogens."
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Careful?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**People with kidney disease,** especially advanced disease, since millets are rich in potassium and phosphorus. Ask for personal advice",
+          "**People with a sensitive stomach or IBS.** Start with small amounts to avoid gas",
+          "**People who eat only millets** every day for long periods. Variety is better",
+          "**People with diabetes on insulin or sulfonylureas.** Changing grains can change sugar, so check readings",
+          "**Infants.** Ragi porridge can be a weaning food after 6 months, but follow your paediatrician's advice"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Eat Millets Well"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Start slowly:** replace one meal or part of a meal with millets, and increase over weeks",
+          "**Mix grains:** for example, wheat and ragi flour in roti, or bajra with wheat",
+          "**Soak, ferment or sprout** when you can. Ragi dosa, idli and sprouted ragi flour improve mineral absorption",
+          "**Add protein and vegetables:** dal, curd, paneer, eggs and vegetables make a balanced meal",
+          "**Watch portions:** a millet roti still has carbohydrates. Fill half the plate with vegetables",
+          "**Drink enough water** as fibre increases",
+          "**Prefer home-cooked millets** over biscuits, noodles and \"millet\" packaged snacks, which often contain refined flour, sugar or oil"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Simple Millet Ideas"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Meal",
+          "Idea",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Breakfast",
+            "Ragi dosa, ragi porridge with milk, jowar upma, bajra khichdi",
+            "Skip extra sugar"
+          ],
+          [
+            "Lunch or dinner",
+            "Jowar or bajra roti with dal and sabzi, millet pulao",
+            "Mix with wheat flour for softer rotis"
+          ],
+          [
+            "Snack",
+            "Roasted makhana, jowar puffs, ragi ladoo with less jaggery",
+            "Check labels on packaged snacks"
+          ],
+          [
+            "Weaning or elderly",
+            "Soft ragi porridge",
+            "Add milk or curd and fruit"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Millets cure diabetes.\"",
+            "They do not. They are one part of a healthy diet and medicines still matter"
+          ],
+          [
+            "\"Millets cause thyroid disease.\"",
+            "Not in normal portions with iodised salt and a mixed diet"
+          ],
+          [
+            "\"Millets are always better than wheat.\"",
+            "Whole wheat is also healthy. Variety is best"
+          ],
+          [
+            "\"Millet biscuits and noodles are healthy.\"",
+            "Many contain refined flour, sugar and oil"
+          ],
+          [
+            "\"Millets are only for poor people.\"",
+            "They are nutritious grains valued across income groups"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy and want to add variety to your grains",
+            "Mix millets into your meals gradually"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Diabetes, thyroid disease, kidney disease, anaemia, or unexplained tiredness and weight changes",
+            "Get tests and personal diet advice"
+          ],
+          [
+            "🔴 Urgent",
+            "Breathlessness, chest pain, fainting, or severe weakness",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your sugar, thyroid and haemoglobin and help plan a practical, balanced diet. (See our guides on iron deficiency, blood sugar and thyroid.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Indian Food Composition Tables 2017 (ICMR-NIN), published meta-analysis of the glycaemic index of millets (2021), Indian studies on the glycaemic index of traditional foods, reviews on millet nutrition and anti-nutrients). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Need a diet plan for sugar, iron or thyroid? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "**Ragi, jowar aur bajra** jaise millets gaon ke rasoi se supermarket ki shelf tak aa gaye hain, is daave ke saath ki ye **sugar control karte hain, anaemia theek karte hain, haddiyan majboot karte hain aur wajan ghatane mein madad karte hain**. Isme se kuch sach hai aur kuch hawa. Yeh guide batata hai **millets sach mein kya dete hain, kya nahi kar sakte, thyroid ki chinta, kise savdhan rehna chahiye, aur ise aam bharatiya diet mein kaise shamil karein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Millets saabut anaaj hain jinme polished chawal ya maide se zyada fibre, mineral aur kam glycaemic index hota hai.** **Ragi mein calcium bharpoor hai (bharatiya khane ki talika mein kachche anaaj ke 100 g mein lagbhag 360 mg), bajra mein iron zyada hai (100 g mein lagbhag 6 mg), aur jowar gluten-free hai aur achha fibre deta hai.** **2021 ke ek review mein millets ka ausat glycaemic index chawal aur maide se lagbhag ek tihai kam paya gaya,** lekin **asar is par nirbhar karta hai ki ise kaise process aur pakaya gaya, matra phir bhi matter karti hai, aur millets diabetes ka ilaaj nahi hain.** **Millets ke phytate mineral ka avshoshan kam karte hain, aur bhigona, khamir uthana ya ankurit karna ise behtar karta hai.** **Thyroid ki chinta sirf charam sthitiyon mein sahi hai:** millets mein prakritik goitrogen hote hain, jo mukhya roop se kam iodine aur bahut zyada, sirf millet khane par matter karte hain. **Iodised namak aur mili-juli diet ke saath aam matra theek hai, aur thyroid ke marij apni dawa lete rahein.** **Dheere dheere badlein, kyunki achanak fibre badhne se gas aur pet phoolna ho sakta hai.** **Gambhir kidney ki bimari wale doctor se matra ke baare mein poochhein.** **Bahut kamzori, peeli skin ya saans phoolna millets se theek nahi hota aur blood test chahiye.**"
+      },
+      {
+        "type": "heading",
+        "text": "Millets Ke Poshan Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Anaaj (kachcha, 100 g)",
+          "Khaas poshak",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Ragi (finger millet)",
+            "Calcium lagbhag 360 mg, saath mein fibre",
+            "Haddiyon ke liye achha. Gehre rang ka. Roti, dosa, porridge mein chalta hai"
+          ],
+          [
+            "Bajra (pearl millet)",
+            "Iron lagbhag 6 mg, saath mein fibre aur protein",
+            "Sardi mein garam taseer. Iron ke liye achha"
+          ],
+          [
+            "Jowar (sorghum)",
+            "Fibre aur protein",
+            "Gluten-free. Roti ke roop mein aasani se pachta hai"
+          ],
+          [
+            "Polished safed chawal",
+            "Iron 1 mg se kam, fibre kam",
+            "Tezi se pachne wala starch"
+          ],
+          [
+            "Poora gehu",
+            "Fibre aur protein, gluten hota hai",
+            "Polished chawal se zyada millets ke kareeb"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Millets Kya Kar Sakte Hain Aur Kya Nahi"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Sachchai",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Chawal se kam sugar badhna",
+            "Aksar ausat mein sach, lekin type, pisai aur pakane se badalta hai",
+            "Madhyam"
+          ],
+          [
+            "Diabetes theek karna",
+            "Nahi. Yeh diabetes diet mein fit ho sakte hain, lekin matra aur dawaen matter karti hain",
+            "Daave ke khilaf majboot saboot"
+          ],
+          [
+            "Anaemia theek karna",
+            "Bajra iron lene mein madad karta hai, lekin iron ki kami ke liye aksar jaanch aur iron ki goli chahiye",
+            "Madhyam"
+          ],
+          [
+            "Haddi majboot karna",
+            "Ragi calcium jodta hai, vitamin D, protein aur vyayam ke saath",
+            "Madhyam"
+          ],
+          [
+            "Wajan ghatana",
+            "Fibre pet bharta hai, lekin calorie phir bhi ginti hai",
+            "Kam se madhyam"
+          ],
+          [
+            "Dil ke liye behtar",
+            "Saabut anaaj behtar dil ki sehat se jude hain",
+            "Madhyam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Thyroid Ka Sawaal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Millets mein prakritik tatva hote hain jo iodine ke upyog mein dakhal de sakte hain, jinhe **goitrogen** kehte hain. Chinta mukhya roop se wahan hoti hai jahan **iodine ka sevan kam ho aur roz millets hi mukhya khana ho**. **Iodised namak lene wale, mili-juli diet khane wale aur aam matra (jaise gehu aur chawal ke saath roz ek ya do millet roti)** wale logon mein is baat ka achha saboot nahi ki millets thyroid ki bimari karte hain. **Hypothyroidism ho to** apni goli khali pet salah ke anusar lete rahein, aur millets ko apna ekmatra anaaj banane se pehle doctor se poochhein. Pakane, bhigone aur khamir uthane se goitrogen kam hote hain."
+      },
+      {
+        "type": "heading",
+        "text": "Kise Savdhan Rehna Chahiye?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kidney ki bimari wale,** khaaskar gambhir bimari, kyunki millets potassium aur phosphorus mein zyada hote hain. Vyaktigat salah lein",
+          "**Sensitive pet ya IBS wale.** Gas se bachne ke liye kam matra se shuru karein",
+          "**Jo roz lambe samay tak sirf millets khate hain.** Vividhta behtar hai",
+          "**Insulin ya sulfonylurea wale diabetes.** Anaaj badalne se sugar badal sakti hai, reading jaanchein",
+          "**Shishu.** 6 mahine ke baad ragi porridge weaning khana ho sakta hai, lekin bal rog visheshagya ki salah maanein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Millets Achhe Se Kaise Khayein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Dheere shuru karein:** ek khane ya khane ke ek hisse ki jagah millets lein, aur hafton mein badhayein",
+          "**Anaaj milayein:** jaise roti mein gehu aur ragi ka aata, ya bajra gehu ke saath",
+          "**Jahan ho sake bhigoyein, khamir uthayein ya ankurit karein.** Ragi dosa, idli aur ankurit ragi aata mineral ka avshoshan behtar karte hain",
+          "**Protein aur sabziyan jodein:** dal, dahi, paneer, ande aur sabziyan santulit khana banati hain",
+          "**Matra par dhyan dein:** millet roti mein bhi carbohydrate hota hai. Aadhi plate sabziyon se bharein",
+          "**Paani zyada peeyein** jaise jaise fibre badhta hai",
+          "**Ghar ke pakaye millets** biscuit, noodles aur \"millet\" packaged snacks se behtar hain, jinme aksar maida, cheeni ya tel hota hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aasaan Millet Vichar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khana",
+          "Vichar",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Nashta",
+            "Ragi dosa, doodh ke saath ragi porridge, jowar upma, bajra khichdi",
+            "Extra cheeni na daalein"
+          ],
+          [
+            "Dopahar ya raat ka khana",
+            "Dal aur sabzi ke saath jowar ya bajra roti, millet pulao",
+            "Naram roti ke liye gehu ka aata milayein"
+          ],
+          [
+            "Snack",
+            "Bhuna makhana, jowar puffs, kam gud wale ragi ladoo",
+            "Packaged snacks ka label dekhein"
+          ],
+          [
+            "Weaning ya buzurg",
+            "Naram ragi porridge",
+            "Doodh ya dahi aur phal milayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Millets diabetes theek karte hain.\"",
+            "Nahi. Yeh sehatmand diet ka ek hissa hain aur dawaen phir bhi matter karti hain"
+          ],
+          [
+            "\"Millets se thyroid ki bimari hoti hai.\"",
+            "Aam matra mein iodised namak aur mili-juli diet ke saath nahi"
+          ],
+          [
+            "\"Millets hamesha gehu se behtar hain.\"",
+            "Poora gehu bhi sehatmand hai. Vividhta sabse achhi"
+          ],
+          [
+            "\"Millet biscuit aur noodles sehatmand hain.\"",
+            "Kai mein maida, cheeni aur tel hota hai"
+          ],
+          [
+            "\"Millets sirf garibon ka khana hain.\"",
+            "Yeh poshtik anaaj hain jinki kadar har aay varg mein hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur anaaj mein vividhta chahte hain",
+            "Dheere dheere khane mein millets milayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Diabetes, thyroid, kidney ki bimari, anaemia, ya bina kaaran thakaan aur wajan badlav",
+            "Jaanch aur vyaktigat diet salah lein"
+          ],
+          [
+            "🔴 Turant",
+            "Saans phoolna, seene mein dard, behoshi, ya bahut kamzori",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki sugar, thyroid aur haemoglobin dekh kar vyavaharik, santulit diet banane mein madad kar sakti hai. (Hamare iron ki kami, blood sugar aur thyroid ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Indian Food Composition Tables 2017 (ICMR-NIN), published meta-analysis of the glycaemic index of millets (2021), Indian studies on the glycaemic index of traditional foods, reviews on millet nutrition and anti-nutrients) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Sugar, iron ya thyroid ke liye diet plan chahiye? Doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "garlic-lehsun-benefits-blood-pressure-cholesterol-side-effects-raw-vs-supplement-guide",
+    "title": "Garlic (Lehsun): Does It Lower Blood Pressure and Cholesterol? Raw vs Supplements, Side Effects and Cautions",
+    "description": "Does garlic lower blood pressure or cholesterol? What trials show, raw garlic versus supplements, how much is reasonable, bleeding and medicine cautions, and myths.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "7 min",
+    "image": "🧄",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Chewing a raw garlic clove every morning is a common home tip for **high blood pressure, cholesterol, immunity and heart health**. Garlic capsules and \"aged garlic\" are also sold widely. How much of this is backed by research, and are there risks? This guide explains **what trials show, raw versus supplement, how much is reasonable, side effects, and who should be careful**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Garlic is a healthy food that gives flavour with very few calories.** **Several reviews of trials found that garlic, mostly aged garlic extract and garlic powder supplements, lowers blood pressure modestly in people with high blood pressure, and lowers cholesterol slightly.** **The effects are modest, the trials differ widely, and garlic does not replace blood pressure or cholesterol medicines.** **Eating a clove or two in food daily is generally safe for most adults.** **Side effects include bad breath and body odour, heartburn, bloating and upset stomach, especially with raw garlic on an empty stomach.** **Garlic can add to bleeding risk, so tell your doctor if you take blood thinners, and stop high-dose garlic supplements before surgery as advised.** **It can interact with some medicines, including certain HIV drugs.** **Do not put raw garlic on the skin, in the ear, or in a child's nose, as it can burn.** **Blood in stool, black stools, severe stomach pain or unusual bleeding needs a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Blood pressure",
+            "Modest drops in people with high BP, mostly with aged garlic extract or powder",
+            "Moderate. Studies vary"
+          ],
+          [
+            "Cholesterol",
+            "Small reductions in total and LDL cholesterol",
+            "Low to moderate"
+          ],
+          [
+            "Blood sugar",
+            "Small or inconsistent effects",
+            "Low"
+          ],
+          [
+            "Colds and immunity",
+            "Weak evidence",
+            "Low"
+          ],
+          [
+            "Cancer prevention",
+            "Not proven",
+            "Low"
+          ],
+          [
+            "Heart attack prevention",
+            "No proof that garlic prevents heart attacks",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Raw Garlic vs Supplements"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Form",
+          "Good points",
+          "Watch out for"
+        ],
+        "rows": [
+          [
+            "Raw or cooked garlic in food",
+            "Cheap, natural, tasty",
+            "Raw garlic can cause heartburn. Crush it and let it rest about 10 minutes before cooking"
+          ],
+          [
+            "Aged garlic extract",
+            "Used in many trials, less odour",
+            "Costly. Quality varies"
+          ],
+          [
+            "Garlic powder tablets",
+            "Standard dose per tablet",
+            "May cause stomach upset and bleeding effects"
+          ],
+          [
+            "Garlic oil capsules",
+            "Convenient",
+            "Less studied. Quality varies"
+          ],
+          [
+            "Garlic pickles",
+            "Flavour",
+            "High salt and oil"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Cautions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Breath and body odour,** which can last for hours",
+          "**Heartburn, bloating, gas and nausea,** especially on an empty stomach",
+          "**Bleeding risk:** garlic may reduce clotting. Tell your doctor if you take warfarin, aspirin, clopidogrel or similar medicines, and stop supplements for the time your surgeon advises before an operation",
+          "**Medicine interactions:** garlic supplements can lower the levels of some HIV medicines (saquinavir) and may interact with others. Ask your doctor or pharmacist",
+          "**Skin burns:** raw garlic applied on skin or in the ear can burn. Avoid",
+          "**Low blood pressure:** if you already take BP medicines, garlic may add to the effect",
+          "**Pregnancy and breastfeeding:** food amounts are fine. Avoid supplements unless advised. Garlic may change the taste of breast milk"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Is Reasonable?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Use it as food:** one or two cloves a day in dal, sabzi, chutney or tadka is reasonable",
+          "**Crush or chop it and wait about 10 minutes** before cooking, which helps keep the useful compounds",
+          "**Avoid chewing raw cloves on an empty stomach** if you have acidity",
+          "**Do not stop your BP or cholesterol medicines.** Garlic is an add-on to a healthy diet",
+          "**Check your BP at home** if you start supplements, and tell your doctor",
+          "**Pick one product** and use it as per the label. Do not combine several garlic products"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Raw garlic cures high BP.\"",
+            "It may lower BP a little, but cannot replace medicines"
+          ],
+          [
+            "\"Garlic opens blocked arteries.\"",
+            "There is no proof that garlic clears blocked arteries"
+          ],
+          [
+            "\"More garlic means more benefit.\"",
+            "More increases heartburn, odour and bleeding risk"
+          ],
+          [
+            "\"Garlic supplements are risk-free.\"",
+            "They can interact with medicines and affect bleeding"
+          ],
+          [
+            "\"Garlic in the ear or nose treats infections.\"",
+            "It can burn and does not cure infection"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You want to use more garlic in cooking",
+            "One or two cloves a day in food is fine"
+          ],
+          [
+            "🟡 Book a consultation",
+            "High BP or cholesterol, blood thinners, planned surgery, or you want garlic supplements",
+            "Ask a doctor first, and get BP and lipid tests"
+          ],
+          [
+            "🔴 Urgent",
+            "Black or bloody stools, vomiting blood, severe stomach pain, or unusual bleeding",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your blood pressure and cholesterol plan and your medicines, and tell you if garlic supplements are suitable. (See our guides on high blood pressure, cholesterol and heart-healthy eating.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (systematic reviews and meta-analyses of garlic and aged garlic extract on blood pressure and cholesterol, NIH NCCIH information on garlic, NIH LiverTox and drug-interaction references on garlic supplements). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "High BP or cholesterol? Get a proper plan from a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Roz subah kachchi lehsun ki kali chabana **high BP, cholesterol, immunity aur dil ki sehat** ke liye ek aam gharelu salah hai. Lehsun ke capsule aur \"aged garlic\" bhi bahut bikte hain. Isme se kitna research par tika hai, aur kya khatre hain? Yeh guide batata hai **trials kya batate hain, kachcha ya supplement, kitna theek hai, side effects, aur kise savdhan rehna chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Lehsun ek sehatmand khana hai jo bahut kam calorie ke saath swaad deta hai.** **Trials ke kai reviews mein paya gaya ki lehsun, zyadatar aged garlic extract aur garlic powder supplement, high BP wale logon mein BP thoda kam karta hai aur cholesterol thoda kam karta hai.** **Asar chhota hai, trials mein bahut antar hai, aur lehsun BP ya cholesterol ki dawaon ki jagah nahi leta.** **Khane mein roz ek ya do kali aam taur par zyadatar vayskon ke liye surakshit hai.** **Side effects mein saans aur sharir ki badboo, seene mein jalan, pet phoolna aur pet kharab shamil hain, khaaskar khali pet kachcha lehsun khane par.** **Lehsun bleeding ka khatra badha sakta hai, isliye khoon patla karne ki dawa lete hon to doctor ko batayein, aur operation se pehle salah ke anusar zyada dose supplement band karein.** **Yeh kuch dawaon se takra sakta hai, jisme kuch HIV ki dawaen shamil hain.** **Kachcha lehsun skin par, kaan mein ya bachche ki naak mein na lagayein, kyunki yeh jala sakta hai.** **Mal mein khoon, kale mal, pet mein tez dard ya asaamanya bleeding ho to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Blood pressure",
+            "High BP wale logon mein chhoti giravat, zyadatar aged garlic extract ya powder se",
+            "Madhyam. Studies alag"
+          ],
+          [
+            "Cholesterol",
+            "Total aur LDL cholesterol mein chhoti kami",
+            "Kam se madhyam"
+          ],
+          [
+            "Blood sugar",
+            "Chhote ya asthir asar",
+            "Kam"
+          ],
+          [
+            "Sardi aur immunity",
+            "Kamzor saboot",
+            "Kam"
+          ],
+          [
+            "Cancer se bachav",
+            "Sabit nahi",
+            "Kam"
+          ],
+          [
+            "Heart attack se bachav",
+            "Koi saboot nahi ki lehsun heart attack rokta hai",
+            "Kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kachcha Lehsun Ya Supplement"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Roop",
+          "Achhi baatein",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Khane mein kachcha ya pakaya lehsun",
+            "Sasta, prakritik, swadisht",
+            "Kachcha lehsun seene mein jalan kar sakta hai. Kuchalkar pakane se pehle lagbhag 10 minute rakhein"
+          ],
+          [
+            "Aged garlic extract",
+            "Kai trials mein upyog hua, kam badboo",
+            "Mahanga. Quality alag"
+          ],
+          [
+            "Garlic powder tablet",
+            "Har goli mein tay dose",
+            "Pet kharab aur bleeding par asar ho sakta hai"
+          ],
+          [
+            "Garlic oil capsule",
+            "Sahuliyat",
+            "Kam padha gaya. Quality alag"
+          ],
+          [
+            "Lehsun ka achar",
+            "Swaad",
+            "Namak aur tel zyada"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects Aur Savdhaniyan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Saans aur sharir ki badboo** jo ghanton rah sakti hai",
+          "**Seene mein jalan, pet phoolna, gas aur ji machlana,** khaaskar khali pet",
+          "**Bleeding ka khatra:** lehsun khoon jamne ko kam kar sakta hai. Warfarin, aspirin, clopidogrel jaisi dawaen lete hon to doctor ko batayein, aur operation se pehle surgeon ki salah ke anusar supplement band karein",
+          "**Dawaon se takraav:** lehsun supplement kuch HIV dawaon (saquinavir) ka star kam kar sakte hain aur doosri dawaon se bhi takra sakte hain. Doctor ya chemist se poochhein",
+          "**Skin par jalan:** kachcha lehsun skin par ya kaan mein lagane se jalta hai. Na lagayein",
+          "**Kam BP:** agar aap pehle se BP ki dawa lete hain to lehsun asar badha sakta hai",
+          "**Garbhavastha aur stanpan:** khane ki matra theek hai. Salah ke bina supplement na lein. Lehsun stan ke doodh ka swaad badal sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitna Theek Hai?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ise khane ki tarah lein:** dal, sabzi, chutney ya tadke mein roz ek ya do kali theek hai",
+          "**Kuchalkar ya kaatkar pakane se pehle lagbhag 10 minute rakhein,** jisse upyogi tatva bane rehte hain",
+          "**Acidity ho to khali pet kachchi kali na chabayein**",
+          "**BP ya cholesterol ki dawa band na karein.** Lehsun sehatmand diet ka sahayak hai",
+          "**Supplement shuru karein to ghar par BP jaanchein** aur doctor ko batayein",
+          "**Ek hi product chunein** aur label ke anusar lein. Kai lehsun products ek saath na lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Kachcha lehsun high BP theek karta hai.\"",
+            "Yeh BP thoda kam kar sakta hai, lekin dawa ki jagah nahi le sakta"
+          ],
+          [
+            "\"Lehsun band naseein kholta hai.\"",
+            "Iska koi saboot nahi ki lehsun band naseein saaf karta hai"
+          ],
+          [
+            "\"Zyada lehsun matlab zyada fayda.\"",
+            "Zyada se seene mein jalan, badboo aur bleeding ka khatra badhta hai"
+          ],
+          [
+            "\"Lehsun supplement bina jokhim ke hain.\"",
+            "Yeh dawaon se takra sakte hain aur bleeding par asar daal sakte hain"
+          ],
+          [
+            "\"Kaan ya naak mein lehsun daalne se infection theek hota hai.\"",
+            "Yeh jala sakta hai aur infection theek nahi karta"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap khane mein zyada lehsun istemal karna chahte hain",
+            "Khane mein roz ek ya do kali theek hai"
+          ],
+          [
+            "🟡 Consultation lein",
+            "High BP ya cholesterol, khoon patla karne ki dawa, operation ki yojana, ya lehsun supplement lena chahte hain",
+            "Pehle doctor se poochhein, aur BP aur lipid jaanch karwayein"
+          ],
+          [
+            "🔴 Turant",
+            "Kale ya khoon wale mal, khoon ki ulti, pet mein tez dard, ya asaamanya bleeding",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke BP aur cholesterol ki yojana aur dawaen dekh kar bata sakti hai ki lehsun supplement aapke liye theek hai ya nahi. (Hamare high BP, cholesterol aur dil ke liye achhe khane ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (systematic reviews and meta-analyses of garlic and aged garlic extract on blood pressure and cholesterol, NIH NCCIH information on garlic, NIH LiverTox and drug-interaction references on garlic supplements) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "High BP ya cholesterol hai? Sahi yojana ke liye doctor se online baat karein."
+      }
+    ]
+  },
+  {
+    "slug": "fenugreek-methi-seeds-benefits-blood-sugar-side-effects-pregnancy-breastfeeding-guide",
+    "title": "Methi Dana (Fenugreek Seeds): Benefits for Blood Sugar, Side Effects, Pregnancy and Breastfeeding Safety",
+    "description": "Do soaked methi seeds lower blood sugar? What studies show, how to use them, side effects, low-sugar risk with diabetes medicines, and pregnancy cautions.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "7 min",
+    "image": "🌱",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Soaked **methi dana (fenugreek seeds)** are one of the most popular home tips for **diabetes, weight, hair and breast milk supply**. They are also in many Indian kitchens as a spice. But **do they really work, and are they safe for everyone?** This guide explains **what research shows, how to use them, side effects, and cautions in pregnancy, breastfeeding and with diabetes medicines**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Several reviews of small trials suggest fenugreek seeds may lower fasting blood sugar and HbA1c a little in people with type 2 diabetes or prediabetes,** probably due to their soluble fibre. **The effect is modest, trials vary in dose and quality, and methi cannot replace diabetes medicines or insulin.** **Evidence for weight loss, hair growth and cholesterol is weak.** **It is sometimes used to increase breast milk, but good evidence is limited.** **Common side effects are bloating, gas and loose stools,** and it can give urine and sweat a maple-syrup smell. **If you take diabetes medicines, fenugreek can add to the sugar-lowering effect and cause low sugar, so check your readings.** **Do not use it in amounts greater than normal food amounts during pregnancy,** because it has been linked to uterine contractions and possible birth defects. **Allergy is possible, especially if you are allergic to peanuts or chickpeas.** **Fenugreek may also add to bleeding with blood thinners.** **Shakiness, sweating, confusion (low sugar), a rash with swelling, or breathing trouble needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Blood sugar in type 2 diabetes",
+            "Small average drops in fasting sugar and HbA1c",
+            "Low to moderate. Varied trials"
+          ],
+          [
+            "Cholesterol",
+            "Small or inconsistent changes",
+            "Low"
+          ],
+          [
+            "Weight loss",
+            "Little reliable evidence",
+            "Low"
+          ],
+          [
+            "Hair growth",
+            "Very limited evidence",
+            "Very low"
+          ],
+          [
+            "Breast milk supply",
+            "Mixed and limited. Some mothers report benefit",
+            "Low"
+          ],
+          [
+            "Digestion and appetite",
+            "Fibre may help fullness and constipation",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Methi Is Commonly Used"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Form",
+          "How",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Soaked seeds",
+            "About 1 teaspoon soaked overnight, then eaten or the water drunk",
+            "A common household amount. Bitter. Can cause gas at first"
+          ],
+          [
+            "Methi powder in food",
+            "Added to roti dough, dal or sabzi",
+            "Easy and gentle"
+          ],
+          [
+            "Sprouted methi",
+            "Seeds sprouted for a day or two",
+            "Less bitter, mild taste"
+          ],
+          [
+            "Methi leaves (fresh)",
+            "Cooked as a vegetable",
+            "Low in calories, rich in iron and fibre"
+          ],
+          [
+            "Supplement capsules",
+            "Standardised extract",
+            "Dose varies. Use only with advice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Cautions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Digestive effects:** bloating, gas, loose stools and nausea, especially in larger amounts",
+          "**Smell:** urine, sweat or breast milk may smell like maple syrup. It is harmless",
+          "**Low blood sugar:** fenugreek may add to the effect of insulin, sulfonylureas and other diabetes medicines. Watch for shakiness, sweating and hunger",
+          "**Allergy:** fenugreek belongs to the legume family. People allergic to peanut, chickpea or soy should take care",
+          "**Bleeding:** it may add to the effect of blood thinners and should be stopped as advised before surgery",
+          "**Pregnancy:** large or medicinal amounts are not safe and are linked to uterine contractions and birth defects. Culinary amounts in food are fine",
+          "**Breastfeeding:** evidence for milk supply is limited, and some babies develop gas or loose stools. Ask your doctor or lactation consultant",
+          "**Thyroid medicines:** discuss with your doctor if you take them"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Using It Safely If You Have Diabetes"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Tell your doctor** that you want to try methi, especially if you take insulin or tablets",
+          "**Start with a small amount,** such as half a teaspoon of soaked seeds, and check how your stomach reacts",
+          "**Check your sugar more often** for the first 2 to 3 weeks, at fasting and after meals",
+          "**Do not reduce your medicines yourself.** Your doctor can adjust the dose if sugar is falling",
+          "**Keep your diet and activity routine** going. Methi is a small helper, not a treatment",
+          "**Stop and call your doctor** if you have symptoms of low sugar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Methi water cures diabetes.\"",
+            "It may lower sugar slightly, but it cannot replace treatment"
+          ],
+          [
+            "\"More methi means lower sugar.\"",
+            "More causes stomach upset and risk of low sugar"
+          ],
+          [
+            "\"Methi is safe in any amount in pregnancy because it is natural.\"",
+            "Large amounts are not safe. Food amounts are fine"
+          ],
+          [
+            "\"Methi grows hair quickly.\"",
+            "There is little good proof"
+          ],
+          [
+            "\"Methi always increases milk supply.\"",
+            "Evidence is mixed. Feed often and get breastfeeding support"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy and enjoy methi in food",
+            "Use it in cooking, in normal amounts"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Diabetes or prediabetes, you take regular medicines, you are pregnant or breastfeeding, or you want supplements",
+            "Ask a doctor first, and monitor sugar"
+          ],
+          [
+            "🔴 Urgent",
+            "Shakiness, sweating, confusion or fainting, swelling of lips or face, rash, or breathing trouble",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your sugar readings and medicines, and tell you whether methi is safe for you. (See our guides on blood sugar, prediabetes and breastfeeding.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NIH NCCIH fact sheet on fenugreek, NIH LactMed entry on fenugreek, published systematic reviews and meta-analyses of fenugreek seed and glycaemic control). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Using home remedies for sugar? Check with a doctor online first."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bhigoye hue **methi dana (fenugreek seeds)** **diabetes, wajan, baal aur stan ke doodh** ke liye sabse popular gharelu salahon mein se ek hain. Yeh kai bharatiya rasoiyon mein masale ke roop mein bhi hote hain. Lekin **kya yeh sach mein kaam karte hain, aur kya sabke liye surakshit hain?** Yeh guide batata hai **research kya kehti hai, kaise istemal karein, side effects, aur garbhavastha, stanpan aur diabetes ki dawaon ke saath savdhaniyan**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Chhote trials ke kai reviews batate hain ki methi dana type 2 diabetes ya prediabetes wale logon mein fasting sugar aur HbA1c thoda kam kar sakte hain,** shayad apne ghulansheel fibre ke kaaran. **Asar chhota hai, trials dose aur quality mein alag hain, aur methi diabetes ki dawaon ya insulin ki jagah nahi le sakta.** **Wajan ghatane, baal badhne aur cholesterol ke saboot kamzor hain.** **Kabhi kabhi ise stan ka doodh badhane ke liye istemal kiya jata hai, lekin achha saboot seemit hai.** **Aam side effects pet phoolna, gas aur patle dast hain,** aur yeh peshab aur pasine ko maple syrup jaisi gandh de sakta hai. **Agar aap diabetes ki dawa lete hain to methi sugar kam karne ka asar badha sakta hai aur kam sugar kar sakta hai, isliye reading jaanchein.** **Garbhavastha mein khane ki aam matra se zyada na lein,** kyunki ise bachchedani ke sankuchan aur sambhav janmajaat dosh se jodha gaya hai. **Allergy sambhav hai, khaaskar agar aapko moongfali ya chane se allergy hai.** **Methi khoon patla karne wali dawaon ke saath bleeding bhi badha sakti hai.** **Kaampna, pasina, bhram (kam sugar), sujan ke saath rash, ya saans ki takleef ho to turant ilaaj lein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Type 2 diabetes mein blood sugar",
+            "Fasting sugar aur HbA1c mein chhoti ausat kami",
+            "Kam se madhyam. Alag trials"
+          ],
+          [
+            "Cholesterol",
+            "Chhote ya asthir badlav",
+            "Kam"
+          ],
+          [
+            "Wajan ghatana",
+            "Bharosemand saboot kam",
+            "Kam"
+          ],
+          [
+            "Baal badhna",
+            "Bahut seemit saboot",
+            "Bahut kam"
+          ],
+          [
+            "Stan ke doodh ki aapurti",
+            "Mile-jule aur seemit. Kuch mataon ko fayda bataya",
+            "Kam"
+          ],
+          [
+            "Pachan aur bhookh",
+            "Fibre pet bharne aur kabz mein madad kar sakta hai",
+            "Kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Methi Aam Taur Par Kaise Istemal Hoti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Roop",
+          "Kaise",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Bhigoye hue dane",
+            "Lagbhag 1 chamach raat bhar bhigoyein, phir khayein ya paani peeyein",
+            "Ghar mein aam matra. Kadvi. Shuru mein gas ho sakti hai"
+          ],
+          [
+            "Khane mein methi powder",
+            "Roti ke aate, dal ya sabzi mein",
+            "Aasan aur halki"
+          ],
+          [
+            "Ankurit methi",
+            "Dane ek-do din ankurit karein",
+            "Kam kadvi, halka swaad"
+          ],
+          [
+            "Methi ke patte (taaza)",
+            "Sabzi ki tarah pakayein",
+            "Kam calorie, iron aur fibre mein amir"
+          ],
+          [
+            "Supplement capsule",
+            "Standardised extract",
+            "Dose alag. Sirf salah se"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects Aur Savdhaniyan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pachan par asar:** pet phoolna, gas, patle dast aur ji machlana, khaaskar zyada matra mein",
+          "**Gandh:** peshab, pasina ya stan ke doodh se maple syrup jaisi gandh aa sakti hai. Yeh nuksaan-rahit hai",
+          "**Kam blood sugar:** methi insulin, sulfonylurea aur doosri diabetes dawaon ka asar badha sakti hai. Kaampna, pasina aur bhookh par dhyan dein",
+          "**Allergy:** methi legume parivar ki hai. Moongfali, chana ya soy se allergy wale savdhan rahein",
+          "**Bleeding:** yeh khoon patla karne wali dawaon ka asar badha sakti hai aur operation se pehle salah ke anusar band karni chahiye",
+          "**Garbhavastha:** zyada ya dawai matra surakshit nahi hai aur bachchedani ke sankuchan aur janmajaat dosh se juda hai. Khane mein aam matra theek hai",
+          "**Stanpan:** doodh badhane ka saboot seemit hai, aur kuch shishuon ko gas ya patle dast ho jate hain. Doctor ya lactation salahkar se poochhein",
+          "**Thyroid dawaen:** lete hon to doctor se baat karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Diabetes Mein Surakshit Tareeke Se Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Doctor ko batayein** ki aap methi aazmana chahte hain, khaaskar agar insulin ya goli lete hain",
+          "**Kam matra se shuru karein,** jaise aadha chamach bhigoye hue dane, aur dekhein ki pet par kya asar hota hai",
+          "**Pehle 2 se 3 hafte sugar zyada baar jaanchein,** khali pet aur khane ke baad",
+          "**Apni dawa khud kam na karein.** Sugar girne par doctor dose badal sakte hain",
+          "**Diet aur gatividhi jaari rakhein.** Methi ek chhota sahayak hai, ilaaj nahi",
+          "**Kam sugar ke lakshan hon to rokkar doctor ko phone karein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Methi ka paani diabetes theek karta hai.\"",
+            "Yeh sugar thodi kam kar sakta hai, lekin ilaaj ki jagah nahi"
+          ],
+          [
+            "\"Zyada methi matlab kam sugar.\"",
+            "Zyada se pet kharab aur kam sugar ka khatra hota hai"
+          ],
+          [
+            "\"Methi prakritik hai isliye garbhavastha mein kisi bhi matra mein surakshit.\"",
+            "Zyada matra surakshit nahi. Khane ki matra theek hai"
+          ],
+          [
+            "\"Methi se baal jaldi ugte hain.\"",
+            "Achha saboot kam hai"
+          ],
+          [
+            "\"Methi hamesha doodh badhati hai.\"",
+            "Saboot mile-jule hain. Baar baar pilayein aur stanpan sahayata lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur khane mein methi pasand karte hain",
+            "Pakane mein aam matra mein istemal karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Diabetes ya prediabetes, roz ki dawa, garbhavastha ya stanpan, ya supplement chahiye",
+            "Pehle doctor se poochhein, aur sugar jaanchein"
+          ],
+          [
+            "🔴 Turant",
+            "Kaampna, pasina, bhram ya behoshi, hont ya chehre par sujan, rash, ya saans ki takleef",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki sugar reading aur dawaen dekh kar bata sakti hai ki methi aapke liye surakshit hai ya nahi. (Hamare blood sugar, prediabetes aur stanpan ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NIH NCCIH fact sheet on fenugreek, NIH LactMed entry on fenugreek, published systematic reviews and meta-analyses of fenugreek seed and glycaemic control) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Sugar ke liye gharelu nuskhe aazma rahe hain? Pehle doctor se online poochh lein."
+      }
+    ]
+  },
+  {
+    "slug": "cold-drinks-soda-cola-diet-soda-health-risks-sugar-teeth-healthier-alternatives-guide",
+    "title": "Cold Drinks, Soda and Diet Soda: Sugar, Teeth, Weight and Diabetes Risks, and Healthier Alternatives",
+    "description": "How harmful are cold drinks? Sugar in a bottle, weight, diabetes and teeth erosion, whether diet soda is better, aspartame facts, and healthier swaps.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "7 min",
+    "image": "🥤",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A cold drink with pizza, a soda at a wedding, a cola on a hot afternoon. They are part of daily life, and many people now switch to **diet soda** thinking it is safe. This guide explains **how much sugar is in a bottle, what regular use does to weight, sugar and teeth, whether diet drinks are better, what the aspartame news means, and healthier choices**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A 250 ml serving of regular cola has roughly 25 to 30 grams of sugar (about 6 to 7 teaspoons), close to the entire daily limit for added sugar recommended by WHO (about 25 grams for extra health benefit, and under 50 grams as a maximum).** **Regular intake of sugar-sweetened drinks is linked with weight gain, type 2 diabetes, fatty liver, heart disease and tooth decay,** because liquid sugar adds calories without making you feel full. **Both regular and diet soda are acidic and can wear away tooth enamel.** **Diet soda has no sugar, and replacing sugary drinks with them can lower calories in the short term, but long-term observational studies link heavy use to health problems, though they cannot prove cause.** **In 2023, WHO's cancer agency classified aspartame as \"possibly carcinogenic\" based on limited evidence, while the food safety expert committee kept the acceptable daily intake unchanged, so it is not a reason for panic but also no reason to drink diet soda freely.** **Cold drinks do not help digestion, dengue or diarrhoea.** **Children should not have them regularly.** **Water, nimbu pani with less sugar, chaas, and coconut water are better choices.** **Frequent thirst, passing a lot of urine, weight loss or tiredness with heavy sweet drink use should be checked for diabetes.**"
+      },
+      {
+        "type": "heading",
+        "text": "How Much Sugar Is in Common Drinks?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Drink (approx. 250 ml)",
+          "Sugar (approx.)",
+          "Teaspoons"
+        ],
+        "rows": [
+          [
+            "Regular cola or orange soda",
+            "25 to 30 g",
+            "6 to 7"
+          ],
+          [
+            "Packaged fruit drink or \"juice\"",
+            "25 to 30 g",
+            "6 to 7"
+          ],
+          [
+            "Energy drink",
+            "25 to 30 g or more, plus high caffeine",
+            "6 to 7"
+          ],
+          [
+            "Sweet lassi or flavoured milk",
+            "20 to 30 g",
+            "5 to 7"
+          ],
+          [
+            "Diet soda",
+            "0 g, with artificial sweeteners",
+            "0"
+          ],
+          [
+            "Plain soda water",
+            "0 g",
+            "0"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Do Sugary Drinks Do to the Body?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Weight gain:** liquid calories do not make you feel full, so people eat the same amount as before",
+          "**Type 2 diabetes:** a large sugar load spikes blood sugar and, over years, raises diabetes risk",
+          "**Fatty liver and high triglycerides,** in part from fructose",
+          "**Heart disease risk** goes up with regular intake",
+          "**Teeth:** sugar feeds bacteria and the acid in soda wears down enamel, which leads to cavities and sensitivity",
+          "**Children and teenagers:** regular intake is linked to obesity, and it replaces milk and water"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Is Diet Soda Better?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Fewer calories than regular soda?",
+            "Yes. Swapping can lower calories and weight slightly in short trials",
+            "Moderate"
+          ],
+          [
+            "Does it protect teeth?",
+            "Not fully. Acids still erode enamel",
+            "Moderate"
+          ],
+          [
+            "Does it raise diabetes or heart risk?",
+            "Heavy users have more problems in observational studies, but this may reflect other habits",
+            "Low"
+          ],
+          [
+            "Does aspartame cause cancer?",
+            "Classified as \"possibly carcinogenic\" on limited evidence. The acceptable intake is unchanged",
+            "Low. Ongoing research"
+          ],
+          [
+            "Does it make you crave sweets?",
+            "Mixed evidence",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Myths About Cold Drinks"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A cold drink helps digestion after a heavy meal.\"",
+            "It does not. It adds sugar and can cause bloating"
+          ],
+          [
+            "\"Cola cures stomach ache or diarrhoea.\"",
+            "No. Sugar can worsen diarrhoea. Use ORS"
+          ],
+          [
+            "\"Cola helps in dengue.\"",
+            "No. Use fluids like ORS, coconut water and water, and see a doctor"
+          ],
+          [
+            "\"Diet cold drinks are healthy.\"",
+            "They are better than sugary ones but not a health drink. Water is best"
+          ],
+          [
+            "\"Cola dissolves a tooth overnight.\"",
+            "Not like that, but regular acid exposure erodes enamel over time"
+          ],
+          [
+            "\"One cold drink a day does no harm.\"",
+            "Daily intake adds up in sugar, calories and tooth wear"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Healthier Alternatives"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Instead of",
+          "Try",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Cola or orange soda",
+            "Plain water, soda water with lemon and mint, or jaljeera",
+            "Add a pinch of salt and a little black salt"
+          ],
+          [
+            "Packaged fruit drinks",
+            "Whole fruit, or fresh juice in small amounts",
+            "Whole fruit has fibre"
+          ],
+          [
+            "Sweet lassi",
+            "Salted lassi or chaas",
+            "Adds protein and probiotics"
+          ],
+          [
+            "Energy drinks",
+            "Water, tea or coffee in moderation, and sleep",
+            "Avoid in teenagers"
+          ],
+          [
+            "Hot weather",
+            "Nimbu pani with little sugar and some salt, or coconut water",
+            "Coconut water has natural sugar, so keep it moderate"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Cut Down"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Track how many you have** in a week and set a gradual target",
+          "**Do not keep them at home,** so they become an occasional treat",
+          "**Replace one drink at a time** with water or soda water and lemon",
+          "**Use a straw and rinse your mouth with water** afterwards if you do have one. Wait 30 minutes before brushing",
+          "**Make it a family rule** and do not use cold drinks as rewards for children",
+          "**Read labels:** sugar, \"fruit drink\" and \"energy drink\" often mean a lot of added sugar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "An occasional cold drink and you are well",
+            "Keep it occasional and brush your teeth well"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Daily sweet drinks with weight gain, diabetes risk or family history, frequent thirst or urination, or tooth sensitivity",
+            "Get your blood sugar and weight checked"
+          ],
+          [
+            "🔴 Urgent",
+            "Vomiting, deep fast breathing, severe thirst and drowsiness, or confusion",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your sugar risk and help you build a drink and diet plan you can follow. (See our guides on sweeteners, blood sugar and weight loss.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO guideline on sugars intake, reviews of sugar-sweetened beverages and obesity, type 2 diabetes and cardiovascular disease, WHO and IARC assessment of aspartame (2023), reviews of artificially sweetened beverages and dental erosion). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about sugar or weight? Consult a doctor online for a simple plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Pizza ke saath cold drink, shaadi mein soda, garmi ki dopahar mein cola. Yeh roz ki zindagi ka hissa hain, aur ab kai log yeh soch kar **diet soda** par aa gaye hain ki woh surakshit hai. Yeh guide batata hai **ek botal mein kitni cheeni hoti hai, niyamit istemal se wajan, sugar aur daanton par kya hota hai, kya diet drinks behtar hain, aspartame ki khabar ka kya matlab hai, aur behtar vikalp**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Regular cola ki 250 ml serving mein lagbhag 25 se 30 gram cheeni hoti hai (lagbhag 6 se 7 chamach), jo WHO dwara sujhai gayi added sugar ki poori roz ki seema ke kareeb hai (extra swasthya laabh ke liye lagbhag 25 gram, aur adhiktam 50 gram se kam).** **Cheeni wale peya ka niyamit sevan wajan badhne, type 2 diabetes, fatty liver, dil ki bimari aur daant sadne se juda hai,** kyunki taral cheeni pet bhare bina calorie jodti hai. **Regular aur diet dono soda khatte hote hain aur daanton ki enamel ghisa sakte hain.** **Diet soda mein cheeni nahi hoti, aur cheeni wale peya ki jagah lene se kam avadhi mein calorie kam ho sakti hain, lekin lambi avadhi ke observational studies zyada sevan ko swasthya samasyaon se jodte hain, jabki yeh kaaran sabit nahi karti.** **2023 mein WHO ki cancer agency ne seemit saboot ke aadhaar par aspartame ko \"sambhavit carcinogenic\" mana, jabki khaadya suraksha visheshagya samiti ne roz ki sweekaarya matra badli nahi rakhi, isliye yeh ghabrane ki wajah nahi, lekin diet soda khulkar peene ka bhi kaaran nahi.** **Cold drink pachan, dengue ya dast mein madad nahi karti.** **Bachchon ko niyamit roop se na dein.** **Paani, kam cheeni wala nimbu pani, chaas aur nariyal paani behtar vikalp hain.** **Zyada meethe peya ke saath baar baar pyaas, zyada peshab, wajan girna ya thakaan ho to diabetes ki jaanch karwayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Aam Peya Mein Kitni Cheeni Hoti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Peya (lagbhag 250 ml)",
+          "Cheeni (lagbhag)",
+          "Chamach"
+        ],
+        "rows": [
+          [
+            "Regular cola ya orange soda",
+            "25 se 30 g",
+            "6 se 7"
+          ],
+          [
+            "Packaged fruit drink ya \"juice\"",
+            "25 se 30 g",
+            "6 se 7"
+          ],
+          [
+            "Energy drink",
+            "25 se 30 g ya zyada, saath mein zyada caffeine",
+            "6 se 7"
+          ],
+          [
+            "Meethi lassi ya flavoured doodh",
+            "20 se 30 g",
+            "5 se 7"
+          ],
+          [
+            "Diet soda",
+            "0 g, artificial sweetener ke saath",
+            "0"
+          ],
+          [
+            "Saada soda water",
+            "0 g",
+            "0"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cheeni Wale Peya Sharir Par Kya Karte Hain?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Wajan badhna:** taral calorie pet nahi bharti, isliye log pehle jitna hi khate hain",
+          "**Type 2 diabetes:** badi cheeni ki matra blood sugar tez karti hai aur saalon mein diabetes ka khatra badhati hai",
+          "**Fatty liver aur zyada triglycerides,** kuch had tak fructose ke kaaran",
+          "**Dil ki bimari ka khatra** niyamit sevan se badhta hai",
+          "**Daant:** cheeni bacteria ko khilati hai aur soda ka acid enamel ghisata hai, jisse cavity aur sensitivity hoti hai",
+          "**Bachche aur teenager:** niyamit sevan motape se juda hai, aur doodh aur paani ki jagah le leta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Diet Soda Behtar Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Regular soda se kam calorie?",
+            "Haan. Badalne se kam avadhi ke trials mein calorie aur wajan thoda kam ho sakta hai",
+            "Madhyam"
+          ],
+          [
+            "Kya daanton ko bachata hai?",
+            "Poori tarah nahi. Acid phir bhi enamel ghisata hai",
+            "Madhyam"
+          ],
+          [
+            "Kya diabetes ya dil ka khatra badhata hai?",
+            "Zyada sevan karne walon mein observational studies mein zyada samasyaen, lekin yeh doosri aadaton ka nateeja ho sakta hai",
+            "Kam"
+          ],
+          [
+            "Kya aspartame cancer karta hai?",
+            "Seemit saboot par \"sambhavit carcinogenic\" ghoshit. Sweekaarya matra badli nahi",
+            "Kam. Anusandhan jaari"
+          ],
+          [
+            "Kya meethe ki lalak badhata hai?",
+            "Mile-jule saboot",
+            "Kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cold Drink Ke Aam Myths"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Bhaari khane ke baad cold drink pachan mein madad karti hai.\"",
+            "Nahi. Yeh cheeni jodti hai aur pet phula sakti hai"
+          ],
+          [
+            "\"Cola pet dard ya dast theek karti hai.\"",
+            "Nahi. Cheeni dast badha sakti hai. ORS lein"
+          ],
+          [
+            "\"Cola dengue mein madad karti hai.\"",
+            "Nahi. ORS, nariyal paani aur paani jaise taral lein, aur doctor se milein"
+          ],
+          [
+            "\"Diet cold drink sehatmand hai.\"",
+            "Cheeni wali se behtar hai lekin sehat ka peya nahi. Paani sabse achha"
+          ],
+          [
+            "\"Cola raat bhar mein daant ghol deti hai.\"",
+            "Aise nahi, lekin niyamit acid se enamel dheere dheere ghisti hai"
+          ],
+          [
+            "\"Roz ek cold drink se nuksaan nahi.\"",
+            "Roz ka sevan cheeni, calorie aur daant ke ghisav mein jodta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Behtar Vikalp"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Iski jagah",
+          "Yeh aazmayein",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Cola ya orange soda",
+            "Saada paani, nimbu aur pudine ke saath soda water, ya jaljeera",
+            "Chutki bhar namak aur thoda kala namak daalein"
+          ],
+          [
+            "Packaged fruit drink",
+            "Poora phal, ya chhoti matra mein taaza juice",
+            "Poore phal mein fibre hota hai"
+          ],
+          [
+            "Meethi lassi",
+            "Namkeen lassi ya chaas",
+            "Protein aur probiotic jodta hai"
+          ],
+          [
+            "Energy drink",
+            "Paani, madhyam matra mein chai ya coffee, aur neend",
+            "Teenager mein na lein"
+          ],
+          [
+            "Garmi mein",
+            "Kam cheeni aur thode namak wala nimbu pani, ya nariyal paani",
+            "Nariyal paani mein prakritik cheeni hoti hai, isliye madhyam matra rakhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaise Kam Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Hafte mein kitne peete hain gin lein** aur dheere dheere lakshya rakhein",
+          "**Ghar mein na rakhein,** taaki yeh kabhi kabhar ka treat bane",
+          "**Ek-ek karke badlein** paani ya nimbu ke saath soda water se",
+          "**Straw ka istemal karein aur baad mein paani se kulla karein** agar peete hain. Brush karne se pehle 30 minute rukein",
+          "**Ise parivar ka niyam banayein** aur bachchon ko inaam ke roop mein cold drink na dein",
+          "**Label padhein:** cheeni, \"fruit drink\" aur \"energy drink\" ka matlab aksar bahut added sugar hota hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Kabhi kabhar cold drink aur aap swasth hain",
+            "Kabhi kabhar rakhein aur achhe se brush karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Roz meethe peya ke saath wajan badhna, diabetes ka khatra ya parivarik itihas, baar baar pyaas ya peshab, ya daant ki sensitivity",
+            "Blood sugar aur wajan jaanch karwayein"
+          ],
+          [
+            "🔴 Turant",
+            "Ulti, gehri tez saans, bahut pyaas aur behoshi jaisi neend, ya bhram",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka sugar ka khatra dekh sakti hai aur aisa peya aur diet plan banane mein madad kar sakti hai jo aap nibha saken. (Hamare sweeteners, blood sugar aur wajan ghatane ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO guideline on sugars intake, reviews of sugar-sweetened beverages and obesity, type 2 diabetes and cardiovascular disease, WHO and IARC assessment of aspartame (2023), reviews of artificially sweetened beverages and dental erosion) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Sugar ya wajan ki chinta hai? Aasan yojana ke liye doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "hair-dye-safety-ppd-allergy-black-henna-patch-test-pregnancy-safer-options-guide",
+    "title": "Hair Dye Safety: PPD Allergy, Black Henna, Patch Test, Pregnancy and Safer Options",
+    "description": "Is hair dye safe? PPD allergy signs, why black henna is risky, how to do a patch test, cancer and pregnancy questions, safer options and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🎨",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Grey hair comes earlier now, and many people colour it every few weeks. Most use hair dye without a problem, but some develop **a burning scalp, swollen face or a severe rash**. Others worry about **cancer or pregnancy**. This guide explains **what is in hair dye, the allergy to PPD, why black henna is risky, how to do a patch test, what research says about cancer and pregnancy, and safer ways to colour hair**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Most permanent hair dyes contain para-phenylenediamine (PPD), a dye chemical that is a common cause of contact allergy.** **A reaction can start hours to 2 days after dyeing: itching, burning, redness, swelling of the scalp, face, eyelids and ears, blisters or oozing, and in severe cases breathing trouble.** **Allergy can develop even after years of safe use, and \"black henna\" tattoos or \"black\" mehendi often contain PPD and can cause a sensitisation that later makes hair dye dangerous.** **Do a patch test 48 hours before every dyeing, even if you have used the same dye before.** **Never use hair dye on eyebrows or eyelashes, and avoid dyeing if the scalp has cuts, sores or a rash.** **Ammonia-free does not mean PPD-free.** **Studies of ordinary personal hair dye use have not shown a clear cancer risk, while long-term occupational exposure in hairdressers is regarded as probably carcinogenic.** **In pregnancy, evidence of harm is limited, and many doctors suggest waiting until after the first trimester or using gentler options.** **Swelling of the face or throat, breathing trouble, or a severe blistering rash needs an emergency visit.**"
+      },
+      {
+        "type": "heading",
+        "text": "Types of Hair Colour"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "How it works",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Permanent dye",
+            "Opens the hair shaft with ammonia or similar agents, and colour forms inside",
+            "Most likely to contain PPD. Lasts until hair grows out"
+          ],
+          [
+            "Demi-permanent",
+            "Gentler, no ammonia, fades over weeks",
+            "May still contain PPD-like chemicals"
+          ],
+          [
+            "Semi-permanent",
+            "Coats the hair, washes out in a few weeks",
+            "Fewer allergy problems, but still patch test"
+          ],
+          [
+            "Pure henna (mehendi) and indigo",
+            "Plant-based, colour stays on the hair",
+            "Reddish-orange. Pure forms are safer, but check the pack"
+          ],
+          [
+            "\"Black henna\" or \"black mehendi\"",
+            "Often contains PPD added to darken the colour",
+            "High risk of severe allergy. Avoid"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs of an Allergic Reaction"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Itching and burning of the scalp,** hairline, ears or neck",
+          "**Redness, swelling and blisters,** possibly with oozing and crusting",
+          "**Swollen eyelids and face,** which can close the eyes",
+          "**A rash that spreads** beyond the scalp",
+          "**Rare severe reaction:** breathing difficulty, throat swelling or dizziness, which is an emergency",
+          "**Reactions are often delayed** by 24 to 72 hours"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Do a Patch Test"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Wash the skin behind the ear or inside the elbow** and dry it",
+          "**Mix a small amount of the dye** exactly as for dyeing, using the same brand and shade",
+          "**Apply a small dab** on the skin and let it dry. Do not cover it",
+          "**Leave it for 48 hours** without washing that spot",
+          "**Check for itching, redness, swelling or burning.** If you have any reaction, wash it off and do not use that dye",
+          "**Repeat before every dyeing,** because allergy can appear later. Do not rely on a test done months ago"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What About Cancer?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Past worries linked hair dye to cancer. Large reviews of **personal use of hair colour** have not shown a clear, consistent increase in cancer risk. **Hairdressers and barbers,** who have long and heavy exposure over decades, have been shown to have a higher risk of bladder cancer, and the occupation is classed as **probably carcinogenic**. Occasional home use is not thought to carry the same risk. Research continues, so using the dye less often, using gloves and good ventilation, and rinsing well are sensible."
+      },
+      {
+        "type": "heading",
+        "text": "Hair Dye in Pregnancy and Breastfeeding"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Evidence of harm is limited,** and small amounts absorbed through the scalp are low",
+          "**Many doctors suggest waiting until after the first trimester,** when the baby's organs have formed",
+          "**Choose gentler options:** semi-permanent colour, pure henna, or highlights that do not touch the scalp",
+          "**Use gloves, good ventilation,** and keep the dye on for the shortest time",
+          "**Patch test** as usual. Skin can become more sensitive in pregnancy",
+          "**Breastfeeding:** dye used on hair is not thought to reach milk in meaningful amounts. Ask your doctor if unsure"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safer Ways to Colour Hair"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tip",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Read the ingredient list. Look for PPD, PTD, resorcinol and ammonia",
+            "Know what you are using, and avoid them if you have reacted before"
+          ],
+          [
+            "Do not leave the dye on longer than directed",
+            "Longer time does not mean better colour, and raises risk of irritation"
+          ],
+          [
+            "Wear gloves, and do not touch your eyes",
+            "Prevents hand rash and eye injury"
+          ],
+          [
+            "Rinse thoroughly with plenty of water",
+            "Removes leftover dye from the scalp"
+          ],
+          [
+            "Do not dye eyebrows and eyelashes with hair dye",
+            "Can cause serious eye damage"
+          ],
+          [
+            "Go longer between dyeing sessions",
+            "Fewer exposures, less damage. Use root touch-up"
+          ],
+          [
+            "Never mix products from different brands",
+            "Can cause unexpected chemical reactions"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"I have used this dye for years, so I cannot be allergic.\"",
+            "Allergy can develop at any time. Patch test every time"
+          ],
+          [
+            "\"Ammonia-free dye is allergy-free.\"",
+            "It may still contain PPD"
+          ],
+          [
+            "\"Black henna is natural and safe.\"",
+            "It often contains PPD and can cause serious reactions"
+          ],
+          [
+            "\"Hair dye definitely causes cancer.\"",
+            "Ordinary personal use has not shown a clear risk, but hairdressers have higher exposure"
+          ],
+          [
+            "\"Herbal dyes are always safe.\"",
+            "Some \"herbal\" dyes contain hidden PPD. Check the label"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You pass the patch test and want to continue colouring",
+            "Follow the tips above and keep the gaps between sessions long"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Itching or rash on the scalp after dyeing, or a reaction to black henna in the past, or you are pregnant",
+            "See a doctor or skin specialist. Do not use that dye again"
+          ],
+          [
+            "🔴 Urgent",
+            "Swollen face or eyes, throat tightness, breathing trouble, blistering or oozing rash, or dizziness",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you decide whether a scalp rash is an allergy and what to avoid, and a skin specialist can confirm it with patch tests. (See our guides on hair fall, dandruff and skin allergies.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (published reviews of para-phenylenediamine (PPD) allergy and hair dye contact dermatitis, IARC monograph evaluation of hair colourants and hairdresser occupation, reports on black henna tattoo sensitisation). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Scalp rash or burning after hair dye? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Safed baal ab jaldi aate hain, aur kai log har kuch hafton mein baal rangte hain. Zyadatar log bina dikkat ke hair dye istemal karte hain, lekin kuch ko **scalp mein jalan, chehre par sujan ya tez rash** ho jata hai. Doosre **cancer ya garbhavastha** ke baare mein chinta karte hain. Yeh guide batata hai **hair dye mein kya hota hai, PPD allergy, black henna kyun jokhim bhari hai, patch test kaise karein, cancer aur garbhavastha par research kya kehti hai, aur baal rangne ke behtar tareeke**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zyadatar permanent hair dye mein para-phenylenediamine (PPD) hota hai, ek dye rasayan jo contact allergy ka aam kaaran hai.** **Reaction dye karne ke kuch ghanton se 2 din baad shuru ho sakta hai: khujli, jalan, laali, scalp, chehre, palkon aur kaanon par sujan, chhale ya riste hue ghav, aur gambhir sthiti mein saans ki takleef.** **Allergy saalon tak surakshit istemal ke baad bhi ho sakti hai, aur \"black henna\" tattoo ya \"kali\" mehendi mein aksar PPD hota hai aur isse aisi sensitisation ho sakti hai jo baad mein hair dye ko khatarnak bana deti hai.** **Har baar dye karne se 48 ghante pehle patch test karein, chahe aapne wahi dye pehle use kiya ho.** **Hair dye bhaunhon ya palkon par kabhi na lagayein, aur scalp par kati skin, ghav ya rash ho to dye na karein.** **Ammonia-free ka matlab PPD-free nahi hai.** **Aam vyaktigat hair dye istemal ke studies mein cancer ka saaf khatra nahi mila, jabki hairdressers mein lambe samay ka vyavsayik sampark sambhavit roop se carcinogenic mana jata hai.** **Garbhavastha mein nuksaan ke saboot seemit hain, aur kai doctor pehli timahi ke baad tak intezaar karne ya halke vikalp lene ki salah dete hain.** **Chehre ya gale mein sujan, saans ki takleef, ya gambhir chhale wale rash par emergency mein dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Hair Colour Ke Prakar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Kaise kaam karta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Permanent dye",
+            "Ammonia ya aise tatvon se baal ki parat kholta hai aur rang andar banta hai",
+            "Sabse zyada PPD ki sambhavna. Baal badhne tak chalta hai"
+          ],
+          [
+            "Demi-permanent",
+            "Halka, ammonia nahi, hafton mein halka hota hai",
+            "Phir bhi PPD jaise rasayan ho sakte hain"
+          ],
+          [
+            "Semi-permanent",
+            "Baal par parat chadhata hai, kuch hafton mein dhul jata hai",
+            "Allergy ki dikkat kam, lekin phir bhi patch test karein"
+          ],
+          [
+            "Shuddh henna (mehendi) aur indigo",
+            "Paudhon wale, rang baal par rehta hai",
+            "Laal-narangi. Shuddh roop zyada surakshit, lekin pack dekhein"
+          ],
+          [
+            "\"Black henna\" ya \"kali mehendi\"",
+            "Aksar rang gehra karne ke liye PPD milaya jata hai",
+            "Gambhir allergy ka bada khatra. Na lagayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Allergic Reaction Ke Sanket"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Scalp, hairline, kaan ya gardan mein khujli aur jalan**",
+          "**Laali, sujan aur chhale,** shayad riste hue ghav aur pappadi ke saath",
+          "**Palkon aur chehre par sujan,** jisse aankhein band ho sakti hain",
+          "**Rash jo scalp se aage faile**",
+          "**Durlabh gambhir reaction:** saans lene mein dikkat, gale mein sujan ya chakkar, jo emergency hai",
+          "**Reaction aksar 24 se 72 ghante der se hota hai**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Patch Test Kaise Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Kaan ke peeche ya kohni ke andar ki skin dho** kar sukha lein",
+          "**Thodi si dye bilkul waise milayein** jaise dye karne ke liye, wahi brand aur shade",
+          "**Ek chhota dhabba lagayein** aur sukhne dein. Dhakein nahi",
+          "**48 ghante chhod dein** aur us jagah ko na dhoyein",
+          "**Khujli, laali, sujan ya jalan dekhein.** Koi reaction ho to dho dein aur wo dye istemal na karein",
+          "**Har baar dye se pehle dohrayein,** kyunki allergy baad mein bhi ho sakti hai. Mahino pehle ke test par nirbhar na rahein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cancer Ke Baare Mein Kya?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pehle ki chinta ne hair dye ko cancer se joda tha. **Vyaktigat hair colour ke istemal** ke bade reviews mein cancer ke khatre mein saaf, lagataar badhotri nahi dikhi. **Hairdressers aur napit,** jinka kai dashkon tak lamba aur zyada sampark hota hai, unme bladder cancer ka khatra zyada paya gaya hai, aur is vyavsay ko **sambhavit roop se carcinogenic** mana jata hai. Kabhi kabhar ghar par istemal ko wahi khatra nahi mana jata. Anusandhan jaari hai, isliye kam baar dye karna, dastane aur hawadaar jagah ka istemal, aur achhe se dhona samajhdari hai."
+      },
+      {
+        "type": "heading",
+        "text": "Garbhavastha Aur Stanpan Mein Hair Dye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nuksaan ke saboot seemit hain,** aur scalp se avshoshit chhoti matra kam hoti hai",
+          "**Kai doctor pehli timahi ke baad tak intezaar ki salah dete hain,** jab bachche ke ang ban chuke hote hain",
+          "**Halke vikalp chunein:** semi-permanent rang, shuddh henna, ya aise highlights jo scalp ko na chhuein",
+          "**Dastane pehnein, hawadaar jagah rakhein,** aur dye ko kam se kam samay ke liye lagayein",
+          "**Hamesha ki tarah patch test karein.** Garbhavastha mein skin zyada sensitive ho sakti hai",
+          "**Stanpan:** baalon par lagi dye ke doodh mein mahatvapurn matra mein jaane ki sambhavna nahi maani jati. Shak ho to doctor se poochhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Baal Rangne Ke Surakshit Tareeke"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tip",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Ingredient list padhein. PPD, PTD, resorcinol aur ammonia dekhein",
+            "Jaanein ki aap kya lagate hain, aur pehle reaction hua ho to bachein"
+          ],
+          [
+            "Dye ko batayi gayi avadhi se zyada na rakhein",
+            "Zyada samay se rang behtar nahi hota, aur jalan ka khatra badhta hai"
+          ],
+          [
+            "Dastane pehnein aur aankhon ko na chhuein",
+            "Haath ke rash aur aankh ki chot se bachav"
+          ],
+          [
+            "Bahut saare paani se achhe se dhoyein",
+            "Scalp se bachi hui dye hat jati hai"
+          ],
+          [
+            "Bhaunhon aur palkon par hair dye na lagayein",
+            "Aankh ko gambhir nuksaan ho sakta hai"
+          ],
+          [
+            "Dye ke beech zyada antar rakhein",
+            "Kam sampark, kam nuksaan. Jad par touch-up karein"
+          ],
+          [
+            "Alag brand ke products kabhi na milayein",
+            "Anjaan rasayanik pratikriya ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Maine saalon se yeh dye lagayi hai, mujhe allergy nahi ho sakti.\"",
+            "Allergy kisi bhi samay ho sakti hai. Har baar patch test karein"
+          ],
+          [
+            "\"Ammonia-free dye allergy-free hoti hai.\"",
+            "Usmein phir bhi PPD ho sakta hai"
+          ],
+          [
+            "\"Black henna prakritik aur surakshit hai.\"",
+            "Usmein aksar PPD hota hai aur gambhir reaction ho sakte hain"
+          ],
+          [
+            "\"Hair dye se pakka cancer hota hai.\"",
+            "Aam vyaktigat istemal mein saaf khatra nahi dikha, lekin hairdressers ka sampark zyada hota hai"
+          ],
+          [
+            "\"Herbal dye hamesha surakshit hoti hai.\"",
+            "Kuch \"herbal\" dye mein chhupa PPD hota hai. Label dekhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap patch test mein pass hote hain aur rangna jaari rakhna chahte hain",
+            "Upar ke tips maanein aur sessions ke beech antar lamba rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Dye ke baad scalp mein khujli ya rash, pehle black henna se reaction, ya garbhavastha",
+            "Doctor ya skin specialist se milein. Wo dye dobara na lagayein"
+          ],
+          [
+            "🔴 Turant",
+            "Chehre ya aankhon par sujan, gale mein kasav, saans ki takleef, chhale ya riste hue rash, ya chakkar",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** tay karne mein madad kar sakti hai ki scalp ka rash allergy hai ya nahi aur kya na lagayein, aur skin specialist patch test se ise pakka kar sakte hain. (Hamare baal jhadna, dandruff aur skin allergy ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (published reviews of para-phenylenediamine (PPD) allergy and hair dye contact dermatitis, IARC monograph evaluation of hair colourants and hairdresser occupation, reports on black henna tattoo sensitisation) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Hair dye ke baad scalp mein rash ya jalan? Doctor se online consult karein."
+      }
+    ]
   }
 ];

@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 104 ready daily tips
+# ProMedicoz WhatsApp Channel — 109 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -358,7 +358,22 @@ https://www.promedicoz.in/blog/green-tea-benefits-weight-loss-side-effects-iron-
 Day 104
 ✅ Vasectomy (purush nasbandi) ke baare mein sab kuch: procedure, recovery, semen test aur myths:
 https://www.promedicoz.in/blog/vasectomy-no-scalpel-nsv-procedure-recovery-success-reversal-myths-india-guide?utm_source=whatsapp&utm_medium=channel
+Day 105
+🌾 Ragi, jowar, bajra: kya sach mein sugar aur iron ke liye behtar? Fayde, thyroid ka myth aur kaise khayein:
+https://www.promedicoz.in/blog/millets-ragi-jowar-bajra-benefits-sugar-iron-calcium-how-to-eat-guide?utm_source=whatsapp&utm_medium=channel
+Day 106
+🧄 Lehsun se BP aur cholesterol kam hota hai? Kachcha vs supplement, side effects aur bleeding ki savdhani:
+https://www.promedicoz.in/blog/garlic-lehsun-benefits-blood-pressure-cholesterol-side-effects-raw-vs-supplement-guide?utm_source=whatsapp&utm_medium=channel
+Day 107
+🌱 Methi dana se sugar kam hoti hai? Fayde, side effects aur garbhavastha mein savdhani:
+https://www.promedicoz.in/blog/fenugreek-methi-seeds-benefits-blood-sugar-side-effects-pregnancy-breastfeeding-guide?utm_source=whatsapp&utm_medium=channel
+Day 108
+🥤 Cold drink aur diet soda kitne nuksaandayak? Cheeni, daant, diabetes aur behtar vikalp:
+https://www.promedicoz.in/blog/cold-drinks-soda-cola-diet-soda-health-risks-sugar-teeth-healthier-alternatives-guide?utm_source=whatsapp&utm_medium=channel
+Day 109
+🎨 Hair dye surakshit hai? PPD allergy, black henna ka khatra aur patch test kaise karein:
+https://www.promedicoz.in/blog/hair-dye-safety-ppd-allergy-black-henna-patch-test-pregnancy-safer-options-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 104: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 109: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

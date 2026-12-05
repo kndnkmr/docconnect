@@ -519,4 +519,9 @@ export const titlesHi = {
   "lactose-intolerance-symptoms-test-curd-paneer-calcium-alternatives-india-guide": "Lactose Intolerance: Lakshan, Jaanch, Kaun Sa Dairy Kha Sakte Hain Aur Calcium Ke Vikalp",
   "green-tea-benefits-weight-loss-side-effects-iron-caffeine-how-many-cups-guide": "Green Tea: Kya Wajan Ghatane Mein Madad Karti Hai? Fayde, Caffeine, Side Effects Aur Din Mein Kitne Cup",
   "vasectomy-no-scalpel-nsv-procedure-recovery-success-reversal-myths-india-guide": "Vasectomy (Purush Nasbandi): No-Scalpel Procedure, Recovery, Success Rate, Reversal Aur Myths",
+  "millets-ragi-jowar-bajra-benefits-sugar-iron-calcium-how-to-eat-guide": "Millets (Ragi, Jowar, Bajra): Sugar, Iron Aur Calcium Ke Fayde, Thyroid Ka Myth Aur Kaise Khayein",
+  "garlic-lehsun-benefits-blood-pressure-cholesterol-side-effects-raw-vs-supplement-guide": "Lehsun (Garlic): Kya BP Aur Cholesterol Kam Karta Hai? Kachcha Vs Supplement, Side Effects Aur Savdhaniyan",
+  "fenugreek-methi-seeds-benefits-blood-sugar-side-effects-pregnancy-breastfeeding-guide": "Methi Dana (Fenugreek Seeds): Blood Sugar Ke Fayde, Side Effects, Garbhavastha Aur Stanpan Mein Suraksha",
+  "cold-drinks-soda-cola-diet-soda-health-risks-sugar-teeth-healthier-alternatives-guide": "Cold Drinks, Soda Aur Diet Soda: Cheeni, Daant, Wajan Aur Diabetes Ke Khatre, Aur Behtar Vikalp",
+  "hair-dye-safety-ppd-allergy-black-henna-patch-test-pregnancy-safer-options-guide": "Hair Dye Ki Suraksha: PPD Allergy, Black Henna, Patch Test, Garbhavastha Aur Behtar Vikalp",
 };
