@@ -77762,5 +77762,2336 @@ export const articles = [
         "text": "Baal, skin ya jodon ki samasya? Asli kaaran ke liye doctor se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "swine-flu-h1n1-symptoms-category-a-b-c-oseltamivir-home-care-india-guide",
+    "title": "Swine Flu (H1N1): Symptoms, Category A, B and C, When Oseltamivir Is Used and Home Care",
+    "description": "H1N1 swine flu in India: symptoms, how it differs from a cold, the MoHFW Category A, B and C system, who needs oseltamivir, home care, prevention and warning signs.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🤧",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Every monsoon and winter, cases of **swine flu (H1N1)** rise and families worry: **is this just a viral fever or H1N1, do I need a test, and who needs the antiviral medicine?** H1N1 is now a regular seasonal flu virus. Most people recover at home, but some groups can become seriously ill. This guide explains **symptoms, the Health Ministry's A, B and C categories, who needs medicine, home care, prevention and warning signs**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**H1N1 flu causes fever, cough, sore throat, body ache, headache and tiredness, and sometimes vomiting or loose stools.** **It is spread by droplets from coughs and sneezes.** **Under India's Health Ministry guidelines, patients are sorted into Category A (mild), B (higher risk or more severe) and C (severe).** **Category A usually needs no test and no antiviral:** rest, fluids, paracetamol for fever, and staying home. **Category B (people with high fever and severe sore throat, or those at higher risk such as pregnant women, older adults, young children, and people with diabetes, heart, lung, kidney or liver disease or weak immunity) is usually given oseltamivir on a doctor's advice without waiting for a test.** **Category C (breathlessness, chest pain, drowsiness, bluish lips, low blood pressure, or blood in the sputum) needs immediate hospital care.** **Oseltamivir works best when started early, ideally within 48 hours, and is taken only on prescription.** **Do not use antibiotics on your own,** as they do not work against flu. **Fast breathing, chest pain, confusion, bluish lips, or a fever that comes back after improving needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "Flu or Common Cold?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Common cold",
+          "H1N1 or other flu"
+        ],
+        "rows": [
+          [
+            "Onset",
+            "Slow, over a day or two",
+            "Sudden"
+          ],
+          [
+            "Fever",
+            "Mild or none",
+            "Often high, with chills"
+          ],
+          [
+            "Body ache and tiredness",
+            "Mild",
+            "Strong, can last days"
+          ],
+          [
+            "Nose symptoms",
+            "Runny or blocked nose, sneezing",
+            "May be present, cough and sore throat more"
+          ],
+          [
+            "Recovery",
+            "About a week",
+            "3 to 7 days for fever, cough and tiredness can last 2 weeks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Ministry of Health Categories"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "Who",
+          "What is advised"
+        ],
+        "rows": [
+          [
+            "A",
+            "Mild fever, cough or sore throat, with or without body ache, headache, loose stools or vomiting",
+            "No test or antiviral. Home care, monitoring and isolation"
+          ],
+          [
+            "B",
+            "Category A plus high fever and severe sore throat, or Category A in a high-risk person",
+            "Doctor review. Oseltamivir is usually started without a test. Home isolation"
+          ],
+          [
+            "C",
+            "Breathlessness, chest pain, drowsiness, low blood pressure, blood in sputum, bluish skin, or worsening of a chronic illness",
+            "Immediate hospital admission, test and oseltamivir"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is at Higher Risk?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pregnant women**",
+          "**Children under 5 and adults over 65**",
+          "**People with asthma, COPD, heart, kidney or liver disease, or nerve and muscle disorders**",
+          "**People with diabetes or obesity**",
+          "**People with weak immunity,** such as those with HIV, cancer, or on long-term steroids"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Home Care for Mild Flu"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Rest at home** and stay away from work, school and crowds until you have had no fever for at least a day without medicine",
+          "**Drink plenty of fluids:** water, ORS, soup, nimbu pani and coconut water",
+          "**Use paracetamol for fever and body ache** as advised. Do not give aspirin to children or teenagers",
+          "**Cover your cough and sneeze** with a tissue or elbow, and wash hands often",
+          "**Wear a mask around others,** especially elderly or high-risk family members",
+          "**Check yourself twice a day** for breathing trouble, chest pain, drowsiness or a fever that returns"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "About Oseltamivir (Tamiflu)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**It is an antiviral** that can shorten illness and lower the risk of complications, mostly when started early",
+          "**It is given on a doctor's prescription,** and the dose depends on age, weight and kidney function",
+          "**It can cause nausea and vomiting.** Taking it with food may help",
+          "**Do not use leftover tablets** or take it \"just in case\"",
+          "**Finish the full course** as prescribed"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Prevention"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Annual flu vaccine** is advised for high-risk groups and many adults. Ask your doctor. It is updated every year",
+          "**Wash hands** and avoid touching your face",
+          "**Avoid crowded places** during an outbreak and keep sick family members in a separate room",
+          "**Open windows** for fresh air indoors",
+          "**Stay home when you are sick** to protect others"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"You get swine flu from eating pork.\"",
+            "No. It spreads from person to person by droplets"
+          ],
+          [
+            "\"Everyone with fever needs an H1N1 test.\"",
+            "No. Category A patients usually need no test"
+          ],
+          [
+            "\"Antibiotics cure flu.\"",
+            "They do not. Flu is a virus"
+          ],
+          [
+            "\"Giloy, kadha or home remedies prevent H1N1.\"",
+            "No proof. Vaccination and hygiene are the proven methods"
+          ],
+          [
+            "\"Oseltamivir is needed by everyone.\"",
+            "Only some patients need it, decided by a doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Home care",
+            "Mild fever, cough, sore throat and body ache, and no high-risk factors",
+            "Rest, fluids, paracetamol and isolation. Watch for warning signs"
+          ],
+          [
+            "🟡 Book a consultation",
+            "High fever, severe sore throat, pregnancy, age under 5 or over 65, diabetes, heart, lung or kidney disease, or weak immunity",
+            "See a doctor the same day. Early medicine helps"
+          ],
+          [
+            "🔴 Urgent",
+            "Fast or difficult breathing, chest pain, bluish lips, confusion, drowsiness, fainting, or a fever returning after improving",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help sort your symptoms into the right category, check whether you are high risk, and decide whether you need a test or medicine. (See our guides on viral fever, cough and fever in children.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NCDC (MoHFW, India) seasonal influenza categorisation and clinical management guidelines, WHO and CDC influenza antiviral guidance). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Fever, cough and body ache? Consult a doctor online to know the right next step."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Har barsaat aur sardi mein **swine flu (H1N1)** ke case badhte hain aur parivar chinta karte hain: **kya yeh sirf viral bukhar hai ya H1N1, kya test chahiye, aur kise antiviral dawa chahiye?** H1N1 ab ek aam mausami flu virus hai. Zyadatar log ghar par theek ho jate hain, lekin kuch samuh gambhir beemar ho sakte hain. Yeh guide batata hai **lakshan, Swasthya Mantralaya ki A, B aur C categories, kise dawa chahiye, ghar ki dekhbhal, bachav aur chetavani ke sanket**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**H1N1 flu mein bukhar, khansi, gale mein kharash, badan dard, sar dard aur thakaan hoti hai, kabhi kabhi ulti ya patle dast bhi.** **Yeh khansi aur chheenk ki boondon se phailta hai.** **India ke Swasthya Mantralaya ke dishanirdeshon mein marij Category A (halka), B (zyada khatra ya zyada gambhir) aur C (gambhir) mein baante jate hain.** **Category A mein aam taur par test aur antiviral ki zaroorat nahi:** aaram, taral, bukhar ke liye paracetamol aur ghar par rehna. **Category B (tez bukhar aur gale mein tez dard wale, ya zyada khatre wale jaise garbhavati, buzurg, chhote bachche, aur diabetes, dil, phephde, kidney ya liver ki bimari ya kamzor immunity wale) ko aam taur par doctor ki salah se test ka intezaar kiye bina oseltamivir di jati hai.** **Category C (saans phoolna, seene mein dard, behoshi jaisi neend, neele hont, kam BP, ya balgam mein khoon) mein turant aspataal ki zaroorat hai.** **Oseltamivir jaldi shuru karne par behtar kaam karti hai, aam taur par 48 ghante ke andar, aur sirf prescription par li jati hai.** **Khud se antibiotic na lein,** kyunki woh flu par kaam nahi karte. **Tez saans, seene mein dard, bhram, neele hont, ya bukhar ke sudharne ke baad dobara aana ho to turant ilaaj lein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Flu Ya Aam Sardi?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aam sardi",
+          "H1N1 ya doosra flu"
+        ],
+        "rows": [
+          [
+            "Shuruaat",
+            "Dheere, ek-do din mein",
+            "Achanak"
+          ],
+          [
+            "Bukhar",
+            "Halka ya nahi",
+            "Aksar tez, kapkapi ke saath"
+          ],
+          [
+            "Badan dard aur thakaan",
+            "Halka",
+            "Tez, kai din tak"
+          ],
+          [
+            "Naak ke lakshan",
+            "Naak behna ya band, chheenk",
+            "Ho sakte hain, khansi aur gale ka dard zyada"
+          ],
+          [
+            "Theek hona",
+            "Lagbhag ek hafta",
+            "Bukhar 3 se 7 din, khansi aur thakaan 2 hafte tak"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Swasthya Mantralaya Ki Categories"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "Kaun",
+          "Kya salah di jati hai"
+        ],
+        "rows": [
+          [
+            "A",
+            "Halka bukhar, khansi ya gale ka dard, badan dard, sar dard, patle dast ya ulti ke saath ya bina",
+            "Test ya antiviral nahi. Ghar ki dekhbhal, nigrani aur alag rehna"
+          ],
+          [
+            "B",
+            "Category A ke saath tez bukhar aur gale mein tez dard, ya zyada khatre wale vyakti mein Category A",
+            "Doctor ki jaanch. Aam taur par test ke bina oseltamivir shuru. Ghar par alag rehna"
+          ],
+          [
+            "C",
+            "Saans phoolna, seene mein dard, behoshi jaisi neend, kam BP, balgam mein khoon, neeli skin, ya purani bimari bigadna",
+            "Turant aspataal mein bharti, test aur oseltamivir"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zyada Khatre Mein Kaun Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Garbhavati mahilayen**",
+          "**5 saal se chhote bachche aur 65 se upar ke vayask**",
+          "**Asthma, COPD, dil, kidney ya liver ki bimari, ya nason aur mansapeshiyon ki bimari wale**",
+          "**Diabetes ya motapa wale log**",
+          "**Kamzor immunity wale,** jaise HIV, cancer, ya lambe samay se steroid lene wale"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Halke Flu Mein Ghar Par Dekhbhal"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ghar par aaram karein** aur kaam, school aur bheed se tab tak door rahein jab tak bina dawa ke kam se kam ek din bukhar na rahe",
+          "**Zyada taral peeyein:** paani, ORS, soup, nimbu pani aur nariyal paani",
+          "**Bukhar aur badan dard ke liye paracetamol** salah ke anusar lein. Bachchon aur teenager ko aspirin na dein",
+          "**Khansi aur chheenk tissue ya kohni se dhakein,** aur haath baar baar dhoyein",
+          "**Doosron ke paas mask pehnein,** khaaskar buzurg ya zyada khatre wale parivar ke sadasyon ke paas",
+          "**Din mein do baar jaanchein** ki saans mein takleef, seene mein dard, behoshi jaisi neend ya bukhar wapas toh nahi aa raha"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Oseltamivir (Tamiflu) Ke Baare Mein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Yeh ek antiviral hai** jo bimari chhoti kar sakta hai aur jatiltaon ka khatra kam kar sakta hai, zyadatar jaldi shuru karne par",
+          "**Yeh doctor ke parche par di jati hai,** aur dose umra, wajan aur kidney ke kaam par nirbhar karti hai",
+          "**Isse ji machlana aur ulti ho sakti hai.** Khane ke saath lene se madad mil sakti hai",
+          "**Bachi hui goliyan ya \"bas yunhi\" na lein**",
+          "**Poora course** parche ke anusar karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bachav"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Saalana flu ka teeka** zyada khatre wale samuh aur kai vayskon ke liye salah diya jata hai. Doctor se poochhein. Yeh har saal naya hota hai",
+          "**Haath dhoyein** aur chehra chhoone se bachein",
+          "**Outbreak ke samay bheed wali jagah se bachein** aur beemar sadasya ko alag kamre mein rakhein",
+          "**Ghar mein khidki kholkar** taazi hawa aane dein",
+          "**Beemar hone par ghar par rahein** taaki doosre bachein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Swine flu suar ka maas khane se hota hai.\"",
+            "Nahi. Yeh ek vyakti se doosre mein boondon se phailta hai"
+          ],
+          [
+            "\"Har bukhar mein H1N1 test chahiye.\"",
+            "Nahi. Category A marijon ko aam taur par test ki zaroorat nahi"
+          ],
+          [
+            "\"Antibiotic se flu theek hota hai.\"",
+            "Nahi. Flu ek virus hai"
+          ],
+          [
+            "\"Giloy, kadha ya gharelu nuskhe H1N1 rokte hain.\"",
+            "Koi saboot nahi. Teeka aur safai sabit tareeke hain"
+          ],
+          [
+            "\"Oseltamivir sabko chahiye.\"",
+            "Sirf kuch marijon ko, jo doctor tay karte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Ghar par dekhbhal",
+            "Halka bukhar, khansi, gale ka dard aur badan dard, aur koi zyada khatre ka karan nahi",
+            "Aaram, taral, paracetamol aur alag rehna. Chetavani ke sanket dekhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Tez bukhar, gale mein tez dard, garbhavastha, 5 saal se kam ya 65 se upar umra, diabetes, dil, phephde ya kidney ki bimari, ya kamzor immunity",
+            "Usi din doctor se milein. Jaldi dawa se madad milti hai"
+          ],
+          [
+            "🔴 Turant",
+            "Tez ya mushkil saans, seene mein dard, neele hont, bhram, behoshi jaisi neend, behoshi, ya sudharne ke baad bukhar wapas",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** aapke lakshan ko sahi category mein rakhne, zyada khatre ki jaanch karne aur test ya dawa ki zaroorat tay karne mein madad kar sakti hai. (Hamare viral bukhar, khansi aur bachchon ke bukhar ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NCDC (MoHFW, India) seasonal influenza categorisation and clinical management guidelines, WHO and CDC influenza antiviral guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Bukhar, khansi aur badan dard? Sahi agla kadam jaanne ke liye doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "zinc-deficiency-signs-supplement-dose-safety-food-sources-india-guide",
+    "title": "Zinc: Deficiency Signs, Do You Need a Supplement, Safe Limits and Indian Food Sources",
+    "description": "What zinc does, signs of low zinc, who is at risk, zinc for colds and immunity, the safe upper limit, copper loss from too much, and vegetarian Indian food sources.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🧬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Zinc is promoted for **immunity, colds, hair fall, acne, wound healing and taste**. Many multivitamins and \"immunity boosters\" contain it. But **who is actually low in zinc, does a supplement help, and can too much hurt?** This guide explains **what zinc does, signs of deficiency, who is at risk, the safe limit, and good food sources, including for vegetarians**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zinc is an essential mineral for immunity, wound healing, growth, taste and smell, and making proteins and DNA.** **Adults need about 8 to 11 mg a day (US guidance), and most people can get this from dal, pulses, nuts, seeds, whole grains, curd, eggs and meat.** **Signs of low zinc** can include **slow wound healing, frequent infections, diarrhoea, hair thinning, skin rash and loss of taste or smell,** but these are not specific. **People at higher risk** include **those with long-term diarrhoea or gut disease, heavy alcohol use, pregnant and breastfeeding women, older adults with poor intake, strict vegetarians who eat mostly refined foods, and children with repeated diarrhoea.** **Zinc lozenges may shorten a cold slightly if started within the first day,** but evidence is mixed. **Zinc nasal sprays and swabs have been linked with loss of smell and should be avoided.** **Do not exceed 40 mg a day from supplements (many experts use 25 mg as a safer ceiling),** because **too much zinc causes nausea and can lead to copper deficiency and anaemia.** **See a doctor for long-lasting diarrhoea, repeated infections, hair fall that is getting worse, or any loss of smell.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Does Zinc Do?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Immunity:** helps white blood cells fight infection",
+          "**Wound healing and skin:** needed for repair and for healthy skin",
+          "**Growth and development:** important in children, teenagers and pregnancy",
+          "**Taste and smell:** low zinc can dull both",
+          "**Fertility and hormones:** takes part in sperm and hormone production"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs of Low Zinc"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sign",
+          "Notes",
+          "Other possible causes"
+        ],
+        "rows": [
+          [
+            "Slow wound healing",
+            "Cuts and sores take long to heal",
+            "Diabetes, poor circulation"
+          ],
+          [
+            "Frequent infections",
+            "Colds, diarrhoea and skin infections",
+            "Many other causes"
+          ],
+          [
+            "Hair thinning",
+            "Diffuse shedding",
+            "Low iron, thyroid, stress, protein"
+          ],
+          [
+            "Loss of taste or smell",
+            "Food seems bland",
+            "Sinus problems, covid, medicines"
+          ],
+          [
+            "Diarrhoea",
+            "Long-lasting or repeated",
+            "Infections, gut disease"
+          ],
+          [
+            "Rash around the mouth, hands or feet",
+            "Red, scaly patches",
+            "Skin conditions"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is More Likely to Be Low?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**People with gut disease or long-term diarrhoea,** such as coeliac disease or inflammatory bowel disease",
+          "**Heavy alcohol users and people with liver or kidney disease**",
+          "**Pregnant and breastfeeding women,** who need more",
+          "**Vegetarians and vegans eating many refined foods.** Phytates in grains and pulses reduce zinc absorption, and soaking, sprouting or fermenting helps",
+          "**Older adults with a poor appetite**",
+          "**Children with repeated diarrhoea.** Zinc along with ORS is part of government diarrhoea treatment, given as your doctor or health worker advises"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zinc for Colds and Immunity"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Use",
+          "What studies suggest",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Zinc lozenges for a cold",
+            "May shorten a cold by about a day if started within 24 hours. Results vary with the form and dose",
+            "Can cause nausea and a bad taste"
+          ],
+          [
+            "Daily zinc to prevent colds",
+            "Weak evidence",
+            "Not a replacement for a good diet and sleep"
+          ],
+          [
+            "Nasal zinc sprays or swabs",
+            "Linked with loss of smell",
+            "Avoid"
+          ],
+          [
+            "Acne and hair fall",
+            "Little proof unless you are low in zinc",
+            "Check the cause first"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zinc-Rich Indian Foods"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food group",
+          "Examples",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Pulses and legumes",
+            "Chana, rajma, moong, masoor, soybean",
+            "Soak or sprout to improve absorption"
+          ],
+          [
+            "Nuts and seeds",
+            "Cashew, pumpkin seeds, sesame, almonds",
+            "A small handful a day"
+          ],
+          [
+            "Dairy and eggs",
+            "Curd, milk, paneer, eggs",
+            "Good, easy sources"
+          ],
+          [
+            "Whole grains and millets",
+            "Wheat, ragi, bajra, oats",
+            "Ferment (idli, dosa) or soak to help"
+          ],
+          [
+            "Meat and fish",
+            "Chicken, mutton, fish and shellfish",
+            "Well absorbed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Risks of Too Much Zinc"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nausea, vomiting, stomach pain and a metallic taste** with high doses",
+          "**Copper deficiency** with long-term high doses, leading to anaemia, low white cells and nerve problems",
+          "**Lower good cholesterol (HDL)** reported with high intakes",
+          "**Interactions:** zinc can lower the absorption of some antibiotics and iron, and the effect of some medicines. Take them a few hours apart",
+          "**Upper limit:** about 40 mg a day for adults from all sources (US). Some authorities use 25 mg"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Use Zinc Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Start with food:** dal, nuts, seeds, curd, eggs and whole grains",
+          "**Check why you suspect low zinc,** and look at iron, vitamin D, thyroid and protein too",
+          "**Ask about a blood zinc test** if you have risk factors. A normal result does not rule out a mild shortfall",
+          "**Read the label** for elemental zinc in milligrams, and avoid stacking several products with zinc",
+          "**Take it with food** if it upsets your stomach",
+          "**Use supplements for a limited period** unless your doctor advises long-term use"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Zinc tablets prevent every infection.\"",
+            "They do not. Benefit is clearest only if you are low in zinc"
+          ],
+          [
+            "\"More zinc means stronger immunity.\"",
+            "Too much can weaken immunity by causing copper deficiency"
+          ],
+          [
+            "\"Zinc cures hair fall and acne.\"",
+            "Not unless the cause is low zinc"
+          ],
+          [
+            "\"Vegetarians always become zinc deficient.\"",
+            "Not always. Pulses, nuts, seeds and dairy give zinc, and soaking helps"
+          ],
+          [
+            "\"Zinc nasal spray is a good cold remedy.\"",
+            "It has been linked with loss of smell"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You eat a varied diet and want to be sure of enough zinc",
+            "Eat pulses, nuts, seeds, curd and whole grains"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Long-lasting diarrhoea, repeated infections, worsening hair fall, slow wound healing, a plan for high-dose zinc, or pregnancy",
+            "Get advice and tests"
+          ],
+          [
+            "🔴 Urgent",
+            "Sudden loss of smell after a nasal zinc product, severe vomiting after a large zinc dose, or dehydration from diarrhoea",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your diet, symptoms and medicines, and decide whether tests or a supplement are needed. (See our guides on hair fall, immunity and vitamins.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (US NIH Office of Dietary Supplements zinc fact sheets (consumer and health professional), US National Academies dietary reference intakes for zinc, EFSA tolerable upper intake level for zinc, published meta-analyses of zinc lozenges and the common cold). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure if you need zinc or other supplements? Ask a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Zinc ko **immunity, sardi, baal jhadna, muhanse, ghav bharne aur swaad** ke liye badhava diya jata hai. Kai multivitamin aur \"immunity booster\" mein yeh hota hai. Lekin **kise sach mein zinc ki kami hai, kya supplement madad karta hai, aur kya zyada nuksaan kar sakta hai?** Yeh guide batata hai **zinc kya karta hai, kami ke lakshan, kise khatra hai, surakshit seema, aur achhe khane ke sources, shakahari ke liye bhi**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zinc ek zaroori mineral hai jo immunity, ghav bharne, vikas, swaad aur gandh, aur protein aur DNA banane ke liye zaroori hai.** **Vayskon ko lagbhag 8 se 11 mg roz chahiye (US guidance), aur zyadatar log ise dal, dalhan, meve, beej, saabut anaaj, dahi, ande aur maas se pa lete hain.** **Zinc ki kami ke lakshan** mein **ghav der se bharna, baar baar infection, dast, baal patle hona, skin rash aur swaad ya gandh jana** ho sakte hain, lekin yeh khaas nahi hain. **Zyada khatre mein** **lambe samay ke dast ya aant ki bimari wale, zyada sharab pine wale, garbhavati aur stanpan karane wali mahilayen, kam khane wale buzurg, refined khana zyada khane wale shakahari, aur baar baar dast wale bachche** aate hain. **Zinc lozenge pehle din shuru karne par sardi thodi chhoti kar sakte hain,** lekin saboot mile-jule hain. **Zinc naak spray ya swab ko gandh jaane se joda gaya hai, isse bachein.** **Supplement se roz 40 mg se zyada na lein (kai visheshagya 25 mg ko zyada surakshit seema maante hain),** kyunki **zyada zinc se ji machlana hota hai aur copper ki kami aur anaemia ho sakta hai.** **Lambe dast, baar baar infection, badhta baal jhadna, ya gandh jane par doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Zinc Kya Karta Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Immunity:** safed koshikaon ko infection se ladne mein madad",
+          "**Ghav bharna aur skin:** marammat aur swasth skin ke liye zaroori",
+          "**Vikas:** bachchon, teenager aur garbhavastha mein zaroori",
+          "**Swaad aur gandh:** kami se dono kam ho sakte hain",
+          "**Fertility aur hormone:** sperm aur hormone banane mein bhagidari"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zinc Ki Kami Ke Lakshan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshan",
+          "Dhyan rakhein",
+          "Doosre sambhav kaaran"
+        ],
+        "rows": [
+          [
+            "Ghav der se bharna",
+            "Chot aur ghav bharne mein der",
+            "Diabetes, kharab sanchalan"
+          ],
+          [
+            "Baar baar infection",
+            "Sardi, dast aur skin infection",
+            "Kai doosre kaaran"
+          ],
+          [
+            "Baal patle hona",
+            "Faila hua jhadna",
+            "Kam iron, thyroid, tanav, protein"
+          ],
+          [
+            "Swaad ya gandh jana",
+            "Khana feeka lagna",
+            "Sinus, covid, dawaen"
+          ],
+          [
+            "Dast",
+            "Lambe ya baar baar",
+            "Infection, aant ki bimari"
+          ],
+          [
+            "Munh, haath ya pair ke aaspaas rash",
+            "Laal, pappadi wale dhabbe",
+            "Skin ki bimariyan"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Kami Hone Ki Zyada Sambhavna Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aant ki bimari ya lambe dast wale,** jaise coeliac ya inflammatory bowel disease",
+          "**Zyada sharab pine wale aur liver ya kidney ki bimari wale**",
+          "**Garbhavati aur stanpan karane wali mahilayen,** jinhe zyada chahiye",
+          "**Refined khana zyada khane wale shakahari aur vegan.** Anaaj aur dalon ke phytates zinc ka avshoshan ghatate hain, aur bhigona, ankurit karna ya khamir uthana madad karta hai",
+          "**Bhookh kam wale buzurg**",
+          "**Baar baar dast wale bachche.** ORS ke saath zinc sarkari dast ke ilaaj ka hissa hai, jo doctor ya swasthya karmi ki salah se diya jata hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sardi Aur Immunity Ke Liye Zinc"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Upyog",
+          "Studies kya batati hain",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Sardi mein zinc lozenge",
+            "24 ghante ke andar shuru karne par sardi lagbhag ek din chhoti ho sakti hai. Nateeje roop aur dose se badalte hain",
+            "Ji machlana aur kharab swaad ho sakta hai"
+          ],
+          [
+            "Sardi se bachav ke liye roz zinc",
+            "Kamzor saboot",
+            "Achhi diet aur neend ki jagah nahi"
+          ],
+          [
+            "Zinc naak spray ya swab",
+            "Gandh jane se jude",
+            "Na lein"
+          ],
+          [
+            "Muhanse aur baal jhadna",
+            "Jab tak zinc ki kami na ho, kam saboot",
+            "Pehle kaaran dekhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zinc Wale Bharatiya Khane"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khane ka varg",
+          "Udaharan",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Dalein aur dalhan",
+            "Chana, rajma, moong, masoor, soybean",
+            "Avshoshan ke liye bhigoyein ya ankurit karein"
+          ],
+          [
+            "Meve aur beej",
+            "Kaju, kaddu ke beej, til, badam",
+            "Roz thodi si mutthi"
+          ],
+          [
+            "Dairy aur ande",
+            "Dahi, doodh, paneer, ande",
+            "Achhe, aasan source"
+          ],
+          [
+            "Saabut anaaj aur millet",
+            "Gehu, ragi, bajra, oats",
+            "Khamir uthana (idli, dosa) ya bhigona madad karta hai"
+          ],
+          [
+            "Maas aur machhli",
+            "Chicken, mutton, machhli aur shellfish",
+            "Achhe se avshoshit hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zyada Zinc Ke Khatre"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ji machlana, ulti, pet dard aur munh mein dhaatu ka swaad** zyada dose se",
+          "**Copper ki kami** lambe samay tak zyada dose se, jisse anaemia, kam safed koshikayen aur nason ki samasya ho sakti hai",
+          "**Achha cholesterol (HDL) kam** hone ki report zyada matra par",
+          "**Dawaon se takraav:** zinc kuch antibiotic aur iron ka avshoshan ghata sakta hai. Kuch ghante ka antar rakhein",
+          "**Upper limit:** vayskon ke liye sabhi sources se lagbhag 40 mg roz (US). Kuch sansthayen 25 mg maanti hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zinc Surakshit Tareeke Se Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Khane se shuru karein:** dal, meve, beej, dahi, ande aur saabut anaaj",
+          "**Dekhein ki aapko zinc ki kami ka shak kyun hai,** aur iron, vitamin D, thyroid aur protein bhi dekhein",
+          "**Khatre ke karak hon to blood zinc test ke baare mein poochhein.** Saamanya result halki kami ko poori tarah nakarta nahi",
+          "**Label par elemental zinc milligram mein dekhein,** aur zinc wale kai products ek saath na lein",
+          "**Pet kharab ho to khane ke saath lein**",
+          "**Supplement seemit avadhi ke liye lein** jab tak doctor lambi avadhi na kahe"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Zinc ki goli har infection se bachati hai.\"",
+            "Nahi. Fayda tabhi saaf hai jab zinc ki kami ho"
+          ],
+          [
+            "\"Zyada zinc matlab majboot immunity.\"",
+            "Zyada zinc copper ki kami karke immunity kamzor kar sakta hai"
+          ],
+          [
+            "\"Zinc se baal jhadna aur muhanse theek hote hain.\"",
+            "Tab tak nahi jab tak kaaran zinc ki kami na ho"
+          ],
+          [
+            "\"Shakahari ko hamesha zinc ki kami hoti hai.\"",
+            "Hamesha nahi. Dal, meve, beej aur dairy zinc dete hain, aur bhigona madad karta hai"
+          ],
+          [
+            "\"Zinc naak spray sardi ka achha ilaaj hai.\"",
+            "Ise gandh jane se joda gaya hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap vividh khana khate hain aur kaafi zinc chahte hain",
+            "Dalein, meve, beej, dahi aur saabut anaaj khayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Lambe dast, baar baar infection, badhta baal jhadna, ghav der se bharna, zyada dose zinc ki yojana, ya garbhavastha",
+            "Salah aur jaanch lein"
+          ],
+          [
+            "🔴 Turant",
+            "Naak zinc product ke baad achanak gandh jana, bade zinc dose ke baad tez ulti, ya dast se paani ki kami",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki diet, lakshan aur dawaen dekh sakti hai, aur tay kar sakti hai ki jaanch ya supplement ki zaroorat hai ya nahi. (Hamare baal jhadna, immunity aur vitamins ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (US NIH Office of Dietary Supplements zinc fact sheets (consumer and health professional), US National Academies dietary reference intakes for zinc, EFSA tolerable upper intake level for zinc, published meta-analyses of zinc lozenges and the common cold) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Zinc ya doosre supplement ki zaroorat pata nahi? Doctor se online poochhein."
+      }
+    ]
+  },
+  {
+    "slug": "amla-benefits-vitamin-c-juice-cholesterol-sugar-side-effects-who-should-avoid-guide",
+    "title": "Amla (Indian Gooseberry): Benefits, Vitamin C, Amla Juice, Cholesterol and Sugar, Side Effects",
+    "description": "Amla benefits explained: vitamin C, effect on cholesterol and blood sugar, hair and skin claims, amla juice versus raw, side effects, and who should be careful.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "7 min",
+    "image": "🍏",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Amla, or Indian gooseberry, is part of many Indian homes: raw, as chutney, murabba, candy, juice, powder and in chyawanprash. It is praised for **immunity, hair, skin, digestion, cholesterol and sugar**. How much of this is backed by evidence, and is it safe for everyone? This guide explains **what amla contains, what studies show, the best ways to eat it, and who should be careful**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Amla is one of the richest food sources of vitamin C and also has fibre and plant compounds called polyphenols.** **Eating a raw amla or a little amla in the diet is a healthy habit.** **A 2023 review of five small trials found amla supplements gave small improvements in cholesterol, blood sugar and inflammation markers,** but **the trials were few and small, and amla does not replace cholesterol or diabetes medicines.** **Evidence for hair growth, immunity against infections and skin glow is limited.** **Amla juice and candy can be high in sugar,** and **on an empty stomach it can worsen acidity in some people.** **Amla can lower blood sugar, so people on diabetes medicines should watch for low sugar.** **Amla may affect blood clotting, so ask your doctor if you take blood thinners or are due for surgery.** **People prone to kidney stones should not take large amounts of vitamin C.** **Severe stomach pain, black stools or unusual bleeding needs a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Does Amla Contain?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Component",
+          "What it does",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Vitamin C",
+            "Antioxidant, helps iron absorption, skin and wound repair",
+            "Much higher per weight than oranges, but amounts vary"
+          ],
+          [
+            "Fibre",
+            "Digestion, steadier blood sugar",
+            "Highest in the whole fruit"
+          ],
+          [
+            "Polyphenols and tannins",
+            "Antioxidant and anti-inflammatory activity",
+            "Give amla its sour, astringent taste"
+          ],
+          [
+            "Small amounts of minerals",
+            "Potassium, calcium and iron in small amounts",
+            "Not a main source"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Cholesterol",
+            "Small drops in LDL and triglycerides in some trials",
+            "Low to moderate. Few, small trials"
+          ],
+          [
+            "Blood sugar",
+            "Small lowering of fasting sugar in some trials",
+            "Low to moderate"
+          ],
+          [
+            "Immunity and colds",
+            "Vitamin C helps if you are low, but does not prevent most colds",
+            "Low"
+          ],
+          [
+            "Hair growth and greying",
+            "Little good human evidence",
+            "Very low"
+          ],
+          [
+            "Skin glow and ageing",
+            "Vitamin C supports skin, limited direct evidence",
+            "Low"
+          ],
+          [
+            "Digestion and acidity",
+            "Mixed. Can help some and trigger others",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Best Ways to Eat Amla"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Form",
+          "Good points",
+          "Watch out for"
+        ],
+        "rows": [
+          [
+            "Raw amla with a pinch of salt",
+            "Most fibre and no added sugar",
+            "Very sour. May bother the teeth and stomach"
+          ],
+          [
+            "Amla chutney or pickle",
+            "Tasty and easy to add to meals",
+            "Oil and salt in pickles"
+          ],
+          [
+            "Amla juice",
+            "Convenient",
+            "Little fibre. Check for added sugar. Dilute and avoid on an empty stomach if you have acidity"
+          ],
+          [
+            "Amla murabba and candy",
+            "Tasty",
+            "Mostly sugar"
+          ],
+          [
+            "Amla powder",
+            "Easy to add to water or curd",
+            "Taste is strong. Quality varies"
+          ],
+          [
+            "Chyawanprash",
+            "Traditional tonic",
+            "Contains sugar. Not a medicine"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Cautions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Acidity and stomach upset,** especially with juice on an empty stomach",
+          "**Low blood sugar** if you take insulin or sulfonylureas and add large amounts of amla",
+          "**Possible effect on clotting:** amla may add to blood thinners. Tell your doctor, and stop high intake before surgery as advised",
+          "**Kidney stones:** high-dose vitamin C can raise oxalate in people prone to stones",
+          "**Loose stools** with large amounts",
+          "**Pregnancy and breastfeeding:** food amounts are fine, but avoid concentrated extracts unless advised"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Is Reasonable?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Eat it as a food:** one raw amla a day, or a spoon of chutney or powder, is a reasonable amount",
+          "**Choose whole amla over juice,** and avoid sweetened versions",
+          "**Take it with food** if you have acidity",
+          "**Do not stop your medicines** for cholesterol, sugar or blood pressure",
+          "**Check your sugar** more often if you are on diabetes medicines and start taking amla daily",
+          "**Avoid amla supplements in high doses** without a doctor's advice"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Amla juice cures diabetes.\"",
+            "It does not. It may slightly lower sugar, but cannot replace treatment"
+          ],
+          [
+            "\"Amla stops hair greying.\"",
+            "There is no good proof"
+          ],
+          [
+            "\"The more amla, the better.\"",
+            "Too much can upset the stomach and affect sugar and clotting"
+          ],
+          [
+            "\"Amla murabba is a healthy fruit.\"",
+            "It is mostly sugar syrup"
+          ],
+          [
+            "\"Amla prevents covid and infections.\"",
+            "Vitamin C helps the body, but does not stop infections on its own"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy and want to add amla to your diet",
+            "Eat a raw amla or a spoon of chutney or powder daily"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Diabetes, high cholesterol, kidney stones, blood thinners, planned surgery, or recurring acidity",
+            "Ask a doctor before using amla in large amounts"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe stomach pain, black stools, vomiting blood, or unusual bleeding",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your sugar, cholesterol and medicines, and tell you how amla can fit into your diet. (See our guides on vitamin C, cholesterol and blood sugar.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (systematic review and meta-analysis of randomised trials of amla (Emblica officinalis) on lipids, glucose and inflammation (2023), food composition data for vitamin C in amla, NIH Office of Dietary Supplements vitamin C fact sheet). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want diet advice for sugar or cholesterol? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Amla ya aanwla kai bharatiya gharon ka hissa hai: kachcha, chutney, murabba, candy, juice, powder aur chyawanprash mein. Ise **immunity, baal, skin, pachan, cholesterol aur sugar** ke liye sarahaa jata hai. Isme se kitna saboot par tika hai, aur kya yeh sabke liye surakshit hai? Yeh guide batata hai **amla mein kya hota hai, studies kya batati hain, ise khane ke behtar tareeke, aur kise savdhan rehna chahiye**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Amla vitamin C ke sabse amir khane ke sources mein se ek hai, aur ismein fibre aur polyphenol naam ke paudhe ke tatva bhi hote hain.** **Ek kachcha amla khana ya diet mein thoda amla rakhna ek achhi aadat hai.** **5 chhote trials ke 2023 ke review mein amla supplement se cholesterol, blood sugar aur sujan ke markers mein chhote sudhar mile,** lekin **trials kam aur chhote the, aur amla cholesterol ya diabetes ki dawaon ki jagah nahi leta.** **Baal badhne, infection se bachav aur skin ki chamak ke saboot seemit hain.** **Amla juice aur candy mein cheeni zyada ho sakti hai,** aur **khali pet kuch logon mein acidity badha sakta hai.** **Amla blood sugar kam kar sakta hai, isliye diabetes ki dawa lene walon ko kam sugar par nazar rakhni chahiye.** **Amla khoon jamne par asar daal sakta hai, isliye khoon patla karne ki dawa leni ho ya operation hona ho to doctor se poochhein.** **Kidney stone ki pravritti wale log vitamin C ki bahut zyada matra na lein.** **Pet mein tez dard, kale mal ya asaamanya bleeding ho to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Amla Mein Kya Hota Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tatva",
+          "Kya karta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Vitamin C",
+            "Antioxidant, iron ke avshoshan, skin aur ghav ki marammat mein madad",
+            "Santre se prati wajan kaafi zyada, lekin matra badalti hai"
+          ],
+          [
+            "Fibre",
+            "Pachan, sugar ko sthir rakhne mein madad",
+            "Poore phal mein sabse zyada"
+          ],
+          [
+            "Polyphenol aur tannin",
+            "Antioxidant aur sujan-virodhi gun",
+            "Amla ko khatta, kasaila swaad dete hain"
+          ],
+          [
+            "Thode mineral",
+            "Potassium, calcium aur iron thodi matra mein",
+            "Mukhya source nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Cholesterol",
+            "Kuch trials mein LDL aur triglycerides mein chhoti giravat",
+            "Kam se madhyam. Kam, chhote trials"
+          ],
+          [
+            "Blood sugar",
+            "Kuch trials mein fasting sugar mein chhoti kami",
+            "Kam se madhyam"
+          ],
+          [
+            "Immunity aur sardi",
+            "Agar aapko vitamin C ki kami ho to madad, lekin zyadatar sardi nahi rokta",
+            "Kam"
+          ],
+          [
+            "Baal badhna aur safed hona",
+            "Insaanon mein achha saboot kam",
+            "Bahut kam"
+          ],
+          [
+            "Skin ki chamak aur budhapa",
+            "Vitamin C skin ko sahara deta hai, seedhe saboot seemit",
+            "Kam"
+          ],
+          [
+            "Pachan aur acidity",
+            "Mile-jule. Kuch ko madad, kuch ko takleef",
+            "Kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Amla Khane Ke Behtar Tareeke"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Roop",
+          "Achhi baatein",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Kachcha amla chutki bhar namak ke saath",
+            "Sabse zyada fibre aur koi extra cheeni nahi",
+            "Bahut khatta. Daant aur pet ko pareshan kar sakta hai"
+          ],
+          [
+            "Amla chutney ya achar",
+            "Swadisht aur khane mein jodna aasan",
+            "Achar mein tel aur namak"
+          ],
+          [
+            "Amla juice",
+            "Sahuliyat",
+            "Fibre kam. Meethi cheeni dekhein. Acidity ho to patla karein aur khali pet na lein"
+          ],
+          [
+            "Amla murabba aur candy",
+            "Swadisht",
+            "Zyadatar cheeni"
+          ],
+          [
+            "Amla powder",
+            "Paani ya dahi mein milana aasan",
+            "Swaad tez. Quality alag-alag"
+          ],
+          [
+            "Chyawanprash",
+            "Paramparik tonic",
+            "Cheeni hoti hai. Dawa nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects Aur Savdhaniyan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Acidity aur pet kharab,** khaaskar khali pet juice se",
+          "**Kam blood sugar** agar insulin ya sulfonylurea lete hain aur bahut amla jodte hain",
+          "**Khoon jamne par sambhav asar:** amla khoon patla karne wali dawaon ka asar badha sakta hai. Doctor ko batayein, aur operation se pehle salah ke anusar zyada matra band karein",
+          "**Kidney stone:** vitamin C ki zyada dose stone wale logon mein oxalate badha sakti hai",
+          "**Patle dast** bahut zyada matra se",
+          "**Garbhavastha aur stanpan:** khane ki matra theek hai, lekin salah ke bina gaadhe extract na lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitna Theek Hai?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ise khane ki tarah lein:** roz ek kachcha amla, ya ek chamach chutney ya powder theek matra hai",
+          "**Juice se zyada saabut amla chunein,** aur meethe roop se bachein",
+          "**Acidity ho to khane ke saath lein**",
+          "**Cholesterol, sugar ya BP ki dawa band na karein**",
+          "**Diabetes ki dawa par hon aur roz amla shuru karein to sugar zyada baar check karein**",
+          "**Doctor ki salah ke bina amla supplement ki zyada dose na lein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Amla juice diabetes theek karta hai.\"",
+            "Nahi. Yeh sugar thodi kam kar sakta hai, lekin ilaaj ki jagah nahi"
+          ],
+          [
+            "\"Amla baal safed hone se rokta hai.\"",
+            "Koi achha saboot nahi"
+          ],
+          [
+            "\"Jitna zyada amla, utna behtar.\"",
+            "Zyada se pet kharab ho sakta hai aur sugar aur khoon jamne par asar pad sakta hai"
+          ],
+          [
+            "\"Amla murabba sehatmand phal hai.\"",
+            "Yeh zyadatar cheeni ki chashni hai"
+          ],
+          [
+            "\"Amla covid aur infection rokta hai.\"",
+            "Vitamin C sharir ki madad karta hai, lekin akele infection nahi rokta"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur diet mein amla jodna chahte hain",
+            "Roz ek kachcha amla ya ek chamach chutney ya powder lein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Diabetes, high cholesterol, kidney stone, khoon patla karne ki dawa, operation ki yojana, ya baar baar acidity",
+            "Zyada matra mein amla se pehle doctor se poochhein"
+          ],
+          [
+            "🔴 Turant",
+            "Pet mein tez dard, kale mal, khoon ki ulti, ya asaamanya bleeding",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki sugar, cholesterol aur dawaen dekh kar bata sakti hai ki amla aapki diet mein kaise fit ho sakta hai. (Hamare vitamin C, cholesterol aur blood sugar ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (systematic review and meta-analysis of randomised trials of amla (Emblica officinalis) on lipids, glucose and inflammation (2023), food composition data for vitamin C in amla, NIH Office of Dietary Supplements vitamin C fact sheet) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Sugar ya cholesterol ke liye diet salah chahiye? Doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "ectopic-pregnancy-symptoms-warning-signs-diagnosis-treatment-future-pregnancy-guide",
+    "title": "Ectopic Pregnancy: Early Symptoms, Warning Signs, Diagnosis, Treatment and Future Pregnancy",
+    "description": "Ectopic pregnancy: early symptoms, shoulder-tip pain, who is at risk, diagnosis, medicine or surgery, rupture warning signs, and future pregnancy.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🩺",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A positive pregnancy test is meant to be happy news, but sometimes the pregnancy is not in the womb. In an **ectopic pregnancy**, a fertilised egg implants outside the womb, most often in a **fallopian tube**. It cannot grow into a baby and can become **life-threatening** if it bursts. This guide explains **early symptoms, warning signs, who is at risk, how it is diagnosed, treatment choices, and what it means for future pregnancy**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**About 1 to 2 in 100 pregnancies are ectopic, and about 98 in 100 of them are in the fallopian tube.** **Symptoms usually start between the 4th and 12th week:** a missed period, **pain low in the tummy, often on one side, vaginal bleeding or brown watery discharge, shoulder-tip pain, and pain or discomfort when passing urine or stool.** **Some women have no symptoms at first.** **A positive pregnancy test with pain or bleeding needs a scan and blood hCG test the same day,** not waiting. **An ectopic pregnancy cannot be moved to the womb or saved.** **Treatment is with medicine (methotrexate) in selected early cases, or key-hole surgery,** and sometimes careful watching. **Sudden severe pain, fainting, dizziness, a very fast pulse or a pale, cold, sweaty feeling can mean internal bleeding and is an emergency.** **Do not take abortion pills at home without a scan,** because they will not treat an ectopic pregnancy and can hide it. **Most women who have had an ectopic pregnancy can conceive again,** but the risk of another is higher."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Symptom",
+          "What it feels like",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Missed period",
+            "Period late with a positive test",
+            "May be the only early sign"
+          ],
+          [
+            "Lower tummy pain",
+            "Sharp or cramping, often one side",
+            "May come and go"
+          ],
+          [
+            "Vaginal bleeding",
+            "Light spotting, dark brown or watery",
+            "Different from a normal period"
+          ],
+          [
+            "Shoulder-tip pain",
+            "Pain at the top of the shoulder",
+            "Can mean blood irritating the diaphragm. Urgent"
+          ],
+          [
+            "Bowel or bladder pain",
+            "Pain when passing stool or urine",
+            "Due to pressure in the pelvis"
+          ],
+          [
+            "Dizziness or fainting",
+            "Weak, pale, fast heartbeat",
+            "Sign of internal bleeding. Emergency"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is at Higher Risk?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A previous ectopic pregnancy**",
+          "**Pelvic infection (PID),** including untreated chlamydia or gonorrhoea, and genital tuberculosis",
+          "**Tubal surgery,** including sterilisation or surgery to reverse it",
+          "**Pregnancy after IVF or other fertility treatment**",
+          "**A copper T or hormonal coil in place** when pregnancy occurs",
+          "**Smoking and endometriosis**",
+          "**Age over 35.** Note that about a third of women with an ectopic pregnancy have no known risk factor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Is It Diagnosed?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pregnancy test:** a urine test confirms pregnancy, but cannot show where it is",
+          "**Blood hCG test:** the level is checked, and often repeated after 48 hours to see how it changes",
+          "**Transvaginal ultrasound:** looks for a pregnancy in the womb and for signs of a tubal pregnancy",
+          "**Pregnancy of unknown location:** sometimes the scan cannot see the pregnancy yet. Repeat tests and follow-up are needed until it is clear",
+          "**Examination and blood tests** to check for bleeding and blood group (Rh)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "When it is used",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Watchful waiting",
+            "Very early, low and falling hCG, minimal symptoms",
+            "Needs close follow-up with blood tests"
+          ],
+          [
+            "Methotrexate injection",
+            "Early, stable, unruptured, with suitable hCG levels and no major pain",
+            "Needs repeat blood tests. Your doctor will advise on medicines, folic acid, alcohol and avoiding pregnancy for some months"
+          ],
+          [
+            "Key-hole (laparoscopic) surgery",
+            "Larger, painful, ruptured or bleeding, or when medicine is not suitable",
+            "Removes the pregnancy and sometimes the affected tube"
+          ],
+          [
+            "Emergency surgery",
+            "Rupture with heavy bleeding or shock",
+            "Life-saving. Blood may be needed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "After an Ectopic Pregnancy"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Physical recovery:** some pain and bleeding is common. Follow-up blood tests are needed after medicine",
+          "**Emotional recovery:** grief, guilt and anxiety are common. Talk to your partner, family or a counsellor",
+          "**Future pregnancy:** most women conceive again, even with one tube. The chance of another ectopic pregnancy is higher, so **see a doctor early (an early scan at about 6 weeks)** when pregnant again",
+          "**Wait as advised** before trying again, especially after methotrexate",
+          "**Check and treat infection** and quit smoking"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"The pregnancy can be moved to the womb.\"",
+            "It cannot. It has to be treated with medicine or surgery"
+          ],
+          [
+            "\"I can wait and see if the pain settles.\"",
+            "Waiting can allow a rupture. Get a scan the same day"
+          ],
+          [
+            "\"Pregnancy tablets will remove it.\"",
+            "Abortion pills do not treat an ectopic pregnancy and can hide the signs"
+          ],
+          [
+            "\"An ectopic pregnancy means I can never conceive again.\"",
+            "Most women conceive again"
+          ],
+          [
+            "\"It happens because of something I did.\"",
+            "It is rarely anyone's fault. Many cases have no clear cause"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟡 Same day",
+            "Positive pregnancy test with lower tummy pain, spotting, or brown discharge",
+            "See a gynaecologist today for a blood test and scan"
+          ],
+          [
+            "🟡 Early scan",
+            "Known risk factors, such as a past ectopic, tubal surgery, IVF, or a coil in place",
+            "Book an early scan at about 6 weeks"
+          ],
+          [
+            "🔴 Emergency",
+            "Sudden severe pain, shoulder-tip pain, fainting, dizziness, a very fast pulse, or heavy bleeding",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have a positive test and pain or bleeding, do not wait. An **online consultation** can help you decide where to go and what to tell the hospital, but **a scan and blood test in person are needed**. (See our guides on early pregnancy bleeding, missed or late periods and early pregnancy scans.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS and ACOG patient information on ectopic pregnancy, RCOG patient information leaflet on ectopic pregnancy, StatPearls review of ectopic pregnancy, published guidance on pregnancy of unknown location). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Positive test with pain or spotting? Speak to a gynaecologist now and get a scan today."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Pregnancy test ka positive aana khushkhabri hona chahiye, lekin kabhi kabhi garbh garbhashay mein nahi hota. **Ectopic pregnancy** mein nishechit anda garbhashay ke bahar, aksar **fallopian tube** mein, jam jata hai. Yeh bachcha nahi ban sakta aur phat jaye to **jaanleva** ho sakta hai. Yeh guide batata hai **shuruaati lakshan, chetavani ke sanket, kise khatra hai, jaanch kaise hoti hai, ilaaj ke vikalp, aur aage ke garbh ke liye iska matlab**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Lagbhag 100 mein se 1 se 2 garbh ectopic hote hain, aur unme se lagbhag 98 fallopian tube mein hote hain.** **Lakshan aam taur par 4th se 12th hafte ke beech shuru hote hain:** maahwari chhootna, **pet ke neeche dard, aksar ek taraf, yoni se khoon ya bhoora paani jaisa strav, kandhe ke upar ki nok mein dard, aur peshab ya mal tyagte samay dard ya asuvidha.** **Kuch mahilaon mein shuru mein koi lakshan nahi hote.** **Positive pregnancy test ke saath dard ya bleeding ho to usi din scan aur blood hCG test chahiye,** intezaar nahi. **Ectopic pregnancy ko garbhashay mein nahi laya ja sakta aur na bachaya ja sakta hai.** **Ilaaj chuninda shuruaati cases mein dawa (methotrexate) ya key-hole surgery se hota hai,** aur kabhi kabhi dhyan se dekhna. **Achanak tez dard, behoshi, chakkar, bahut tez nabz ya peela, thanda, pasine wala ehsaas andar ke bleeding ka sanket ho sakta hai aur emergency hai.** **Scan ke bina ghar par abortion ki goliyan na lein,** kyunki woh ectopic pregnancy ka ilaaj nahi karti aur use chhupa sakti hain. **Zyadatar mahilayen jinhe ectopic pregnancy hui ho, dobara garbh dharan kar sakti hain,** lekin doosre ka khatra zyada hota hai."
+      },
+      {
+        "type": "heading",
+        "text": "Lakshan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshan",
+          "Kaisa lagta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Maahwari chhootna",
+            "Test positive ke saath maahwari late",
+            "Shuru mein akela sanket ho sakta hai"
+          ],
+          [
+            "Pet ke neeche dard",
+            "Tez ya marod jaisa, aksar ek taraf",
+            "Aata-jaata ho sakta hai"
+          ],
+          [
+            "Yoni se khoon",
+            "Halka spotting, gehra bhoora ya paani jaisa",
+            "Saamanya maahwari se alag"
+          ],
+          [
+            "Kandhe ki nok mein dard",
+            "Kandhe ke upar dard",
+            "Khoon ka diaphragm ko chhedna ho sakta hai. Turant"
+          ],
+          [
+            "Aant ya mutrashay mein dard",
+            "Mal ya peshab karte samay dard",
+            "Pelvis mein dabav ke kaaran"
+          ],
+          [
+            "Chakkar ya behoshi",
+            "Kamzor, peela, tez dhadkan",
+            "Andar ke bleeding ka sanket. Emergency"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Zyada Khatra Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle ectopic pregnancy hui ho**",
+          "**Pelvic infection (PID),** jisme bina ilaaj chlamydia ya gonorrhoea, aur genital tuberculosis shamil hain",
+          "**Tubal surgery,** jisme nasbandi ya use ulatne ki surgery shamil hain",
+          "**IVF ya doosre fertility ilaaj ke baad garbh**",
+          "**Copper T ya hormonal coil lagi ho** aur garbh ho jaye",
+          "**Dhoomrapan aur endometriosis**",
+          "**35 se upar umra.** Dhyan rahe ki ectopic pregnancy wali lagbhag ek tihai mahilaon mein koi gyaat khatra karak nahi hota"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jaanch Kaise Hoti Hai?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pregnancy test:** urine test garbh ki pushti karta hai, lekin yeh nahi dikhata ki woh kahan hai",
+          "**Blood hCG test:** level jaancha jata hai, aur aksar 48 ghante baad dobara dekha jata hai ki woh kaise badal raha hai",
+          "**Transvaginal ultrasound:** garbhashay mein garbh aur tubal pregnancy ke sanket dekhta hai",
+          "**Pregnancy of unknown location:** kabhi scan abhi garbh nahi dekh pata. Jab tak saaf na ho, dobara test aur follow-up chahiye",
+          "**Jaanch aur blood tests** bleeding aur blood group (Rh) dekhne ke liye"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ilaaj Ke Vikalp"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Vikalp",
+          "Kab",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Dhyan se intezaar",
+            "Bahut shuruaati, kam aur girta hCG, kam lakshan",
+            "Blood test ke saath nazdeeki follow-up zaroori"
+          ],
+          [
+            "Methotrexate injection",
+            "Shuruaati, sthir, bina phata, upyukt hCG level ke saath aur zyada dard nahi",
+            "Baar baar blood test chahiye. Doctor dawaon, folic acid, sharab aur kuch mahine garbh se bachne ke baare mein batayenge"
+          ],
+          [
+            "Key-hole (laparoscopic) surgery",
+            "Bada, dard wala, phata ya bleeding wala, ya jab dawa upyukt na ho",
+            "Garbh aur kabhi kabhi prabhavit tube nikalte hain"
+          ],
+          [
+            "Emergency surgery",
+            "Phatne ke saath zyada bleeding ya shock",
+            "Jaan bachane wali. Khoon ki zaroorat ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ectopic Pregnancy Ke Baad"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sharirik sudhar:** thoda dard aur bleeding aam hai. Dawa ke baad follow-up blood test chahiye",
+          "**Bhavnatmak sudhar:** shok, apradh-bodh aur chinta aam hain. Partner, parivar ya counsellor se baat karein",
+          "**Aage ka garbh:** zyadatar mahilayen ek tube ke saath bhi dobara garbh dharan karti hain. Doosre ectopic ka khatra zyada hai, isliye **dobara garbhvati hone par jaldi doctor se milein (lagbhag 6 hafte par early scan)**",
+          "**Dobara koshish se pehle salah ke anusar rukein,** khaaskar methotrexate ke baad",
+          "**Infection ki jaanch aur ilaaj karein** aur dhoomrapan chhodein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Garbh ko garbhashay mein shift kiya ja sakta hai.\"",
+            "Nahi. Ise dawa ya surgery se ilaaj karna padta hai"
+          ],
+          [
+            "\"Dard theek hone ka intezaar kar leti hoon.\"",
+            "Intezaar se phatne ka khatra hai. Usi din scan karwayein"
+          ],
+          [
+            "\"Garbh ki goliyan ise nikal dengi.\"",
+            "Abortion ki goliyan ectopic pregnancy ka ilaaj nahi karti aur lakshan chhupa sakti hain"
+          ],
+          [
+            "\"Ectopic pregnancy ka matlab main kabhi garbhvati nahi ho sakti.\"",
+            "Zyadatar mahilayen dobara garbh dharan karti hain"
+          ],
+          [
+            "\"Yeh meri kisi galti se hua.\"",
+            "Yeh shayad hi kisi ki galti hoti hai. Kai cases mein koi saaf kaaran nahi hota"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟡 Usi din",
+            "Positive test ke saath pet ke neeche dard, spotting ya bhoora strav",
+            "Aaj hi gynaecologist se blood test aur scan karwayein"
+          ],
+          [
+            "🟡 Early scan",
+            "Gyaat khatra karak jaise pehle ectopic, tubal surgery, IVF ya coil lagi hona",
+            "Lagbhag 6 hafte par early scan book karein"
+          ],
+          [
+            "🔴 Emergency",
+            "Achanak tez dard, kandhe ki nok mein dard, behoshi, chakkar, bahut tez nabz, ya zyada bleeding",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar test positive ho aur dard ya bleeding ho to intezaar na karein. **Online consultation** se aap tay kar sakti hain ki kahan jana hai aur aspataal ko kya batana hai, lekin **vyaktigat scan aur blood test zaroori hain**. (Hamare garbh ke shuru mein bleeding, maahwari ke late hone aur early pregnancy scan ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (NHS and ACOG patient information on ectopic pregnancy, RCOG patient information leaflet on ectopic pregnancy, StatPearls review of ectopic pregnancy, published guidance on pregnancy of unknown location) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Test positive ke saath dard ya spotting? Abhi gynaecologist se baat karein aur aaj hi scan karwayein."
+      }
+    ]
+  },
+  {
+    "slug": "scrotal-swelling-pain-hydrocele-varicocele-testicular-torsion-emergency-guide",
+    "title": "Swelling or Pain in the Scrotum: Hydrocele, Varicocele, Infection and Torsion (An Emergency)",
+    "description": "Scrotal swelling or testicle pain: hydrocele, varicocele, infection, hernia, lumps, and torsion, which needs surgery within hours. When to go.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🚑",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Swelling or pain in the scrotum worries men and parents of boys, and many wait out of embarrassment. Most causes are harmless, such as a **hydrocele** or **varicocele**, but one cause, **testicular torsion**, is an emergency where **hours matter**, and a hard lump can be a sign of testicular cancer. This guide explains **the common causes, how to tell them apart, and when to go to hospital without delay**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Sudden, severe pain in one testicle, with swelling, nausea or vomiting, a high-riding testicle or pain in the lower tummy, can be testicular torsion (the testicle twisting and cutting off its blood supply).** **It most often affects boys and young men aged 10 to 20 but can occur at any age, and the testicle can usually be saved if surgery is done within about 6 hours.** **Go to a hospital immediately. Do not wait for the pain to settle or for a scan appointment.** **Painless swelling over weeks is more often a hydrocele (fluid around the testicle), a varicocele (swollen veins, often described as a bag of worms, usually on the left), or a spermatocele (a small cyst).** **Painful swelling with fever or burning urine may be epididymitis (infection), which needs antibiotics.** **A swelling that increases on coughing or standing and goes down on lying may be a hernia.** **A hard, painless lump on the testicle itself needs a check within days, as it can be testicular cancer, which is very treatable when found early.** **Do not self-treat scrotal pain, and do not massage a swollen testicle.**"
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Pain",
+          "Typical features"
+        ],
+        "rows": [
+          [
+            "Testicular torsion",
+            "Sudden and severe",
+            "Swollen, tender, high testicle, nausea or vomiting. Emergency"
+          ],
+          [
+            "Epididymitis or orchitis",
+            "Gradual, moderate to severe",
+            "Fever, burning urine, or recent infection. Can follow mumps"
+          ],
+          [
+            "Hydrocele",
+            "Usually painless",
+            "Smooth swelling that may glow with a torch. Common in infants and older men"
+          ],
+          [
+            "Varicocele",
+            "Dull ache or none",
+            "Bag of worms feel, mostly on the left, worse on standing. Can affect sperm"
+          ],
+          [
+            "Spermatocele or epididymal cyst",
+            "Painless",
+            "Small, soft lump above the testicle"
+          ],
+          [
+            "Hernia",
+            "Aching or none",
+            "Swelling that changes with coughing and lying down"
+          ],
+          [
+            "Testicular tumour",
+            "Often painless",
+            "Hard lump or heaviness in the testicle, most often at ages 15 to 40"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Testicular Torsion: Why Time Matters"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What happens:** the spermatic cord twists and cuts off blood flow to the testicle",
+          "**Symptoms:** sudden severe pain in one side of the scrotum, swelling, nausea, vomiting, and sometimes pain in the lower abdomen. Pain can wake a person from sleep",
+          "**Time limit:** the testicle is usually saved if the twist is undone within about 6 hours. After 12 to 24 hours it is often lost",
+          "**What to do:** go to the nearest hospital with a surgeon right away. Do not wait for the morning",
+          "**Treatment:** emergency surgery to untwist the cord and fix the testicle in place, and often the other side too to prevent it happening later",
+          "**Boys and teenagers** may be shy or may not tell parents. Parents should take any sudden scrotal pain in a boy seriously"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hydrocele"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What it is:** a collection of fluid around the testicle",
+          "**In newborns and infants,** it often disappears by 1 to 2 years of age. A doctor should check for a hernia",
+          "**In adults,** it may follow infection, injury, or occur without a cause. It should be examined, and sometimes scanned, to rule out other causes",
+          "**Treatment:** none if small and painless. Surgery or drainage with a sclerosant is used if it is large, uncomfortable, or infected. Draining with a needle alone often leads to recurrence",
+          "**In India,** hydrocele can also be linked with filariasis in endemic areas. Mention it to your doctor if you live in or came from such an area"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Varicocele"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What it is:** enlarged veins in the scrotum, more often on the left",
+          "**Symptoms:** dull ache, heaviness, visible veins, or no symptoms",
+          "**Fertility:** it is found in many men with low sperm count, but many men with varicocele are fertile. Ask about a semen analysis if you are trying for a baby",
+          "**Treatment:** supportive underwear for comfort, and surgery or embolisation for pain, a small testicle in a teenager, or fertility issues",
+          "**A new varicocele on the right side or one that does not empty on lying** should be checked"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Infection: Epididymitis and Orchitis"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Causes:** urinary infection or sexually transmitted infection (chlamydia, gonorrhoea) in younger men, and bowel bacteria in older men. Mumps can cause orchitis",
+          "**Symptoms:** a gradual onset of pain, swelling, fever, burning urine or discharge",
+          "**Treatment:** a doctor-prescribed antibiotic course, rest, support, and a pain reliever. Treat partners if it is sexually transmitted",
+          "**Torsion can look similar,** so sudden severe pain should not be assumed to be infection"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Testicular Cancer: Check Yourself Monthly"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check after a warm bath** when the scrotum is relaxed",
+          "**Roll each testicle gently** between the thumb and fingers",
+          "**Feel for a hard lump,** a change in size or shape, or a heavy feeling",
+          "**Remember that it is normal** for one testicle to be slightly larger and for the epididymis to feel like a soft cord behind it",
+          "**See a doctor within days** if you find a hard lump, even if it does not hurt"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Testicular pain will go away on its own.\"",
+            "Sudden severe pain can be torsion, which can lose the testicle within hours"
+          ],
+          [
+            "\"A swelling in the scrotum is always a hernia or hydrocele.\"",
+            "Some are tumours or infections. Get it examined"
+          ],
+          [
+            "\"Cycling or tight underwear causes hydrocele.\"",
+            "Not proven. Injury and infection are known causes"
+          ],
+          [
+            "\"Varicocele always causes infertility.\"",
+            "Many men with varicocele are fertile"
+          ],
+          [
+            "\"Testicular cancer is always painful.\"",
+            "It is often painless, so a hard lump should be checked at once"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Routine check",
+            "Painless, slowly growing swelling for weeks without a hard lump",
+            "Book a visit with a doctor or urologist soon"
+          ],
+          [
+            "🟡 Within a day or two",
+            "Painful swelling with fever or burning urine, or a hard lump in the testicle",
+            "See a doctor promptly for examination, scan and treatment"
+          ],
+          [
+            "🔴 Emergency",
+            "Sudden severe testicle pain, swelling with vomiting, a high-riding testicle, pain after an injury, or any scrotal pain in a boy",
+            "Go to a hospital now. Do not wait"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For a painless swelling or a lump, an **online consultation** can help you plan an examination and scan. **For sudden severe pain, do not wait for a consultation. Go to the nearest hospital.** (See our guides on male fertility, urinary infection and groin hernia.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Academy of Family Physicians review of scrotal masses, urology patient information on scrotal pain and swelling, Royal Children's Hospital Melbourne guideline on acute scrotal pain, StatPearls reviews of hydrocele and testicular torsion). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Painless swelling or a lump? Consult a doctor online. Sudden severe pain? Go to hospital now."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Scrotum mein sujan ya dard purushon aur ladkon ke mata-pita ko chinta mein daalta hai, aur kai log sharm ke kaaran intezaar karte hain. Zyadatar kaaran nuksaan-rahit hote hain, jaise **hydrocele** ya **varicocele**, lekin ek kaaran, **testicular torsion**, aisi emergency hai jisme **ghante matter karte hain**, aur kadi ganth testicular cancer ka sanket ho sakti hai. Yeh guide batata hai **aam kaaran, unme fark kaise karein, aur kab bina der kiye aspataal jayein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ek testicle mein achanak tez dard, sujan, ji machlana ya ulti, upar chadha hua testicle ya pet ke neeche dard testicular torsion (testicle ka mudna aur khoon ki aapurti kat jana) ho sakta hai.** **Yeh aksar 10 se 20 saal ke ladkon aur naujawanon ko hota hai lekin kisi bhi umra mein ho sakta hai, aur lagbhag 6 ghante ke andar surgery ho jaye to testicle aam taur par bachaya ja sakta hai.** **Turant aspataal jayein. Dard ke kam hone ya scan ki appointment ka intezaar na karein.** **Hafton se bina dard ki sujan zyada tar hydrocele (testicle ke aaspaas taral), varicocele (sujhi hui nasen, aksar \"keedon ki thaili\" jaisi, aam taur par baayein taraf), ya spermatocele (chhoti gaanth) hoti hai.** **Bukhar ya peshab mein jalan ke saath dard bhari sujan epididymitis (infection) ho sakta hai, jisme antibiotic chahiye.** **Khansne ya khade hone par badhne aur lete hue kam hone wali sujan hernia ho sakti hai.** **Testicle par hi kadi, dard-rahit ganth ki jaanch kuch dinon mein karwayein, kyunki yeh testicular cancer ho sakta hai, jo jaldi pakde jane par bahut theek hone layak hai.** **Scrotum ke dard ka khud ilaaj na karein, aur sujhe hue testicle ki malish na karein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Aam Kaaranon Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Dard",
+          "Khaas baatein"
+        ],
+        "rows": [
+          [
+            "Testicular torsion",
+            "Achanak aur tez",
+            "Soojan, dard bhara, upar chadha testicle, ji machlana ya ulti. Emergency"
+          ],
+          [
+            "Epididymitis ya orchitis",
+            "Dheere, madhyam se tez",
+            "Bukhar, peshab mein jalan, ya haal ka infection. Mumps ke baad ho sakta hai"
+          ],
+          [
+            "Hydrocele",
+            "Aam taur par dard nahi",
+            "Chikni sujan jo torch se chamak sakti hai. Shishuon aur buzurgon mein aam"
+          ],
+          [
+            "Varicocele",
+            "Halka dard ya nahi",
+            "Keedon ki thaili jaisa, zyadatar baayein, khade hone par badhta hai. Sperm par asar ho sakta hai"
+          ],
+          [
+            "Spermatocele ya epididymal cyst",
+            "Dard nahi",
+            "Testicle ke upar chhoti, naram ganth"
+          ],
+          [
+            "Hernia",
+            "Dard ya nahi",
+            "Khansne aur lette par badalne wali sujan"
+          ],
+          [
+            "Testicular tumour",
+            "Aksar dard nahi",
+            "Testicle mein kadi ganth ya bhaaripan, zyadatar 15 se 40 saal ki umra mein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Testicular Torsion: Samay Kyun Matter Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kya hota hai:** spermatic cord mud jati hai aur testicle mein khoon ka bahav kat jata hai",
+          "**Lakshan:** scrotum ke ek taraf achanak tez dard, sujan, ji machlana, ulti, aur kabhi pet ke neeche dard. Dard neend se utha sakta hai",
+          "**Samay seema:** lagbhag 6 ghante ke andar mod kholne par testicle aam taur par bach jata hai. 12 se 24 ghante baad aksar kho jata hai",
+          "**Kya karein:** turant nazdeeki aspataal jayein jahan surgeon ho. Subah ka intezaar na karein",
+          "**Ilaaj:** emergency surgery se cord kholkar testicle ko sahi jagah par tika diya jata hai, aur aksar doosri taraf bhi taaki baad mein na ho",
+          "**Ladke aur teenager** sharm ya dar se mata-pita ko na bata sakte hain. Mata-pita ladke mein achanak scrotum ke dard ko gambhirta se lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hydrocele"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kya hai:** testicle ke aaspaas taral ka jamav",
+          "**Nawjaat aur shishuon mein** aksar 1 se 2 saal ki umra tak khud theek ho jata hai. Doctor ko hernia ki jaanch karni chahiye",
+          "**Vayskon mein** yeh infection, chot ke baad, ya bina kaaran ho sakta hai. Doosre kaaran rokne ke liye jaanch aur kabhi kabhi scan zaroori hai",
+          "**Ilaaj:** chhota aur dard-rahit ho to koi nahi. Bada, asuvidhajanak ya infected ho to surgery ya sclerosant ke saath nikasi. Sirf sui se nikaalne par aksar dobara ho jata hai",
+          "**India mein** filariasis wale ilakon mein hydrocele filariasis se bhi jud sakta hai. Aise ilake mein rehte ya wahan se aaye hon to doctor ko batayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Varicocele"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kya hai:** scrotum ki nason ka phoolna, zyadatar baayein taraf",
+          "**Lakshan:** halka dard, bhaaripan, dikhti nasen, ya koi lakshan nahi",
+          "**Fertility:** kam sperm count wale kai purushon mein milta hai, lekin varicocele wale kai purush fertile hote hain. Bachche ki koshish mein ho to semen analysis ke baare mein poochhein",
+          "**Ilaaj:** aaram ke liye sahara dene wale underwear, aur dard, teenager mein chhota testicle, ya fertility ki samasya mein surgery ya embolisation",
+          "**Daayein taraf naya varicocele ya jo lette par khali na ho** uski jaanch karwayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Infection: Epididymitis Aur Orchitis"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kaaran:** peshab ka infection ya yaunik roop se sankramit infection (chlamydia, gonorrhoea) kam umra mein, aur buzurgon mein aant ke bacteria. Mumps se orchitis ho sakta hai",
+          "**Lakshan:** dheere shuru hone wala dard, sujan, bukhar, peshab mein jalan ya strav",
+          "**Ilaaj:** doctor ke bataye antibiotic course, aaram, sahara aur dard ki dawa. Yaunik sankraman ho to partner ka bhi ilaaj",
+          "**Torsion aisa hi dikh sakta hai,** isliye achanak tez dard ko infection na maan lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Testicular Cancer: Har Mahine Khud Jaanchein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Garam paani se nahane ke baad jaanchein** jab scrotum dheela ho",
+          "**Har testicle ko angutha aur ungliyon ke beech** halke se ghumayein",
+          "**Kadi ganth, aakaar ya roop mein badlav ya bhaaripan** mehsoos karein",
+          "**Yaad rakhein ki** ek testicle ka thoda bada hona aur peeche epididymis ka naram rassi jaisa lagna saamanya hai",
+          "**Kadi ganth mile to kuch dinon mein doctor se milein,** chahe dard na ho"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Testicle ka dard apne aap theek ho jayega.\"",
+            "Achanak tez dard torsion ho sakta hai jisme ghanton mein testicle kho sakta hai"
+          ],
+          [
+            "\"Scrotum ki sujan hamesha hernia ya hydrocele hoti hai.\"",
+            "Kuch tumour ya infection hote hain. Jaanch karwayein"
+          ],
+          [
+            "\"Cycle chalane ya tight underwear se hydrocele hota hai.\"",
+            "Sabit nahi. Chot aur infection gyaat kaaran hain"
+          ],
+          [
+            "\"Varicocele se hamesha infertility hoti hai.\"",
+            "Varicocele wale kai purush fertile hote hain"
+          ],
+          [
+            "\"Testicular cancer mein hamesha dard hota hai.\"",
+            "Aksar dard nahi hota, isliye kadi ganth ki turant jaanch karwayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Niyamit jaanch",
+            "Hafton se dard-rahit, dheere badhti sujan bina kadi ganth ke",
+            "Jald hi doctor ya urologist se milein"
+          ],
+          [
+            "🟡 Ek-do din mein",
+            "Bukhar ya peshab mein jalan ke saath dard bhari sujan, ya testicle mein kadi ganth",
+            "Jaanch, scan aur ilaaj ke liye turant doctor se milein"
+          ],
+          [
+            "🔴 Emergency",
+            "Achanak tez testicle dard, ulti ke saath sujan, upar chadha testicle, chot ke baad dard, ya ladke mein koi bhi scrotum dard",
+            "Turant aspataal jayein. Intezaar na karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Dard-rahit sujan ya ganth ke liye **online consultation** jaanch aur scan ki yojana banane mein madad kar sakti hai. **Achanak tez dard mein consultation ka intezaar na karein. Nazdeeki aspataal jayein.** (Hamare male fertility, peshab ke infection aur groin hernia ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Academy of Family Physicians review of scrotal masses, urology patient information on scrotal pain and swelling, Royal Children's Hospital Melbourne guideline on acute scrotal pain, StatPearls reviews of hydrocele and testicular torsion) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Dard-rahit sujan ya ganth? Doctor se online consult karein. Achanak tez dard? Turant aspataal jayein."
+      }
+    ]
   }
 ];

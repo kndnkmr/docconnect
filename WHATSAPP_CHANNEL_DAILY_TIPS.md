@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 94 ready daily tips
+# ProMedicoz WhatsApp Channel — 99 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -328,7 +328,22 @@ https://www.promedicoz.in/blog/apple-cider-vinegar-weight-loss-blood-sugar-benef
 Day 94
 ✨ Collagen supplement skin, baal aur jodon ke liye? Research kya kehti hai aur behtar tareeke:
 https://www.promedicoz.in/blog/collagen-supplements-skin-hair-joints-do-they-work-vegetarian-natural-sources-guide?utm_source=whatsapp&utm_medium=channel
+Day 95
+🤧 Swine flu (H1N1) ke lakshan aur Category A, B, C: kise test aur oseltamivir chahiye, ghar par kya karein:
+https://www.promedicoz.in/blog/swine-flu-h1n1-symptoms-category-a-b-c-oseltamivir-home-care-india-guide?utm_source=whatsapp&utm_medium=channel
+Day 96
+🧬 Zinc ki kami ke lakshan, kya supplement chahiye, surakshit seema aur dal-meve wale sources:
+https://www.promedicoz.in/blog/zinc-deficiency-signs-supplement-dose-safety-food-sources-india-guide?utm_source=whatsapp&utm_medium=channel
+Day 97
+🍏 Amla ke fayde: vitamin C, cholesterol aur sugar par asar, juice vs kachcha, kise savdhani rakhni chahiye:
+https://www.promedicoz.in/blog/amla-benefits-vitamin-c-juice-cholesterol-sugar-side-effects-who-should-avoid-guide?utm_source=whatsapp&utm_medium=channel
+Day 98
+🩺 Ectopic pregnancy (nali mein garbh): lakshan, chetavani ke sanket aur positive test ke saath dard mein kya karein:
+https://www.promedicoz.in/blog/ectopic-pregnancy-symptoms-warning-signs-diagnosis-treatment-future-pregnancy-guide?utm_source=whatsapp&utm_medium=channel
+Day 99
+🚑 Scrotum mein sujan ya dard: hydrocele, varicocele aur torsion, jisme 6 ghante ke andar aspataal zaroori:
+https://www.promedicoz.in/blog/scrotal-swelling-pain-hydrocele-varicocele-testicular-torsion-emergency-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 94: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 99: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

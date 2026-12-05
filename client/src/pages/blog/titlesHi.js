@@ -509,4 +509,9 @@ export const titlesHi = {
   "stye-vs-chalazion-eyelid-lump-home-treatment-when-to-see-doctor-guide": "Anjani (Stye) Aur Chalazion: Palak Par Ganth Ke Kaaran, Gharelu Ilaaj Aur Doctor Se Kab Milein",
   "apple-cider-vinegar-weight-loss-blood-sugar-benefits-risks-how-to-take-guide": "Apple Cider Vinegar: Kya Wajan Aur Blood Sugar Mein Madad Karta Hai? Fayde, Khatre Aur Surakshit Upyog",
   "collagen-supplements-skin-hair-joints-do-they-work-vegetarian-natural-sources-guide": "Collagen Supplement Skin, Baal Aur Jodon Ke Liye: Kya Kaam Karte Hain? Saboot, Khatre Aur Prakritik Sources",
+  "swine-flu-h1n1-symptoms-category-a-b-c-oseltamivir-home-care-india-guide": "Swine Flu (H1N1): Lakshan, Category A, B Aur C, Oseltamivir Kab Diya Jata Hai Aur Ghar Par Dekhbhal",
+  "zinc-deficiency-signs-supplement-dose-safety-food-sources-india-guide": "Zinc: Kami Ke Lakshan, Kya Supplement Chahiye, Surakshit Seema Aur Bharatiya Khane Ke Sources",
+  "amla-benefits-vitamin-c-juice-cholesterol-sugar-side-effects-who-should-avoid-guide": "Amla (Aanwla): Fayde, Vitamin C, Amla Juice, Cholesterol Aur Sugar, Side Effects",
+  "ectopic-pregnancy-symptoms-warning-signs-diagnosis-treatment-future-pregnancy-guide": "Ectopic Pregnancy (Nali Mein Garbh): Shuruaati Lakshan, Chetavani Ke Sanket, Jaanch, Ilaaj Aur Aage Ka Garbh",
+  "scrotal-swelling-pain-hydrocele-varicocele-testicular-torsion-emergency-guide": "Scrotum Mein Sujan Ya Dard: Hydrocele, Varicocele, Infection Aur Torsion (Ek Emergency)",
 };
