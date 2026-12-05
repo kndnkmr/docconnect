@@ -80093,5 +80093,2466 @@ export const articles = [
         "text": "Dard-rahit sujan ya ganth? Doctor se online consult karein. Achanak tez dard? Turant aspataal jayein."
       }
     ]
+  },
+  {
+    "slug": "emergency-contraceptive-pill-i-pill-how-it-works-timing-side-effects-faq-guide",
+    "title": "Emergency Contraceptive Pill (i-Pill): How It Works, How Soon to Take It, Side Effects and FAQs",
+    "description": "How the emergency contraceptive pill (i-Pill) works, the 72-hour window, copper T as an option, side effects, period changes, when it fails, and common myths.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A condom tears, a pill is missed, or sex happens without protection. In this situation, many women turn to the **emergency contraceptive pill (ECP)**, often known by the brand name **i-Pill**. Questions are common: **how late is too late, does it work every time, what are the side effects, and is it harmful if used often?** This guide explains **how it works, timing, the other options, side effects, and myths**. It is general information, not a prescription."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**The emergency contraceptive pill (levonorgestrel 1.5 mg) is taken after unprotected sex to lower the chance of pregnancy.** **It works best when taken as soon as possible and within 72 hours (3 days).** **It mainly works by delaying or stopping ovulation, so it will not work if ovulation has already happened,** and it is **not an abortion pill and does not harm an existing pregnancy.** **No method is 100 percent,** and the pill becomes less effective with time and may be **less effective in women with a higher body weight.** **Another pill, ulipristal, can be used up to 5 days but may be harder to find in India.** **A copper IUD (copper T) fitted within 5 days is the most effective emergency method** and also gives ongoing contraception. **Side effects are usually mild:** nausea, headache, tiredness, breast tenderness, lower tummy cramps and spotting. **The next period may come early or late by up to a week.** **Take a pregnancy test if your period is more than 7 days late.** **It does not protect against sexually transmitted infections or HIV,** and **it is not meant as a regular contraceptive.** **Severe lower abdominal pain 3 to 5 weeks after taking it could be an ectopic pregnancy and needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "Your Emergency Contraception Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "Time window",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Levonorgestrel 1.5 mg (i-Pill and similar)",
+            "As soon as possible, within 72 hours",
+            "Available over the counter in India. Less effective as time passes and in higher body weight"
+          ],
+          [
+            "Ulipristal acetate",
+            "Up to 120 hours (5 days)",
+            "More effective than levonorgestrel, especially after 72 hours. May not be easy to find in India"
+          ],
+          [
+            "Copper IUD (copper T)",
+            "Within 5 days",
+            "Most effective method. Needs a doctor to fit it. Continues as contraception for years"
+          ],
+          [
+            "Regular combined pills in a special dose",
+            "Within 72 hours",
+            "Used only on a doctor's advice when no other option is available"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Does It Work?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The pill **delays the release of the egg from the ovary (ovulation)**. Sperm can survive in the body for up to about 5 days, so if the pill delays ovulation until the sperm have died, pregnancy is avoided. If an egg has already been released, the pill is unlikely to help. It **does not end an existing pregnancy** and **does not cause harm to a baby** if taken by mistake in early pregnancy."
+      },
+      {
+        "type": "heading",
+        "text": "How to Take It"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Take the tablet as soon as you can** after unprotected sex. Every hour counts",
+          "**One tablet is a single dose,** swallowed with water, with or without food",
+          "**If you vomit within 2 hours,** the dose may be lost. Contact a doctor or pharmacist about repeating it",
+          "**Tell the doctor or pharmacist** if you take medicines for epilepsy or tuberculosis, or herbal St John's wort, which can make the pill less effective. A copper T may be better",
+          "**Use condoms or abstain** until your next period, since it does not protect later sex in the same cycle",
+          "**Start or restart regular contraception** as advised, and take a pregnancy test if your period is late"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Effect",
+          "How common",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Nausea, vomiting",
+            "Common",
+            "Take with food. Repeat the dose if you vomit within 2 hours"
+          ],
+          [
+            "Headache, tiredness, dizziness",
+            "Common",
+            "Rest and fluids"
+          ],
+          [
+            "Breast tenderness, lower tummy cramps",
+            "Common",
+            "Usually settle in a day or two"
+          ],
+          [
+            "Spotting before the period",
+            "Common",
+            "Normal. Not a period"
+          ],
+          [
+            "Early or late period",
+            "Common. Usually within a week",
+            "Test if more than 7 days late"
+          ],
+          [
+            "Severe one-sided lower tummy pain",
+            "Rare",
+            "May be ectopic pregnancy. Go to a hospital"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Can I Use It Often?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**It is safe to use when needed,** and there is no proof it harms long-term health or fertility",
+          "**It is less effective than regular contraception,** such as condoms, pills, or copper T",
+          "**Repeated use can disturb periods** and cause frequent side effects",
+          "**If you use it often,** speak to a doctor about a regular method that suits you",
+          "**Women with a higher body weight,** or those who had sex long ago, should ask about a copper T or ulipristal"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"It is an abortion pill.\"",
+            "No. It prevents or delays ovulation and does not end a pregnancy"
+          ],
+          [
+            "\"It works up to 5 days for sure.\"",
+            "Levonorgestrel works best in 72 hours. Ulipristal and copper T cover 5 days"
+          ],
+          [
+            "\"It causes infertility.\"",
+            "There is no evidence of this"
+          ],
+          [
+            "\"It protects me from STIs.\"",
+            "It does not. Use condoms"
+          ],
+          [
+            "\"One pill protects me for the rest of the month.\"",
+            "It does not. You need protection for later sex"
+          ],
+          [
+            "\"Taking two pills is safer.\"",
+            "No. Extra pills do not add protection, and they cause more side effects"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Take it now",
+            "Unprotected sex within the last 72 hours, no allergy to the tablet",
+            "Take the tablet as soon as possible and follow up with a test if the period is late"
+          ],
+          [
+            "🟡 Book a consultation",
+            "More than 72 hours have passed, higher body weight, you use epilepsy, TB or herbal medicines, you have used it several times this month, or you want a regular method",
+            "See a doctor today about a copper T or ulipristal"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe one-sided lower tummy pain, fainting, heavy bleeding, or sexual assault",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** with a gynaecologist can help you pick the right emergency option, plan a regular contraceptive and answer private questions without embarrassment. For a copper T, an in-person visit is needed. (See our guides on contraception choices, late periods and ectopic pregnancy.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO fact sheet on emergency contraception, NHS and national clinical guidance on levonorgestrel and ulipristal emergency contraception, Merck Manual review of emergency contraception, Indian regulatory status of levonorgestrel 1.5 mg). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Questions on contraception? Talk privately to a gynaecologist online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Condom phat gaya, goli chhoot gayi, ya bina suraksha ke sambandh ho gaya. Aisi sthiti mein kai mahilayen **emergency contraceptive pill (ECP)** ki taraf jati hain, jo aksar **i-Pill** brand naam se jani jati hai. Sawaal aam hain: **kitni der tak lena theek hai, kya yeh har baar kaam karti hai, side effects kya hain, aur kya baar baar lena nuksaandayak hai?** Yeh guide batata hai **yeh kaise kaam karti hai, samay, doosre vikalp, side effects aur myths**. Yeh general jaankari hai, parcha nahi."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Emergency contraceptive pill (levonorgestrel 1.5 mg) bina suraksha ke sambandh ke baad garbh ka khatra kam karne ke liye li jati hai.** **Yeh jitni jaldi ho sake, aur 72 ghante (3 din) ke andar lene par sabse achha kaam karti hai.** **Yeh mukhya roop se ovulation ko rokkar ya taalkar kaam karti hai, isliye agar ovulation ho chuka ho to kaam nahi karegi,** aur **yeh abortion ki goli nahi hai aur maujooda garbh ko nuksaan nahi pahunchati.** **Koi bhi tareeka 100 pratishat nahi hai,** aur goli samay ke saath kam asardaar hoti jati hai aur **zyada wajan wali mahilaon mein kam asardaar ho sakti hai.** **Ek aur goli, ulipristal, 5 din tak li ja sakti hai lekin India mein milna mushkil ho sakta hai.** **5 din ke andar lagayi gayi copper T (copper IUD) sabse asardaar emergency tareeka hai** aur aage ke liye bhi garbhnirodh deti hai. **Side effects aam taur par halke hote hain:** ji machlana, sar dard, thakaan, stan mein dard, pet ke neeche marod aur spotting. **Agli maahwari ek hafte tak jaldi ya der se aa sakti hai.** **Maahwari 7 din se zyada late ho to pregnancy test karein.** **Yeh yaunik sankraman ya HIV se bachav nahi karti,** aur **yeh niyamit garbhnirodh ke liye nahi hai.** **Lene ke 3 se 5 hafte baad pet ke neeche ek taraf tez dard ectopic pregnancy ho sakta hai aur turant ilaaj chahiye.**"
+      },
+      {
+        "type": "heading",
+        "text": "Aapke Emergency Vikalp"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Vikalp",
+          "Samay seema",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Levonorgestrel 1.5 mg (i-Pill jaisi)",
+            "Jitni jaldi ho sake, 72 ghante ke andar",
+            "India mein bina parche ke milti hai. Samay ke saath aur zyada wajan mein kam asardaar"
+          ],
+          [
+            "Ulipristal acetate",
+            "120 ghante (5 din) tak",
+            "Levonorgestrel se zyada asardaar, khaaskar 72 ghante ke baad. India mein milna mushkil ho sakta hai"
+          ],
+          [
+            "Copper IUD (copper T)",
+            "5 din ke andar",
+            "Sabse asardaar tareeka. Doctor ko lagani hoti hai. Saalon tak garbhnirodh deti hai"
+          ],
+          [
+            "Niyamit combined goliyan khaas dose mein",
+            "72 ghante ke andar",
+            "Sirf doctor ki salah se, jab koi aur vikalp na ho"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Yeh Kaise Kaam Karti Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Goli **ovary se anda nikalne (ovulation) ko taal deti hai**. Sperm sharir mein lagbhag 5 din tak jee sakte hain, isliye agar goli ovulation ko tab tak taal de jab tak sperm khatam na ho jayein to garbh nahi tikta. Agar anda pehle hi nikal chuka ho to goli ke kaam karne ki sambhavna kam hai. Yeh **maujooda garbh ko nahi rokti** aur galti se shuruaati garbh mein le li jaye to **bachche ko nuksaan nahi pahunchati**."
+      },
+      {
+        "type": "heading",
+        "text": "Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Bina suraksha ke sambandh ke baad jitni jaldi ho sake goli lein.** Har ghanta matter karta hai",
+          "**Ek goli ek hi dose hai,** paani ke saath, khane ke saath ya bina",
+          "**2 ghante ke andar ulti ho jaye** to dose bekar ho sakti hai. Dobara lene ke baare mein doctor ya chemist se poochhein",
+          "**Doctor ya chemist ko batayein** agar aap mirgi ya TB ki dawaen ya jadi-booti St John's wort leti hain, jo goli ko kam asardaar bana sakti hain. Copper T behtar ho sakti hai",
+          "**Agli maahwari tak condom ka istemal karein ya sambandh na rakhein,** kyunki yeh usi cycle mein baad ke sambandh se bachav nahi karti",
+          "**Niyamit garbhnirodh shuru ya dobara shuru karein** salah ke anusar, aur maahwari late ho to pregnancy test karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Asar",
+          "Kitna aam",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Ji machlana, ulti",
+            "Aam",
+            "Khane ke saath lein. 2 ghante ke andar ulti ho to dose dohrayein"
+          ],
+          [
+            "Sar dard, thakaan, chakkar",
+            "Aam",
+            "Aaram aur taral"
+          ],
+          [
+            "Stan mein dard, pet ke neeche marod",
+            "Aam",
+            "Aam taur par ek-do din mein theek"
+          ],
+          [
+            "Maahwari se pehle spotting",
+            "Aam",
+            "Saamanya. Maahwari nahi"
+          ],
+          [
+            "Maahwari jaldi ya der se",
+            "Aam. Aam taur par ek hafte ke andar",
+            "7 din se zyada late ho to test karein"
+          ],
+          [
+            "Ek taraf pet ke neeche tez dard",
+            "Durlabh",
+            "Ectopic pregnancy ho sakti hai. Aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Baar Baar Le Sakte Hain?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Zaroorat par lena surakshit hai,** aur lambe samay ke swasthya ya fertility ko nuksaan ka koi saboot nahi",
+          "**Yeh niyamit garbhnirodh se kam asardaar hai,** jaise condom, goli ya copper T",
+          "**Baar baar lene se maahwari bigad sakti hai** aur side effects bar-bar ho sakte hain",
+          "**Agar aap ise aksar lete hain,** to doctor se aapke liye sahi niyamit tareeke ke baare mein baat karein",
+          "**Zyada wajan wali mahilayen,** ya jinhe sambandh ke kaafi samay ho gaya ho, copper T ya ulipristal ke baare mein poochhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yeh abortion ki goli hai.\"",
+            "Nahi. Yeh ovulation ko rokti ya taalti hai aur garbh khatam nahi karti"
+          ],
+          [
+            "\"Yeh 5 din tak pakka kaam karti hai.\"",
+            "Levonorgestrel 72 ghante mein sabse achhi hai. Ulipristal aur copper T 5 din tak kaam karte hain"
+          ],
+          [
+            "\"Isse banjhpan hota hai.\"",
+            "Iska koi saboot nahi"
+          ],
+          [
+            "\"Yeh mujhe STI se bachati hai.\"",
+            "Nahi. Condom ka istemal karein"
+          ],
+          [
+            "\"Ek goli poore mahine ki suraksha deti hai.\"",
+            "Nahi. Baad ke sambandh ke liye suraksha chahiye"
+          ],
+          [
+            "\"Do goliyan lena zyada surakshit hai.\"",
+            "Nahi. Extra goliyan suraksha nahi badhati, side effects badhati hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Abhi lein",
+            "Pichhle 72 ghante mein bina suraksha ke sambandh, goli se allergy nahi",
+            "Jitni jaldi ho sake goli lein aur maahwari late ho to test karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "72 ghante se zyada ho gaye, zyada wajan, mirgi, TB ya jadi-booti ki dawaen, is mahine kai baar li hai, ya niyamit tareeka chahiye",
+            "Copper T ya ulipristal ke liye aaj hi doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Ek taraf pet ke neeche tez dard, behoshi, zyada bleeding, ya yaunik hamla",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gynaecologist se **online consultation** sahi emergency vikalp chunne, niyamit garbhnirodh ki yojana banane aur niji sawaalon ke jawab dene mein madad kar sakti hai, bina sharmaaye. Copper T ke liye vyaktigat mulaqat zaroori hai. (Hamare garbhnirodh ke vikalp, late maahwari aur ectopic pregnancy ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO fact sheet on emergency contraception, NHS and national clinical guidance on levonorgestrel and ulipristal emergency contraception, Merck Manual review of emergency contraception, Indian regulatory status of levonorgestrel 1.5 mg) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Garbhnirodh ke sawaal hain? Gynaecologist se online niji roop se baat karein."
+      }
+    ]
+  },
+  {
+    "slug": "hysterectomy-uterus-removal-when-needed-types-alternatives-recovery-myths-guide",
+    "title": "Hysterectomy (Uterus Removal): When It Is Needed, Types, Alternatives, Recovery and Myths",
+    "description": "Hysterectomy explained: when it is needed, total versus partial, whether ovaries go, alternatives for fibroids and heavy bleeding, recovery, effects and myths.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-10",
+    "readTime": "9 min",
+    "image": "🏥",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A doctor suggesting a **hysterectomy** (removal of the uterus, or bachchedani) can bring fear, questions and pressure from family. Is it really needed, will it cause weakness or early menopause, and are there other options? This guide explains **when a hysterectomy is advised, the types, alternatives, recovery, effects on the body, and common myths**, so that you can ask better questions and take an informed decision."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A hysterectomy is surgery to remove the uterus.** After it, **periods stop and pregnancy is no longer possible.** **It is a major operation and is usually not an emergency, except for cancer or heavy life-threatening bleeding.** **Common reasons are fibroids, very heavy periods, adenomyosis, uterine prolapse, endometriosis that does not respond to other treatment, and cancer of the uterus, cervix or ovary.** **Many of these have alternatives** such as medicines, a hormonal coil (Mirena), fibroid removal (myomectomy), fibroid embolisation, endometrial ablation or a pessary for prolapse, which should be discussed first when the condition is not cancer. **Removing the uterus does not by itself cause menopause. Menopause begins immediately only if both ovaries are also removed.** **Recovery usually takes about 4 to 6 weeks (shorter with key-hole or vaginal surgery).** **It does not cause weight gain, weakness or loss of womanhood by itself, but low hormones after ovary removal can.** **Get a second opinion for any non-cancer hysterectomy, especially if you are young.** **Fever, heavy bleeding, severe pain, leg swelling or breathlessness after surgery needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "Why Is a Hysterectomy Advised?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "When surgery is considered",
+          "Alternatives to discuss"
+        ],
+        "rows": [
+          [
+            "Fibroids",
+            "Large, heavy bleeding, pressure symptoms, or no other option",
+            "Medicines, myomectomy, embolisation, hormonal coil"
+          ],
+          [
+            "Heavy periods (menorrhagia)",
+            "When medicines and other procedures fail",
+            "Tranexamic acid, hormonal coil, endometrial ablation"
+          ],
+          [
+            "Adenomyosis or endometriosis",
+            "Severe pain and no relief from treatment",
+            "Pain medicines, hormonal treatment, laparoscopy"
+          ],
+          [
+            "Uterine prolapse",
+            "Symptoms affecting daily life",
+            "Pelvic floor exercises, pessary, repair surgery"
+          ],
+          [
+            "Cancer or pre-cancer of the uterus, cervix or ovary",
+            "Often the main treatment",
+            "Decided by a cancer specialist"
+          ],
+          [
+            "Severe bleeding after delivery",
+            "Life-saving, rare",
+            "Medicines and other procedures first"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Types of Hysterectomy"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "What is removed",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Total hysterectomy",
+            "Uterus and cervix",
+            "Most common. Ovaries may stay"
+          ],
+          [
+            "Subtotal (supracervical) hysterectomy",
+            "Uterus only. Cervix stays",
+            "Cervical screening is still needed"
+          ],
+          [
+            "With removal of ovaries and tubes (salpingo-oophorectomy)",
+            "Uterus plus ovaries and tubes",
+            "Causes immediate menopause if both ovaries go"
+          ],
+          [
+            "Radical hysterectomy",
+            "Uterus, cervix and surrounding tissue",
+            "Used for some cancers"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ways of Doing the Surgery"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Approach",
+          "How",
+          "Recovery"
+        ],
+        "rows": [
+          [
+            "Vaginal",
+            "Through the vagina, no cut on the tummy",
+            "Often the fastest recovery"
+          ],
+          [
+            "Laparoscopic or robotic",
+            "Key-hole cuts on the tummy",
+            "Faster than open surgery"
+          ],
+          [
+            "Abdominal (open)",
+            "A cut on the lower tummy",
+            "Longer recovery. Used for large fibroids or cancer"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Questions to Ask Before Surgery"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Why do I need it,** and what happens if I wait or choose another treatment?",
+          "**Which alternatives have I tried or can I try?** Ask about medicines, a hormonal coil, myomectomy and embolisation",
+          "**Are my ovaries being removed,** and why? Ask about the effect on hormones and bones",
+          "**Which type and approach** do you recommend, and what are the risks",
+          "**Do I need a biopsy or cancer check** before surgery",
+          "**Take a second opinion,** especially if you are under 45, have not completed your family, or the reason is not cancer"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Recovery"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Hospital stay:** about 1 to 3 days, depending on the type",
+          "**First 2 weeks:** rest, short walks, light meals and pain relief. Some spotting is normal",
+          "**By 4 to 6 weeks:** most women are back to normal activities. Open surgery may take a little longer",
+          "**Avoid heavy lifting and straining for about 6 weeks,** and avoid sex until your doctor says it is safe, usually after 6 to 8 weeks",
+          "**Eat fibre and drink fluids** to avoid constipation, and walk daily to reduce clot risk",
+          "**Follow-up visit:** attend it and get your biopsy report explained"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Effects on the Body"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What to expect",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Periods",
+            "Stop completely",
+            "No more pads, cramps or period pain"
+          ],
+          [
+            "Pregnancy",
+            "No longer possible",
+            "Think carefully about family plans"
+          ],
+          [
+            "Menopause",
+            "Only if both ovaries are removed",
+            "If ovaries stay, you may reach menopause a little earlier on average"
+          ],
+          [
+            "Sex life",
+            "Often unchanged or better after pain and bleeding stop",
+            "Some women need time or support"
+          ],
+          [
+            "Weight",
+            "No direct weight gain",
+            "Less activity during recovery can add weight"
+          ],
+          [
+            "Cervical screening",
+            "Not needed after a total hysterectomy for benign reasons",
+            "Needed if the cervix stays"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If the Ovaries Are Removed Before Menopause"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sudden menopause symptoms:** hot flushes, sleep trouble, mood changes and vaginal dryness",
+          "**Bone and heart health** need attention. Ask your doctor about hormone therapy, calcium, vitamin D and exercise",
+          "**Avoid removing healthy ovaries without a clear reason,** unless you are at high risk of cancer and have discussed it with your doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"After hysterectomy, a woman becomes weak.\"",
+            "Not because of the uterus. Anaemia, poor nutrition and low hormones can cause weakness and can be treated"
+          ],
+          [
+            "\"The uterus is useless after children.\"",
+            "It is not useful after childbearing for reproduction, but surgery should still be done only for a good reason"
+          ],
+          [
+            "\"Hysterectomy means menopause.\"",
+            "Only when both ovaries are removed"
+          ],
+          [
+            "\"It ends sexual desire.\"",
+            "Most women do not lose desire. Some feel better once pain and bleeding stop"
+          ],
+          [
+            "\"Hysterectomy is the only cure for fibroids.\"",
+            "There are medicines and other procedures, depending on the case"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Planned",
+            "Surgery advised for fibroids, heavy bleeding or prolapse and no emergency",
+            "Ask about alternatives, take a second opinion and plan a date"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Heavy periods, pelvic pain, a lump in the tummy, a bulge in the vagina, or bleeding after menopause",
+            "See a gynaecologist for tests and a scan"
+          ],
+          [
+            "🔴 Urgent (after surgery)",
+            "Fever, heavy bleeding, severe pain, foul discharge, leg swelling or pain, chest pain or breathlessness",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** with a gynaecologist can help you understand your reports, prepare questions, and get a second opinion before you decide. (See our guides on fibroids, heavy periods, menopause and uterine prolapse.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ACOG patient FAQ on hysterectomy, NHS and MedlinePlus information on hysterectomy and its types, Cleveland Clinic hysterectomy overview, NICHD information on surgical treatments of uterine fibroids). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Advised hysterectomy? Get a second opinion from a gynaecologist online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Doctor ka **hysterectomy** (bachchedani nikalna) ka sujhav dar, sawaal aur parivar ka dabav la sakta hai. Kya yeh sach mein zaroori hai, kya isse kamzori ya jaldi menopause hoga, aur kya doosre vikalp hain? Yeh guide batata hai **hysterectomy kab suggest hoti hai, prakar, vikalp, recovery, sharir par asar, aur aam myths**, taaki aap behtar sawaal poochh sakein aur soch-samajhkar nirnay le sakein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Hysterectomy bachchedani nikalne ki surgery hai.** Iske baad **maahwari band ho jati hai aur garbh sambhav nahi rehta.** **Yeh badi surgery hai aur aam taur par emergency nahi hoti, sivay cancer ya jaanleva zyada bleeding ke.** **Aam kaaran fibroid, bahut zyada maahwari, adenomyosis, bachchedani ka khisakna (prolapse), endometriosis jo doosre ilaaj se theek na ho, aur bachchedani, garbhashay mukh ya ovary ka cancer hain.** **Inme se kai ke vikalp hain** jaise dawaen, hormonal coil (Mirena), fibroid nikalna (myomectomy), fibroid embolisation, endometrial ablation ya prolapse ke liye pessary, jinpar cancer na hone par pehle charcha honi chahiye. **Bachchedani nikalne se akele menopause nahi hota. Menopause turant tab shuru hota hai jab dono ovary bhi nikali jayein.** **Recovery mein aam taur par 4 se 6 hafte lagte hain (key-hole ya vaginal surgery mein kam).** **Isse akele wajan badhna, kamzori ya aurat hone ka ehsaas khona nahi hota, lekin ovary nikalne ke baad kam hormone ho sakte hain.** **Cancer ke alawa kisi bhi hysterectomy ke liye doosri raay lein, khaaskar agar aap kam umra ki hain.** **Surgery ke baad bukhar, zyada bleeding, tez dard, pair mein sujan ya saans phoolna ho to turant ilaaj lein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Hysterectomy Kyun Suggest Hoti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sthiti",
+          "Surgery kab sochi jati hai",
+          "Charcha ke vikalp"
+        ],
+        "rows": [
+          [
+            "Fibroids",
+            "Bade, zyada bleeding, dabav ke lakshan, ya koi vikalp nahi",
+            "Dawaen, myomectomy, embolisation, hormonal coil"
+          ],
+          [
+            "Zyada maahwari (menorrhagia)",
+            "Jab dawaen aur doosri procedure fail ho jayein",
+            "Tranexamic acid, hormonal coil, endometrial ablation"
+          ],
+          [
+            "Adenomyosis ya endometriosis",
+            "Tez dard aur ilaaj se aaram na milna",
+            "Dard ki dawa, hormonal ilaaj, laparoscopy"
+          ],
+          [
+            "Bachchedani ka khisakna",
+            "Lakshan jo rozmarra ki zindagi par asar daalen",
+            "Pelvic floor vyayam, pessary, marammat ki surgery"
+          ],
+          [
+            "Bachchedani, garbhashay mukh ya ovary ka cancer ya pre-cancer",
+            "Aksar mukhya ilaaj",
+            "Cancer visheshagya dwara tay"
+          ],
+          [
+            "Prasav ke baad bahut zyada bleeding",
+            "Jaan bachane ke liye, durlabh",
+            "Pehle dawaen aur doosri procedure"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hysterectomy Ke Prakar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Kya nikala jata hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Total hysterectomy",
+            "Bachchedani aur garbhashay mukh",
+            "Sabse aam. Ovary reh sakti hain"
+          ],
+          [
+            "Subtotal (supracervical) hysterectomy",
+            "Sirf bachchedani. Garbhashay mukh rehta hai",
+            "Cervical screening ab bhi zaroori"
+          ],
+          [
+            "Ovary aur tubes ke saath (salpingo-oophorectomy)",
+            "Bachchedani aur ovary aur tubes",
+            "Dono ovary jaane par turant menopause"
+          ],
+          [
+            "Radical hysterectomy",
+            "Bachchedani, garbhashay mukh aur aaspaas ka tissue",
+            "Kuch cancer mein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surgery Karne Ke Tareeke"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tareeka",
+          "Kaise",
+          "Recovery"
+        ],
+        "rows": [
+          [
+            "Vaginal",
+            "Yoni ke raaste, pet par cut nahi",
+            "Aksar sabse tez recovery"
+          ],
+          [
+            "Laparoscopic ya robotic",
+            "Pet par key-hole cut",
+            "Khuli surgery se tez"
+          ],
+          [
+            "Abdominal (khuli)",
+            "Pet ke neeche ek cut",
+            "Zyada recovery. Bade fibroid ya cancer mein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surgery Se Pehle Kya Poochhein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Mujhe yeh kyun chahiye,** aur agar main intezaar karun ya doosra ilaaj chunun to kya hoga?",
+          "**Maine kaun se vikalp aazmaye hain ya aazma sakti hoon?** Dawaon, hormonal coil, myomectomy aur embolisation ke baare mein poochhein",
+          "**Kya meri ovary nikali ja rahi hain,** aur kyun? Hormone aur haddiyon par asar ke baare mein poochhein",
+          "**Kaun sa prakar aur tareeka** aap sujhate hain, aur khatre kya hain",
+          "**Kya surgery se pehle biopsy ya cancer ki jaanch zaroori hai**",
+          "**Doosri raay lein,** khaaskar agar aap 45 se kam umra ki hain, parivar poora nahi hua, ya kaaran cancer nahi hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Recovery"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aspataal mein rehna:** prakar ke hisaab se lagbhag 1 se 3 din",
+          "**Pehle 2 hafte:** aaram, chhoti sair, halka khana aur dard ki dawa. Thodi spotting saamanya hai",
+          "**4 se 6 hafte tak:** zyadatar mahilayen rozmarra ki gatividhi mein lautti hain. Khuli surgery mein thoda zyada samay lag sakta hai",
+          "**Lagbhag 6 hafte bhaari vajan uthane aur zor lagane se bachein,** aur doctor ke kehne tak sambandh se bachein, aam taur par 6 se 8 hafte baad",
+          "**Kabz se bachne ke liye fibre aur taral lein** aur clot ka khatra kam karne ke liye roz tahlein",
+          "**Follow-up mulaqat par jayein** aur apni biopsy report samjhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sharir Par Asar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Kya umeed rakhein",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Maahwari",
+            "Poori tarah band",
+            "Pad, marod ya maahwari ka dard nahi"
+          ],
+          [
+            "Garbh",
+            "Ab sambhav nahi",
+            "Parivar ki yojana par dhyan se sochein"
+          ],
+          [
+            "Menopause",
+            "Sirf dono ovary nikalne par",
+            "Ovary rehne par aam taur par thoda jaldi menopause aa sakta hai"
+          ],
+          [
+            "Yaun jeevan",
+            "Dard aur bleeding band hone par aksar vahi ya behtar",
+            "Kuch mahilaon ko samay ya sahare ki zaroorat hoti hai"
+          ],
+          [
+            "Wajan",
+            "Seedha wajan nahi badhta",
+            "Recovery mein kam gatividhi se wajan badh sakta hai"
+          ],
+          [
+            "Cervical screening",
+            "Benign kaaran se total hysterectomy ke baad zaroori nahi",
+            "Garbhashay mukh rehne par zaroori"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Menopause Se Pehle Ovary Nikali Jayein To"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Achanak menopause ke lakshan:** garam lehar, neend ki dikkat, mood badlav aur yoni mein sukhapan",
+          "**Haddi aur dil ki sehat** par dhyan chahiye. Hormone therapy, calcium, vitamin D aur vyayam ke baare mein doctor se poochhein",
+          "**Swasth ovary bina saaf kaaran ke na nikalwayein,** jab tak cancer ka bahut zyada khatra na ho aur doctor se charcha na hui ho"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Hysterectomy ke baad aurat kamzor ho jati hai.\"",
+            "Bachchedani ki wajah se nahi. Anaemia, kharab poshan aur kam hormone kamzori la sakte hain aur unka ilaaj ho sakta hai"
+          ],
+          [
+            "\"Bachche ho jane ke baad bachchedani bekaar hai.\"",
+            "Prajanan ke liye upyogi nahi, lekin surgery phir bhi sirf achhe kaaran se honi chahiye"
+          ],
+          [
+            "\"Hysterectomy ka matlab menopause.\"",
+            "Sirf jab dono ovary nikali jayein"
+          ],
+          [
+            "\"Isse yaun ichha khatam ho jati hai.\"",
+            "Zyadatar mahilaon ki ichha khatam nahi hoti. Kuch dard aur bleeding band hone par behtar mehsoos karti hain"
+          ],
+          [
+            "\"Fibroid ka ek hi ilaaj hysterectomy hai.\"",
+            "Case ke hisaab se dawaen aur doosri procedure hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Yojanabaddh",
+            "Fibroid, zyada bleeding ya prolapse ke liye surgery ki salah, emergency nahi",
+            "Vikalp poochhein, doosri raay lein aur tareekh tay karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Zyada maahwari, pet ke neeche dard, pet mein ganth, yoni mein ubhaar, ya menopause ke baad bleeding",
+            "Jaanch aur scan ke liye gynaecologist se milein"
+          ],
+          [
+            "🔴 Turant (surgery ke baad)",
+            "Bukhar, zyada bleeding, tez dard, badboodaar strav, pair mein sujan ya dard, seene mein dard ya saans phoolna",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gynaecologist se **online consultation** aapki reports samjhne, sawaal taiyaar karne aur nirnay se pehle doosri raay lene mein madad kar sakti hai. (Hamare fibroid, zyada maahwari, menopause aur bachchedani ke khisakne ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ACOG patient FAQ on hysterectomy, NHS and MedlinePlus information on hysterectomy and its types, Cleveland Clinic hysterectomy overview, NICHD information on surgical treatments of uterine fibroids) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Hysterectomy ki salah mili hai? Gynaecologist se online doosri raay lein."
+      }
+    ]
+  },
+  {
+    "slug": "lactose-intolerance-symptoms-test-curd-paneer-calcium-alternatives-india-guide",
+    "title": "Lactose Intolerance: Symptoms, Tests, Which Dairy You Can Eat and Calcium Alternatives",
+    "description": "Bloating or loose stools after milk? Lactose intolerance symptoms, milk allergy difference, breath test, curd and paneer you may tolerate, and calcium sources.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "🥛",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Gas, bloating, cramps or loose stools after a glass of milk or a cup of tea are very common, and many people stop dairy completely out of worry. These can be signs of **lactose intolerance**, but not always. This guide explains **what lactose intolerance is, how it differs from milk allergy, how it is tested, which dairy foods many people tolerate, and how to keep getting calcium**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Lactose intolerance happens when the gut makes too little lactase, the enzyme that digests milk sugar (lactose).** **It is very common in adults worldwide, including in India,** where studies show lactase falls after childhood in many people, with differences between regions. **Symptoms appear about 30 minutes to 2 hours after dairy:** bloating, gas, stomach cramps, rumbling and loose stools. **It is not dangerous and is not an allergy.** **Many people tolerate small amounts, about a cup of milk or less in portions, and fermented foods such as curd and buttermilk, and aged cheese and paneer better than milk.** **A trial of reduced lactose for 2 weeks, with a symptom diary, often gives the answer, and a hydrogen breath test can confirm it.** **Do not cut out all dairy without a plan, because you may fall short of calcium, vitamin D and protein.** **Milk allergy (rash, swelling, wheeze, vomiting soon after milk) is different and can be serious, especially in babies.** **Blood in stool, weight loss, fever, night-time diarrhoea, or symptoms that persist after you stop dairy should be checked, because they may point to another gut disease.**"
+      },
+      {
+        "type": "heading",
+        "text": "Lactose Intolerance or Milk Allergy?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Lactose intolerance",
+          "Milk allergy"
+        ],
+        "rows": [
+          [
+            "Cause",
+            "Low lactase enzyme in the gut",
+            "Immune reaction to milk proteins"
+          ],
+          [
+            "Time",
+            "30 minutes to 2 hours after dairy",
+            "Minutes to 2 hours after milk"
+          ],
+          [
+            "Symptoms",
+            "Bloating, gas, cramps, loose stools",
+            "Hives, swelling, wheeze, vomiting, sometimes shock"
+          ],
+          [
+            "Danger",
+            "Not dangerous. Uncomfortable",
+            "Can be serious"
+          ],
+          [
+            "Who",
+            "Mostly older children and adults",
+            "Often babies and young children"
+          ],
+          [
+            "Management",
+            "Reduce lactose, lactase tablets",
+            "Strict milk avoidance under medical advice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bloating and gas** after milk, ice cream, kheer or sweets made with milk",
+          "**Stomach cramps and rumbling**",
+          "**Loose stools or diarrhoea** soon after dairy",
+          "**Nausea** in some people",
+          "**Symptoms change with the amount:** a little milk in tea may be fine, but a large glass is not"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Types and Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Cause",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Primary (most common)",
+            "Lactase level falls naturally after childhood",
+            "Starts in the teens or adulthood. Runs in families"
+          ],
+          [
+            "Secondary",
+            "Gut injury from infection, coeliac disease, Crohn's or other gut problems",
+            "May improve when the gut heals"
+          ],
+          [
+            "Congenital",
+            "Born without lactase. Very rare",
+            "Shows up in newborns"
+          ],
+          [
+            "Temporary after diarrhoea",
+            "Gut lining is healing",
+            "Usually settles in weeks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Is It Diagnosed?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Keep a diary** of what you eat and your symptoms for 1 to 2 weeks",
+          "**Try cutting lactose for 2 weeks,** then reintroduce dairy and see what happens",
+          "**Hydrogen breath test:** you drink a lactose solution and breathe into a device every 30 minutes. Higher hydrogen with symptoms suggests lactose intolerance",
+          "**Other tests,** such as a stool test or tests for coeliac disease, if symptoms are unusual",
+          "**Do not diagnose yourself with a home kit alone.** Other conditions, such as IBS, look similar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Dairy Foods: What Is Often Easier?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "Lactose level",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Milk (full glass)",
+            "High",
+            "Try smaller amounts, or with a meal"
+          ],
+          [
+            "Curd (dahi) and buttermilk (chaas)",
+            "Lower. Bacteria digest some lactose",
+            "Often well tolerated"
+          ],
+          [
+            "Paneer, khoa and cheese",
+            "Low in aged or pressed cheeses. Fresh paneer has some lactose",
+            "Try small portions"
+          ],
+          [
+            "Ghee and butter",
+            "Very low",
+            "Usually fine"
+          ],
+          [
+            "Tea or coffee with a little milk",
+            "Small amount",
+            "Often fine"
+          ],
+          [
+            "Lactose-free milk",
+            "None",
+            "Good option with the same calcium"
+          ],
+          [
+            "Kheer, ice cream, milk sweets",
+            "High",
+            "Often cause symptoms"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Managing It Without Losing Calcium"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Adults need about 1,000 mg of calcium a day;** do not cut dairy without a replacement plan",
+          "**Plant sources:** ragi, sesame (til), amaranth, methi and other green leafy vegetables, almonds, and soybean or tofu",
+          "**Fish with edible bones** such as small sardines, if you eat fish",
+          "**Fortified foods,** such as fortified soy or plant milks. Check the label for added calcium",
+          "**Lactase tablets** taken with dairy can help some people",
+          "**Vitamin D** from sun and food or supplements as advised helps calcium absorption",
+          "**Check labels:** lactose is also in some tablets, bread, sauces and snacks, but the amount is often small"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"If milk upsets me, I must give up all dairy.\"",
+            "Many people tolerate curd, buttermilk, ghee and small amounts of milk"
+          ],
+          [
+            "\"Lactose intolerance is a milk allergy.\"",
+            "They are different. An allergy is an immune reaction and can be serious"
+          ],
+          [
+            "\"It can be cured with probiotics.\"",
+            "Probiotics may help some people, but there is no cure. Management is by diet"
+          ],
+          [
+            "\"Loose stools after milk always mean lactose intolerance.\"",
+            "Other conditions, such as IBS, infections or coeliac disease, can look similar"
+          ],
+          [
+            "\"Children who cannot digest milk should stop it for life.\"",
+            "Do not decide on your own. See a paediatrician"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Gas or loose stools after large amounts of milk",
+            "Reduce the amount, try curd and lactose-free milk"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Ongoing symptoms despite avoiding dairy, weight loss, blood in stool, night-time diarrhoea, anaemia, or symptoms in a young child",
+            "See a doctor for tests"
+          ],
+          [
+            "🔴 Urgent",
+            "Hives, swelling of lips or face, wheeze or breathing trouble after milk, or severe dehydration",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your symptoms, plan a safe trial of dairy reduction, and check for other causes. (See our guides on bloating, IBS and calcium needs.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (US NIDDK information on lactose intolerance (symptoms, diagnosis, eating and nutrition), published studies of lactose malabsorption in Indian populations, reviews of lactose intolerance diagnosis and management). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Stomach upset after milk? Consult a doctor online to find the cause."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Doodh ke glass ya chai ke baad gas, pet phoolna, marod ya patle dast bahut aam hain, aur kai log chinta mein dairy poori tarah chhod dete hain. Yeh **lactose intolerance** ke lakshan ho sakte hain, lekin hamesha nahi. Yeh guide batata hai **lactose intolerance kya hai, doodh ki allergy se kaise alag hai, jaanch kaise hoti hai, kaun se dairy khane kai log pacha lete hain, aur calcium kaise milta rahe**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Lactose intolerance tab hoti hai jab aant lactase naam ka enzyme bahut kam banati hai, jo doodh ki cheeni (lactose) ko pachata hai.** **Yeh duniya bhar mein, India sahit, vayskon mein bahut aam hai,** jahan studies batati hain ki kai logon mein bachpan ke baad lactase kam ho jata hai, aur ilakon mein fark hai. **Lakshan dairy ke lagbhag 30 minute se 2 ghante baad aate hain:** pet phoolna, gas, pet mein marod, gurgurahat aur patle dast. **Yeh khatarnak nahi hai aur allergy nahi hai.** **Kai log thodi matra, lagbhag ek cup doodh ya kam, aur khamir uthe khane jaise dahi aur chaas, aur purana paneer ya cheese doodh se behtar pacha lete hain.** **2 hafte kam lactose lekar lakshan ki diary rakhne se aksar jawab mil jata hai, aur hydrogen breath test ise pakka kar sakta hai.** **Bina yojana ke poora dairy na chhodein, kyunki calcium, vitamin D aur protein ki kami ho sakti hai.** **Doodh ki allergy (doodh ke turant baad rash, sujan, saans mein sar-sar, ulti) alag hai aur gambhir ho sakti hai, khaaskar shishuon mein.** **Mal mein khoon, wajan girna, bukhar, raat ko dast, ya dairy chhodne ke baad bhi lakshan rehne par jaanch karwayein, kyunki yeh aant ki doosri bimari ka sanket ho sakte hain.**"
+      },
+      {
+        "type": "heading",
+        "text": "Lactose Intolerance Ya Doodh Ki Allergy?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Lactose intolerance",
+          "Doodh ki allergy"
+        ],
+        "rows": [
+          [
+            "Kaaran",
+            "Aant mein kam lactase enzyme",
+            "Doodh ke protein par immune pratikriya"
+          ],
+          [
+            "Samay",
+            "Dairy ke 30 minute se 2 ghante baad",
+            "Doodh ke kuch minute se 2 ghante baad"
+          ],
+          [
+            "Lakshan",
+            "Pet phoolna, gas, marod, patle dast",
+            "Chakatte, sujan, saans mein sar-sar, ulti, kabhi shock"
+          ],
+          [
+            "Khatra",
+            "Khatarnak nahi. Asuvidhajanak",
+            "Gambhir ho sakti hai"
+          ],
+          [
+            "Kise",
+            "Zyadatar bade bachche aur vayask",
+            "Aksar shishu aur chhote bachche"
+          ],
+          [
+            "Prabandhan",
+            "Lactose kam karein, lactase goliyan",
+            "Doctor ki salah se doodh poori tarah bandh"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lakshan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pet phoolna aur gas** doodh, ice cream, kheer ya doodh ki mithai ke baad",
+          "**Pet mein marod aur gurgurahat**",
+          "**Patle dast ya dast** dairy ke jaldi baad",
+          "**Ji machlana** kuch logon mein",
+          "**Lakshan matra ke saath badalte hain:** chai mein thoda doodh theek ho sakta hai, lekin bada glass nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Prakar Aur Kaaran"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Kaaran",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Praathmik (sabse aam)",
+            "Bachpan ke baad lactase ka star swabhavik roop se girta hai",
+            "Kishoravastha ya vayaskta mein shuru. Parivar mein chalta hai"
+          ],
+          [
+            "Dwitiyak",
+            "Infection, coeliac, Crohn ya doosri aant ki dikkat se aant ko chot",
+            "Aant theek hone par sudhar sakta hai"
+          ],
+          [
+            "Janmajaat",
+            "Janm se lactase nahi. Bahut durlabh",
+            "Navjaat mein dikhta hai"
+          ],
+          [
+            "Dast ke baad asthayi",
+            "Aant ki parat theek ho rahi hai",
+            "Aam taur par hafton mein theek"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jaanch Kaise Hoti Hai?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**1 se 2 hafte ki diary rakhein** ki kya khaya aur lakshan kya the",
+          "**2 hafte lactose kam karke dekhein,** phir dairy dobara shuru karke dekhein ki kya hota hai",
+          "**Hydrogen breath test:** aap lactose ka ghol peete hain aur har 30 minute par ek device mein saans chhodte hain. Lakshan ke saath hydrogen zyada hone par lactose intolerance ka sanket",
+          "**Doosri jaanchen,** jaise stool test ya coeliac ki jaanch, agar lakshan ajeeb hon",
+          "**Sirf ghar ke kit se khud nidan na karein.** IBS jaisi doosri sthitiyan milti-julti dikhti hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Dairy Khane: Kya Aksar Aasan Hota Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khana",
+          "Lactose star",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Doodh (poora glass)",
+            "Zyada",
+            "Kam matra mein ya khane ke saath lein"
+          ],
+          [
+            "Dahi aur chaas",
+            "Kam. Bacteria kuch lactose pacha dete hain",
+            "Aksar achhe se pachta hai"
+          ],
+          [
+            "Paneer, khoa aur cheese",
+            "Purane ya dabaye hue cheese mein kam. Taaze paneer mein kuch lactose",
+            "Chhoti matra aazmayein"
+          ],
+          [
+            "Ghee aur makkhan",
+            "Bahut kam",
+            "Aam taur par theek"
+          ],
+          [
+            "Chai ya coffee thode doodh ke saath",
+            "Chhoti matra",
+            "Aksar theek"
+          ],
+          [
+            "Lactose-free doodh",
+            "Nahi",
+            "Same calcium ke saath achha vikalp"
+          ],
+          [
+            "Kheer, ice cream, doodh ki mithai",
+            "Zyada",
+            "Aksar lakshan paida karte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Calcium Khoye Bina Kaise Sambhalein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vayskon ko lagbhag 1,000 mg calcium roz chahiye;** badle ki yojana ke bina dairy na chhodein",
+          "**Paudhe ke sources:** ragi, til, chaulai, methi aur doosri hari patedar sabziyan, badam, aur soybean ya tofu",
+          "**Khane layak haddi wali machhli** jaise chhoti sardine, agar aap machhli khate hain",
+          "**Fortified khane,** jaise fortified soy ya plant doodh. Label par calcium mila hai ya nahi dekhein",
+          "**Lactase goliyan** dairy ke saath lene se kuch logon ko madad milti hai",
+          "**Vitamin D** dhoop aur khane se ya salah ke anusar supplement se calcium ka avshoshan behtar hota hai",
+          "**Label dekhein:** lactose kuch goliyon, bread, sauce aur snacks mein bhi hota hai, lekin matra aksar kam"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Doodh se pareshani ho to poora dairy chhodna padega.\"",
+            "Kai log dahi, chaas, ghee aur thoda doodh pacha lete hain"
+          ],
+          [
+            "\"Lactose intolerance doodh ki allergy hai.\"",
+            "Alag hain. Allergy immune pratikriya hai aur gambhir ho sakti hai"
+          ],
+          [
+            "\"Probiotics se yeh theek ho jata hai.\"",
+            "Probiotic kuch logon ko madad kar sakte hain, lekin ilaaj nahi hai. Prabandhan diet se hota hai"
+          ],
+          [
+            "\"Doodh ke baad patle dast ka matlab hamesha lactose intolerance.\"",
+            "IBS, infection ya coeliac jaisi doosri bimariyan bhi aisi dikh sakti hain"
+          ],
+          [
+            "\"Jo bachche doodh nahi pacha pate unhe zindagi bhar band kar dena chahiye.\"",
+            "Khud tay na karein. Bal rog visheshagya se milein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Zyada doodh ke baad gas ya patle dast",
+            "Matra kam karein, dahi aur lactose-free doodh aazmayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Dairy se bachne par bhi lakshan, wajan girna, mal mein khoon, raat ko dast, anaemia, ya chhote bachche mein lakshan",
+            "Jaanch ke liye doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Doodh ke baad chakatte, hont ya chehre par sujan, saans mein sar-sar ya takleef, ya gambhir paani ki kami",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke lakshan dekh sakti hai, dairy kam karne ka surakshit trial plan kar sakti hai, aur doosre kaaran jaanch sakti hai. (Hamare pet phoolna, IBS aur calcium ki zaroorat ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (US NIDDK information on lactose intolerance (symptoms, diagnosis, eating and nutrition), published studies of lactose malabsorption in Indian populations, reviews of lactose intolerance diagnosis and management) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Doodh ke baad pet kharab hota hai? Kaaran jaanne ke liye doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "green-tea-benefits-weight-loss-side-effects-iron-caffeine-how-many-cups-guide",
+    "title": "Green Tea: Does It Help Weight Loss? Benefits, Caffeine, Side Effects and How Many Cups",
+    "description": "Does green tea burn fat? What research shows on weight, heart and sugar, caffeine, iron absorption, liver risk from extract pills, and how many cups are safe.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "7 min",
+    "image": "🍵",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Green tea is promoted as a **fat burner, detox drink and heart protector**, and green tea bags and extract capsules are everywhere. Is it really that powerful? This guide explains **what research shows, the real effect on weight, how much caffeine it has, side effects, who should be careful, and how many cups are reasonable**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Green tea is a healthy, low-calorie drink with antioxidants called catechins (EGCG) and some caffeine.** **Its effect on weight loss is small and not clinically meaningful in reviews,** so it will not melt fat on its own. **It may help slightly with blood pressure, cholesterol and blood sugar in some studies, but results are mixed.** **Two to four cups a day is generally safe for most healthy adults.** **A cup has roughly 20 to 45 mg of caffeine,** less than coffee. **Green tea can reduce the absorption of iron from plant foods, so drink it between meals if you are anaemic or low in iron.** **Concentrated green tea extract pills and \"fat burner\" supplements have been linked to rare but serious liver injury,** and **should be avoided unless a doctor advises them.** **Avoid strong green tea late at night, in pregnancy beyond limited amounts, with certain medicines, or if caffeine causes palpitations.** **Yellow eyes or skin, dark urine, or severe stomach pain after taking green tea extract needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Does Green Tea Contain?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Component",
+          "What it does",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Catechins (EGCG)",
+            "Antioxidants studied for heart, sugar and weight",
+            "Higher in green tea than black tea"
+          ],
+          [
+            "Caffeine",
+            "Mild stimulant, raises alertness",
+            "About 20 to 45 mg per cup, depending on brewing"
+          ],
+          [
+            "L-theanine",
+            "May promote calm focus",
+            "Balances the caffeine effect"
+          ],
+          [
+            "Tannins",
+            "Give the astringent taste",
+            "Can reduce iron absorption"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Weight loss",
+            "Very small average loss, not clinically important",
+            "Moderate"
+          ],
+          [
+            "Blood pressure and cholesterol",
+            "Small improvements in some studies",
+            "Low to moderate"
+          ],
+          [
+            "Blood sugar",
+            "Small improvements in some trials",
+            "Low"
+          ],
+          [
+            "Heart disease",
+            "Regular tea drinkers tend to have lower risk, but this may reflect lifestyle",
+            "Low to moderate"
+          ],
+          [
+            "Cancer prevention",
+            "No proof",
+            "Low"
+          ],
+          [
+            "Alertness and mood",
+            "Caffeine and theanine may help focus",
+            "Moderate"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Cautions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Caffeine effects:** palpitations, jitteriness, poor sleep, acidity, and more urination",
+          "**Iron absorption:** tannins reduce absorption of iron from vegetarian foods. Avoid tea within an hour of meals or iron tablets",
+          "**Liver injury:** reported with high-dose extract capsules, not with brewed tea. A safe dose of extract has not been established",
+          "**Pregnancy and breastfeeding:** keep total caffeine moderate, and discuss with your doctor",
+          "**Medicines:** it may affect some blood thinners (warfarin), certain heart and blood pressure medicines, and some chemotherapy drugs",
+          "**Acidity and empty stomach:** strong tea on an empty stomach can cause nausea or reflux"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Many Cups, and How to Make It"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Aim for 2 to 3 cups a day** of brewed green tea, and up to 4 if you tolerate caffeine well",
+          "**Use water around 70 to 80 degrees Celsius,** not fully boiling, and steep for 2 to 3 minutes. Over-steeping makes it bitter",
+          "**Skip sugar and honey in large amounts.** A teaspoon at most",
+          "**Drink it between meals,** not with meals, especially if you have low iron",
+          "**Avoid it after late afternoon** if it disturbs your sleep",
+          "**Choose brewed tea over bottled sweet green tea,** which can contain a lot of sugar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Green Tea vs Other Drinks"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Drink",
+          "Caffeine (approx. per cup)",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Green tea",
+            "20 to 45 mg",
+            "Antioxidants, low calorie"
+          ],
+          [
+            "Black or masala chai",
+            "40 to 70 mg",
+            "Often with milk and sugar, so more calories"
+          ],
+          [
+            "Coffee",
+            "80 to 120 mg",
+            "Stronger stimulant"
+          ],
+          [
+            "Herbal teas (tulsi, chamomile)",
+            "None",
+            "Caffeine-free"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Green tea melts belly fat.\"",
+            "The effect on weight is very small. Diet and activity matter most"
+          ],
+          [
+            "\"More cups mean faster weight loss.\"",
+            "Not proven. More cups mean more caffeine and side effects"
+          ],
+          [
+            "\"Green tea capsules are safer than tea because they are concentrated.\"",
+            "Concentrated extracts have been linked to liver injury"
+          ],
+          [
+            "\"Green tea detoxes the body.\"",
+            "The liver and kidneys do that. Green tea has no proven detox effect"
+          ],
+          [
+            "\"Green tea has no caffeine.\"",
+            "It does, though less than coffee"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You enjoy 2 to 3 cups a day and feel well",
+            "Enjoy it between meals and without sugar"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Anaemia, palpitations, pregnancy, liver disease, taking blood thinners or other regular medicines, or thinking of green tea extract pills",
+            "Ask a doctor first"
+          ],
+          [
+            "🔴 Urgent",
+            "Yellow eyes or skin, dark urine, severe stomach pain or vomiting after extract capsules",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help you build a realistic weight and diet plan and check your medicines against any supplements. (See our guides on weight loss, anaemia and caffeine.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (EFSA scientific opinion on the safety of green tea catechins, NIH LiverTox entry on green tea, Cochrane review of green tea for weight loss, published meta-analyses of green tea and weight). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want a safe, realistic weight loss plan? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Green tea ko **fat burner, detox drink aur dil ka rakshak** kehkar bechha jata hai, aur green tea bag aur extract capsule har jagah hain. Kya yeh sach mein itni asardaar hai? Yeh guide batata hai **research kya kehti hai, wajan par asli asar, ismein caffeine kitna hai, side effects, kise savdhan rehna chahiye, aur kitne cup theek hain**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Green tea ek sehatmand, kam calorie wala peya hai jisme catechin (EGCG) naam ke antioxidant aur thoda caffeine hota hai.** **Reviews mein wajan ghatane par iska asar chhota hai aur clinical roop se mahatvapurn nahi,** isliye yeh akele charbi nahi pighlayegi. **Kuch studies mein yeh BP, cholesterol aur blood sugar mein thodi madad kar sakti hai, lekin nateeje mile-jule hain.** **Roz 2 se 4 cup aam taur par zyadatar swasth vayskon ke liye surakshit hain.** **Ek cup mein lagbhag 20 se 45 mg caffeine hota hai,** coffee se kam. **Green tea paudhon wale khane se iron ka avshoshan kam kar sakti hai, isliye anaemia ya kam iron ho to ise khane ke beech mein peeyein.** **Kendrit green tea extract ki goliyan aur \"fat burner\" supplement durlabh lekin gambhir liver ki chot se jude hain,** aur **doctor ki salah ke bina inse bachna chahiye.** **Raat ko der se tez green tea, garbhavastha mein seemit matra se zyada, kuch dawaon ke saath, ya caffeine se dhadkan tez ho to isse bachein.** **Green tea extract ke baad aankh ya skin peeli, gehra peshab ya pet mein tez dard ho to turant ilaaj lein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Green Tea Mein Kya Hota Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tatva",
+          "Kya karta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Catechin (EGCG)",
+            "Dil, sugar aur wajan ke liye padhe gaye antioxidant",
+            "Kali chai se zyada green tea mein"
+          ],
+          [
+            "Caffeine",
+            "Halka stimulant, sajagta badhata hai",
+            "Banane ke tareeke ke hisaab se ek cup mein lagbhag 20 se 45 mg"
+          ],
+          [
+            "L-theanine",
+            "Shaant dhyan mein madad kar sakta hai",
+            "Caffeine ke asar ko santulit karta hai"
+          ],
+          [
+            "Tannin",
+            "Kasaila swaad dete hain",
+            "Iron ka avshoshan kam kar sakte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Wajan ghatana",
+            "Bahut chhota ausat ghatav, clinical roop se mahatvapurn nahi",
+            "Madhyam"
+          ],
+          [
+            "BP aur cholesterol",
+            "Kuch studies mein chhote sudhar",
+            "Kam se madhyam"
+          ],
+          [
+            "Blood sugar",
+            "Kuch trials mein chhote sudhar",
+            "Kam"
+          ],
+          [
+            "Dil ki bimari",
+            "Niyamit chai peene walon mein khatra kam, lekin yeh jeevanshaili ka nateeja ho sakta hai",
+            "Kam se madhyam"
+          ],
+          [
+            "Cancer se bachav",
+            "Koi saboot nahi",
+            "Kam"
+          ],
+          [
+            "Sajagta aur mood",
+            "Caffeine aur theanine dhyan mein madad kar sakte hain",
+            "Madhyam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects Aur Savdhaniyan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Caffeine ke asar:** dhadkan tez, ghabrahat, kharab neend, acidity aur zyada peshab",
+          "**Iron ka avshoshan:** tannin shakahari khane se iron ka avshoshan ghatate hain. Khane ya iron ki goli ke ek ghante ke andar chai se bachein",
+          "**Liver ki chot:** kendrit extract capsule ke saath report hui, bani hui chai ke saath nahi. Extract ki surakshit dose tay nahi hui hai",
+          "**Garbhavastha aur stanpan:** kul caffeine madhyam rakhein, aur doctor se baat karein",
+          "**Dawaen:** yeh kuch khoon patla karne wali dawaon (warfarin), kuch dil aur BP ki dawaon aur kuch chemotherapy dawaon par asar daal sakti hai",
+          "**Acidity aur khali pet:** khali pet tez chai ji machlana ya reflux la sakti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kitne Cup Aur Kaise Banayein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Roz 2 se 3 cup** bani hui green tea ka lakshya rakhein, aur agar caffeine sah lete hain to 4 tak",
+          "**Lagbhag 70 se 80 degree Celsius ka paani lein,** poora ubalta nahi, aur 2 se 3 minute bhigoyein. Zyada bhigone se kadvi ho jati hai",
+          "**Cheeni aur shahad zyada na daalein.** Zyada se zyada ek chammach",
+          "**Khane ke beech peeyein,** khane ke saath nahi, khaaskar agar iron kam hai",
+          "**Dopahar ke baad bachein** agar neend kharab hoti hai",
+          "**Bani hui chai chunein, botal wali meethi green tea nahi,** jisme bahut cheeni ho sakti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Green Tea Aur Doosre Peya"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Peya",
+          "Caffeine (ek cup mein lagbhag)",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Green tea",
+            "20 se 45 mg",
+            "Antioxidant, kam calorie"
+          ],
+          [
+            "Kali ya masala chai",
+            "40 se 70 mg",
+            "Aksar doodh aur cheeni ke saath, isliye zyada calorie"
+          ],
+          [
+            "Coffee",
+            "80 se 120 mg",
+            "Tez stimulant"
+          ],
+          [
+            "Herbal chai (tulsi, chamomile)",
+            "Nahi",
+            "Caffeine-free"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Green tea pet ki charbi pighlati hai.\"",
+            "Wajan par asar bahut chhota hai. Diet aur gatividhi zyada matter karte hain"
+          ],
+          [
+            "\"Zyada cup matlab tez wajan ghatav.\"",
+            "Sabit nahi. Zyada cup matlab zyada caffeine aur side effects"
+          ],
+          [
+            "\"Green tea capsule kendrit hone se chai se zyada surakshit hain.\"",
+            "Kendrit extract liver ki chot se jude hain"
+          ],
+          [
+            "\"Green tea sharir ko detox karti hai.\"",
+            "Yeh kaam liver aur kidney karte hain. Green tea ka koi sabit detox asar nahi"
+          ],
+          [
+            "\"Green tea mein caffeine nahi hota.\"",
+            "Hota hai, lekin coffee se kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap roz 2 se 3 cup ka anand lete hain aur theek mehsoos karte hain",
+            "Khane ke beech aur bina cheeni ke peeyein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Anaemia, dhadkan tez, garbhavastha, liver ki bimari, khoon patla karne ya doosri roz ki dawa, ya green tea extract ki goli ka vichar",
+            "Pehle doctor se poochhein"
+          ],
+          [
+            "🔴 Turant",
+            "Extract capsule ke baad aankh ya skin peeli, gehra peshab, pet mein tez dard ya ulti",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapko wajan aur diet ki vyavaharik yojana banane aur supplement ke saath dawaon ki jaanch karne mein madad kar sakti hai. (Hamare wajan ghatane, anaemia aur caffeine ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (EFSA scientific opinion on the safety of green tea catechins, NIH LiverTox entry on green tea, Cochrane review of green tea for weight loss, published meta-analyses of green tea and weight) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Surakshit aur vyavaharik wajan ghatane ki yojana chahiye? Doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "vasectomy-no-scalpel-nsv-procedure-recovery-success-reversal-myths-india-guide",
+    "title": "Vasectomy (Nasbandi for Men): No-Scalpel Procedure, Recovery, Success Rate, Reversal and Myths",
+    "description": "Male sterilisation explained: how the no-scalpel vasectomy is done, recovery, why a semen test at 3 months matters, success rate, reversal chances and common myths.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "✅",
+    "content": [
+      {
+        "type": "intro",
+        "text": "When a couple decides the family is complete, **permanent contraception** is the next question. In India, most families choose female sterilisation, even though **vasectomy (male sterilisation) is simpler, quicker and has fewer risks**. Fear and myths hold many men back. This guide explains **how a no-scalpel vasectomy is done, recovery, why the follow-up semen test matters, success and failure rates, reversal chances, and myths**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A vasectomy blocks the tubes (vas deferens) that carry sperm from the testicles, so semen no longer contains sperm.** **The no-scalpel method uses a tiny puncture under local anaesthetic, takes about 15 to 30 minutes, needs no stitches, and you usually go home the same day.** **It does not change testosterone, sexual desire, erections, or the look of semen, and you still ejaculate.** **It is not effective right away.** **You must use a condom or other contraception until a semen test, done about 3 months and 20 ejaculations after the procedure, shows no sperm.** **After a clear test, it is over 99 percent effective, and late failure is rare, about 1 in 2,000.** **It should be considered permanent.** **Reversal is possible but not guaranteed; success is higher within about 10 years.** **It does not protect against STIs or HIV.** **Government hospitals in India offer vasectomy free of charge.** **Fever, increasing pain or swelling, a growing painful lump in the scrotum, or heavy bleeding after the procedure should be checked at once.**"
+      },
+      {
+        "type": "heading",
+        "text": "Vasectomy Compared With Female Sterilisation"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Vasectomy (male)",
+          "Tubectomy (female)"
+        ],
+        "rows": [
+          [
+            "Procedure",
+            "Minor, local anaesthetic, about 15 to 30 minutes",
+            "Abdominal surgery, usually under anaesthesia"
+          ],
+          [
+            "Recovery",
+            "1 to 2 days of rest, back to normal in about a week",
+            "Longer recovery"
+          ],
+          [
+            "Risks",
+            "Fewer and milder",
+            "More, including anaesthesia and surgical risks"
+          ],
+          [
+            "Cost",
+            "Lower",
+            "Higher"
+          ],
+          [
+            "When effective",
+            "After a clear semen test, about 3 months",
+            "Effective soon after surgery"
+          ],
+          [
+            "Pregnancy failure rate",
+            "Very low after a clear test",
+            "Low, with a risk of ectopic pregnancy if it fails"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Is a No-Scalpel Vasectomy Done?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Consultation:** the doctor explains the procedure and checks that you are sure and have discussed it with your partner. Both partners should be counselled",
+          "**Local anaesthetic:** the scrotal skin is numbed. You stay awake",
+          "**A tiny puncture:** the doctor feels the vas under the skin, brings it up through a small opening, and cuts and seals it",
+          "**No stitches:** the opening is so small that it closes by itself",
+          "**Rest and go home:** usually the same day, with advice on pain relief and supportive underwear",
+          "**Semen test at about 3 months:** you give a sample after about 20 ejaculations, to confirm there are no sperm"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Recovery"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**First 2 days:** rest, and keep an ice pack on the area. Wear snug, supportive underwear",
+          "**Mild pain, bruising and swelling** are common and settle in about a week",
+          "**Avoid heavy lifting, strenuous exercise and cycling** for about a week, or as advised",
+          "**Sex can resume** when you feel comfortable, usually after about a week. **Use contraception** until the semen test is clear",
+          "**Return to desk work** usually in 1 to 2 days, and to heavy manual work in about a week"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Success, Failure and Complications"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Issue",
+          "How common",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Pregnancy after a clear semen test",
+            "About 1 in 2,000",
+            "Very rare. Repeat the semen test if it happens"
+          ],
+          [
+            "Sperm still present at 3 months",
+            "Uncommon",
+            "Test is repeated. Rarely, a repeat procedure is needed"
+          ],
+          [
+            "Bruising and swelling",
+            "Common",
+            "Settles in a week or so"
+          ],
+          [
+            "Infection or a blood collection (haematoma)",
+            "Uncommon",
+            "Needs medical care. Tell your doctor if swelling or fever increase"
+          ],
+          [
+            "Long-term scrotal pain",
+            "Rare",
+            "Can be treated"
+          ],
+          [
+            "Sperm granuloma (a small tender lump)",
+            "Uncommon",
+            "Usually settles"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Can It Be Reversed?"
+      },
+      {
+        "type": "paragraph",
+        "text": "**A vasectomy should be seen as permanent.** Reversal (vasovasostomy) is a more complex surgery, is **not guaranteed to work**, and costs more. Reported success in restoring sperm in the semen is **roughly 50 to 55 percent** and is **better when done within about 10 years** of the vasectomy and when the partner is younger than 40. Sperm freezing before the procedure can be discussed if there is any doubt, but it is not a guarantee either."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Vasectomy makes a man weak.\"",
+            "No. It does not affect strength, testosterone or stamina"
+          ],
+          [
+            "\"It ends sexual desire or erections.\"",
+            "No. Desire, erections and ejaculation are unchanged"
+          ],
+          [
+            "\"Semen disappears.\"",
+            "Semen is almost the same. Sperm make up only a tiny part"
+          ],
+          [
+            "\"It works immediately.\"",
+            "No. You need contraception until a semen test shows no sperm"
+          ],
+          [
+            "\"It causes prostate cancer or heart disease.\"",
+            "Good studies have not shown a clear link"
+          ],
+          [
+            "\"Only women should get sterilised.\"",
+            "Vasectomy is simpler, safer and cheaper"
+          ],
+          [
+            "\"It protects against infections.\"",
+            "It does not. Condoms protect against STIs"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Considering it",
+            "You are sure your family is complete and want a safe, permanent method",
+            "Discuss with your partner and meet a doctor or a family planning clinic"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Doubts about permanence, young age, a change in relationship, or you are unsure about the semen test or results",
+            "Talk to a doctor. Think of reversible methods first if unsure"
+          ],
+          [
+            "🔴 Urgent (after procedure)",
+            "Fever, increasing pain or swelling, a rapidly growing lump, pus, or heavy bleeding",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you understand the procedure, clear doubts and plan the follow-up semen test. The procedure itself needs an in-person visit. (See our guides on contraception, male fertility and scrotal swelling.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (MoHFW India family planning guidance on non-scalpel vasectomy, NHS vasectomy information, Canadian Urological Association vasectomy guideline, American Family Physician review of common questions about vasectomy). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Planning permanent contraception? Talk to a doctor online to clear your doubts."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jab dampati ko lagta hai ki parivar poora ho gaya hai, to agla sawaal **sthayi garbhnirodh** ka hota hai. India mein zyadatar parivar mahila nasbandi chunte hain, jabki **vasectomy (purush nasbandi) aasan, tez aur kam jokhim wali hai**. Dar aur myths kai purushon ko rokte hain. Yeh guide batata hai **no-scalpel vasectomy kaise hoti hai, recovery, follow-up semen test kyun zaroori hai, safalta aur vifalta dar, reversal ke chances, aur myths**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Vasectomy un nalikaon (vas deferens) ko band kar deti hai jo testicle se sperm le jati hain, isliye semen mein sperm nahi rehte.** **No-scalpel tareeke mein local anaesthetic ke saath ek chhota sa chhed hota hai, lagbhag 15 se 30 minute lagte hain, taanke nahi lagte, aur aap aam taur par usi din ghar chale jate hain.** **Isse testosterone, yaun ichha, erection ya semen ka roop nahi badalta, aur ejaculation hota hai.** **Yeh turant asardaar nahi hoti.** **Procedure ke lagbhag 3 mahine aur 20 ejaculation baad semen test mein sperm na milne tak condom ya doosra garbhnirodh istemal karna zaroori hai.** **Saaf test ke baad yeh 99 pratishat se zyada asardaar hai, aur der se vifalta durlabh hai, lagbhag 2,000 mein 1.** **Ise sthayi maanna chahiye.** **Reversal sambhav hai lekin pakka nahi; lagbhag 10 saal ke andar safalta zyada hoti hai.** **Yeh STI ya HIV se bachav nahi karti.** **India ke sarkari aspataalon mein vasectomy muft hoti hai.** **Procedure ke baad bukhar, badhta dard ya sujan, scrotum mein badhti dard bhari ganth, ya zyada bleeding ho to turant jaanch karwayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Vasectomy Aur Mahila Nasbandi Ki Tulna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Vasectomy (purush)",
+          "Tubectomy (mahila)"
+        ],
+        "rows": [
+          [
+            "Procedure",
+            "Chhoti, local anaesthetic, lagbhag 15 se 30 minute",
+            "Pet ki surgery, aam taur par anaesthesia ke saath"
+          ],
+          [
+            "Recovery",
+            "1 se 2 din aaram, lagbhag ek hafte mein saamanya",
+            "Lambi recovery"
+          ],
+          [
+            "Jokhim",
+            "Kam aur halke",
+            "Zyada, anaesthesia aur surgery ke jokhim sahit"
+          ],
+          [
+            "Kharch",
+            "Kam",
+            "Zyada"
+          ],
+          [
+            "Kab asardaar",
+            "Saaf semen test ke baad, lagbhag 3 mahine",
+            "Surgery ke jaldi baad asardaar"
+          ],
+          [
+            "Vifalta se garbh ka khatra",
+            "Saaf test ke baad bahut kam",
+            "Kam, lekin vifal hone par ectopic ka khatra"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "No-Scalpel Vasectomy Kaise Hoti Hai?"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Paraamarsh:** doctor procedure samjhate hain aur dekhte hain ki aap nishchit hain aur partner se baat ki hai. Dono partner ki counselling honi chahiye",
+          "**Local anaesthetic:** scrotum ki skin sunn ki jati hai. Aap jaage rehte hain",
+          "**Ek chhota chhed:** doctor skin ke neeche vas ko mehsoos karte hain, chhote ched se bahar laate hain, kaatkar band kar dete hain",
+          "**Taanke nahi:** chhed itna chhota hota hai ki khud band ho jata hai",
+          "**Aaram aur ghar:** aam taur par usi din, dard ki dawa aur sahara dene wale underwear ki salah ke saath",
+          "**Lagbhag 3 mahine par semen test:** lagbhag 20 ejaculation ke baad sample dete hain, taaki pakka ho ki sperm nahi hain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Recovery"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehle 2 din:** aaram, aur jagah par baraf ki sek. Kasa hua, sahara dene wala underwear pehnein",
+          "**Halka dard, neel aur sujan** aam hai aur lagbhag ek hafte mein theek ho jata hai",
+          "**Lagbhag ek hafte bhaari vajan uthane, tez vyayam aur cycling se bachein,** ya salah ke anusar",
+          "**Sambandh dobara shuru** aaram hone par kar sakte hain, aam taur par lagbhag ek hafte baad. **Semen test saaf hone tak garbhnirodh istemal karein**",
+          "**Desk kaam par lautna** aam taur par 1 se 2 din mein, aur bhaari mehnat ke kaam par lagbhag ek hafte mein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safalta, Vifalta Aur Jatiltayen"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Mudda",
+          "Kitna aam",
+          "Kya jaanein"
+        ],
+        "rows": [
+          [
+            "Saaf semen test ke baad garbh",
+            "Lagbhag 2,000 mein 1",
+            "Bahut durlabh. Aisa ho to semen test dohrayein"
+          ],
+          [
+            "3 mahine par bhi sperm maujood",
+            "Kam",
+            "Test dohraya jata hai. Kabhi kabhi procedure dobara chahiye"
+          ],
+          [
+            "Neel aur sujan",
+            "Aam",
+            "Lagbhag ek hafte mein theek"
+          ],
+          [
+            "Infection ya khoon ka jamav (haematoma)",
+            "Kam",
+            "Ilaaj chahiye. Sujan ya bukhar badhe to doctor ko batayein"
+          ],
+          [
+            "Lambe samay ka scrotum dard",
+            "Durlabh",
+            "Ilaaj ho sakta hai"
+          ],
+          [
+            "Sperm granuloma (chhoti dard bhari ganth)",
+            "Kam",
+            "Aam taur par theek ho jati hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Ise Ulta Ja Sakta Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Vasectomy ko sthayi maanna chahiye.** Reversal (vasovasostomy) zyada jatil surgery hai, **kaam karne ki guarantee nahi**, aur zyada mehngi hoti hai. Semen mein sperm lautne ki report ki gayi safalta **lagbhag 50 se 55 pratishat** hai aur yeh vasectomy ke **lagbhag 10 saal ke andar** aur partner ki umra 40 se kam hone par behtar hoti hai. Shak ho to procedure se pehle sperm freeze karne par charcha ho sakti hai, lekin yeh bhi guarantee nahi."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Vasectomy se aadmi kamzor ho jata hai.\"",
+            "Nahi. Taaqat, testosterone ya stamina par asar nahi padta"
+          ],
+          [
+            "\"Isse yaun ichha ya erection khatam ho jata hai.\"",
+            "Nahi. Ichha, erection aur ejaculation vaise hi rehte hain"
+          ],
+          [
+            "\"Semen gayab ho jata hai.\"",
+            "Semen lagbhag vaisa hi rehta hai. Sperm uska chhota hissa hote hain"
+          ],
+          [
+            "\"Yeh turant kaam karti hai.\"",
+            "Nahi. Semen test mein sperm na dikhne tak garbhnirodh chahiye"
+          ],
+          [
+            "\"Isse prostate cancer ya dil ki bimari hoti hai.\"",
+            "Achhe studies mein saaf sambandh nahi mila"
+          ],
+          [
+            "\"Sirf mahilayen nasbandi karwayen.\"",
+            "Vasectomy aasan, surakshit aur sasti hai"
+          ],
+          [
+            "\"Yeh infection se bachati hai.\"",
+            "Nahi. STI se condom bachata hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Vichar kar rahe hain",
+            "Aap nishchit hain ki parivar poora hai aur surakshit, sthayi tareeka chahte hain",
+            "Partner se baat karein aur doctor ya family planning clinic se milein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Sthayitva par shak, kam umra, rishte mein badlav, ya semen test ke baare mein asamanjas",
+            "Doctor se baat karein. Shak ho to pehle ulatne yogya tareeke sochein"
+          ],
+          [
+            "🔴 Turant (procedure ke baad)",
+            "Bukhar, badhta dard ya sujan, tezi se badhti ganth, peep, ya zyada bleeding",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** procedure samjhne, shak door karne aur follow-up semen test ki yojana banane mein madad kar sakti hai. Procedure ke liye vyaktigat mulaqat zaroori hai. (Hamare garbhnirodh, male fertility aur scrotum ki sujan ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (MoHFW India family planning guidance on non-scalpel vasectomy, NHS vasectomy information, Canadian Urological Association vasectomy guideline, American Family Physician review of common questions about vasectomy) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Sthayi garbhnirodh ka soch rahe hain? Shak door karne ke liye doctor se online baat karein."
+      }
+    ]
   }
 ];

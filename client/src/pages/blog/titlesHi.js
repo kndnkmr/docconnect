@@ -514,4 +514,9 @@ export const titlesHi = {
   "amla-benefits-vitamin-c-juice-cholesterol-sugar-side-effects-who-should-avoid-guide": "Amla (Aanwla): Fayde, Vitamin C, Amla Juice, Cholesterol Aur Sugar, Side Effects",
   "ectopic-pregnancy-symptoms-warning-signs-diagnosis-treatment-future-pregnancy-guide": "Ectopic Pregnancy (Nali Mein Garbh): Shuruaati Lakshan, Chetavani Ke Sanket, Jaanch, Ilaaj Aur Aage Ka Garbh",
   "scrotal-swelling-pain-hydrocele-varicocele-testicular-torsion-emergency-guide": "Scrotum Mein Sujan Ya Dard: Hydrocele, Varicocele, Infection Aur Torsion (Ek Emergency)",
+  "emergency-contraceptive-pill-i-pill-how-it-works-timing-side-effects-faq-guide": "Emergency Contraceptive Pill (i-Pill): Kaise Kaam Karti Hai, Kitni Jaldi Lein, Side Effects Aur Aam Sawaal",
+  "hysterectomy-uterus-removal-when-needed-types-alternatives-recovery-myths-guide": "Hysterectomy (Bachchedani Nikalna): Kab Zaroori, Prakar, Vikalp, Recovery Aur Myths",
+  "lactose-intolerance-symptoms-test-curd-paneer-calcium-alternatives-india-guide": "Lactose Intolerance: Lakshan, Jaanch, Kaun Sa Dairy Kha Sakte Hain Aur Calcium Ke Vikalp",
+  "green-tea-benefits-weight-loss-side-effects-iron-caffeine-how-many-cups-guide": "Green Tea: Kya Wajan Ghatane Mein Madad Karti Hai? Fayde, Caffeine, Side Effects Aur Din Mein Kitne Cup",
+  "vasectomy-no-scalpel-nsv-procedure-recovery-success-reversal-myths-india-guide": "Vasectomy (Purush Nasbandi): No-Scalpel Procedure, Recovery, Success Rate, Reversal Aur Myths",
 };

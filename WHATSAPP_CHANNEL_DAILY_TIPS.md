@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 99 ready daily tips
+# ProMedicoz WhatsApp Channel — 104 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -343,7 +343,22 @@ https://www.promedicoz.in/blog/ectopic-pregnancy-symptoms-warning-signs-diagnosi
 Day 99
 🚑 Scrotum mein sujan ya dard: hydrocele, varicocele aur torsion, jisme 6 ghante ke andar aspataal zaroori:
 https://www.promedicoz.in/blog/scrotal-swelling-pain-hydrocele-varicocele-testicular-torsion-emergency-guide?utm_source=whatsapp&utm_medium=channel
+Day 100
+💊 i-Pill (emergency contraceptive) kaise kaam karti hai? 72 ghante ka samay, side effects aur copper T ka vikalp:
+https://www.promedicoz.in/blog/emergency-contraceptive-pill-i-pill-how-it-works-timing-side-effects-faq-guide?utm_source=whatsapp&utm_medium=channel
+Day 101
+🏥 Hysterectomy (bachchedani nikalna) kab zaroori? Prakar, vikalp, recovery aur myths:
+https://www.promedicoz.in/blog/hysterectomy-uterus-removal-when-needed-types-alternatives-recovery-myths-guide?utm_source=whatsapp&utm_medium=channel
+Day 102
+🥛 Doodh ke baad pet phoolna ya patle dast? Lactose intolerance, jaanch aur dahi-paneer kaun sa theek:
+https://www.promedicoz.in/blog/lactose-intolerance-symptoms-test-curd-paneer-calcium-alternatives-india-guide?utm_source=whatsapp&utm_medium=channel
+Day 103
+🍵 Green tea se wajan ghatta hai? Research, caffeine, iron par asar aur din mein kitne cup:
+https://www.promedicoz.in/blog/green-tea-benefits-weight-loss-side-effects-iron-caffeine-how-many-cups-guide?utm_source=whatsapp&utm_medium=channel
+Day 104
+✅ Vasectomy (purush nasbandi) ke baare mein sab kuch: procedure, recovery, semen test aur myths:
+https://www.promedicoz.in/blog/vasectomy-no-scalpel-nsv-procedure-recovery-success-reversal-myths-india-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 99: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 104: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.
