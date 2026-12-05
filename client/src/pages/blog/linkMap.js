@@ -434,4 +434,12 @@ export const INTERNAL_LINKS = {
   'snuff': 'nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide',
   'khaini': 'nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide',
   'smokeless tobacco': 'nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide',
+  'reels': 'reels-short-videos-attention-span-reading-patience-memory-guide',
+  'short videos': 'reels-short-videos-attention-span-reading-patience-memory-guide',
+  'attention span': 'reels-short-videos-attention-span-reading-patience-memory-guide',
+  'reel addiction': 'reels-short-videos-attention-span-reading-patience-memory-guide',
+  'hard water': 'hard-water-softener-skin-hair-india-cities-hardness-guide',
+  'water softener': 'hard-water-softener-skin-hair-india-cities-hardness-guide',
+  'water hardness': 'hard-water-softener-skin-hair-india-cities-hardness-guide',
+  'tds': 'hard-water-softener-skin-hair-india-cities-hardness-guide',
 };

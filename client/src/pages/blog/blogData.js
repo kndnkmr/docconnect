@@ -71964,5 +71964,1107 @@ export const articles = [
         "text": "Tambaku ya nicotine chhodna chahte hain? Ghar baithe general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "reels-short-videos-attention-span-reading-patience-memory-guide",
+    "title": "Reels and Short Videos: Are They Hurting Our Attention, Reading, Patience and Memory?",
+    "description": "What research says about reels and scrolling: links to poorer focus, paper vs screen reading, memory and sleep, and a 4-week plan to rebuild patience.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "9 min",
+    "image": "📱",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Our parents and grandparents could sit with a magazine, a novel or a newspaper for hours. Many of us now pick up the phone \"for a minute\" and look up an hour later, unable to finish a long article or a book. People feel that **reels and short videos are shrinking our attention, our patience and our memory**. Is that true? This guide looks at **what research actually shows**, **what it cannot yet prove**, **why the older reading habit was different**, and **a practical plan to rebuild focus**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A large 2025 review of **71 studies and about 98,000 people** found that **heavier use of short-form video goes with poorer attention and weaker self-control**, and also with more stress and anxiety. These studies show an **association, not proof of cause**. A shorter experiment that changed people's viewing for 18 days found **little change on most attention tests**, so the damage is **not shown to be permanent**. Researchers also suggest that **compulsive, hard-to-stop scrolling** matters more than the number of hours. Another review found people **understand text slightly better on paper than on a screen**. Late-night scrolling also **cuts sleep, which weakens memory**. The good news is that **attention can be trained back**, with **10 to 30 minutes of daily reading, fewer notifications and a better night's sleep**. **Not being able to stop, falling grades or work, severe anxiety or low mood, or a child whose behaviour and sleep are changing** is a reason to talk to a doctor."
+      },
+      {
+        "type": "heading",
+        "text": "Then and Now: Why Reading a Magazine Felt Different"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "A magazine or book",
+          "A scrolling feed"
+        ],
+        "rows": [
+          [
+            "Pace",
+            "You set the pace and can stay on one page for minutes",
+            "The next clip arrives in seconds, chosen by an algorithm"
+          ],
+          [
+            "Reward",
+            "Slow and steady. Pleasure builds as you read",
+            "Frequent small rewards, so a long page feels dull by comparison"
+          ],
+          [
+            "Stopping point",
+            "A chapter, an article, the end of the magazine",
+            "None. The feed is endless"
+          ],
+          [
+            "Interruptions",
+            "Few. A doorbell or a call",
+            "Notifications, messages and \"one more video\""
+          ],
+          [
+            "What it trains",
+            "Sustained attention and imagination",
+            "Quick switching and quick reaction"
+          ],
+          [
+            "Memory",
+            "Connected stories are easier to remember",
+            "Many unrelated clips blur together"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Shows"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies show",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Is heavy short-video use linked to poorer attention?",
+            "Yes, across 71 studies. The links were strongest for attention and self-control",
+            "Moderate. Mostly one-time surveys"
+          ],
+          [
+            "Does it cause poor attention?",
+            "Not proven. People who already struggle to focus may scroll more. A short experiment found little change",
+            "Uncertain"
+          ],
+          [
+            "Is hours or compulsion what matters?",
+            "Compulsive, hard-to-stop use seems to matter more than hours",
+            "Moderate"
+          ],
+          [
+            "Do we understand paper better than screens?",
+            "A review of 54 studies found a small advantage for paper, mainly for informational text",
+            "Moderate"
+          ],
+          [
+            "Does it harm memory?",
+            "Indirectly, through lost sleep, lost reading time and constant interruption",
+            "Moderate"
+          ],
+          [
+            "Is it a new problem?",
+            "Worry about each new medium is old, but the endless, personalised feed is new",
+            "Open question"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Scrolling Can Weaken Focus and Memory"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**It trains quick switching.** The brain gets used to constant new input and finds slower material boring",
+          "**Interruptions break learning.** A buzz every few minutes means we rarely hold one thought long enough to store it",
+          "**Passive viewing.** We watch many clips, but remember few, because we do not pause to think about them",
+          "**Lost sleep.** Late scrolling delays sleep. Memory is stored during deep sleep, and tired people focus worse",
+          "**Less deep reading.** Reading fewer long pages makes long pages feel harder, which makes us read less",
+          "**Outsourcing memory.** We Google rather than remember. This saves effort but weakens recall"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A 4-Week Plan to Rebuild Reading and Patience"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Week",
+          "What to do",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Week 1",
+            "10 minutes of paper reading every day, at the same time. No phone in reach",
+            "A newspaper, magazine, or a story you like. Start easy"
+          ],
+          [
+            "Week 2",
+            "20 minutes daily. Turn off all non-essential notifications",
+            "Keep the phone in another room while reading"
+          ],
+          [
+            "Week 3",
+            "30 minutes daily, plus a \"no phone\" meal and the last hour before bed",
+            "Charge the phone outside the bedroom"
+          ],
+          [
+            "Week 4",
+            "Read for 30 to 45 minutes, then write 3 lines about what you read",
+            "Telling someone what you read helps memory"
+          ],
+          [
+            "Every week",
+            "Set app limits for reels and shorts, and use grayscale mode in the evening",
+            "Make scrolling slightly harder, not forbidden"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Everyday Habits That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**One screen, one task.** Do not watch while eating, studying or working",
+          "**Keep the first and last 30 minutes of the day phone-free.** Read, stretch or talk instead",
+          "**Choose slow content too:** audiobooks, long-form podcasts, and Hindi or regional stories and magazines",
+          "**Use paper for hard reading,** such as study, contracts and long articles",
+          "**Take breaks properly:** walk, drink water or look at the distance for 5 minutes, rather than switching to another screen",
+          "**Sleep 7 to 8 hours.** Focus and memory depend on it",
+          "**Exercise and daylight** help attention in adults and children",
+          "**Be kind to yourself.** Habits change slowly, and a slip is normal"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "For Parents of Children and Teenagers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**WHO advises no regular screen time for babies under 1,** and no more than an hour a day for ages 2 to 4. See our guide on children's play and screen time",
+          "**Set family rules:** no phones at meals, in bedrooms at night, or during homework",
+          "**Read together** every day, even for 10 minutes, and let them see you reading",
+          "**Use device settings** for time limits and content, and talk about what they watch",
+          "**Replace scrolling** with sport, play, music and hobbies, rather than only taking things away",
+          "**Watch for warning signs:** falling marks, bad temper when the phone is taken, poor sleep, or loss of interest in friends or play"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Reels cause ADHD.\"",
+            "They do not. They can make focus worse in anyone, but ADHD begins in childhood and needs an assessment"
+          ],
+          [
+            "\"Our grandparents had better brains.\"",
+            "Not necessarily. They trained a different skill, sustained reading, which we can also train"
+          ],
+          [
+            "\"The damage is permanent.\"",
+            "There is no proof of permanent harm. Attention improves with practice and sleep"
+          ],
+          [
+            "\"Educational reels are fine to watch for hours.\"",
+            "Even useful clips, scrolled endlessly, break deep focus and cut sleep"
+          ],
+          [
+            "\"I only scroll for 10 minutes.\"",
+            "Many people underestimate their use. Check your phone's screen-time report"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Advice"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You scroll too much and want to focus better",
+            "Try the 4-week plan and app limits"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Cannot cut down despite trying, poor sleep, falling work or school performance, constant restlessness, anxiety or low mood, or a child with big behaviour or sleep changes",
+            "See a doctor. A mental health or child specialist may help"
+          ],
+          [
+            "🔴 Urgent",
+            "Thoughts of harming yourself, severe panic, or not eating or sleeping for days because of the phone",
+            "Get help now. Call Tele-MANAS 14416 or go to hospital"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your sleep, mood and daily habits, check for causes such as anxiety, depression, thyroid or low iron, and suggest the next step. (See our guides on digital and screen addiction, better sleep, stress and burnout, eye strain from screens, children's play and screen time, and building habits that stick.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Systematic review and meta-analysis of short-form video use (Psychological Bulletin, 2025), meta-analysis of paper versus screen reading comprehension (Educational Research Review, 2018), WHO guidelines on screen time for young children). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Struggling to focus or put the phone down? Consult a general physician online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Hamare mata-pita aur dada-dadi ghanton tak magazine, upanyas ya akhbaar ke saath baith sakte the. Aaj hum mein se bahut se log \"ek minute\" ke liye phone uthate hain aur ek ghante baad dekhte hain, aur lamba lekh ya kitab poori nahi kar paate. Logon ko lagta hai ki **reels aur short videos hamara dhyan, sabr aur yaaddasht ghata rahe hain**. Kya yeh sach hai? Is guide mein hai **research asal mein kya dikhati hai**, **woh abhi kya saabit nahi kar sakti**, **purani padhne ki aadat alag kyun thi**, aur **dhyan wapas banane ka vyavaharik plan**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "2025 ke ek bade review mein **71 adhyayan aur lagbhag 98,000 log** the, aur paaya gaya ki **short video ka zyada istemaal kamzor dhyan aur kam self-control ke saath** jata hai, aur zyada tanaav aur chinta ke saath bhi. Yeh adhyayan **sambandh dikhate hain, kaaran saabit nahi karte**. Ek chhote prayog mein logon ki dekhne ki aadat 18 din badalne par **zyadaatar dhyan ke tests mein bahut kam badlav** mila, isliye **sthayi nuksaan saabit nahi hai**. Shodhkarta yeh bhi kehte hain ki **ruk na paane wala, majboori wala scrolling** ghanton ki sankhya se zyada mayne rakhta hai. Ek aur review mein paaya gaya ki log **text ko screen se thoda behtar kagaz par samajhte hain**. Der raat scrolling **neend kam karta hai, jisse yaaddasht kamzor hoti hai**. Achhi baat yeh hai ki **dhyan ko dobara sikhaya ja sakta hai**, **roz 10 se 30 minute padhne, kam notification aur achhi neend** se. **Rok na paana, padhai ya kaam mein giravat, tez chinta ya udaas mann, ya bachche ke vyavahar aur neend mein badlav** doctor se baat karne ka kaaran hai."
+      },
+      {
+        "type": "heading",
+        "text": "Tab Aur Ab: Magazine Padhna Alag Kyun Tha"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Magazine ya kitab",
+          "Scrolling wala feed"
+        ],
+        "rows": [
+          [
+            "Raftaar",
+            "Raftaar aap tay karte hain aur ek page par kuch minute rah sakte hain",
+            "Agla clip kuch second mein aata hai, algorithm ke chune hue"
+          ],
+          [
+            "Inaam",
+            "Dheema aur sthir. Padhte hue maza badhta hai",
+            "Baar-baar chhote inaam, isliye lamba page feeka lagta hai"
+          ],
+          [
+            "Rukne ki jagah",
+            "Adhyay, lekh, magazine ka ant",
+            "Koi nahi. Feed kabhi khatam nahi hota"
+          ],
+          [
+            "Rukawat",
+            "Kam. Darwaze ki ghanti ya call",
+            "Notification, message aur \"bas ek aur video\""
+          ],
+          [
+            "Yeh kya sikhata hai",
+            "Lagataar dhyan aur kalpana",
+            "Tez badalna aur tez pratikriya"
+          ],
+          [
+            "Yaaddasht",
+            "Jude hue kisse yaad rakhna aasaan",
+            "Kai ankahe clip dhundhle ho jaate hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Dikhati Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Adhyayan kya dikhate hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Kya zyada short video ka istemaal kamzor dhyan se juda hai?",
+            "Haan, 71 adhyayanon mein. Dhyan aur self-control se sambandh sabse mazboot tha",
+            "Madhyam. Zyadaatar ek baar ke surveys"
+          ],
+          [
+            "Kya yeh kamzor dhyan ka kaaran hai?",
+            "Saabit nahi. Jinhe pehle se dhyan mein dikkat hai woh zyada scroll kar sakte hain. Ek chhote prayog mein kam badlav",
+            "Anischit"
+          ],
+          [
+            "Ghante mayne rakhte hain ya majboori?",
+            "Majboori wala, ruk na paane wala istemaal ghanton se zyada mayne rakhta dikhta hai",
+            "Madhyam"
+          ],
+          [
+            "Kya hum kagaz par behtar samajhte hain?",
+            "54 adhyayanon ke review mein kagaz ko thoda faayda, mukhya taur par jaankari wale text mein",
+            "Madhyam"
+          ],
+          [
+            "Kya yaaddasht ko nuksaan hota hai?",
+            "Parokshya taur par, khoyi neend, kam padhne ka samay aur lagataar rukawat se",
+            "Madhyam"
+          ],
+          [
+            "Kya yeh nayi samasya hai?",
+            "Har naye madhyam ki chinta purani hai, par anant, nijikrit feed naya hai",
+            "Khula sawaal"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Scrolling Dhyan Aur Yaaddasht Ko Kaise Kamzor Kar Sakta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Yeh tez badalna sikhata hai.** Dimaag lagataar naye input ka aadi ho jaata hai aur dheeme material ko ubaau paata hai",
+          "**Rukawat seekhna todti hai.** Har kuch minute mein buzz ka matlab hai ki hum ek vichaar ko itni der nahi rakhte ki woh store ho",
+          "**Nishkriya dekhna.** Hum kai clip dekhte hain par kam yaad rakhte hain, kyunki unke bare mein sochne ke liye rukte nahi",
+          "**Khoyi neend.** Der raat scrolling neend deri se laati hai. Yaaddasht gehri neend mein store hoti hai, aur thake log kam dhyan lagate hain",
+          "**Gehra padhna kam.** Kam lambe page padhne se lambe page mushkil lagte hain, jisse hum aur kam padhte hain",
+          "**Yaaddasht ko bahar saunpna.** Hum yaad rakhne ki jagah Google karte hain. Isse mehnat bachti hai par yaad kamzor hoti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Padhne Aur Sabr Dobara Banane Ka 4 Hafte Ka Plan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Hafta",
+          "Kya karein",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Hafta 1",
+            "Roz ek hi samay par kagaz par 10 minute padhna. Phone haath ke paas nahi",
+            "Akhbaar, magazine ya pasandeeda kahani. Aasaan se shuru karein"
+          ],
+          [
+            "Hafta 2",
+            "Roz 20 minute. Gair-zaroori notification band karein",
+            "Padhte samay phone doosre kamre mein rakhein"
+          ],
+          [
+            "Hafta 3",
+            "Roz 30 minute, saath mein \"bina phone\" khaana aur sone se pehle ka aakhri ghanta",
+            "Phone ko bedroom ke bahar charge karein"
+          ],
+          [
+            "Hafta 4",
+            "30 se 45 minute padhein, phir jo padha uske bare mein 3 line likhein",
+            "Kisi ko batane se yaaddasht behtar hoti hai"
+          ],
+          [
+            "Har hafta",
+            "Reels aur shorts ke liye app limit lagayein, aur shaam ko grayscale mode",
+            "Scrolling ko thoda mushkil banayein, mana nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Roz Ki Aadatein Jo Madad Karti Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ek screen, ek kaam.** Khaate, padhte ya kaam karte samay video na dekhein",
+          "**Din ke pehle aur aakhri 30 minute phone-free rakhein.** Iski jagah padhein, stretch karein ya baat karein",
+          "**Dheeme content bhi chunein:** audiobook, lambe podcast, aur Hindi ya kshetriya kahaniyan aur magazine",
+          "**Mushkil padhai ke liye kagaz** istemaal karein, jaise padhai, anubandh aur lambe lekh",
+          "**Sahi tareeke se break lein:** doosri screen par jaane ki jagah 5 minute chalein, paani piyein ya door dekhein",
+          "**7 se 8 ghante soyein.** Dhyan aur yaaddasht isi par nirbhar hain",
+          "**Exercise aur dhoop** adults aur bachchon mein dhyan mein madad karte hain",
+          "**Apne saath naram rahein.** Aadatein dheere badalti hain, aur ek phisalna aam hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bachchon Aur Teenagers Ke Mata-Pita Ke Liye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**WHO 1 saal se chhote bachchon ke liye niyamit screen time nahi,** aur 2 se 4 saal ke liye din mein ek ghante se zyada nahi kehta hai. Bachchon ke khel aur screen time par hamari guide dekhein",
+          "**Parivaar ke niyam banayein:** khaane ke samay, raat ko bedroom mein ya homework ke dauran phone nahi",
+          "**Saath padhein** roz, 10 minute hi sahi, aur bachchon ko apne ko padhte dikhayein",
+          "**Device ki settings** se samay aur content ki seema lagayein, aur unke dekhne wale content par baat karein",
+          "**Scrolling ki jagah** khel, sangeet aur shauk dein, sirf cheezein chheenne ki jagah",
+          "**Chetavani ke sanket dekhein:** marks girna, phone lene par chidchida gussa, kharab neend, ya doston ya khel mein ruchi kam hona"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth Vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Reels se ADHD hota hai.\"",
+            "Nahi hota. Yeh kisi ke bhi dhyan ko kharab kar sakte hain, par ADHD bachpan mein shuru hota hai aur jaanch maangta hai"
+          ],
+          [
+            "\"Hamare dada-dadi ka dimaag behtar tha.\"",
+            "Zaroori nahi. Unhone alag kaushal sikha, lagataar padhna, jo hum bhi sikh sakte hain"
+          ],
+          [
+            "\"Nuksaan sthayi hai.\"",
+            "Sthayi nuksaan ka koi saboot nahi. Dhyan abhyas aur neend se behtar hota hai"
+          ],
+          [
+            "\"Gyaan wale reels ghanton dekhna theek hai.\"",
+            "Upyogi clip bhi anant scroll karne par gehra dhyan todte hain aur neend kam karte hain"
+          ],
+          [
+            "\"Main sirf 10 minute scroll karta hoon.\"",
+            "Bahut se log apna istemaal kam aankte hain. Phone ki screen-time report dekhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salah Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Zyadaatar theek",
+            "Zyada scroll karte hain aur dhyan behtar karna chahte hain",
+            "4 hafte ka plan aur app limit aazmayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Koshish ke baad bhi kam nahi kar paate, kharab neend, kaam ya padhai mein giravat, lagataar bechaini, chinta ya udaas mann, ya bachche ke vyavahar ya neend mein bade badlav",
+            "Doctor se milein. Mansik swasthya ya bal rog visheshagya madad kar sakte hain"
+          ],
+          [
+            "🔴 Turant",
+            "Khud ko nuksaan ke vichaar, tez panic, ya phone ke karan dino tak khana ya neend na lena",
+            "Abhi madad lein. Tele-MANAS 14416 par call karein ya aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki neend, mood aur roz ki aadatein dekh sakti hai, chinta, udaasi, thyroid ya kam iron jaise kaaran check kar sakti hai, aur agla kadam suggest kar sakti hai. (Hamare digital aur screen ki lat, behtar neend, tanaav aur burnout, screen se aankhon ka thakna, bachchon ke khel aur screen time, aur aadatein jo tikein par guide bhi dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Systematic review and meta-analysis of short-form video use (Psychological Bulletin, 2025), meta-analysis of paper versus screen reading comprehension (Educational Research Review, 2018), WHO guidelines on screen time for young children) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Dhyan lagana ya phone chhodna mushkil ho raha hai? Ghar baithe general physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "hard-water-softener-skin-hair-india-cities-hardness-guide",
+    "title": "Hard Water and Water Softeners: Effects on Skin and Hair, and Water Hardness Across Indian Cities",
+    "description": "What hard water does to skin and hair, what research says about water softeners, hardness levels by region in India, sodium cautions, and how to test your own water.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-09",
+    "readTime": "9 min",
+    "image": "🚿",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Dry skin after a bath, a white layer on taps and the kettle, hair that feels rough and dull. Many families blame **hard water** and consider a **water softener**. But how hard is the water where you live, does it really harm skin and hair, and does a softener fix it? This guide explains **what hard water is**, **what research shows**, **how hardness differs across India**, **the sodium caution with softeners** and **how to test your own water**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Hard water has a lot of dissolved calcium and magnesium.** It does not cause serious disease. It can **leave soap residue, make skin feel dry and tight, make hair feel rough, and form scale in geysers and kettles**. The evidence for skin harm is mixed. Surveys link hard-water areas with more eczema, but a **randomised trial of 336 children with eczema found that an ion-exchange softener gave no extra benefit** over usual care. In India, **groundwater is often hard in Rajasthan, Gujarat, Delhi NCR, Haryana, Punjab and parts of the Deccan interior**, while **lake, river and hill-fed supplies are usually softer**. Hardness changes from street to street, so **test your own water**. A TDS meter does **not** measure hardness. Softeners swap hardness for **sodium**, so keep a **separate drinking tap** if you have high blood pressure, kidney disease or a baby at home. **Eczema that does not settle, severe hair fall, or a rash that spreads** is a reason to see a doctor."
+      },
+      {
+        "type": "heading",
+        "text": "What Is Hard Water?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Water picks up **calcium and magnesium** as it passes through rock and soil. The more it carries, the harder it is. Hardness is measured in **mg/L as calcium carbonate (CaCO3)**, sometimes called ppm. Hard water is **safe to drink**. Its effects are mostly about **soap, scale and feel**."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Class",
+          "Hardness (mg/L)",
+          "What you notice"
+        ],
+        "rows": [
+          [
+            "Soft",
+            "0 to 60",
+            "Soap lathers easily. Little scale"
+          ],
+          [
+            "Moderately hard",
+            "61 to 120",
+            "Some scale on taps over time"
+          ],
+          [
+            "Hard",
+            "121 to 180",
+            "Weak lather, visible scale, dull glassware"
+          ],
+          [
+            "Very hard",
+            "Above 180",
+            "Heavy scale, soap scum, rough feel on skin and hair"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "India's drinking water standard (BIS IS 10500:2012) gives **200 mg/L as the acceptable limit** and **600 mg/L as the permissible limit** when no better source is available. Water above 200 is not unsafe to drink in the short term, but many people find it unpleasant to use."
+      },
+      {
+        "type": "heading",
+        "text": "Hardness Across India: A General Pattern"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Please read this first",
+        "text": "There is **no single official city-by-city hardness chart** we can rely on. The table shows **general patterns** reported across regions. **Your source matters more than your city.** A borewell and a municipal supply in the same city can differ a lot. Always **test your own water**."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Region",
+          "Usual pattern",
+          "Why it varies"
+        ],
+        "rows": [
+          [
+            "Rajasthan, Gujarat (dry regions)",
+            "Often hard to very hard groundwater",
+            "Limestone and dry soil, heavy borewell use"
+          ],
+          [
+            "Delhi NCR, Haryana, Punjab, western UP",
+            "Often hard borewell water",
+            "Alluvial soil and falling groundwater"
+          ],
+          [
+            "Parts of Tamil Nadu, Telangana, Karnataka interior",
+            "Hard in many borewells",
+            "Rocky terrain, groundwater supply"
+          ],
+          [
+            "Mumbai, Kerala, hill towns, north-east",
+            "Usually softer",
+            "Lake, river, rain or hill-fed supply"
+          ],
+          [
+            "Large cities with mixed supply",
+            "Differs by area and source",
+            "Municipal, tanker and borewell water mix"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Hard Water Does to Skin"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Soap residue.** Calcium and soap form a film that can stay on skin and leave it feeling tight or dry",
+          "**Skin barrier.** Surveys link hard-water areas with more eczema, especially in children, but this does not prove hard water is the cause",
+          "**A softener may not cure eczema.** In a trial of 336 children with eczema, softened water gave no extra benefit over usual care",
+          "**Sensitive skin may feel better** when it is rinsed well, moisturised quickly and washed with a mild cleanser",
+          "**Hard water does not cause skin cancer, acne scars or ageing** on its own"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Hard Water Does to Hair"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Residue and dullness.** Minerals can coat the hair, making it feel rough, dry or tangled",
+          "**Shampoo works less well.** Less lather often tempts people to use more product",
+          "**Breakage can seem worse,** but good studies on hair fall and hard water are limited",
+          "**It is not a proven cause of baldness.** Most hair fall comes from other causes such as low iron, thyroid, stress or genetics. See our guides on hair fall and hair growth treatments"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Do Water Softeners Work?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "What it does",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Ion-exchange softener",
+            "Swaps calcium and magnesium for sodium. Removes scale well",
+            "Needs salt refills and servicing. Adds sodium to the water"
+          ],
+          [
+            "Shower filter",
+            "May reduce chlorine. Usually does not remove hardness",
+            "Cheap, but not a real softener"
+          ],
+          [
+            "Salt-free descaler",
+            "Changes how scale forms on pipes and geysers",
+            "Does not lower the actual hardness. Evidence is mixed"
+          ],
+          [
+            "RO purifier",
+            "Reduces dissolved solids in drinking water",
+            "For drinking and cooking, not for bathing. Wastes water"
+          ],
+          [
+            "Citric acid or vinegar descaling",
+            "Cleans scale from kettles and taps",
+            "Cheap and simple. Rinse well afterwards"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "The sodium caution",
+        "text": "Softened water has **extra sodium**. If you have **high blood pressure, heart or kidney disease, are on a low-salt diet, or have a baby who drinks formula,** use a **separate unsoftened tap** for drinking and cooking."
+      },
+      {
+        "type": "heading",
+        "text": "How to Test Your Water"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Do not rely on a TDS meter alone.** It measures total dissolved solids, not hardness",
+          "**Use hardness test strips or a kit,** or send a sample to a water testing lab",
+          "**Test each source separately:** borewell, tank, municipal tap",
+          "**Repeat after the rainy season,** as levels can change",
+          "**Write down the result in mg/L** and compare it with the class table above"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Skin and Hair Care in Hard Water"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bathe in lukewarm water.** Very hot water dries skin further",
+          "**Use a gentle, fragrance-free cleanser** and rinse well",
+          "**Moisturise within 3 minutes of bathing** while skin is still damp",
+          "**Use a conditioner** after shampoo, and a clarifying shampoo about once a week to remove build-up",
+          "**A final rinse with diluted vinegar or lemon water** is a common home tip. Evidence is limited, so stop if it stings",
+          "**Descale your geyser and kettle** with citric acid on a regular schedule"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"High TDS means hard water.\"",
+            "Not always. TDS counts all dissolved solids, not only calcium and magnesium"
+          ],
+          [
+            "\"Hard water causes kidney stones.\"",
+            "No firm proof. Some area studies hint at a link, but fluids and diet matter more"
+          ],
+          [
+            "\"A softener will cure my eczema.\"",
+            "A trial in children found no extra benefit over usual care"
+          ],
+          [
+            "\"Hard water is unsafe to drink.\"",
+            "Not at usual levels. WHO sets no health-based limit for hardness"
+          ],
+          [
+            "\"Softened water is purest.\"",
+            "It has more sodium. It is softer, not purer"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "Dry skin, rough hair or scale on taps",
+            "Test the water, use gentle care and descale appliances"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Eczema or itchy rash that does not settle, patchy or heavy hair fall, or a child with repeated skin flare-ups",
+            "See a doctor or skin specialist. The cause may not be the water"
+          ],
+          [
+            "🔴 Urgent",
+            "Rash with fever, swelling of lips or face, breathing trouble, or skin that is oozing and spreading fast",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at your skin, hair and diet, check for causes such as low iron or thyroid problems, and tell you if a softener is worth buying. (See our guides on dry skin, hair fall and safe drinking water.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Bureau of Indian Standards IS 10500:2012 drinking water specification, US Geological Survey hardness classes, SWET randomised trial of water softeners in childhood eczema (PLoS Medicine, 2011), WHO guidance on hardness in drinking water). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Skin or hair problems that do not improve? Consult a doctor online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Nahane ke baad sukhi skin, tap aur kettle par safed parat, rukhe aur bejaan baal. Kai parivaar iska zimmedar **hard water** ko maante hain aur **water softener** lene ka sochte hain. Lekin aapke yahan paani kitna hard hai, kya sach mein skin aur baalon ko nuksaan hota hai, aur kya softener se theek hota hai? Yeh guide batata hai **hard water kya hai**, **research kya kehti hai**, **Bharat mein kathorta kaise badalti hai**, **softener ke saath sodium ki savdhani** aur **apna paani kaise test karein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Hard water mein calcium aur magnesium zyada hota hai.** Yeh koi gambhir bimari nahi karta. Yeh **sabun ki parat chhod sakta hai, skin ko sukha aur khichi hui mehsoos kara sakta hai, baalon ko rukha bana sakta hai, aur geyser aur kettle mein scale jama sakta hai**. Skin ko nuksaan ke saboot mile-jule hain. Survey hard-water ilakon ko zyada eczema se jodte hain, lekin **eczema wale 336 bachchon par ek randomised trial mein ion-exchange softener se usual care ke upar koi extra fayda nahi mila**. Bharat mein **Rajasthan, Gujarat, Delhi NCR, Haryana, Punjab aur Deccan ke andar ke kuch hisson mein bhujal aksar hard hota hai**, jabki **jheel, nadi aur pahadi supply aam taur par softer hoti hai**. Kathorta gali-gali badalti hai, isliye **apna paani khud test karein**. TDS meter kathorta **nahi** napta. Softener kathorta ko **sodium** se badalta hai, isliye **high BP, kidney ki bimari ya ghar mein chhote bachche** hon to **peene ka alag nal** rakhein. **Eczema jo theek na ho, bahut zyada baal jhadna, ya faila hua rash** doctor se milne ka kaaran hai."
+      },
+      {
+        "type": "heading",
+        "text": "Hard Water Kya Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Paani chattan aur mitti se guzarte hue **calcium aur magnesium** utha leta hai. Jitna zyada, utna hard. Kathorta **mg/L (calcium carbonate CaCO3 ke roop mein)** mein napi jaati hai, kabhi kabhi ppm kehte hain. Hard water **peene ke liye surakshit** hai. Iske asar zyadatar **sabun, scale aur mehsoos hone** se jude hain."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Varg",
+          "Kathorta (mg/L)",
+          "Kya dikhta hai"
+        ],
+        "rows": [
+          [
+            "Soft",
+            "0 se 60",
+            "Sabun aasani se jhaag banata hai. Scale kam"
+          ],
+          [
+            "Moderately hard",
+            "61 se 120",
+            "Waqt ke saath tap par thoda scale"
+          ],
+          [
+            "Hard",
+            "121 se 180",
+            "Kam jhaag, dikhne wala scale, dhundhle glass"
+          ],
+          [
+            "Very hard",
+            "180 se zyada",
+            "Bhaari scale, sabun ki parat, skin aur baalon par rukhapan"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Bharat ka peene ke paani ka maanak (BIS IS 10500:2012) **200 mg/L ko acceptable limit** aur **600 mg/L ko permissible limit** batata hai, jab koi behtar source na ho. 200 se upar paani chhote samay mein asurakshit nahi hai, lekin kai log use istemal mein asahaj paate hain."
+      },
+      {
+        "type": "heading",
+        "text": "Bharat Mein Kathorta: Ek Aam Pattern"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Pehle yeh padhein",
+        "text": "Shehar-wise kathorta ka koi **ek bharosemand official chart nahi hai**. Table mein ilakon ke **aam pattern** hain. **Shehar se zyada aapka source matter karta hai.** Ek hi shehar mein borewell aur nagar nigam ki supply bahut alag ho sakti hai. Hamesha **apna paani test karein**."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Ilaka",
+          "Aam pattern",
+          "Kyun badalta hai"
+        ],
+        "rows": [
+          [
+            "Rajasthan, Gujarat (sukhe ilake)",
+            "Aksar hard se very hard bhujal",
+            "Chuna patthar aur sukhi mitti, borewell ka zyada upyog"
+          ],
+          [
+            "Delhi NCR, Haryana, Punjab, pashchimi UP",
+            "Aksar hard borewell ka paani",
+            "Jalodh mitti aur girta bhujal star"
+          ],
+          [
+            "Tamil Nadu, Telangana, Karnataka ke andar ke kuch hisse",
+            "Kai borewell mein hard",
+            "Pathreela ilaka, bhujal par nirbharta"
+          ],
+          [
+            "Mumbai, Kerala, pahadi shehar, purvottar",
+            "Aam taur par softer",
+            "Jheel, nadi, barish ya pahadi supply"
+          ],
+          [
+            "Mili-juli supply wale bade shehar",
+            "Ilake aur source ke hisaab se alag",
+            "Nagar nigam, tanker aur borewell ka mel"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hard Water Skin Par Kya Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sabun ki parat.** Calcium aur sabun milkar parat banate hain jo skin par reh kar use khichi hui ya sukhi mehsoos kara sakti hai",
+          "**Skin barrier.** Survey hard-water ilakon ko zyada eczema se jodte hain, khaaskar bachchon mein, lekin isse yeh sabit nahi hota ki hard water kaaran hai",
+          "**Softener eczema theek nahi kar sakta.** 336 bachchon ke trial mein softened paani se usual care ke upar koi extra fayda nahi mila",
+          "**Sensitive skin behtar mehsoos kar sakti hai** jab use achhe se dhoya jaye, jaldi moisturise kiya jaye aur halke cleanser se dhoya jaye",
+          "**Hard water akele skin cancer, daagh ya budhape ka kaaran nahi hai**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hard Water Baalon Par Kya Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Parat aur bejaanpan.** Minerals baalon par chadh kar unhe rukha, sukha ya uljha bana sakte hain",
+          "**Shampoo kam kaam karta hai.** Kam jhaag ke kaaran log zyada product lagate hain",
+          "**Toot-na zyada lag sakta hai,** lekin hard water aur baal jhadne par achhe studies kam hain",
+          "**Yeh ganjepan ka sabit kaaran nahi hai.** Zyadatar baal jhadna kam iron, thyroid, tanav ya genetics jaise kaaranon se hota hai. Hamare baal jhadne aur hair growth treatments ke guide dekhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Water Softener Kaam Karte Hain?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Vikalp",
+          "Kya karta hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Ion-exchange softener",
+            "Calcium aur magnesium ko sodium se badalta hai. Scale achhe se hatata hai",
+            "Namak bharna aur servicing zaroori. Paani mein sodium badhta hai"
+          ],
+          [
+            "Shower filter",
+            "Chlorine kam kar sakta hai. Aam taur par kathorta nahi hatata",
+            "Sasta, lekin asli softener nahi"
+          ],
+          [
+            "Salt-free descaler",
+            "Pipe aur geyser mein scale banne ka tareeka badalta hai",
+            "Asli kathorta kam nahi karta. Saboot mile-jule"
+          ],
+          [
+            "RO purifier",
+            "Peene ke paani mein ghule hue solids kam karta hai",
+            "Peene aur khana pakane ke liye, nahane ke liye nahi. Paani barbaad karta hai"
+          ],
+          [
+            "Citric acid ya sirke se descaling",
+            "Kettle aur tap ka scale saaf karta hai",
+            "Sasta aur aasan. Baad mein achhe se dhoyein"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Sodium ki savdhani",
+        "text": "Softened paani mein **extra sodium** hota hai. **High BP, dil ya kidney ki bimari, kam namak wali diet, ya formula doodh peene wala shishu** ho to peene aur khana pakane ke liye **bina softener wala alag nal** rakhein."
+      },
+      {
+        "type": "heading",
+        "text": "Apna Paani Kaise Test Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Sirf TDS meter par bharosa na karein.** Yeh kul ghule hue solids napta hai, kathorta nahi",
+          "**Hardness test strips ya kit use karein,** ya paani ka sample water testing lab bhejein",
+          "**Har source alag test karein:** borewell, tanki, nagar nigam ka nal",
+          "**Barish ke baad dobara test karein,** kyunki star badal sakta hai",
+          "**Result mg/L mein likh lein** aur upar ke varg table se milayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hard Water Mein Skin Aur Baalon Ki Dekhbhal"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Gunguna paani se nahayein.** Bahut garam paani skin ko aur sukha deta hai",
+          "**Halka, bina khushboo wala cleanser lein** aur achhe se dhoyein",
+          "**Nahane ke 3 minute ke andar moisturise karein** jab skin geeli ho",
+          "**Shampoo ke baad conditioner lagayein,** aur jami parat hatane ke liye hafte mein ek baar clarifying shampoo",
+          "**Aakhri kulla patle sirke ya nimbu ke paani se** ek aam gharelu tip hai. Saboot kam hain, jalan ho to band karein",
+          "**Geyser aur kettle ko citric acid se** niyamit descale karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"High TDS ka matlab hard water.\"",
+            "Hamesha nahi. TDS sabhi ghule solids ginta hai, sirf calcium aur magnesium nahi"
+          ],
+          [
+            "\"Hard water se kidney stone hota hai.\"",
+            "Pakka saboot nahi. Kuch ilake ke studies sambandh ka sanket dete hain, lekin paani peena aur diet zyada matter karte hain"
+          ],
+          [
+            "\"Softener se mera eczema theek ho jayega.\"",
+            "Bachchon ke trial mein usual care ke upar koi extra fayda nahi mila"
+          ],
+          [
+            "\"Hard water peene ke liye asurakshit hai.\"",
+            "Aam star par nahi. WHO kathorta ke liye koi swasthya-aadhaarit limit nahi deta"
+          ],
+          [
+            "\"Softened paani sabse shuddh hai.\"",
+            "Usmein sodium zyada hota hai. Woh softer hai, shuddh nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Sukhi skin, rukhe baal ya tap par scale",
+            "Paani test karein, halki dekhbhal karein aur appliances descale karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Eczema ya khujli wala rash jo theek na ho, ya jagah-jagah ya zyada baal jhadna, ya bachche ko baar baar skin ki dikkat",
+            "Doctor ya skin specialist se milein. Kaaran paani na ho sakta hai"
+          ],
+          [
+            "🔴 Turant",
+            "Bukhar ke saath rash, hont ya chehre par sujan, saans lene mein takleef, ya tezi se failti geeli skin",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki skin, baal aur diet dekh sakti hai, kam iron ya thyroid jaise kaaran check kar sakti hai, aur bata sakti hai ki softener lena zaroori hai ya nahi. (Hamare sukhi skin, baal jhadna aur surakshit peene ke paani ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Bureau of Indian Standards IS 10500:2012 drinking water specification, US Geological Survey hardness classes, SWET randomised trial of water softeners in childhood eczema (PLoS Medicine, 2011), WHO guidance on hardness in drinking water) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Skin ya baalon ki dikkat theek nahi ho rahi? Ghar baithe doctor se online consult karein."
+      }
+    ]
   }
 ];

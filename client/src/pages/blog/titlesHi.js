@@ -497,4 +497,6 @@ export const titlesHi = {
   "moles-skin-cancer-warning-signs-abcde-when-to-see-doctor-guide": "Til (Mole) Aur Skin Cancer: Chetavani Ke Sanket (ABCDE) Aur Doctor Se Kab Milein",
   "wisdom-tooth-pain-swelling-removal-recovery-dry-socket-guide": "Akal Daadh (Wisdom Tooth): Dard, Sujan, Kab Nikalwayein Aur Theek Hone Ka Samay",
   "nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide": "Nicotine Pouch, Snuff Aur Khaini: Kya Yeh Surakshit Hain Aur Kaise Chhodein",
+  "reels-short-videos-attention-span-reading-patience-memory-guide": "Reels Aur Short Videos: Kya Yeh Hamara Dhyan, Padhna, Sabr Aur Yaaddasht Kharab Kar Rahe Hain?",
+  "hard-water-softener-skin-hair-india-cities-hardness-guide": "Hard Water Aur Water Softener: Skin Aur Baalon Par Asar, Aur Bharat Ke Shehron Mein Paani Ki Kathorta",
 };

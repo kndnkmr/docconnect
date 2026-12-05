@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 82 ready daily tips
+# ProMedicoz WhatsApp Channel — 84 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -292,7 +292,13 @@ https://www.promedicoz.in/blog/wisdom-tooth-pain-swelling-removal-recovery-dry-s
 Day 82
 🫙 Nicotine pouch, snuff aur khaini kitne surakshit? Chhodne ke liye muft helpline 1800 112 356:
 https://www.promedicoz.in/blog/nicotine-pouches-snuff-khaini-smokeless-tobacco-risks-how-to-quit-guide?utm_source=whatsapp&utm_medium=channel
+Day 83
+📱 Reels ki lat se dhyan, padhna aur yaaddasht par asar? Research kya kehti hai aur 4 hafte mein sabr wapas kaise layein:
+https://www.promedicoz.in/blog/reels-short-videos-attention-span-reading-patience-memory-guide?utm_source=whatsapp&utm_medium=channel
+Day 84
+🚿 Hard water se skin aur baal rukhe? Water softener kab kaam karta hai, sodium ki savdhani aur apna paani kaise test karein:
+https://www.promedicoz.in/blog/hard-water-softener-skin-hair-india-cities-hardness-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 82: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 84: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.
