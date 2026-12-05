@@ -1,4 +1,4 @@
-# ProMedicoz WhatsApp Channel — 89 ready daily tips
+# ProMedicoz WhatsApp Channel — 94 ready daily tips
 
 How to use: set a phone alarm for 8:00 AM IST ("Post ProMedicoz tip"). Each
 morning, open the channel "ProMedicoz Health Tips", copy the next day's block
@@ -313,7 +313,22 @@ https://www.promedicoz.in/blog/omega-3-fish-oil-capsules-benefits-who-needs-indi
 Day 89
 👶 IVF ya IUI? Fertility specialist se kab milein, umra se chances aur clinic se kya poochhein:
 https://www.promedicoz.in/blog/ivf-vs-iui-when-to-see-fertility-specialist-success-rate-age-cost-india-guide?utm_source=whatsapp&utm_medium=channel
+Day 90
+🥑 Keto diet kaam karta hai? Fayde, khatre aur kise nahi karna chahiye, bharatiya thali ke saath:
+https://www.promedicoz.in/blog/keto-diet-india-benefits-risks-who-should-avoid-indian-food-guide?utm_source=whatsapp&utm_medium=channel
+Day 91
+💊 Magnesium ki goli neend aur ainthan ke liye? Kaun sa prakar lein, kitna surakshit aur khane ke sources:
+https://www.promedicoz.in/blog/magnesium-supplement-benefits-sleep-cramps-migraine-types-side-effects-guide?utm_source=whatsapp&utm_medium=channel
+Day 92
+👁️ Palak par anjani ya ganth? Stye aur chalazion mein fark, gharelu senk aur doctor se kab milein:
+https://www.promedicoz.in/blog/stye-vs-chalazion-eyelid-lump-home-treatment-when-to-see-doctor-guide?utm_source=whatsapp&utm_medium=channel
+Day 93
+🍎 Apple cider vinegar se wajan aur sugar? Saboot, daant aur gale ke khatre aur surakshit matra:
+https://www.promedicoz.in/blog/apple-cider-vinegar-weight-loss-blood-sugar-benefits-risks-how-to-take-guide?utm_source=whatsapp&utm_medium=channel
+Day 94
+✨ Collagen supplement skin, baal aur jodon ke liye? Research kya kehti hai aur behtar tareeke:
+https://www.promedicoz.in/blog/collagen-supplements-skin-hair-joints-do-they-work-vegetarian-natural-sources-guide?utm_source=whatsapp&utm_medium=channel
 ---
-After day 89: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
+After day 94: start again at Day 1, or pull more from GROWTH_KIT.md Part B.
 To grow followers fast: ask your doctors and existing patients to follow the
 channel, and share the channel link on your Facebook/Instagram.

@@ -75281,5 +75281,2486 @@ export const articles = [
         "text": "Garbh ke liye koshish kar rahe hain aur chinta hai? Ghar baithe gynaecologist se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "keto-diet-india-benefits-risks-who-should-avoid-indian-food-guide",
+    "title": "Keto Diet in India: Does It Work, Risks, Who Should Avoid It and What to Eat",
+    "description": "Does the keto diet work for weight loss and sugar? Short-term results, risks to cholesterol and kidneys, who should avoid it, keto flu, and what Indians can eat.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "9 min",
+    "image": "🥑",
+    "content": [
+      {
+        "type": "intro",
+        "text": "The **keto diet** promises quick weight loss and better blood sugar by cutting out rice, roti, sugar and most fruits. For Indians, whose plates are built around grains, it is a big change. So **does it work, is it safe over months, and who should not try it?** This guide explains **what keto is, what research shows, the risks, who should avoid it, and how it can look on an Indian plate**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A keto diet is very low in carbohydrate (often 20 to 50 grams a day) and high in fat,** which pushes the body to burn fat and make ketones. **In studies, it helps weight loss and blood sugar in the short term (a few months),** but **results after a year or more are less clear, and many people find it hard to keep up.** **Possible problems:** the \"keto flu\" in the first week, constipation, bad breath, low fibre, **higher LDL cholesterol in some people,** kidney stones, and low vitamins and minerals. **Avoid it, or use only with a doctor, if you are pregnant or breastfeeding, have type 1 diabetes, kidney, liver, pancreas or gallbladder disease, have had an eating disorder, or take insulin, sulfonylureas or SGLT2 inhibitor tablets.** **For most people, a balanced lower-carb plan that you can follow for years works better than strict keto.** **Vomiting, deep fast breathing, severe weakness or confusion while on keto is an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is a Keto Diet?"
+      },
+      {
+        "type": "paragraph",
+        "text": "With very few carbohydrates, the body uses up stored sugar and starts to make **ketones** from fat for energy. This state is called **ketosis**. It is different from **ketoacidosis**, a dangerous condition that mainly affects people with diabetes. The keto diet has long been used under specialist care to treat **epilepsy that does not respond to medicines**."
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Weight loss",
+            "Often faster in the first months than other diets. The gap shrinks later",
+            "Moderate"
+          ],
+          [
+            "Blood sugar in type 2 diabetes",
+            "Can lower sugar and medicine needs in the short term",
+            "Moderate. Needs medical supervision"
+          ],
+          [
+            "Cholesterol",
+            "Triglycerides often fall. LDL rises in some people",
+            "Mixed"
+          ],
+          [
+            "Long-term safety",
+            "Not well studied beyond 1 to 2 years",
+            "Low"
+          ],
+          [
+            "Staying on it",
+            "Many people drop out because it is strict",
+            "Moderate"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Risks"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keto flu:** headache, tiredness, giddiness and irritability in the first days, as the body adjusts",
+          "**Constipation and low fibre** when grains, fruits and pulses are cut",
+          "**Higher LDL cholesterol** in some people, especially with lots of ghee, butter and fatty meat",
+          "**Kidney stones** and worsening of kidney disease",
+          "**Low vitamins and minerals,** including magnesium, potassium and vitamin B and C",
+          "**Low sugar (hypoglycaemia)** if you take insulin or certain diabetes tablets and do not adjust the dose",
+          "**Muscle cramps, hair thinning and bad breath** in some people"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid Keto or Use Only With a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Who",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Pregnant or breastfeeding",
+            "Risk of poor nutrition",
+            "Avoid"
+          ],
+          [
+            "Type 1 diabetes",
+            "Risk of ketoacidosis",
+            "Avoid"
+          ],
+          [
+            "Diabetes on insulin, sulfonylureas or SGLT2 inhibitors",
+            "Low sugar or ketoacidosis risk",
+            "Only with a doctor and dose changes"
+          ],
+          [
+            "Kidney, liver, pancreas or gallbladder disease",
+            "Can worsen these conditions",
+            "Avoid unless your doctor agrees"
+          ],
+          [
+            "High LDL or heart disease",
+            "May raise LDL",
+            "Ask your doctor first"
+          ],
+          [
+            "Past eating disorder",
+            "Strict rules can trigger relapse",
+            "Avoid"
+          ],
+          [
+            "Children and teens",
+            "Growth needs",
+            "Only for medical reasons under specialists"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Can an Indian Keto Plate Look Like?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Eat more",
+          "Eat less or avoid",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Eggs, paneer, fish, chicken",
+            "Rice, roti, bread, poha, upma",
+            "Check portions of protein too"
+          ],
+          [
+            "Spinach, methi, cauliflower, cabbage, bhindi, lauki",
+            "Potato, sweet potato, corn, peas in large amounts",
+            "Eat plenty of non-starchy vegetables for fibre"
+          ],
+          [
+            "Nuts, seeds, curd, a little ghee or oil",
+            "Sugar, jaggery, sweets, fruit juice, sweet fruits",
+            "Choose healthier fats, not only butter and ghee"
+          ],
+          [
+            "Water, buttermilk without sugar, tea or coffee without sugar",
+            "Sweet drinks",
+            "Drink enough water, and add salt as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Safer Way to Try Low-Carb"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Get a check-up first:** blood sugar, lipid profile, kidney and liver tests, and a review of your medicines",
+          "**Go lower-carb in steps.** Cut sugar and refined foods first, then reduce the amount of rice and roti",
+          "**Keep fibre up** with vegetables, nuts, seeds and some pulses",
+          "**Drink plenty of water** and get enough salt, potassium and magnesium from food",
+          "**Recheck blood tests after 8 to 12 weeks,** especially LDL, sugar and kidney tests",
+          "**Plan an exit.** Add whole grains back slowly so the weight stays off"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Keto burns fat without any effort.\"",
+            "Weight loss still depends on eating fewer calories overall. Keto can reduce hunger for some"
+          ],
+          [
+            "\"Unlimited ghee and butter is fine on keto.\"",
+            "Too much saturated fat can raise LDL in some people"
+          ],
+          [
+            "\"Keto cures diabetes.\"",
+            "It can lower sugar, but needs medical supervision, and sugar can rise again when you stop"
+          ],
+          [
+            "\"Ketosis and ketoacidosis are the same.\"",
+            "They are not. Ketoacidosis is an emergency, mostly in diabetes"
+          ],
+          [
+            "\"Keto is for everyone.\"",
+            "It is not safe for many conditions, and it is hard to follow long term"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy and want to cut carbs gradually",
+            "Try a lower-carb plan with plenty of vegetables"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Diabetes, high cholesterol, kidney or liver disease, on regular medicines, or planning a strict keto diet",
+            "Get advice and tests before starting"
+          ],
+          [
+            "🔴 Urgent",
+            "Vomiting, deep fast breathing, fruity breath, severe weakness, confusion, or a very low sugar reading",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your tests and medicines, and help you plan a diet you can follow safely. (See our guides on weight loss, blood sugar and cholesterol.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Harvard T.H. Chan School of Public Health Nutrition Source review of the ketogenic diet, NIH StatPearls review of clinical uses of the ketogenic diet, published reviews of ketogenic diets in type 2 diabetes and chronic kidney disease). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Planning a keto or low-carb diet? Consult a doctor online first."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "**Keto diet** chawal, roti, cheeni aur zyadatar phal hata kar tez wajan ghatane aur behtar sugar ka vaada karta hai. Hamare yahan thali anaaj par tiki hoti hai, isliye yeh bada badlav hai. To **kya yeh kaam karta hai, kya mahino tak surakshit hai, aur kise nahi karna chahiye?** Yeh guide batata hai **keto kya hai, research kya kehti hai, khatre, kise bachna chahiye, aur bharatiya thali mein yeh kaisa dikh sakta hai**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Keto diet mein carbohydrate bahut kam (aksar roz 20 se 50 gram) aur fat zyada hota hai,** jisse sharir fat jalata hai aur ketone banata hai. **Studies mein yeh kuch mahine tak wajan aur sugar mein madad karta hai,** lekin **ek saal ya zyada ke nateeje kam saaf hain, aur kai log ise nibha nahi paate.** **Sambhav dikkatein:** pehle hafte mein \"keto flu\", kabz, saans ki badboo, kam fibre, **kuch logon mein LDL cholesterol zyada,** kidney stone, aur vitamin-mineral ki kami. **Garbhavati ya stanpan karane wali mahila, type 1 diabetes, kidney, liver, pancreas ya gallbladder ki bimari, pehle khane ki bimari ho, ya insulin, sulfonylurea ya SGLT2 inhibitor ki goli leni ho to ise na karein ya sirf doctor ke saath karein.** **Zyadatar logon ke liye saalon tak nibhane layak santulit lower-carb plan strict keto se behtar rehta hai.** **Keto par ulti, gehri tez saans, bahut kamzori ya bhram emergency hai.**"
+      },
+      {
+        "type": "heading",
+        "text": "Keto Diet Kya Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bahut kam carbohydrate hone par sharir jama sugar khatam kar deta hai aur fat se energy ke liye **ketone** banane lagta hai. Is sthiti ko **ketosis** kehte hain. Yeh **ketoacidosis** se alag hai, jo ek khatarnak sthiti hai aur mukhya roop se diabetes wale logon ko hoti hai. Keto diet ka upyog **dawaon se kaabu na hone wale mirgi (epilepsy)** ke ilaaj mein specialist ki dekhrekh mein bahut samay se hota aa raha hai."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawaal",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Wajan ghatana",
+            "Pehle kuch mahino mein aksar doosri diet se tez. Baad mein fark kam hota hai",
+            "Madhyam"
+          ],
+          [
+            "Type 2 diabetes mein sugar",
+            "Kam avadhi mein sugar aur dawa ki zaroorat ghat sakti hai",
+            "Madhyam. Doctor ki nigrani zaroori"
+          ],
+          [
+            "Cholesterol",
+            "Triglycerides aksar girte hain. Kuch logon mein LDL badhta hai",
+            "Mile-jule"
+          ],
+          [
+            "Lambi avadhi ki suraksha",
+            "1 se 2 saal ke baad ke bare mein kam padha gaya hai",
+            "Kam"
+          ],
+          [
+            "Nibhana",
+            "Strict hone se kai log chhod dete hain",
+            "Madhyam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects Aur Khatre"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keto flu:** shuru ke dinon mein sar dard, thakaan, chakkar aur chidchidapan, jab sharir adjust hota hai",
+          "**Kabz aur kam fibre,** jab anaaj, phal aur dalein hataye jate hain",
+          "**LDL cholesterol zyada** kuch logon mein, khaaskar bahut ghee, makkhan aur charbi wale maas ke saath",
+          "**Kidney stone** aur kidney ki bimari bigadna",
+          "**Vitamin aur mineral ki kami,** jaise magnesium, potassium aur vitamin B aur C",
+          "**Kam sugar (hypoglycaemia)** agar insulin ya kuch diabetes ki goli lete hain aur dose nahi badalte",
+          "**Mansapeshiyon mein ainthan, baal patle hona aur saans ki badboo** kuch logon mein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Keto Nahi Karna Chahiye Ya Sirf Doctor Ke Saath"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaun",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Garbhavati ya stanpan",
+            "Poshan ki kami ka khatra",
+            "Na karein"
+          ],
+          [
+            "Type 1 diabetes",
+            "Ketoacidosis ka khatra",
+            "Na karein"
+          ],
+          [
+            "Insulin, sulfonylurea ya SGLT2 inhibitor wale diabetes",
+            "Kam sugar ya ketoacidosis ka khatra",
+            "Sirf doctor aur dose badlav ke saath"
+          ],
+          [
+            "Kidney, liver, pancreas ya gallbladder ki bimari",
+            "Yeh bimariyan bigad sakti hain",
+            "Doctor ki ijazat ke bina na karein"
+          ],
+          [
+            "High LDL ya dil ki bimari",
+            "LDL badh sakta hai",
+            "Pehle doctor se poochhein"
+          ],
+          [
+            "Pehle khane ki bimari",
+            "Strict niyam wapas bimari la sakte hain",
+            "Na karein"
+          ],
+          [
+            "Bachche aur teenager",
+            "Badhne ki zaroorat",
+            "Sirf medical kaaran se specialist ke saath"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bharatiya Keto Thali Kaisi Ho Sakti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Zyada khayein",
+          "Kam ya na khayein",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Ande, paneer, machhli, chicken",
+            "Chawal, roti, bread, poha, upma",
+            "Protein ki matra bhi dekhein"
+          ],
+          [
+            "Palak, methi, phool gobhi, patta gobhi, bhindi, lauki",
+            "Aloo, shakarkand, makka, zyada matar",
+            "Fibre ke liye bahut si sabziyan khayein"
+          ],
+          [
+            "Meva, beej, dahi, thoda ghee ya tel",
+            "Cheeni, gud, mithai, juice, meethe phal",
+            "Sirf makkhan aur ghee nahi, behtar fat chunein"
+          ],
+          [
+            "Paani, bina cheeni ki chhaachh, bina cheeni ki chai ya coffee",
+            "Meethe peya",
+            "Paani zyada peeyein aur salah ke anusar namak lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Low-Carb Aazmane Ka Surakshit Tareeka"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pehle check-up karwayein:** blood sugar, lipid profile, kidney aur liver ki jaanch, aur dawaon ki samiksha",
+          "**Dheere dheere lower-carb karein.** Pehle cheeni aur refined khana hatayein, phir chawal aur roti ki matra kam karein",
+          "**Fibre banaye rakhein** sabziyon, meve, beej aur kuch dalon se",
+          "**Zyada paani peeyein** aur khane se namak, potassium aur magnesium lein",
+          "**8 se 12 hafte baad jaanch dobara karein,** khaaskar LDL, sugar aur kidney test",
+          "**Bahar nikalne ki yojana rakhein.** Saabut anaaj dheere dheere wapas jodein taaki wajan na badhe"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Keto bina koshish ke fat jalata hai.\"",
+            "Wajan ghatna phir bhi kul calorie kam khane par nirbhar hai. Keto kuch logon ki bhookh kam kar sakta hai"
+          ],
+          [
+            "\"Keto mein ghee aur makkhan jitna chahein theek hai.\"",
+            "Zyada saturated fat kuch logon mein LDL badha sakta hai"
+          ],
+          [
+            "\"Keto diabetes theek kar deta hai.\"",
+            "Yeh sugar kam kar sakta hai, lekin doctor ki nigrani chahiye, aur chhodne par sugar phir badh sakti hai"
+          ],
+          [
+            "\"Ketosis aur ketoacidosis ek hi hain.\"",
+            "Nahi. Ketoacidosis emergency hai, mukhya roop se diabetes mein"
+          ],
+          [
+            "\"Keto sabke liye hai.\"",
+            "Kai sthitiyon mein surakshit nahi hai, aur lambe samay tak nibhana mushkil hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur dheere dheere carb kam karna chahte hain",
+            "Bahut sabziyon ke saath lower-carb plan aazmayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Diabetes, high cholesterol, kidney ya liver ki bimari, roz ki dawa, ya strict keto ka irada",
+            "Shuru karne se pehle salah aur jaanch lein"
+          ],
+          [
+            "🔴 Turant",
+            "Ulti, gehri tez saans, fruity saans, bahut kamzori, bhram, ya bahut kam sugar reading",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki jaanch aur dawaon ki samiksha kar sakti hai, aur aisi diet banane mein madad kar sakti hai jo aap surakshit tareeke se nibha saken. (Hamare wajan ghatane, blood sugar aur cholesterol ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Harvard T.H. Chan School of Public Health Nutrition Source review of the ketogenic diet, NIH StatPearls review of clinical uses of the ketogenic diet, published reviews of ketogenic diets in type 2 diabetes and chronic kidney disease) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Keto ya low-carb diet ka soch rahe hain? Pehle doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "magnesium-supplement-benefits-sleep-cramps-migraine-types-side-effects-guide",
+    "title": "Magnesium Supplements: Benefits for Sleep, Cramps and Migraine, Types, Side Effects and Food Sources",
+    "description": "Do magnesium tablets help sleep, leg cramps or migraine? Which type to pick, safe limits, side effects, who should avoid them, and magnesium-rich Indian foods.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Magnesium tablets are sold for **sleep, leg cramps, stress, migraine, constipation and \"low energy\"**, and many people start them after a social media video. Magnesium is an essential mineral, but **do supplements help, which type should you buy, and how much is safe?** This guide explains **what magnesium does, what research shows, the types, side effects, who should be careful, and food sources**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Magnesium helps muscles, nerves, heart rhythm, blood sugar and bone health,** and most people can get enough from **nuts, seeds, whole grains, pulses and green leafy vegetables**. **Supplements may help migraine prevention and constipation, and may help people who are truly low in magnesium.** **Evidence for sleep, anxiety and leg cramps is small or mixed.** **Too much magnesium from supplements causes loose stools, nausea and cramps,** and **very high amounts can harm the heart.** **The upper limit for magnesium from supplements is about 350 mg a day for adults (US guidance).** **People with kidney disease should not take magnesium supplements or antacids without a doctor.** **Magnesium can reduce the absorption of some antibiotics, thyroid tablets and osteoporosis medicines,** so take them several hours apart. **Muscle weakness, a very slow or irregular heartbeat, or severe diarrhoea after taking magnesium needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Does Magnesium Do?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Muscles and nerves:** helps muscles relax and nerves send signals",
+          "**Heart rhythm and blood pressure:** helps keep the heartbeat steady",
+          "**Blood sugar:** takes part in how the body uses insulin",
+          "**Bones:** part of bone structure, along with calcium and vitamin D",
+          "**Energy:** needed to make energy in cells"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Migraine prevention",
+            "Some trials show fewer attacks. Often used under a doctor's advice",
+            "Moderate"
+          ],
+          [
+            "Constipation",
+            "Magnesium citrate and hydroxide work as laxatives",
+            "Good"
+          ],
+          [
+            "Sleep and insomnia",
+            "Small, low-quality studies. Possible small benefit",
+            "Low"
+          ],
+          [
+            "Leg cramps",
+            "Not shown to help most older adults. May help in pregnancy for some",
+            "Low to mixed"
+          ],
+          [
+            "Blood pressure and blood sugar",
+            "Small improvements in some studies",
+            "Low to moderate"
+          ],
+          [
+            "Anxiety and mood",
+            "Unclear",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Types of Magnesium Supplements"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Often used for",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Magnesium citrate",
+            "Constipation, general supplement",
+            "Absorbed fairly well. Loosens stools"
+          ],
+          [
+            "Magnesium glycinate",
+            "Sleep and calm, general supplement",
+            "Gentler on the stomach. Evidence for sleep is limited"
+          ],
+          [
+            "Magnesium oxide",
+            "Cheap general supplement, antacid",
+            "Poorly absorbed. More likely to cause diarrhoea"
+          ],
+          [
+            "Magnesium sulphate or hydroxide",
+            "Laxative, soaks, antacid",
+            "Do not use long term without advice"
+          ],
+          [
+            "Topical magnesium oil or Epsom salt baths",
+            "Muscle relaxation",
+            "Little proof it raises body magnesium"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Cautions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Common:** loose stools, nausea, stomach cramps, especially above the upper limit",
+          "**Kidney disease:** the body cannot clear magnesium, so levels can build up. Avoid unless advised",
+          "**Medicine interactions:** antibiotics such as tetracyclines and quinolones, thyroxine and bisphosphonates. Space them several hours apart",
+          "**Very high doses:** low blood pressure, slow heart rate, confusion and, rarely, a dangerous heart rhythm",
+          "**Pregnancy and breastfeeding:** use only what your doctor advises"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who May Actually Be Low in Magnesium?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Low magnesium is more likely with **long-term diarrhoea or gut disease, heavy alcohol use, poorly controlled diabetes, and long use of acid-reducing tablets (PPIs) or water pills (diuretics)**. Signs can include **muscle cramps, tingling, weakness, tiredness and, in severe cases, an irregular heartbeat**. These signs are not specific, so a **blood test and a doctor's review** are better than guessing."
+      },
+      {
+        "type": "heading",
+        "text": "Magnesium-Rich Indian Foods"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food group",
+          "Examples",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Nuts and seeds",
+            "Almonds, cashews, pumpkin seeds, sesame, flaxseed",
+            "A small handful a day"
+          ],
+          [
+            "Whole grains",
+            "Ragi, jowar, bajra, whole wheat, oats, brown rice",
+            "Swap some refined grain for millets"
+          ],
+          [
+            "Pulses",
+            "Rajma, chana, moong, soybean",
+            "Eat dal or pulses daily"
+          ],
+          [
+            "Green leafy vegetables",
+            "Spinach, methi, amaranth (chaulai)",
+            "Add to dal, roti or sabzi"
+          ],
+          [
+            "Others",
+            "Banana, dark chocolate (small amount), curd",
+            "Part of a balanced diet"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Use Magnesium Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Start with food.** Many people reach their need with nuts, seeds, millets, pulses and greens",
+          "**Ask why you want a supplement.** For cramps, poor sleep or tiredness, a doctor can check for other causes",
+          "**Check the label for elemental magnesium** in milligrams, not just the compound weight",
+          "**Stay under about 350 mg a day** of supplement magnesium unless your doctor advises more",
+          "**Separate it from other medicines** by a few hours",
+          "**Stop and see a doctor** if you get severe diarrhoea, weakness or a slow heartbeat"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Magnesium fixes sleep problems.\"",
+            "Evidence is small. Sleep habits and treating the cause matter more"
+          ],
+          [
+            "\"Everyone in India is low in magnesium.\"",
+            "Not proven. Needs vary, and a balanced diet gives much of it"
+          ],
+          [
+            "\"More magnesium is better.\"",
+            "Too much causes diarrhoea and, in kidney disease, can become dangerous"
+          ],
+          [
+            "\"Magnesium oil on the skin raises levels.\"",
+            "Little proof that it does"
+          ],
+          [
+            "\"Magnesium cures leg cramps.\"",
+            "Not shown to help most people with night cramps. Stretching and checking medicines can help more"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You feel well and want to eat more magnesium",
+            "Add nuts, millets, pulses and greens"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Frequent cramps, tingling, poor sleep, migraines, kidney disease, or long-term PPI or water pill use",
+            "Get tests and advice before taking a supplement"
+          ],
+          [
+            "🔴 Urgent",
+            "Muscle weakness, slow or irregular heartbeat, fainting, confusion, or severe diarrhoea after taking magnesium",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check your medicines, suggest blood tests, and tell you if a magnesium supplement makes sense. (See our guides on leg cramps, migraine and better sleep.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (US NIH Office of Dietary Supplements magnesium fact sheets for consumers and professionals, NCCIH information on magnesium supplements and sleep, StatPearls review of hypomagnesaemia). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Thinking of taking magnesium tablets? Ask a doctor online first."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Magnesium tablet **neend, pair ke ainthan, tanav, migraine, kabz aur \"kam energy\"** ke liye bikte hain, aur kai log social media video dekh kar shuru kar dete hain. Magnesium ek zaroori mineral hai, lekin **kya supplement madad karte hain, kaun sa prakar lein, aur kitna surakshit hai?** Yeh guide batata hai **magnesium kya karta hai, research kya kehti hai, prakar, side effects, kise savdhani rakhni chahiye, aur khane ke sources**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Magnesium mansapeshiyon, nason, dhadkan, blood sugar aur haddiyon ke liye zaroori hai,** aur zyadatar log ise **meve, beej, saabut anaaj, dalon aur hari patedar sabziyon** se pa sakte hain. **Supplement migraine se bachav aur kabz mein madad kar sakte hain, aur un logon mein jinme sach mein kami ho.** **Neend, anxiety aur pair ke ainthan ke saboot chhote ya mile-jule hain.** **Supplement se zyada magnesium patle dast, ji machlana aur pet dard karta hai,** aur **bahut zyada matra dil ko nuksaan pahuncha sakti hai.** **Vayskon ke liye supplement se magnesium ki upper limit lagbhag 350 mg roz hai (US guidance).** **Kidney ki bimari wale log doctor ke bina magnesium supplement ya antacid na lein.** **Magnesium kuch antibiotic, thyroid goli aur haddi ki dawaon ka avshoshan ghata sakta hai,** isliye unhe kuch ghante ke antar par lein. **Magnesium ke baad mansapeshiyon ki kamzori, bahut dheemi ya aniyamit dhadkan, ya tez dast ho to turant ilaaj lein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Magnesium Kya Karta Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Mansapeshiyan aur naseein:** mansapeshiyon ko dheela karne aur nason ke sanket bhejne mein madad",
+          "**Dhadkan aur BP:** dhadkan sthir rakhne mein madad",
+          "**Blood sugar:** sharir insulin ka upyog kaise karta hai, usme bhagidari",
+          "**Haddiyan:** calcium aur vitamin D ke saath haddi ki sanrachna ka hissa",
+          "**Energy:** koshikaon mein energy banane ke liye zaroori"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Migraine se bachav",
+            "Kuch trials mein dauron mein kami. Aksar doctor ki salah se",
+            "Madhyam"
+          ],
+          [
+            "Kabz",
+            "Magnesium citrate aur hydroxide laxative ki tarah kaam karte hain",
+            "Achha"
+          ],
+          [
+            "Neend aur insomnia",
+            "Chhote, kam quality studies. Chhota fayda sambhav",
+            "Kam"
+          ],
+          [
+            "Pair ke ainthan",
+            "Zyadatar buzurgon mein madad sabit nahi. Garbhavastha mein kuch ko madad",
+            "Kam se mile-jule"
+          ],
+          [
+            "BP aur blood sugar",
+            "Kuch studies mein chhote sudhar",
+            "Kam se madhyam"
+          ],
+          [
+            "Anxiety aur mood",
+            "Aspasht",
+            "Kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Magnesium Supplement Ke Prakar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Aksar kis liye",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Magnesium citrate",
+            "Kabz, aam supplement",
+            "Achhe se absorb hota hai. Mal dheela karta hai"
+          ],
+          [
+            "Magnesium glycinate",
+            "Neend aur shanti, aam supplement",
+            "Pet par halka. Neend ke saboot seemit"
+          ],
+          [
+            "Magnesium oxide",
+            "Sasta aam supplement, antacid",
+            "Kam absorb hota hai. Dast ki sambhavna zyada"
+          ],
+          [
+            "Magnesium sulphate ya hydroxide",
+            "Laxative, soak, antacid",
+            "Salah ke bina lambe samay tak na lein"
+          ],
+          [
+            "Magnesium oil ya Epsom salt snan",
+            "Mansapeshiyon ko aaram",
+            "Sharir mein magnesium badhane ka kam saboot"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects Aur Savdhaniyan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aam:** patle dast, ji machlana, pet mein marod, khaaskar upper limit se upar",
+          "**Kidney ki bimari:** sharir magnesium nikal nahi pata, level badh sakta hai. Salah ke bina na lein",
+          "**Dawaon se takraav:** tetracycline aur quinolone jaise antibiotic, thyroxine aur bisphosphonate. Kuch ghante ka antar rakhein",
+          "**Bahut zyada dose:** kam BP, dheemi dhadkan, bhram aur kabhi kabhi khatarnak dhadkan",
+          "**Garbhavastha aur stanpan:** sirf wahi lein jo doctor kahe"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Sach Mein Magnesium Ki Kami Ho Sakti Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kami **lambe samay ke dast ya aant ki bimari, bahut sharab, kam control wale diabetes, aur acidity ki goli (PPI) ya paani ki goli (diuretic) ke lambe istemal** mein zyada sambhav hai. Lakshan mein **mansapeshiyon mein ainthan, jhunjhuni, kamzori, thakaan aur gambhir sthiti mein aniyamit dhadkan** ho sakte hain. Yeh lakshan khaas nahi hain, isliye andaza lagane se **blood test aur doctor ki samiksha** behtar hai."
+      },
+      {
+        "type": "heading",
+        "text": "Magnesium Wale Bharatiya Khane"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khane ka varg",
+          "Udaharan",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Meve aur beej",
+            "Badam, kaju, kaddu ke beej, til, alsi",
+            "Roz thodi si mutthi"
+          ],
+          [
+            "Saabut anaaj",
+            "Ragi, jowar, bajra, poora gehu, oats, brown rice",
+            "Kuch refined anaaj ki jagah millet lein"
+          ],
+          [
+            "Dalein",
+            "Rajma, chana, moong, soybean",
+            "Roz dal ya dalhan khayein"
+          ],
+          [
+            "Hari patedar sabziyan",
+            "Palak, methi, chaulai",
+            "Dal, roti ya sabzi mein daalein"
+          ],
+          [
+            "Anya",
+            "Kela, dark chocolate (thodi), dahi",
+            "Santulit diet ka hissa"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Magnesium Surakshit Tareeke Se Kaise Lein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Khane se shuru karein.** Kai log meve, beej, millet, dalon aur sabziyon se apni zaroorat poori kar lete hain",
+          "**Poochhein ki supplement kyun chahiye.** Ainthan, kharab neend ya thakaan mein doctor doosre kaaran dekh sakte hain",
+          "**Label par elemental magnesium milligram mein dekhein,** sirf compound ka wajan nahi",
+          "**Supplement magnesium roz lagbhag 350 mg se kam rakhein** jab tak doctor zyada na kahe",
+          "**Doosri dawaon se kuch ghante ka antar rakhein**",
+          "**Tez dast, kamzori ya dheemi dhadkan** ho to rokkar doctor se milein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Magnesium neend ki samasya theek karta hai.\"",
+            "Saboot chhote hain. Neend ki aadatein aur kaaran ka ilaaj zyada matter karte hain"
+          ],
+          [
+            "\"India mein sabko magnesium ki kami hai.\"",
+            "Sabit nahi. Zaroorat alag hoti hai, aur santulit diet se kaafi mil jata hai"
+          ],
+          [
+            "\"Zyada magnesium behtar.\"",
+            "Zyada se dast hote hain aur kidney ki bimari mein khatarnak ho sakta hai"
+          ],
+          [
+            "\"Skin par magnesium oil se level badhta hai.\"",
+            "Iska kam saboot hai"
+          ],
+          [
+            "\"Magnesium pair ke ainthan theek karta hai.\"",
+            "Zyadatar logon ke raat ke ainthan mein madad sabit nahi. Stretching aur dawaon ki jaanch zyada madad kar sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur khane se zyada magnesium lena chahte hain",
+            "Meve, millet, dalein aur hari sabziyan jodein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Baar baar ainthan, jhunjhuni, kharab neend, migraine, kidney ki bimari, ya PPI ya paani ki goli ka lamba istemal",
+            "Supplement se pehle jaanch aur salah lein"
+          ],
+          [
+            "🔴 Turant",
+            "Mansapeshiyon ki kamzori, dheemi ya aniyamit dhadkan, behoshi, bhram, ya magnesium ke baad tez dast",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki dawaen dekh sakti hai, blood test suggest kar sakti hai, aur bata sakti hai ki magnesium supplement ka matlab banta hai ya nahi. (Hamare pair ke ainthan, migraine aur behtar neend ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (US NIH Office of Dietary Supplements magnesium fact sheets for consumers and professionals, NCCIH information on magnesium supplements and sleep, StatPearls review of hypomagnesaemia) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Magnesium ki goli lene ka soch rahe hain? Pehle doctor se online poochh lein."
+      }
+    ]
+  },
+  {
+    "slug": "stye-vs-chalazion-eyelid-lump-home-treatment-when-to-see-doctor-guide",
+    "title": "Stye (Anjani) vs Chalazion: Eyelid Lump Causes, Home Treatment and When to See a Doctor",
+    "description": "Painful eyelid lump? Stye versus chalazion, warm compress steps, what not to do, how long they last, treatment options, and warning signs that need a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "7 min",
+    "image": "👁️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A red, painful lump on the eyelid, often called **anjani**, is one of the most common eye complaints. Some lumps turn out to be a **stye** and some a **chalazion**, and the two need slightly different care. This guide explains **the difference, what to do at home, what to avoid, how long it takes to settle, and when to see a doctor**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A stye (hordeolum) is a painful, red bump at the edge of the eyelid, usually from a small infection of an oil gland or lash follicle.** **A chalazion is a firmer, usually painless lump further back on the eyelid, from a blocked oil gland.** **Both usually improve with a warm compress held on the closed eyelid for 10 minutes, 3 to 4 times a day.** **A stye often settles in about 1 to 2 weeks; a chalazion can take several weeks or a few months.** **Do not squeeze or pop it, and do not put kajal, surma or home pastes on it.** **Stop wearing eye makeup and contact lenses until it heals.** **See a doctor if there is no improvement in about a week, the lump keeps growing, vision is affected, it returns in the same spot, lashes fall out, or the redness spreads to the cheek or the whole eyelid with fever.** **Severe pain, eye redness with vision change, or swelling around the eye with fever needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "Stye or Chalazion: What Is the Difference?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Stye",
+          "Chalazion"
+        ],
+        "rows": [
+          [
+            "Pain",
+            "Painful and tender",
+            "Usually painless or mildly tender"
+          ],
+          [
+            "Location",
+            "At the lash line or edge of the eyelid",
+            "Further back inside the eyelid"
+          ],
+          [
+            "Cause",
+            "Infection of a gland or lash follicle, often by bacteria",
+            "Blocked oil gland, with inflammation. Not a true infection"
+          ],
+          [
+            "How it feels",
+            "Red, swollen, sometimes a yellow spot",
+            "Firm, round lump, may grow slowly"
+          ],
+          [
+            "Usual time",
+            "About 1 to 2 weeks",
+            "Weeks to a few months"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Causes Them?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blepharitis:** long-standing inflammation of the eyelid edge, with flaky or crusty lashes",
+          "**Rubbing the eyes with dirty hands**",
+          "**Old or shared eye makeup,** and going to bed without removing it",
+          "**Contact lens hygiene problems**",
+          "**Skin conditions** such as rosacea, seborrhoeic dermatitis or dandruff",
+          "**Diabetes and high stress or poor sleep** may make them more frequent"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Home Care: Step by Step"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Wash your hands** with soap before touching the area",
+          "**Soak a clean cloth in warm water** (comfortably warm, not hot) and wring it out",
+          "**Hold it on the closed eyelid for about 10 minutes,** and rewarm it as it cools. Repeat 3 to 4 times a day",
+          "**Gently clean the lash line** with a cotton bud and diluted baby shampoo or an eyelid wipe once a day",
+          "**Gently massage the lump** towards the lashes after the compress, only if it is not painful",
+          "**Skip makeup and contact lenses** until it has healed, and wash or replace used makeup"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Not to Do"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Do not",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Squeeze or pop it",
+            "Can spread the infection and cause a worse swelling"
+          ],
+          [
+            "Apply kajal, surma, turmeric paste, tea bags or hot metal",
+            "Not clean, may burn or infect the eye"
+          ],
+          [
+            "Use leftover antibiotic or steroid eye drops",
+            "They may not suit the problem and can harm the eye"
+          ],
+          [
+            "Wear the same contact lenses or old makeup",
+            "Can bring back germs"
+          ],
+          [
+            "Share towels and makeup",
+            "Spreads germs"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment by a Doctor"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Antibiotic ointment or drops** are sometimes used for a stye, mainly when the infection is spreading. Many styes do not need antibiotics",
+          "**Oral antibiotics** if the whole eyelid or cheek is red and swollen",
+          "**Steroid injection or minor procedure** for a chalazion that does not settle after weeks. A doctor numbs the area and drains it",
+          "**A biopsy** if a lump keeps coming back in the same place, since a rare eyelid cancer can look like a chalazion",
+          "**Treating blepharitis,** rosacea or dandruff to prevent recurrence"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Prevention"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Wash your hands before touching your eyes**",
+          "**Remove eye makeup every night** and replace mascara and eyeliner every few months",
+          "**Keep contact lenses clean** and follow wearing time",
+          "**Do a daily lid wash** if you get them often",
+          "**Manage dandruff, blood sugar and sleep**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Anjani is caused by looking at something bad or eating heating food.\"",
+            "No. It is a blocked or infected gland"
+          ],
+          [
+            "\"It spreads from one person to another quickly.\"",
+            "A stye is not very contagious, but avoid sharing towels"
+          ],
+          [
+            "\"Popping it makes it go faster.\"",
+            "It can spread infection and cause more swelling"
+          ],
+          [
+            "\"Kajal or surma heals it.\"",
+            "Not proven. It can add germs and irritate the eye"
+          ],
+          [
+            "\"A chalazion is cancer.\"",
+            "Almost never. Still, a lump that keeps returning should be checked"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Home care",
+            "A small, tender lump or bump without vision change",
+            "Warm compress 3 to 4 times a day, and keep the lids clean"
+          ],
+          [
+            "🟡 Book a consultation",
+            "No improvement in a week, a chalazion lasting more than 4 to 6 weeks, repeated lumps, a lump in a child, or a lump that affects vision",
+            "See a doctor or an eye specialist"
+          ],
+          [
+            "🔴 Urgent",
+            "Spreading redness or swelling of the eyelid, cheek or around the eye, fever, severe pain, or vision change",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you decide whether home care is enough, check for causes such as blepharitis or diabetes, and tell you if you should see an eye specialist. (See our guides on red eye, eye drops and dry eyes.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (American Academy of Ophthalmology patient information on styes and chalazia, NHS guidance on eyelid problems, Cleveland Clinic and Kaiser Permanente care instructions for chalazion and stye). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Eyelid lump not going away? Consult a doctor online from home."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Palak par laal, dard bhari ganth, jise aksar **anjani** kehte hain, aankh ki sabse aam shikayaton mein se ek hai. Kuch ganth **stye** nikalti hain aur kuch **chalazion**, aur dono ki dekhbhal thodi alag hoti hai. Yeh guide batata hai **fark kya hai, ghar par kya karein, kya na karein, theek hone mein kitna samay lagta hai, aur doctor se kab milein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Stye (hordeolum) palak ke kinare par dard bhara laal dana hota hai, jo aam taur par tel granthi ya palak ke baal ki jad ke chhote infection se hota hai.** **Chalazion palak ke andar peeche ki taraf kadi, aam taur par dard-rahit ganth hai, jo band tel granthi se hoti hai.** **Dono aam taur par band palak par 10 minute garam senk, din mein 3 se 4 baar se theek hote hain.** **Stye aksar lagbhag 1 se 2 hafte mein theek hota hai; chalazion mein kai hafte ya kuch mahine lag sakte hain.** **Ise dabayein ya phodein nahi, aur us par kajal, surma ya gharelu lep na lagayein.** **Theek hone tak aankh ka makeup aur contact lens na lagayein.** **Agar lagbhag ek hafte mein sudhar na ho, ganth badhti jaye, nazar par asar pade, usi jagah baar baar ho, palak ke baal jhadein, ya laali gaal tak ya poori palak par faile aur bukhar ho to doctor se milein.** **Tez dard, laal aankh ke saath nazar mein badlav, ya aankh ke aaspaas sujan aur bukhar ho to turant ilaaj lein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Stye Ya Chalazion: Fark Kya Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Stye",
+          "Chalazion"
+        ],
+        "rows": [
+          [
+            "Dard",
+            "Dard aur chhune par takleef",
+            "Aam taur par dard nahi ya halka"
+          ],
+          [
+            "Jagah",
+            "Palak ke baal ki line ya kinare par",
+            "Palak ke andar peeche ki taraf"
+          ],
+          [
+            "Kaaran",
+            "Granthi ya baal ki jad ka infection, aksar bacteria se",
+            "Band tel granthi aur sujan. Sachcha infection nahi"
+          ],
+          [
+            "Mehsoos kaisa hota hai",
+            "Laal, soojan, kabhi peela dhabba",
+            "Kadi, gol ganth, dheere badh sakti hai"
+          ],
+          [
+            "Aam samay",
+            "Lagbhag 1 se 2 hafte",
+            "Kai hafte se kuch mahine"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kaaran Kya Hain?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blepharitis:** palak ke kinare ki lambi sujan, jisme baal par parat ya pappadi hoti hai",
+          "**Gande haathon se aankh masalna**",
+          "**Purana ya saajha eye makeup,** aur makeup hataye bina sona",
+          "**Contact lens ki safai ki dikkat**",
+          "**Skin ki bimariyan** jaise rosacea, seborrhoeic dermatitis ya dandruff",
+          "**Diabetes, tanav aur kam neend** se baar baar ho sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Dekhbhal: Step by Step"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Haath sabun se dhoyein** prabhavit jagah chhoone se pehle",
+          "**Saaf kapde ko garam paani mein bhigoyein** (sehne layak garam, jalane wala nahi) aur nichod lein",
+          "**Band palak par lagbhag 10 minute rakhein,** thanda hone par dobara garam karein. Din mein 3 se 4 baar dohrayein",
+          "**Din mein ek baar palak ki line** cotton bud aur patle baby shampoo ya eyelid wipe se halke se saaf karein",
+          "**Senk ke baad ganth ko palak ke baalon ki taraf halke se malish karein,** sirf agar dard na ho",
+          "**Theek hone tak makeup aur contact lens na lagayein,** aur istemal kiya makeup dho dein ya badal dein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Na Karein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Na karein",
+          "Kyun"
+        ],
+        "rows": [
+          [
+            "Dabana ya phodna",
+            "Infection phail sakta hai aur sujan badh sakti hai"
+          ],
+          [
+            "Kajal, surma, haldi ka lep, tea bag ya garam dhaatu lagana",
+            "Saaf nahi hote, aankh jala sakte hain ya infection de sakte hain"
+          ],
+          [
+            "Bachi hui antibiotic ya steroid eye drops",
+            "Samasya ke liye theek nahi ho sakti aur aankh ko nuksaan kar sakti hain"
+          ],
+          [
+            "Wahi contact lens ya purana makeup",
+            "Kitanu wapas la sakta hai"
+          ],
+          [
+            "Tauliya aur makeup baantna",
+            "Kitanu phailte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Dwara Ilaaj"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Antibiotic ointment ya drops** kabhi kabhi stye mein diye jate hain, khaaskar jab infection phail raha ho. Kai stye ko antibiotic ki zaroorat nahi hoti",
+          "**Khane wale antibiotic** agar poori palak ya gaal laal aur soojan wale ho",
+          "**Steroid injection ya chhoti procedure** chalazion mein jo hafton baad bhi theek na ho. Doctor jagah sunn karke use saaf karte hain",
+          "**Biopsy** agar ganth usi jagah baar baar aaye, kyunki durlabh palak ka cancer chalazion jaisa dikh sakta hai",
+          "**Blepharitis, rosacea ya dandruff ka ilaaj** taaki baar baar na ho"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bachav"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aankh chhoone se pehle haath dhoyein**",
+          "**Roz raat eye makeup hatayein** aur mascara aur eyeliner kuch mahine mein badlein",
+          "**Contact lens saaf rakhein** aur pehanne ka samay maanein",
+          "**Agar baar baar hota hai to roz palak ki safai karein**",
+          "**Dandruff, blood sugar aur neend sambhalein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Anjani kisi cheez ko dekhne ya garam khane se hoti hai.\"",
+            "Nahi. Yeh band ya infected granthi hai"
+          ],
+          [
+            "\"Yeh ek se doosre ko tezi se failti hai.\"",
+            "Stye zyada chhoot-wala nahi hai, lekin tauliya baantne se bachein"
+          ],
+          [
+            "\"Phodne se jaldi theek hoti hai.\"",
+            "Infection phail sakta hai aur sujan badh sakti hai"
+          ],
+          [
+            "\"Kajal ya surma se theek hoti hai.\"",
+            "Sabit nahi. Kitanu aur jalan de sakta hai"
+          ],
+          [
+            "\"Chalazion cancer hai.\"",
+            "Lagbhag kabhi nahi. Phir bhi baar baar aane wali ganth ki jaanch karwayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Ghar par dekhbhal",
+            "Chhoti, dard bhari ganth ya dana bina nazar ke badlav ke",
+            "Din mein 3 se 4 baar garam senk aur palak saaf rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Ek hafte mein sudhar nahi, chalazion 4 se 6 hafte se zyada, baar baar ganth, bachche mein ganth, ya nazar par asar",
+            "Doctor ya aankh ke visheshagya se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Palak, gaal ya aankh ke aaspaas failti laali ya sujan, bukhar, tez dard, ya nazar mein badlav",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** se tay ho sakta hai ki ghar ki dekhbhal kaafi hai ya nahi, blepharitis ya diabetes jaise kaaran jaanch sakte hain, aur aankh ke visheshagya ki zaroorat bata sakte hain. (Hamare laal aankh, eye drops aur sukhi aankh ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (American Academy of Ophthalmology patient information on styes and chalazia, NHS guidance on eyelid problems, Cleveland Clinic and Kaiser Permanente care instructions for chalazion and stye) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Palak ki ganth theek nahi ho rahi? Ghar baithe doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "apple-cider-vinegar-weight-loss-blood-sugar-benefits-risks-how-to-take-guide",
+    "title": "Apple Cider Vinegar: Does It Help Weight Loss and Blood Sugar? Benefits, Risks and Safe Use",
+    "description": "Does apple cider vinegar help weight loss, blood sugar or digestion? What studies show, risks to teeth and throat, medicine interactions, and how much is safe.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "7 min",
+    "image": "🍎",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Apple cider vinegar (ACV) is one of the most popular \"health drinks\": a spoon in warm water every morning for **weight loss, blood sugar, digestion, skin and detox**. Gummies and \"ACV shots\" have followed. But **does it work, and is it safe?** This guide explains **what studies actually show, the risks, who should avoid it, and how to use it more safely if you choose to**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**ACV is not a fat burner or a cure.** **Some small trials suggest it may lower weight a little and blunt the sugar rise after a starchy meal,** but **the effects are modest, the studies are small and short, and it does not replace diet, exercise or diabetes medicines.** **Evidence for detox, digestion, skin and heart health is weak.** **Risks:** **undiluted vinegar can damage tooth enamel and burn the throat, and may worsen acidity or reflux.** **It can add to the effect of insulin or diabetes tablets, and may lower potassium if taken with water pills.** **If you choose to use it, keep it to about 1 to 2 tablespoons (15 to 30 ml) a day at most, well diluted in a big glass of water, ideally with a meal, and rinse your mouth afterwards.** **Do not give it to children,** and **avoid it if you have stomach ulcers, severe reflux, or slow stomach emptying.** **Severe throat or chest burning, vomiting, or black stools after taking vinegar needs a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Weight loss",
+            "Small average loss in some trials over about 12 weeks. The effect is far smaller than diet and exercise",
+            "Low to moderate"
+          ],
+          [
+            "Blood sugar after meals",
+            "May lower the rise after a high-carbohydrate meal slightly",
+            "Low to moderate"
+          ],
+          [
+            "Long-term blood sugar (HbA1c)",
+            "Small, inconsistent benefits",
+            "Low"
+          ],
+          [
+            "Cholesterol",
+            "Small changes in a few studies",
+            "Low"
+          ],
+          [
+            "Detox, digestion and skin",
+            "No good evidence",
+            "Very low"
+          ],
+          [
+            "Appetite",
+            "May make some people feel full, or feel unwell",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Risks and Side Effects"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Teeth:** the acid wears away enamel, especially when sipped slowly or taken undiluted",
+          "**Throat and food pipe:** burns and irritation, especially with undiluted vinegar or tablets that get stuck",
+          "**Stomach:** nausea, heartburn and reflux can get worse",
+          "**Delayed stomach emptying:** it may worsen gastroparesis, common in long-standing diabetes",
+          "**Low potassium:** high daily amounts over a long time, mainly with diuretics",
+          "**Low blood sugar:** if taken with insulin or sulfonylureas",
+          "**Products vary:** gummies and pills may not contain what the label says"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid It or Ask a Doctor First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Who",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Diabetes on insulin or tablets",
+            "Sugar can drop too low",
+            "Ask your doctor"
+          ],
+          [
+            "Acidity, GERD or ulcers",
+            "Can worsen symptoms",
+            "Avoid"
+          ],
+          [
+            "Water pills, digoxin",
+            "Low potassium risk",
+            "Ask your doctor"
+          ],
+          [
+            "Kidney disease",
+            "Acid load and potassium changes",
+            "Ask your doctor"
+          ],
+          [
+            "Children",
+            "Not studied, risk to teeth and throat",
+            "Avoid"
+          ],
+          [
+            "Pregnancy and breastfeeding",
+            "Not well studied in large amounts",
+            "Use only in food"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Still Want to Use It"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Dilute it.** Mix 1 tablespoon (15 ml) in a big glass of water, never undiluted",
+          "**Take it with a meal,** not on an empty stomach",
+          "**Use a straw** and rinse your mouth with plain water afterwards. Do not brush for 30 minutes",
+          "**Prefer using it in food,** like salad dressings or chutney, over drinking shots",
+          "**Do not rely on it** for diabetes, weight or detox. Keep up your medicines, diet and activity",
+          "**Stop it** if you get heartburn, a burning throat or stomach pain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Works Better for Weight and Sugar?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat fewer refined carbs and sugary drinks**",
+          "**Add protein and fibre** such as dal, vegetables and salad at each meal",
+          "**Walk for 10 to 15 minutes after meals**",
+          "**Sleep 7 to 8 hours** and manage stress",
+          "**Take diabetes medicines on time** and get your HbA1c checked every 3 to 6 months"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"ACV melts belly fat.\"",
+            "No food melts fat from one area. Effects on weight are small"
+          ],
+          [
+            "\"It cures diabetes.\"",
+            "It does not. It may slightly lower the sugar rise after meals"
+          ],
+          [
+            "\"More vinegar means more benefit.\"",
+            "More increases the risk to teeth, throat and stomach"
+          ],
+          [
+            "\"It detoxes the body.\"",
+            "Your liver and kidneys do that. There is no proof ACV adds to it"
+          ],
+          [
+            "\"ACV gummies are as good as the liquid.\"",
+            "They vary in content, and many have added sugar"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You are healthy and use a little diluted vinegar in food",
+            "It is fine in small amounts"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Diabetes, reflux or ulcers, you take regular medicines, or you want help losing weight",
+            "Get proper advice and tests"
+          ],
+          [
+            "🔴 Urgent",
+            "Severe throat or chest pain, vomiting, black stools, or confusion with very low sugar",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can review your sugar, weight and medicines and give you a plan that works better than a daily vinegar shot. (See our guides on weight loss, blood sugar and acidity.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (Mayo Clinic review of apple cider vinegar and weight loss, published randomised trials and meta-analyses of apple cider vinegar on weight and blood sugar, general guidance on dental erosion from acidic drinks). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Trying to control weight or sugar? Consult a doctor online for a proper plan."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Apple cider vinegar (ACV) sabse popular \"health drink\" mein se ek hai: roz subah garam paani mein ek chamach, **wajan, blood sugar, pachan, skin aur detox** ke liye. Ab gummies aur \"ACV shots\" bhi aa gaye hain. Lekin **kya yeh kaam karta hai, aur kya surakshit hai?** Yeh guide batata hai **studies sach mein kya dikhati hain, khatre, kise bachna chahiye, aur chunein to ise zyada surakshit tareeke se kaise lein**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**ACV fat burner ya ilaaj nahi hai.** **Kuch chhote trials batate hain ki yeh wajan thoda kam kar sakta hai aur starch wale khane ke baad sugar ka badhna thoda kam kar sakta hai,** lekin **asar chhota hai, studies chhoti aur kam avadhi ki hain, aur yeh diet, vyayam ya diabetes ki dawaon ki jagah nahi le sakta.** **Detox, pachan, skin aur dil ke liye saboot kamzor hain.** **Khatre:** **bina milaya sirka daant ki enamel ko nuksaan, gale mein jalan kar sakta hai, aur acidity ya reflux badha sakta hai.** **Yeh insulin ya diabetes ki goliyon ka asar badha sakta hai, aur paani ki goli ke saath potassium kam kar sakta hai.** **Agar lena chahein to roz zyada se zyada lagbhag 1 se 2 chamach (15 se 30 ml), bade glass paani mein achhe se milakar, khane ke saath, aur baad mein kulla karein.** **Bachchon ko na dein,** aur **pet ke ghav, tez reflux ya dheemi pet khali hone ki samasya mein na lein.** **Sirka lene ke baad gale ya seene mein tez jalan, ulti ya kale mal ho to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Wajan ghatana",
+            "Kuch trials mein lagbhag 12 hafte mein chhota ausat ghatav. Asar diet aur vyayam se bahut chhota",
+            "Kam se madhyam"
+          ],
+          [
+            "Khane ke baad sugar",
+            "Zyada carbohydrate wale khane ke baad badhav thoda kam kar sakta hai",
+            "Kam se madhyam"
+          ],
+          [
+            "Lambi avadhi ka sugar (HbA1c)",
+            "Chhote, asthir fayde",
+            "Kam"
+          ],
+          [
+            "Cholesterol",
+            "Kuch studies mein chhote badlav",
+            "Kam"
+          ],
+          [
+            "Detox, pachan aur skin",
+            "Koi achha saboot nahi",
+            "Bahut kam"
+          ],
+          [
+            "Bhookh",
+            "Kuch logon ko pet bhara lag sakta hai, ya bechaini",
+            "Kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Khatre Aur Side Effects"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Daant:** acid enamel ghisata hai, khaaskar dheere dheere sip karne ya bina milaye lene par",
+          "**Gala aur anna-nali:** jalan aur chidchidapan, khaaskar bina milaye sirke ya atak jane wali goli se",
+          "**Pet:** ji machlana, seene mein jalan aur reflux badh sakta hai",
+          "**Pet der se khali hona:** gastroparesis badh sakta hai, jo purane diabetes mein aam hai",
+          "**Kam potassium:** lambe samay tak zyada roz ki matra, khaaskar paani ki goli ke saath",
+          "**Kam blood sugar:** insulin ya sulfonylurea ke saath lene par",
+          "**Products alag hote hain:** gummies aur goli mein label jaisa hi hona zaroori nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Nahi Lena Chahiye Ya Pehle Doctor Se Poochhein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaun",
+          "Kyun",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Insulin ya goli par diabetes",
+            "Sugar bahut kam ho sakti hai",
+            "Doctor se poochhein"
+          ],
+          [
+            "Acidity, GERD ya pet ke ghav",
+            "Lakshan bigad sakte hain",
+            "Na lein"
+          ],
+          [
+            "Paani ki goli, digoxin",
+            "Potassium kam hone ka khatra",
+            "Doctor se poochhein"
+          ],
+          [
+            "Kidney ki bimari",
+            "Acid bhaar aur potassium mein badlav",
+            "Doctor se poochhein"
+          ],
+          [
+            "Bachche",
+            "Adhyayan nahi, daant aur gale ko khatra",
+            "Na dein"
+          ],
+          [
+            "Garbhavastha aur stanpan",
+            "Zyada matra mein achhe se padha nahi gaya",
+            "Sirf khane mein use karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Phir Bhi Lena Chahein To"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Milakar lein.** 1 chamach (15 ml) bade glass paani mein milayein, kabhi bina milaye nahi",
+          "**Khane ke saath lein,** khali pet nahi",
+          "**Straw se peeyein** aur baad mein saade paani se kulla karein. 30 minute brush na karein",
+          "**Peene ke bajaye khane mein use karna behtar,** jaise salad dressing ya chutney mein",
+          "**Is par nirbhar na karein** diabetes, wajan ya detox ke liye. Dawa, diet aur gatividhi jaari rakhein",
+          "**Seene mein jalan, gale mein jalan ya pet dard** ho to band karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Wajan Aur Sugar Ke Liye Kya Behtar Kaam Karta Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Refined carbs aur meethe peya kam karein**",
+          "**Har khane mein protein aur fibre jodein,** jaise dal, sabzi aur salad",
+          "**Khane ke baad 10 se 15 minute tahlein**",
+          "**7 se 8 ghante soyein** aur tanav sambhalein",
+          "**Diabetes ki dawa samay par lein** aur har 3 se 6 mahine mein HbA1c karwayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"ACV pet ki charbi pighlata hai.\"",
+            "Koi khana ek jagah ki charbi nahi pighlata. Wajan par asar chhota hai"
+          ],
+          [
+            "\"Yeh diabetes theek karta hai.\"",
+            "Nahi. Yeh khane ke baad sugar ka badhna thoda kam kar sakta hai"
+          ],
+          [
+            "\"Zyada sirka matlab zyada fayda.\"",
+            "Zyada se daant, gale aur pet ko khatra badhta hai"
+          ],
+          [
+            "\"Yeh sharir ko detox karta hai.\"",
+            "Yeh kaam liver aur kidney karte hain. ACV ke jodne ka koi saboot nahi"
+          ],
+          [
+            "\"ACV gummies liquid jitni achhi hain.\"",
+            "Unme matra alag hoti hai, aur kai mein cheeni milti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap swasth hain aur khane mein thoda milaya sirka istemal karte hain",
+            "Kam matra mein theek hai"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Diabetes, reflux ya ghav, roz ki dawa, ya wajan ghatana chahte hain",
+            "Sahi salah aur jaanch lein"
+          ],
+          [
+            "🔴 Turant",
+            "Gale ya seene mein tez dard, ulti, kale mal, ya bahut kam sugar ke saath bhram",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki sugar, wajan aur dawaen dekh kar roz ke sirke se behtar kaam karne wali yojana de sakti hai. (Hamare wajan ghatane, blood sugar aur acidity ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (Mayo Clinic review of apple cider vinegar and weight loss, published randomised trials and meta-analyses of apple cider vinegar on weight and blood sugar, general guidance on dental erosion from acidic drinks) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Wajan ya sugar control karna chahte hain? Sahi yojana ke liye doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "collagen-supplements-skin-hair-joints-do-they-work-vegetarian-natural-sources-guide",
+    "title": "Collagen Supplements for Skin, Hair and Joints: Do They Work? Evidence, Risks and Natural Sources",
+    "description": "Do collagen powders improve skin, hair or joints? What reviews show, doubts about the studies, side effects, the vegetarian issue, and what protects skin.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-10",
+    "readTime": "8 min",
+    "image": "✨",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Collagen powders, tablets and drinks promise **glowing skin, thicker hair, strong nails and pain-free joints**, often at a high price. Collagen is a real protein in our body, but **does swallowing it make skin younger, and is it worth the money?** This guide explains **what collagen is, what studies show, why experts urge caution, who should avoid it, and what protects skin and joints better**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Collagen is a protein that gives skin, bones, tendons and joints their structure.** **Our body makes less as we age, and sun exposure, smoking and sugar damage it faster.** **When you swallow collagen, it is broken down into amino acids,** like other proteins, so there is no guarantee it goes to your skin. **Several reviews of small trials report slightly better skin moisture and elasticity after about 8 to 12 weeks,** but **many of these studies are small, funded by the makers, and differ widely, and some experts say the combined results are not reliable.** **Evidence for hair growth, nails and wrinkles is weak,** and **evidence for joint pain is limited.** **Collagen is generally safe for most people, but most products come from cows, fish or chicken, so it is not vegetarian.** **Skin creams with collagen do not go deep into skin.** **Sunscreen, no smoking, enough protein, sleep and treating the actual cause of hair or joint problems matter more.** **Rash, swelling or breathing trouble after taking collagen, or hair fall, joint pain or skin changes that keep getting worse, should be checked by a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is Collagen?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Collagen is the **most common protein in the body**. It forms the framework of skin, bone, cartilage, tendons and blood vessels. After about 25 to 30 years of age, the body makes less, and **UV light from the sun, smoking, pollution and high sugar intake break it down faster**. Supplements are mostly **hydrolysed collagen peptides** from cows (bovine), fish (marine) or chicken."
+      },
+      {
+        "type": "heading",
+        "text": "What Does the Research Show?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What studies suggest",
+          "How sure are we"
+        ],
+        "rows": [
+          [
+            "Skin moisture and elasticity",
+            "Small improvements in several reviews after 8 to 12 weeks",
+            "Low to moderate. Studies vary and many are industry-funded"
+          ],
+          [
+            "Wrinkles",
+            "Little or inconsistent change",
+            "Low"
+          ],
+          [
+            "Hair growth and thickness",
+            "Not shown to help",
+            "Very low"
+          ],
+          [
+            "Nails",
+            "A small study suggested less brittleness",
+            "Very low"
+          ],
+          [
+            "Joint pain (osteoarthritis)",
+            "Small reduction in some studies",
+            "Low"
+          ],
+          [
+            "Muscle gain",
+            "Not better than other protein",
+            "Low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Be Cautious About the Studies?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Many trials are small and short,** and some are paid for by supplement companies",
+          "**Results differ a lot between studies,** which makes the combined result less reliable",
+          "**Skin changes were modest** and may not be visible to the eye",
+          "**Few studies follow people for a year or longer**",
+          "**Products differ** in dose, source and extra ingredients such as vitamin C, biotin or hyaluronic acid"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safety and Side Effects"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Issue",
+          "Details",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Stomach upset",
+            "Bloating, a heavy feeling, bad taste",
+            "Take with food, or stop"
+          ],
+          [
+            "Allergy",
+            "Fish, shellfish, egg or bovine products can trigger reactions",
+            "Avoid if allergic"
+          ],
+          [
+            "Not vegetarian",
+            "Most collagen comes from animals",
+            "Check the label. Vegetarians should avoid it"
+          ],
+          [
+            "Quality",
+            "Supplements are not tightly checked. Heavy metal contamination has been reported in some products",
+            "Choose reputed brands"
+          ],
+          [
+            "Kidney disease",
+            "Extra protein load",
+            "Ask your doctor"
+          ],
+          [
+            "Pregnancy and breastfeeding",
+            "Not well studied",
+            "Avoid unless advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Really Protects Skin, Hair and Joints?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Goal",
+          "What works",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Younger-looking skin",
+            "Daily sunscreen, no smoking, enough sleep, moisturiser, and a tretinoin cream if a doctor prescribes it",
+            "Sun protection is the biggest factor"
+          ],
+          [
+            "Hair",
+            "Check iron, vitamin D, thyroid and protein intake",
+            "Most hair fall has a treatable cause"
+          ],
+          [
+            "Joints",
+            "Exercise, weight control, strengthening of muscles around the joint",
+            "Physiotherapy often helps more than supplements"
+          ],
+          [
+            "Collagen-building diet",
+            "Enough protein, vitamin C foods like amla, guava and citrus, and zinc",
+            "Dal, eggs, paneer, curd, fish and nuts are good sources"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Natural Food Sources"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Protein foods:** dal, pulses, eggs, paneer, curd, fish and chicken give the amino acids your body uses",
+          "**Vitamin C foods:** amla, guava, oranges, lemon and capsicum help the body make collagen",
+          "**Zinc and copper:** nuts, seeds and whole grains",
+          "**Bone broth** contains collagen, but the amount varies and it is not proven to improve skin"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Still Want to Try It"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check your basics first:** sunscreen, protein, sleep, and any test for iron, vitamin D and thyroid",
+          "**Choose a reputed brand** with a clear label and a stated dose",
+          "**Try it for about 3 months** and judge honestly, ideally with photos in the same light",
+          "**Stop if you get a rash,** swelling, stomach upset or other side effects",
+          "**Do not expect results** on hair, wrinkles or weight"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Collagen tablets go straight to my skin.\"",
+            "Collagen is digested into amino acids, like other protein"
+          ],
+          [
+            "\"Collagen creams rebuild skin.\"",
+            "The molecules are too large to go deep into skin"
+          ],
+          [
+            "\"Collagen grows hair.\"",
+            "There is no good proof of this"
+          ],
+          [
+            "\"Collagen is vegetarian if it says marine.\"",
+            "Marine collagen is from fish, so it is not vegetarian"
+          ],
+          [
+            "\"Expensive means better.\"",
+            "Price does not show quality or results"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mostly fine",
+            "You want healthier looking skin and hair",
+            "Use sunscreen, eat enough protein, and sleep well"
+          ],
+          [
+            "🟡 Book a consultation",
+            "Heavy hair fall, patchy hair loss, sudden skin changes, or persistent joint pain",
+            "See a doctor to find the cause"
+          ],
+          [
+            "🔴 Urgent",
+            "Swelling of lips or face, hives or breathing trouble after taking collagen",
+            "Go to a hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can check for iron, thyroid, vitamin D and protein problems, and suggest what actually helps your skin, hair or joints. (See our guides on hair fall, vitamin D and protein needs.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (systematic reviews and meta-analyses of oral collagen supplements for skin hydration and elasticity (including a 2025 American Journal of Medicine review and an Indian Journal of Dermatology review), commentary on the reliability of these meta-analyses). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Hair, skin or joint problems? Consult a doctor online for the real cause."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Collagen powder, tablet aur drinks **chamakti skin, ghane baal, majboot nakhun aur dard-rahit jodon** ka vaada karte hain, aksar mahange daam par. Collagen hamare sharir mein ek asli protein hai, lekin **kya ise nigalne se skin jawan hoti hai, aur kya paisa vasool hai?** Yeh guide batata hai **collagen kya hai, studies kya dikhati hain, visheshagya savdhan kyun karte hain, kise bachna chahiye, aur skin aur jodon ko kya behtar bachata hai**."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Collagen ek protein hai jo skin, haddi, tendon aur jodon ko dhancha deta hai.** **Umra ke saath sharir kam banata hai, aur dhoop, dhoomrapan aur cheeni ise tezi se nuksaan pahunchate hain.** **Collagen nigalne par yeh doosre protein ki tarah amino acid mein toot jata hai,** isliye yeh pakka nahi ki woh seedha skin tak jaye. **Kai chhote trials ke reviews mein lagbhag 8 se 12 hafte baad skin ki nami aur lachak mein thoda sudhar bataya gaya hai,** lekin **in mein se kai studies chhoti hain, banane walon ke paise se hui hain, aur ek doosre se bahut alag hain, aur kuch visheshagya kehte hain ki milakar nikle nateeje bharosemand nahi hain.** **Baal badhne, nakhun aur jhurriyon ke saboot kamzor hain,** aur **jodon ke dard ke saboot seemit hain.** **Collagen zyadatar logon ke liye aam taur par surakshit hai, lekin zyadatar products gaay, machhli ya murgi se bante hain, isliye shakahari nahi hain.** **Collagen wali creams skin ke andar gehre nahi jaati.** **Sunscreen, dhoomrapan na karna, kaafi protein, neend, aur baal ya jodon ki asli samasya ka ilaaj zyada matter karte hain.** **Collagen ke baad rash, sujan ya saans ki takleef, ya baal jhadna, jodon ka dard ya skin ke badlav jo badhte jayein, doctor ko dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Collagen Kya Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Collagen sharir ka **sabse aam protein** hai. Yeh skin, haddi, cartilage, tendon aur khoon ki nalikaon ka dhancha banata hai. Lagbhag 25 se 30 saal ki umra ke baad sharir kam banata hai, aur **dhoop ki UV kirnein, dhoomrapan, pradushan aur zyada cheeni ise tezi se todte hain**. Supplement zyadatar **hydrolysed collagen peptides** hote hain jo gaay (bovine), machhli (marine) ya murgi se aate hain."
+      },
+      {
+        "type": "heading",
+        "text": "Research Kya Kehti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Studies kya batati hain",
+          "Kitna bharosa"
+        ],
+        "rows": [
+          [
+            "Skin ki nami aur lachak",
+            "Kai reviews mein 8 se 12 hafte baad chhote sudhar",
+            "Kam se madhyam. Studies alag hain aur kai company ke paise se"
+          ],
+          [
+            "Jhurriyan",
+            "Bahut kam ya asthir badlav",
+            "Kam"
+          ],
+          [
+            "Baal badhna aur ghanapan",
+            "Madad sabit nahi",
+            "Bahut kam"
+          ],
+          [
+            "Nakhun",
+            "Ek chhote study mein kam tootna dikha",
+            "Bahut kam"
+          ],
+          [
+            "Jodon ka dard (osteoarthritis)",
+            "Kuch studies mein chhoti kami",
+            "Kam"
+          ],
+          [
+            "Mansapeshi badhna",
+            "Doosre protein se behtar nahi",
+            "Kam"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Studies Par Savdhani Kyun?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kai trials chhote aur kam avadhi ke hain,** aur kuch supplement companies ne paise diye",
+          "**Studies ke nateeje bahut alag hain,** jisse milakar nikla nateeja kam bharosemand ho jata hai",
+          "**Skin ke badlav chhote the** aur aankhon se dikhne layak nahi bhi ho sakte",
+          "**Bahut kam studies ek saal ya zyada logon ko follow karti hain**",
+          "**Products mein fark hota hai:** dose, source aur vitamin C, biotin ya hyaluronic acid jaise extra ingredients"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Suraksha Aur Side Effects"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Mudda",
+          "Vivaran",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Pet kharab",
+            "Pet phoolna, bhaari lagna, kharab swaad",
+            "Khane ke saath lein, ya band karein"
+          ],
+          [
+            "Allergy",
+            "Machhli, shellfish, ande ya bovine products se reaction ho sakta hai",
+            "Allergy ho to na lein"
+          ],
+          [
+            "Shakahari nahi",
+            "Zyadatar collagen janwaron se aata hai",
+            "Label dekhein. Shakahari log na lein"
+          ],
+          [
+            "Quality",
+            "Supplements ki sakht jaanch nahi hoti. Kuch products mein bhaari dhatu milne ki report hai",
+            "Jaane-maane brand chunein"
+          ],
+          [
+            "Kidney ki bimari",
+            "Protein ka extra bhaar",
+            "Doctor se poochhein"
+          ],
+          [
+            "Garbhavastha aur stanpan",
+            "Achhe se padha nahi gaya",
+            "Salah ke bina na lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Skin, Baal Aur Jodon Ko Sach Mein Kya Bachata Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Lakshya",
+          "Kya kaam karta hai",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Jawan dikhti skin",
+            "Roz sunscreen, dhoomrapan nahi, kaafi neend, moisturiser, aur doctor likhe to tretinoin cream",
+            "Dhoop se bachav sabse bada kaarak hai"
+          ],
+          [
+            "Baal",
+            "Iron, vitamin D, thyroid aur protein ki jaanch",
+            "Zyadatar baal jhadne ka ilaaj yogya kaaran hota hai"
+          ],
+          [
+            "Jod",
+            "Vyayam, wajan control, jod ke aaspaas ki mansapeshiyon ko majboot karna",
+            "Physiotherapy aksar supplement se zyada madad karti hai"
+          ],
+          [
+            "Collagen banane wali diet",
+            "Kaafi protein, vitamin C wale khane jaise amla, amrud aur nimbu, aur zinc",
+            "Dal, ande, paneer, dahi, machhli aur meve achhe source hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Prakritik Khane Ke Sources"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Protein wale khane:** dal, dalhan, ande, paneer, dahi, machhli aur chicken wo amino acid dete hain jo sharir istemal karta hai",
+          "**Vitamin C wale khane:** amla, amrud, santra, nimbu aur shimla mirch sharir ko collagen banane mein madad karte hain",
+          "**Zinc aur copper:** meve, beej aur saabut anaaj",
+          "**Bone broth** mein collagen hota hai, lekin matra alag hoti hai aur skin sudharne ka saboot nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Phir Bhi Aazmana Chahein To"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pehle buniyadi baatein dekhein:** sunscreen, protein, neend, aur iron, vitamin D ya thyroid ki jaanch",
+          "**Jaana-maana brand chunein** jis par saaf label aur dose likhi ho",
+          "**Lagbhag 3 mahine aazmayein** aur imandari se parakhein, behtar hai ek hi roshni mein photo lekar",
+          "**Rash, sujan, pet kharab** ya doosre side effects ho to band karein",
+          "**Baal, jhurriyon ya wajan** mein nateeje ki umeed na rakhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Collagen ki goli seedhe skin tak jaati hai.\"",
+            "Collagen doosre protein ki tarah amino acid mein pach jata hai"
+          ],
+          [
+            "\"Collagen cream skin ko dobara banati hai.\"",
+            "Iske anu skin ke andar gehre jane ke liye bahut bade hote hain"
+          ],
+          [
+            "\"Collagen se baal ugte hain.\"",
+            "Iska koi achha saboot nahi"
+          ],
+          [
+            "\"Marine likha ho to collagen shakahari hai.\"",
+            "Marine collagen machhli se aata hai, isliye shakahari nahi hai"
+          ],
+          [
+            "\"Mahanga matlab behtar.\"",
+            "Daam quality ya nateeje nahi batata"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap behtar dikhti skin aur baal chahte hain",
+            "Sunscreen lagayein, kaafi protein khayein aur achhi neend lein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Zyada baal jhadna, jagah jagah ganjapan, achanak skin badlav, ya lagataar jodon ka dard",
+            "Kaaran jaanne ke liye doctor se milein"
+          ],
+          [
+            "🔴 Turant",
+            "Collagen ke baad hont ya chehre par sujan, chakatte ya saans ki takleef",
+            "Turant aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** iron, thyroid, vitamin D aur protein ki samasya jaanch sakti hai, aur bata sakti hai ki aapki skin, baal ya jodon ke liye sach mein kya madad karta hai. (Hamare baal jhadna, vitamin D aur protein ki zaroorat ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (systematic reviews and meta-analyses of oral collagen supplements for skin hydration and elasticity (including a 2025 American Journal of Medicine review and an Indian Journal of Dermatology review), commentary on the reliability of these meta-analyses) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Baal, skin ya jodon ki samasya? Asli kaaran ke liye doctor se online consult karein."
+      }
+    ]
   }
 ];

@@ -504,4 +504,9 @@ export const titlesHi = {
   "how-many-eggs-per-day-safe-cholesterol-protein-egg-yolk-myths-guide": "Roz Kitne Ande Khana Surakshit Hai? Cholesterol, Protein, Zardi Aur Aam Myths",
   "omega-3-fish-oil-capsules-benefits-who-needs-indian-sources-vegetarian-guide": "Omega-3 Aur Fish Oil Capsule: Kya Aapko Zaroorat Hai? Fayde, Khatre Aur Bharatiya Khane Ke Sources",
   "ivf-vs-iui-when-to-see-fertility-specialist-success-rate-age-cost-india-guide": "IVF vs IUI: Fertility Specialist Se Kab Milein, Umra Ke Hisaab Se Success Rate Aur Ilaaj Se Pehle Kya Poochhein",
+  "keto-diet-india-benefits-risks-who-should-avoid-indian-food-guide": "Keto Diet India Mein: Kya Kaam Karta Hai, Khatre, Kise Nahi Karna Chahiye Aur Kya Khayein",
+  "magnesium-supplement-benefits-sleep-cramps-migraine-types-side-effects-guide": "Magnesium Supplement: Neend, Ainthan Aur Migraine Mein Fayde, Prakar, Side Effects Aur Khane Ke Sources",
+  "stye-vs-chalazion-eyelid-lump-home-treatment-when-to-see-doctor-guide": "Anjani (Stye) Aur Chalazion: Palak Par Ganth Ke Kaaran, Gharelu Ilaaj Aur Doctor Se Kab Milein",
+  "apple-cider-vinegar-weight-loss-blood-sugar-benefits-risks-how-to-take-guide": "Apple Cider Vinegar: Kya Wajan Aur Blood Sugar Mein Madad Karta Hai? Fayde, Khatre Aur Surakshit Upyog",
+  "collagen-supplements-skin-hair-joints-do-they-work-vegetarian-natural-sources-guide": "Collagen Supplement Skin, Baal Aur Jodon Ke Liye: Kya Kaam Karte Hain? Saboot, Khatre Aur Prakritik Sources",
 };
