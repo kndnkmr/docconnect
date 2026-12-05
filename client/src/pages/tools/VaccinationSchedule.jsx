@@ -18,6 +18,7 @@ import { Link } from 'react-router-dom';
 import toast from 'react-hot-toast';
 import SEO from '../../components/SEO';
 import LangToggle from '../../components/LangToggle';
+import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
 import { titlesHi } from '../blog/titlesHi';
@@ -154,6 +155,7 @@ function VaccinationSchedule({ defaultLang }) {
           </div>
           <h1 className="mt-4 text-2xl sm:text-3xl font-bold">{t.title}</h1>
           <p className="mt-1 text-teal-100 text-sm sm:text-base">{t.subtitle}</p>
+          <ShareToolButton path={TOOL_PATH} lang={lang} name={t.title} subtitle={t.subtitle} toolId="vaccines" />
         </div>
       </section>
 

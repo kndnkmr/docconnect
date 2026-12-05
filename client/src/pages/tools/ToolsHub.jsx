@@ -10,6 +10,7 @@ import { Link } from 'react-router-dom';
 import SEO from '../../components/SEO';
 import LangToggle from '../../components/LangToggle';
 import { trackEvent } from '../../components/Analytics';
+import ShareToolButton from '../../components/ShareToolButton';
 import { TOOLS, HUB_COPY } from './toolsList';
 
 function ToolsHub() {
@@ -33,6 +34,7 @@ function ToolsHub() {
           </div>
           <h1 className="mt-4 text-2xl sm:text-3xl font-bold">{t.title}</h1>
           <p className="mt-1 text-primary-100 text-sm sm:text-base">{t.subtitle}</p>
+          <ShareToolButton hub lang={lang} variant="wide" placement="hub_top" />
         </div>
       </section>
 
@@ -40,18 +42,20 @@ function ToolsHub() {
         <ul className="grid gap-3">
           {TOOLS.map((tool) => (
             <li key={tool.path}>
-              <Link
-                to={lang === 'hi' ? `${tool.path}/hi` : tool.path}
-                onClick={() => trackEvent('tool_hub_click', { tool: tool.id })}
-                className={`flex items-center gap-4 rounded-2xl border p-5 shadow-sm hover:shadow-md transition ${tool.cls}`}
-              >
-                <span className="text-3xl" aria-hidden="true">{tool.emoji}</span>
-                <span className="flex-1">
-                  <span className="block font-bold">{tool.name[lang] || tool.name.en}</span>
-                  <span className="block text-sm opacity-80">{tool.desc[lang] || tool.desc.en}</span>
-                </span>
-                <span className="font-semibold" aria-hidden="true">→</span>
-              </Link>
+              <div className={`flex items-center gap-3 rounded-2xl border p-5 shadow-sm hover:shadow-md transition ${tool.cls}`}>
+                <Link
+                  to={lang === 'hi' ? `${tool.path}/hi` : tool.path}
+                  onClick={() => trackEvent('tool_hub_click', { tool: tool.id })}
+                  className="flex flex-1 items-center gap-4 min-w-0"
+                >
+                  <span className="text-3xl" aria-hidden="true">{tool.emoji}</span>
+                  <span className="flex-1 min-w-0">
+                    <span className="block font-bold">{tool.name[lang] || tool.name.en}</span>
+                    <span className="block text-sm opacity-80">{tool.desc[lang] || tool.desc.en}</span>
+                  </span>
+                </Link>
+                <ShareToolButton variant="icon" lang={lang} path={tool.path} name={tool.name[lang] || tool.name.en} subtitle={tool.desc[lang] || tool.desc.en} toolId={tool.id} placement="hub_card" />
+              </div>
             </li>
           ))}
         </ul>

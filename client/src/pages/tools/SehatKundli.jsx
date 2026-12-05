@@ -20,6 +20,7 @@ import { Link } from 'react-router-dom';
 import toast from 'react-hot-toast';
 import SEO from '../../components/SEO';
 import LangToggle from '../../components/LangToggle';
+import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
 import { titlesHi } from '../blog/titlesHi';
@@ -175,6 +176,7 @@ function SehatKundli({ defaultLang }) {
           </div>
           <h1 className="mt-4 text-3xl sm:text-4xl font-extrabold">{t.title}</h1>
           <p className="mt-1 text-orange-50 text-sm sm:text-base max-w-md">{t.subtitle}</p>
+          <ShareToolButton path={TOOL_PATH} lang={lang} name={t.title} subtitle={t.subtitle} toolId="sehat_kundli" />
         </div>
       </section>
 

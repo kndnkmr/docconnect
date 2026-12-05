@@ -17,6 +17,7 @@ import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../../components/SEO';
 import LangToggle from '../../components/LangToggle';
+import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
 import { titlesHi } from '../blog/titlesHi';
@@ -109,6 +110,7 @@ function ProteinWaterCheck({ defaultLang }) {
           </div>
           <h1 className="mt-4 text-2xl sm:text-3xl font-bold">{t.title}</h1>
           <p className="mt-1 text-teal-100 text-sm sm:text-base">{t.subtitle}</p>
+          <ShareToolButton path={TOOL_PATH} lang={lang} name={t.title} subtitle={t.subtitle} toolId="protein_water" />
           <p className="mt-1 text-teal-100/90 text-xs">{t.intro}</p>
         </div>
       </section>
