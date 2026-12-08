@@ -44,6 +44,7 @@ import { blogViewAPI } from '../../services/api';
 import { INTERNAL_LINKS } from './linkMap';
 import { trackEvent } from '../../components/Analytics';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
+import YouTubeChannelCard from '../../components/YouTubeChannelCard';
 import { PREGNANCY_ARTICLE_SLUGS, dueDatePath, CYCLE_ARTICLE_SLUGS, ovulationPath, BABY_ARTICLE_SLUGS, vaccinePath, REPORT_ARTICLE_SLUGS, reportPath, WEIGHT_ARTICLE_SLUGS, weightPath, PROTEIN_WATER_ARTICLE_SLUGS, proteinWaterPath } from '../tools/toolLinks';
 
 // ---- Internal auto-linking ----
@@ -919,6 +920,7 @@ function BlogArticle({ defaultLang = 'en' }) {
         </div>
 
         <WhatsAppChannelCard lang={lang === 'hi' && hasHindi ? 'hinglish' : 'en'} variant="article" />
+        <YouTubeChannelCard lang={lang === 'hi' && hasHindi ? 'hinglish' : 'en'} />
         {/* Share this article — safe engagement that grows reach (vs a public
             comment section, which we deliberately avoid on a health blog).
             A warm, human message invites sharing rather than just demanding it.
