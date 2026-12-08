@@ -532,4 +532,8 @@ export const titlesHi = {
   "loneliness-feeling-alone-effects-on-health-what-helps-when-to-seek-help-guide": "Akelapan (Loneliness): Kyun Dukhta Hai, Sehat Par Asar, Kya Madad Karta Hai Aur Madad Kab Maangein",
   "exam-stress-students-board-exam-anxiety-sleep-study-habits-parents-when-to-get-help-guide": "Students Mein Exam Stress: Sanket, Padhai Aur Neend Ki Aadatein, Parents Kaise Madad Karein Aur Madad Kab Lein",
   "suicidal-thoughts-warning-signs-what-to-say-how-to-help-someone-helplines-india-guide": "Jaan Dene Ke Vichaar: Warning Signs, Kya Kahein, Kisi Ki Madad Kaise Karein Aur India Mein Helplines",
+  "blood-in-stool-is-it-piles-piles-vs-fissure-vs-fistula-treatment-red-flags-when-to-get-checked-guide": "Stool Mein Khoon: Kya Yeh Piles Hai? Piles, Fissure Aur Fistula Mein Fark, Ilaaj Aur Jaanch Kab Karayein",
+  "tb-treatment-in-india-how-long-free-dots-side-effects-missed-doses-drug-resistant-tb-guide": "India Mein TB Ka Ilaaj: Kitna Samay Lagta Hai, Free Ilaaj, Side Effects, Chhute Dose Aur Drug-Resistant TB",
+  "osteoporosis-bone-density-dexa-test-calcium-vitamin-d-men-young-adults-treatment-guide": "Osteoporosis: Kise Bone Density (DEXA) Test Chahiye, Calcium Aur Vitamin D, Purush Aur Jawan Log, Aur Ilaaj",
+  "varicose-veins-treatment-compression-stockings-sclerotherapy-laser-surgery-complications-prevention-guide": "Varicose Veins Ka Ilaaj: Compression Stockings, Sclerotherapy, Laser, Surgery, Complications Aur Bachav",
 };

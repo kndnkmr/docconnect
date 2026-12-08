@@ -87839,5 +87839,1761 @@ export const articles = [
         "text": "Abhi Tele-MANAS 14416 par call karein. Agar kisi ko khatra hai, to 112 ya 108 par call karein."
       }
     ]
+  },
+  {
+    "slug": "blood-in-stool-is-it-piles-piles-vs-fissure-vs-fistula-treatment-red-flags-when-to-get-checked-guide",
+    "title": "Blood in Stool: Is It Piles? Piles vs Fissure vs Fistula, Treatment Options and When to Get Checked",
+    "description": "Blood after passing stool? How piles, fissures and fistulas differ, home care that works, treatment options, and warning signs that need a doctor or colonoscopy.",
+    "specialization": "Gastroenterologist",
+    "publishedDate": "2026-12-13",
+    "readTime": "7 min",
+    "image": "🩸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Seeing blood after passing stool is frightening, and many people just say \"it must be piles\" and wait. Piles are a common cause, and most are not dangerous. But **not every bleed is piles**, and a few causes need a proper check. This guide explains how piles, fissures and fistulas differ, what you can do at home, what treatments exist, and which signs mean you should not wait. For the basics of piles, see our guide on piles."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Bright red blood on the paper or in the pan, without much pain, is often piles. A sharp, tearing pain with a little blood is often a fissure. Pus or discharge near the anus with a painful lump may be a fistula.** **Do not assume it is piles if you are over about 40, have a family history of bowel cancer, see dark or black stool, blood mixed in the stool, a change in bowel habits, weight loss or tiredness, or the bleeding does not settle in 1 to 2 weeks.** **Heavy bleeding with dizziness is an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "Piles, Fissure or Fistula?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Piles (haemorrhoids)",
+          "Fissure",
+          "Fistula"
+        ],
+        "rows": [
+          [
+            "What it is",
+            "Swollen cushions of veins in or around the anus",
+            "A small tear in the lining of the anus",
+            "An abnormal tunnel between the inside of the anus and the skin"
+          ],
+          [
+            "Pain",
+            "Often little pain, unless a clot forms. Heaviness or itching",
+            "Sharp, burning or tearing pain during and after stool, which can last hours",
+            "Throbbing pain and swelling near the anus, often recurring"
+          ],
+          [
+            "Bleeding",
+            "Bright red blood on paper, dripping, or in the pan",
+            "A little bright red blood on the paper",
+            "Not usually blood. Pus or discharge"
+          ],
+          [
+            "Other signs",
+            "A lump or mucus, itching, feeling of incomplete emptying",
+            "Fear of passing stool, constipation, spasm",
+            "Repeated abscess, discharge, soiled underwear"
+          ],
+          [
+            "Will it heal on its own?",
+            "Often settles with fibre, fluids and care",
+            "Acute ones often heal in weeks. Chronic ones may need treatment",
+            "No. It usually needs surgery"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Causes That Are Not Piles"
+      },
+      {
+        "type": "paragraph",
+        "text": "Blood in the stool can also come from infections, inflammatory bowel disease, polyps, or cancer of the colon or rectum. Dark, black, tar-like stool can mean bleeding higher up in the stomach or food pipe. This is why new or repeated bleeding needs a doctor, who may do an examination of the anus and rectum and, if needed, a colonoscopy."
+      },
+      {
+        "type": "heading",
+        "text": "What You Can Do at Home (For Mild Piles and Fissure)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Soften the stool:** eat more fibre (vegetables, fruit, dal, whole grains) and drink enough water. Isabgol (psyllium husk) with plenty of water may help if your doctor agrees",
+          "**Do not strain,** and do not sit on the toilet for long, or scroll the phone there. Go when you feel the urge, and do not hold it",
+          "**Sitz bath:** sit in a tub of warm water for 10 to 15 minutes, 2 to 3 times a day, especially after stool",
+          "**Keep the area clean and dry.** Pat dry, and use soft, unscented wipes or water",
+          "**Move daily,** and avoid sitting for hours without a break",
+          "**Be careful with creams.** Use only those your doctor advises. Steroid creams should be used only for a short time"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment a Doctor May Offer"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "Options"
+        ],
+        "rows": [
+          [
+            "Piles",
+            "Diet and medicines first. Office procedures such as rubber band ligation, injection (sclerotherapy) or infrared treatment for some. Surgery for large, repeated or severe piles"
+          ],
+          [
+            "Fissure",
+            "Stool softeners, sitz baths and a prescribed ointment. If it is chronic and does not heal, a small surgery may be needed"
+          ],
+          [
+            "Fistula",
+            "Needs a surgeon. Antibiotics may settle an abscess for a while, but a fistula generally needs an operation to close it"
+          ],
+          [
+            "Other causes",
+            "Depend on the cause and are decided after tests such as colonoscopy"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Any blood in the stool is piles.\"",
+            "Piles are common, but other conditions, including some serious ones, can look the same. Get new bleeding checked, especially if you are over 40"
+          ],
+          [
+            "\"Spicy food causes piles.\"",
+            "Spicy food can irritate and make symptoms feel worse, but the main causes are constipation, straining, long sitting, pregnancy and a low-fibre diet"
+          ],
+          [
+            "\"Piles can be cured in a day with a special treatment.\"",
+            "Be careful with advertisements promising instant cures. See a qualified doctor, and ask what is being done and why"
+          ],
+          [
+            "\"After surgery, piles never return.\"",
+            "They can return if constipation and straining continue. Diet and habits matter after treatment"
+          ],
+          [
+            "\"Embarrassment is a good reason to wait.\"",
+            "Doctors see this every day. Early checking is easier and safer than waiting"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dark, black or tar-like stool,** or blood mixed through the stool",
+          "**Heavy bleeding,** or bleeding with dizziness, fainting or a fast heartbeat",
+          "**A change in bowel habits** lasting weeks, or a feeling that you cannot empty properly",
+          "**Unexplained weight loss, tiredness or paleness** (possible anaemia)",
+          "**Fever with a painful swelling near the anus**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A little bright red blood now and then with constipation, and you are younger than about 40 with no warning signs",
+            "Home care for 1 to 2 weeks. If it does not settle, see a doctor"
+          ],
+          [
+            "🟡 Consult",
+            "Bleeding that repeats or lasts more than 1 to 2 weeks, severe pain, a persistent lump, discharge near the anus, you are over about 40, or a family history of bowel cancer",
+            "See a doctor. They may examine you and advise a colonoscopy or other tests"
+          ],
+          [
+            "🔴 Emergency",
+            "Heavy bleeding, black stool with dizziness, fainting, or fever with severe pain and swelling near the anus",
+            "Go to hospital at once or call 108 or 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you decide how urgent your bleeding is and whether you need an examination or a colonoscopy, and you can discuss your symptoms privately. (See our guides on piles, constipation, colonoscopy and anaemia.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (patient information on haemorrhoids, anal fissure, anal fistula and rectal bleeding from national health services and gastroenterology societies). It does not replace a doctor's examination."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Blood in your stool? Consult a doctor online before you assume it is piles."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Stool ke baad khoon dikhna dara deta hai, aur kai log bas \"bawasir hogi\" keh kar ruk jaate hain. Piles aam kaaran hain aur zyadatar khatarnaak nahi hote. Lekin **har bleeding piles nahi hoti**, aur kuch kaaranon ki sahi jaanch zaroori hai. Yeh guide batata hai ki piles, fissure aur fistula mein kya fark hai, ghar par kya kar sakte hain, kaun se ilaaj hote hain, aur kin sanketon mein intezaar nahi karna chahiye. Piles ki basic jaankari ke liye hamara piles ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Kaagaz par ya pan mein chamkila laal khoon, jisme zyada dard na ho, aksar piles hota hai. Tez, cheerne jaisa dard aur thoda khoon aksar fissure hota hai. Gudaa ke paas peep ya discharge aur dardnaak gaanth fistula ho sakti hai.** **Agar aapki umar lagbhag 40 se zyada hai, parivaar mein bowel cancer ka itihaas hai, kaala ya tar jaisa stool dikhe, khoon stool mein mila ho, bowel ki aadat badle, wajan ghate ya thakan ho, ya 1 se 2 hafte mein bleeding na ruke, to ise piles na maanein.** **Chakkar ke saath zyada bleeding emergency hai.**"
+      },
+      {
+        "type": "heading",
+        "text": "Piles, Fissure Ya Fistula?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Piles (bawasir)",
+          "Fissure",
+          "Fistula"
+        ],
+        "rows": [
+          [
+            "Kya hai",
+            "Gudaa ke andar ya aas-paas nason ki sooji hui gaddi",
+            "Gudaa ki andar ki parat mein chhota kataav",
+            "Gudaa ke andar aur tvacha ke beech ek asaamaanya surang"
+          ],
+          [
+            "Dard",
+            "Aksar kam dard, jab tak clot na bane. Bhaaripan ya khujli",
+            "Stool ke dauraan aur baad mein tez, jalan ya cheerne jaisa dard jo ghanton chal sakta hai",
+            "Gudaa ke paas dhadakta dard aur sujan, jo baar-baar ho sakti hai"
+          ],
+          [
+            "Bleeding",
+            "Kaagaz par, tapakta ya pan mein chamkila laal khoon",
+            "Kaagaz par thoda chamkila laal khoon",
+            "Aam taur par khoon nahi. Peep ya discharge"
+          ],
+          [
+            "Doosre sanket",
+            "Gaanth ya mucus, khujli, stool poora na hone ka ehsaas",
+            "Stool se darr, kabz, mansapeshiyon ka khinchaav",
+            "Baar-baar abscess, discharge, kapde gande hona"
+          ],
+          [
+            "Apne aap theek hoga?",
+            "Aksar fibre, paani aur dekhbhaal se theek hota hai",
+            "Taza fissure aksar hafton mein theek ho jaata hai. Purane ko ilaaj chahiye ho sakta hai",
+            "Nahi. Aam taur par surgery chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Piles Ke Alawa Doosre Kaaran"
+      },
+      {
+        "type": "paragraph",
+        "text": "Stool mein khoon infection, inflammatory bowel disease, polyps, ya bade intestine ya rectum ke cancer se bhi ho sakta hai. Kaala, tar jaisa stool pet ya khaane ki nali mein oopar se bleeding ka sanket ho sakta hai. Isliye nayi ya baar-baar hone wali bleeding mein doctor zaroori hain, jo gudaa aur rectum ki jaanch aur zaroorat par colonoscopy kar sakte hain."
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Kya Kar Sakte Hain (Halke Piles Aur Fissure Mein)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stool naram rakhein:** zyada fibre (sabziyan, phal, dal, sabut anaaj) lein aur paani piyein. Doctor ki raay se isabgol (psyllium husk) bahut saare paani ke saath madad kar sakta hai",
+          "**Zor na lagayein,** aur toilet mein der tak na baithein, wahan phone scroll na karein. Hajat lage tab jaayein, rokein nahi",
+          "**Sitz bath:** garam paani ke tub mein 10 se 15 minute baithein, din mein 2 se 3 baar, khaaskar stool ke baad",
+          "**Jagah saaf aur sookhi rakhein.** Thapthapa kar sukhayein, aur naram, bina khushboo wale wipes ya paani istemal karein",
+          "**Roz chalein-phirein,** aur ghanton bina rukke na baithein",
+          "**Creams mein savdhaani:** wahi istemal karein jo doctor batayein. Steroid cream sirf thode samay ke liye lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Kya Ilaaj De Sakte Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Dikkat",
+          "Vikalp"
+        ],
+        "rows": [
+          [
+            "Piles",
+            "Pehle diet aur dawaiyan. Kuch mein office procedures jaise rubber band ligation, injection (sclerotherapy) ya infrared. Bade, baar-baar hone wale ya gambhir piles mein surgery"
+          ],
+          [
+            "Fissure",
+            "Stool softeners, sitz bath aur likhi hui ointment. Agar purana ho aur theek na ho, to chhoti surgery ki zaroorat ho sakti hai"
+          ],
+          [
+            "Fistula",
+            "Surgeon chahiye. Antibiotics abscess ko kuch samay ke liye shaant kar sakte hain, lekin fistula ko aam taur par operation se band karna padta hai"
+          ],
+          [
+            "Doosre kaaran",
+            "Kaaran par nirbhar karta hai aur colonoscopy jaisi jaanch ke baad tay hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Stool mein har khoon bawasir hota hai.\"",
+            "Piles aam hain, lekin doosri conditions, kuch gambhir bhi, aisi hi dikh sakti hain. Nayi bleeding ki jaanch karayein, khaaskar 40 se zyada umar mein"
+          ],
+          [
+            "\"Teekha khaana bawasir karta hai.\"",
+            "Teekha khaana jalan badha sakta hai, lekin mukhya kaaran kabz, zor lagana, der tak baithna, garbhavastha aur kam fibre wali diet hain"
+          ],
+          [
+            "\"Special ilaaj se piles ek din mein theek ho jaate hain.\"",
+            "Turant ilaaj ke vigyaapanon se savdhaan rahein. Qualified doctor se milein, aur poochhein ki kya kiya ja raha hai aur kyun"
+          ],
+          [
+            "\"Surgery ke baad piles kabhi wapas nahi aate.\"",
+            "Agar kabz aur zor lagana jaari rahe to wapas aa sakte hain. Ilaaj ke baad diet aur aadatein zaroori hain"
+          ],
+          [
+            "\"Sharm ki wajah se ruk jaana theek hai.\"",
+            "Doctor yeh roz dekhte hain. Jaldi jaanch aasaan aur surakshit hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kaala, tar jaisa stool,** ya poore stool mein mila hua khoon",
+          "**Zyada bleeding,** ya bleeding ke saath chakkar, behoshi ya tez dhadkan",
+          "**Hafton chalne wala bowel ki aadat mein badlaav,** ya poora khaali na hone ka ehsaas",
+          "**Bina wajah wajan ghatna, thakan ya peelapan** (anaemia ho sakta hai)",
+          "**Gudaa ke paas dardnaak sujan ke saath bukhaar**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Kabz ke saath kabhi-kabhi thoda chamkila laal khoon, aap lagbhag 40 se kam umar ke hain aur koi warning sign nahi",
+            "1 se 2 hafte ghar par dekhbhaal. Theek na ho to doctor se milein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Bleeding baar-baar ho ya 1 se 2 hafte se zyada chale, tez dard, lagataar gaanth, gudaa ke paas discharge, lagbhag 40 se zyada umar, ya parivaar mein bowel cancer",
+            "Doctor se milein. Wo jaanch karke colonoscopy ya doosri jaanch bata sakte hain"
+          ],
+          [
+            "🔴 Emergency",
+            "Zyada bleeding, chakkar ke saath kaala stool, behoshi, ya gudaa ke paas tez dard aur sujan ke saath bukhaar",
+            "Turant aspataal jayein ya 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** tay karne mein madad kar sakti hai ki bleeding kitni zaroori hai aur kya jaanch ya colonoscopy chahiye, aur aap apne lakshan privately bata sakte hain. (Hamare piles, constipation, colonoscopy aur anaemia ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (haemorrhoids, anal fissure, anal fistula aur rectal bleeding par national health services aur gastroenterology societies ki patient jaankari) par aadhaarit general jaankari hai. Yeh doctor ki jaanch ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Stool mein khoon? Piles maan lene se pehle doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "tb-treatment-in-india-how-long-free-dots-side-effects-missed-doses-drug-resistant-tb-guide",
+    "title": "TB Treatment in India: How Long It Takes, Free Care, Side Effects, Missed Doses and Drug-Resistant TB",
+    "description": "On TB treatment? How long it lasts, free government care in India, side effects and what to do, missed doses, why drug-resistant TB happens and protecting your family.",
+    "specialization": "Pulmonologist",
+    "publishedDate": "2026-12-13",
+    "readTime": "8 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Once TB is diagnosed, the next questions are practical. How long is the treatment? Is it free? What if I miss a dose? Why is my urine orange? TB is **curable**, but only if the full course is taken without breaks. This guide covers what to expect during treatment in India, side effects, what to do about missed doses, and why drug-resistant TB happens. For symptoms and diagnosis, see our guide on TB."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ordinary (drug-sensitive) TB is usually treated for about 6 months with a combination of medicines. Tests and treatment are free at government health facilities in India under the National TB Elimination Programme.** **Feeling better after a few weeks does not mean you are cured. Stopping early can bring TB back and make it drug-resistant.** **Tell your doctor or health worker about side effects or missed doses. Do not stop or double the medicines on your own.** **Go to hospital for coughing up blood, severe breathlessness, yellow eyes or skin, or repeated vomiting.**"
+      },
+      {
+        "type": "heading",
+        "text": "How Long Does TB Treatment Take?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Usual treatment"
+        ],
+        "rows": [
+          [
+            "Drug-sensitive TB",
+            "About 6 months: the first 2 months with a combination of medicines, then a lighter combination for the next 4 months"
+          ],
+          [
+            "TB outside the lungs (for example glands, bones, brain)",
+            "May need a longer course, decided by the doctor"
+          ],
+          [
+            "Drug-resistant TB",
+            "Needs special tests and a longer course with different medicines, under close supervision. It is treatable"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Free Care in India"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Diagnosis and treatment are free** at government health facilities (for example the nearest DOTS centre, health centre or district hospital)",
+          "**A health worker or treatment supporter** watches or helps you take your medicines, so that no dose is missed",
+          "**Nutritional support** is available to many people on treatment through a government scheme (ask your health worker)",
+          "**Private doctors** also treat TB, and TB cases are notified to the programme so that you can receive support",
+          "**Your family members** may be screened, and children living with you may be offered preventive treatment"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Side Effects"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Side effect",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Orange or red urine, sweat or tears",
+            "Harmless. Caused by one of the medicines. Do not worry"
+          ],
+          [
+            "Mild nausea, loss of appetite, stomach upset",
+            "Common at first. Tell your doctor. Do not stop on your own"
+          ],
+          [
+            "Joint pain, mild itching or rash",
+            "Tell your doctor. A simple change in timing or a medicine may help"
+          ],
+          [
+            "Tingling or burning in feet",
+            "Tell your doctor. It can be treated"
+          ],
+          [
+            "**Yellow eyes or skin, dark urine, repeated vomiting, severe stomach pain**",
+            "**See a doctor the same day.** Your liver may need checking"
+          ],
+          [
+            "**Blurred vision, changes in colour vision, or hearing problems**",
+            "**See a doctor the same day**"
+          ],
+          [
+            "**Severe rash, swelling of face or lips, breathing trouble**",
+            "**Emergency.** Go to hospital"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Missed Doses and Stopping Early"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**If you miss a dose,** tell your health worker or doctor as soon as you can. Do not take double doses on your own",
+          "**If you feel better,** keep going. TB germs are still alive for weeks after symptoms ease",
+          "**If side effects are troubling,** talk to your doctor first. Treatment can often be adjusted",
+          "**If you travel or move,** ask for a transfer of treatment so that there is no break",
+          "**Take medicines at the same time every day,** and keep them away from children"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Drug-Resistant TB Happens"
+      },
+      {
+        "type": "paragraph",
+        "text": "When TB medicines are taken irregularly, in the wrong dose, or stopped early, the strongest germs survive and learn to resist the medicines. This is called drug-resistant TB. It can also spread from one person to another. It takes longer and is harder to treat, which is why completing the full course is so important."
+      },
+      {
+        "type": "heading",
+        "text": "Protecting Your Family"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Cover your mouth** when you cough or sneeze, and do not spit in the open",
+          "**Keep the room well ventilated** with open windows and fresh air",
+          "**Wear a mask** when around others, especially in the early weeks, if your doctor advises",
+          "**Most people become much less infectious** within a few weeks of regular treatment. Your doctor will tell you when it is safe to mix normally",
+          "**Family members with a cough for 2 weeks or more** should get tested"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Food and Lifestyle During Treatment"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat well:** there is no special TB diet. Enough calories and protein (dal, eggs, milk, curd, paneer, chicken or fish if you eat them) help recovery",
+          "**Do not drink alcohol,** which adds to the risk of liver problems with TB medicines",
+          "**Do not smoke or chew tobacco,** which slows recovery",
+          "**Rest when you are tired,** and return to normal activity as your doctor advises",
+          "**Check other conditions:** if you have diabetes or HIV, treatment of both is important"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"TB is inherited.\"",
+            "TB is caused by a germ and spreads through the air. It is not passed down in the family"
+          ],
+          [
+            "\"TB spreads by sharing utensils, touching or hugging.\"",
+            "It spreads through droplets in the air when a person with active lung TB coughs or sneezes. Touching and sharing plates does not spread it"
+          ],
+          [
+            "\"I feel better, so I can stop the tablets.\"",
+            "Stopping early is the main cause of relapse and drug-resistant TB. Complete the course"
+          ],
+          [
+            "\"Only poor people get TB.\"",
+            "Anyone can get TB. Crowding, poor nutrition, diabetes, smoking and weak immunity raise the risk"
+          ],
+          [
+            "\"Once cured, you can never get TB again.\"",
+            "You can get TB again if you are exposed. Prevention and early testing still matter"
+          ],
+          [
+            "\"A person with TB must be kept away from the family forever.\"",
+            "After a few weeks of proper treatment, most people can mix normally. Isolation and stigma are not needed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "On treatment and feeling well, with only mild nausea or orange urine",
+            "Continue regular medicines and keep your follow-up visits"
+          ],
+          [
+            "🟡 Consult",
+            "Missed doses, troublesome side effects, a cough that is not improving after weeks of treatment, or fever returning",
+            "Contact your doctor or health worker the same week. Do not stop on your own"
+          ],
+          [
+            "🔴 Emergency",
+            "Coughing blood, severe breathlessness, yellow eyes or skin, repeated vomiting, severe rash or swelling of the face",
+            "Go to hospital at once or call 108 or 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you with questions about side effects, missed doses or symptoms, but it does not replace your treatment centre. Always continue your supervised medicines. (See our guides on TB, cough that will not go away, and the difference between cold, flu and COVID.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (the WHO and the National TB Elimination Programme of India, and patient information on TB treatment and side effects). Your doctor and treatment centre decide your own regimen. It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Questions about TB treatment or side effects? Consult a doctor online, and keep taking your medicines."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jab TB ki pehchaan ho jaati hai, to agle sawaal vyavharik hote hain. Ilaaj kitne din chalega? Kya free hai? Dose chhoot jaye to? Peshab narangi kyun hai? TB **theek hota hai**, lekin tabhi jab poora course bina rukawat ke liya jaye. Yeh guide India mein ilaaj ke dauraan kya ummeed rakhein, side effects, chhute dose par kya karein, aur drug-resistant TB kyun hota hai, batata hai. Lakshan aur jaanch ke liye hamara TB ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Aam (drug-sensitive) TB ka ilaaj aam taur par lagbhag 6 mahine, kai dawaiyon ke combination se hota hai. India mein National TB Elimination Programme ke tahat sarkari swasthya kendron par jaanch aur ilaaj free hai.** **Kuch hafton mein achha lagne ka matlab theek hona nahi hai. Jaldi band karne se TB wapas aa sakta hai aur drug-resistant ban sakta hai.** **Side effects ya chhute dose ke baare mein apne doctor ya health worker ko batayein. Dawai khud band ya double na karein.** **Khoon ki khansi, bahut tez saans ki takleef, peeli aankhein ya tvacha, ya baar-baar ulti ho to aspataal jayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "TB Ka Ilaaj Kitne Din Chalta Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Aam ilaaj"
+        ],
+        "rows": [
+          [
+            "Drug-sensitive TB",
+            "Lagbhag 6 mahine: pehle 2 mahine kai dawaiyon ka combination, phir agle 4 mahine halka combination"
+          ],
+          [
+            "Phephdon ke bahar TB (jaise glands, haddi, dimaag)",
+            "Lamba course chahiye ho sakta hai, jo doctor tay karte hain"
+          ],
+          [
+            "Drug-resistant TB",
+            "Khaas jaanch aur alag dawaiyon ke saath lamba course chahiye, nigrani mein. Yeh theek ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "India Mein Free Ilaaj"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Jaanch aur ilaaj free hai** sarkari swasthya kendron par (jaise najdeeki DOTS centre, health centre ya zila aspataal)",
+          "**Health worker ya treatment supporter** aapko dawai lene mein madad karta hai ya dekhta hai, taaki koi dose na chhoote",
+          "**Poshan sahayata** kai marijon ko sarkari yojana ke zariye milti hai (apne health worker se poochhein)",
+          "**Private doctor** bhi TB ka ilaaj karte hain, aur TB ke case programme ko batayein jaate hain taaki aapko sahayata mil sake",
+          "**Parivaar ke sadasyon ki jaanch** ho sakti hai, aur saath rehne wale bachchon ko bachav ka ilaaj diya ja sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Side Effects"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Side effect",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "Peshab, paseena ya aansu narangi ya laal",
+            "Nuksaan nahi. Ek dawai ki wajah se hota hai. Chinta na karein"
+          ],
+          [
+            "Halki ulti jaisi bechaini, bhookh kam, pet kharab",
+            "Shuru mein aam hai. Doctor ko batayein. Khud band na karein"
+          ],
+          [
+            "Jodon mein dard, halki khujli ya rash",
+            "Doctor ko batayein. Samay ya dawai badalne se madad mil sakti hai"
+          ],
+          [
+            "Pairon mein jhunjhuni ya jalan",
+            "Doctor ko batayein. Iska ilaaj ho sakta hai"
+          ],
+          [
+            "**Peeli aankhein ya tvacha, gehra peshab, baar-baar ulti, tez pet dard**",
+            "**Usi din doctor se milein.** Liver ki jaanch chahiye ho sakti hai"
+          ],
+          [
+            "**Dhundhla dikhna, rang pehchanne mein badlaav, ya sunne mein dikkat**",
+            "**Usi din doctor se milein**"
+          ],
+          [
+            "**Tez rash, chehre ya honth par sujan, saans ki takleef**",
+            "**Emergency.** Aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chhute Dose Aur Jaldi Band Karna"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dose chhoot jaye to** jaldi se jaldi health worker ya doctor ko batayein. Khud double dose na lein",
+          "**Achha lagne par bhi** jaari rakhein. Lakshan kam hone ke baad bhi hafton tak TB ke germs zinda rehte hain",
+          "**Side effects pareshaan karein to** pehle doctor se baat karein. Ilaaj aksar badla ja sakta hai",
+          "**Yatra ya shift hone par** ilaaj ka transfer karwayein, taaki koi rukaawat na ho",
+          "**Roz ek hi samay par dawai lein,** aur bachchon se door rakhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Drug-Resistant TB Kyun Hota Hai"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jab TB ki dawaiyan anyamit roop se, galat matra mein, ya jaldi band kar di jaayein, to sabse majboot germs bach jaate hain aur dawaiyon ke khilaf rodhak ban jaate hain. Ise drug-resistant TB kehte hain. Yeh ek vyakti se doosre mein bhi phail sakta hai. Iska ilaaj lamba aur mushkil hota hai, isliye poora course karna bahut zaroori hai."
+      },
+      {
+        "type": "heading",
+        "text": "Parivaar Ko Kaise Bachayein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Khaanste ya chheenkte waqt munh dhakein,** aur khule mein na thukein",
+          "**Kamre mein hawa ka aana-jaana rakhein,** khidkiyan khuli rakhein",
+          "**Doosron ke saath mask pehnein,** khaaskar shuruaati hafton mein, agar doctor kahein",
+          "**Zyadatar log** niyamit ilaaj ke kuch hafton mein bahut kam sankramak ho jaate hain. Doctor batayenge ki kab saamaanya roop se milna surakshit hai",
+          "**Parivaar ke jis sadasya ko 2 hafte ya zyada khansi ho,** uski jaanch karayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ilaaj Ke Dauraan Khaana Aur Jeevanshaili"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Achha khaayein:** TB ke liye koi khaas diet nahi hai. Poori calories aur protein (dal, ande, doodh, dahi, paneer, agar khate hon to chicken ya machhli) recovery mein madad karte hain",
+          "**Sharaab na piyein,** isse TB ki dawaiyon ke saath liver ki dikkat ka khatra badhta hai",
+          "**Smoking ya tambaakoo na lein,** isse recovery dheemi hoti hai",
+          "**Thakan ho to aaram karein,** aur doctor ki salah se dheere-dheere saamaanya kaam par lautein",
+          "**Doosri bimariyan dekhein:** agar diabetes ya HIV ho to dono ka ilaaj zaroori hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"TB khandani bimari hai.\"",
+            "TB ek germ se hota hai aur hawa se phailta hai. Yeh parivaar mein pidhi-dar-pidhi nahi chalta"
+          ],
+          [
+            "\"Bartan baantne, chhoone ya gale lagane se TB phailta hai.\"",
+            "Yeh phephdon ke active TB wale vyakti ke khaansne ya chheenkne se hawa mein boondon ke zariye phailta hai. Chhoone aur thali baantne se nahi phailta"
+          ],
+          [
+            "\"Achha lag raha hai, goliyan band kar sakte hain.\"",
+            "Jaldi band karna relapse aur drug-resistant TB ka mukhya kaaran hai. Poora course karein"
+          ],
+          [
+            "\"TB sirf garibon ko hota hai.\"",
+            "Kisi ko bhi ho sakta hai. Bheed, kam poshan, diabetes, smoking aur kamzor immunity se khatra badhta hai"
+          ],
+          [
+            "\"Ek baar theek hone ke baad TB kabhi nahi hota.\"",
+            "Sampark mein aane par dobara ho sakta hai. Bachav aur jaldi jaanch ab bhi zaroori hain"
+          ],
+          [
+            "\"TB wale vyakti ko hamesha ke liye parivaar se door rakhna chahiye.\"",
+            "Kuch hafton ke sahi ilaaj ke baad zyadatar log saamaanya roop se mil sakte hain. Alag rakhna aur stigma ki zaroorat nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Ilaaj chal raha hai aur achha lag raha hai, sirf halki ulti jaisi bechaini ya narangi peshab",
+            "Niyamit dawaiyan jaari rakhein aur follow-up visit karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Chhute dose, pareshaan karne wale side effects, hafton ke ilaaj ke baad bhi khansi mein sudhaar nahi, ya bukhaar wapas aana",
+            "Usi hafte apne doctor ya health worker se sampark karein. Khud band na karein"
+          ],
+          [
+            "🔴 Emergency",
+            "Khoon ki khansi, bahut tez saans ki takleef, peeli aankhein ya tvacha, baar-baar ulti, tez rash ya chehre par sujan",
+            "Turant aspataal jayein ya 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** side effects, chhute dose ya lakshanon ke sawaalon mein madad kar sakti hai, lekin yeh aapke treatment centre ki jagah nahi leti. Nigrani wali dawaiyan hamesha jaari rakhein. (Hamare TB, na jaane wali khansi, aur cold, flu aur COVID ke fark ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO aur India ke National TB Elimination Programme, aur TB ke ilaaj aur side effects par patient jaankari) par aadhaarit general jaankari hai. Aapka regimen aapke doctor aur treatment centre tay karte hain. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "TB ke ilaaj ya side effects ke sawaal? Doctor se online consult karein, aur dawaiyan lete rahein."
+      }
+    ]
+  },
+  {
+    "slug": "osteoporosis-bone-density-dexa-test-calcium-vitamin-d-men-young-adults-treatment-guide",
+    "title": "Osteoporosis: Who Needs a Bone Density (DEXA) Test, Calcium and Vitamin D, Men and Young Adults, and Treatment",
+    "description": "Silent bone loss: who is at risk, how a DEXA scan and T-score work, how much calcium and vitamin D you need, exercise, myths and treatment.",
+    "specialization": "Orthopedic",
+    "publishedDate": "2026-12-13",
+    "readTime": "8 min",
+    "image": "🦴",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Osteoporosis is called a silent disease, because bones can weaken for years with no pain, and the first sign is often a fracture. Many people think it only affects older women. In fact, **bone strength is built in the first 30 years of life**, and men and younger people can also be affected. This guide covers who needs a bone density (DEXA) scan, how much calcium and vitamin D you need, how to protect your bones at any age, and what treatment can do. For bone health after 50, see our guide on strong bones."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Osteoporosis makes bones thin and fragile, so a minor fall can cause a fracture of the hip, spine or wrist. It usually has no symptoms until then.** **A DEXA scan measures bone density. Ordinary X-rays do not show early bone loss.** **Most adults need about 1,000 mg of calcium a day, mostly from food, and enough vitamin D. Weight-bearing exercise, not smoking and fall prevention matter as much as supplements.** **See a doctor if you break a bone from a minor fall, lose height, or have risk factors such as menopause, long-term steroid use or a family history.**"
+      },
+      {
+        "type": "heading",
+        "text": "Who Is at Risk?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Risk factor",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Women after menopause",
+            "Falling oestrogen speeds up bone loss, especially in the first years after menopause or early menopause"
+          ],
+          [
+            "Older age, both men and women",
+            "Bone density falls slowly with age"
+          ],
+          [
+            "Family history",
+            "A parent who broke a hip, or had osteoporosis"
+          ],
+          [
+            "Low body weight or very low calorie diets",
+            "Less bone mass to start with"
+          ],
+          [
+            "Low calcium or vitamin D",
+            "Common in India, partly from low sun exposure and diet"
+          ],
+          [
+            "Smoking and heavy alcohol",
+            "Both weaken bone"
+          ],
+          [
+            "Long-term steroid tablets",
+            "Steroids can cause bone loss. Do not stop them on your own, ask your doctor"
+          ],
+          [
+            "Some conditions and medicines",
+            "Thyroid or parathyroid problems, diabetes, coeliac disease, kidney disease, and some other medicines"
+          ],
+          [
+            "Staying inactive for long",
+            "Bones need load to stay strong"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs to Notice"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A fracture from a minor fall or bump**",
+          "**Loss of height** over the years, or a stooped back",
+          "**Sudden back pain** that may be a small collapse of a spine bone",
+          "**Often no signs at all,** so risk checking matters"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Bone Density (DEXA) Scan"
+      },
+      {
+        "type": "paragraph",
+        "text": "A DEXA scan uses a very low dose of X-ray to measure bone density in the hip and spine. It takes a few minutes and is painless. The result is given as a T-score."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "T-score",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "-1.0 or above",
+            "Normal bone density"
+          ],
+          [
+            "Between -1.0 and -2.5",
+            "Low bone density (osteopenia)"
+          ],
+          [
+            "-2.5 or below",
+            "Osteoporosis"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Doctors usually advise a DEXA scan for women after menopause and older men, or for anyone with risk factors, a fracture from a minor fall, or long-term steroid use. Your doctor decides who needs it and when to repeat it."
+      },
+      {
+        "type": "heading",
+        "text": "Calcium and Vitamin D"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Calcium:** most adults need about 1,000 mg a day. Try to get it from food: milk, curd, paneer, ragi, sesame (til), almonds, and fish with soft bones. Green leafy vegetables add some",
+          "**Vitamin D** helps the body use calcium. Sunlight is the main source, and many people in India are low. Eggs, fish and fortified foods add a little",
+          "**Get a blood test** before taking vitamin D tablets in high doses. The dose should be decided by your doctor",
+          "**Calcium tablets are not a treatment for osteoporosis by themselves.** Too much calcium from tablets is not helpful and can cause stones or constipation in some people"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Keeping Your Bones Strong at Any Age"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Weight-bearing exercise:** brisk walking, climbing stairs, jogging, dancing or playing sport. Aim for most days of the week",
+          "**Strength exercise:** light weights, resistance bands or body-weight exercises, two or three times a week",
+          "**Balance exercise,** such as yoga or tai chi, to lower the risk of falls",
+          "**Do not smoke,** and keep alcohol low",
+          "**Eat enough protein and calories.** Crash diets and very low body weight harm bones",
+          "**Teenagers and young adults** build peak bone mass until about age 30, so calcium, activity and sunlight matter most then",
+          "**Prevent falls:** good lighting, no loose rugs, grab bars in the bathroom, non-slip footwear, and regular eye checks"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "If osteoporosis is found, a doctor may prescribe medicines that slow bone loss or help build bone. These are tablets or injections, taken for years under supervision, along with calcium, vitamin D and exercise. They lower the chance of fractures. Treatment depends on your age, scan result and fracture risk, so do not start or stop it on your own. Tell your dentist and doctor about your medicines before dental procedures."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Osteoporosis only affects old women.\"",
+            "Men and younger people can have it too. Women after menopause are at the highest risk"
+          ],
+          [
+            "\"Drinking milk is enough to protect my bones.\"",
+            "Calcium helps, but vitamin D, exercise, not smoking and total diet also matter"
+          ],
+          [
+            "\"Everyone should take calcium tablets.\"",
+            "Food is the best source. Tablets are for those who cannot get enough, and should be advised by a doctor"
+          ],
+          [
+            "\"An X-ray will show osteoporosis early.\"",
+            "An ordinary X-ray shows bone loss only when it is advanced. A DEXA scan measures density"
+          ],
+          [
+            "\"If I have weak bones, I should avoid exercise.\"",
+            "Safe, regular exercise helps. A physiotherapist can guide the right kind, and avoid sudden twisting or heavy forward bending if the spine is weak"
+          ],
+          [
+            "\"No pain means my bones are fine.\"",
+            "Osteoporosis is silent. The first sign can be a fracture"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "No risk factors, active, eating a balanced diet with milk products or other calcium foods",
+            "Keep moving, get some sunlight, and avoid smoking"
+          ],
+          [
+            "🟡 Consult",
+            "You have passed menopause, had early menopause, use steroids for long, have a family history, a thyroid or kidney problem, are losing height, or had a fracture from a minor fall",
+            "See a doctor. A DEXA scan, vitamin D and calcium tests may be advised"
+          ],
+          [
+            "🔴 Emergency",
+            "After a fall: severe hip or thigh pain and you cannot stand, or sudden severe back pain with numbness or weakness of the legs",
+            "Go to hospital or call 108 or 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you decide whether you need a DEXA scan or vitamin D test, and how to build a safe exercise plan. (See our guides on strong bones after 50, vitamin D, calcium foods, menopause and ragi and millets.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (national health services, the WHO definition of osteoporosis by T-score, and Indian dietary guidance on calcium). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about weak bones? Consult a doctor online about a bone density test."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Osteoporosis ko chupi hui bimari kehte hain, kyunki haddiyan saalon tak bina dard ke kamzor ho sakti hain, aur pehla sanket aksar fracture hota hai. Kai log sochte hain ki yeh sirf badi umar ki auraton ko hota hai. Asal mein, **haddiyon ki mazbooti zindagi ke pehle 30 saalon mein banti hai**, aur purush aur jawan log bhi prabhaavit ho sakte hain. Yeh guide batata hai ki kise bone density (DEXA) scan chahiye, kitna calcium aur vitamin D chahiye, kisi bhi umar mein haddiyon ko kaise surakshit rakhein, aur ilaaj kya kar sakta hai. 50 ke baad ki haddiyon ki sehat ke liye hamara strong bones ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Osteoporosis mein haddiyan patli aur naazuk ho jaati hain, isliye halki si girne se kulhe, reedh ya kalaai ka fracture ho sakta hai. Us waqt tak aam taur par koi lakshan nahi hote.** **DEXA scan haddi ki ghanata naapta hai. Aam X-ray shuruaati haddi ke kamzor hone ko nahi dikhata.** **Zyadatar adults ko roz lagbhag 1,000 mg calcium chahiye, zyadatar khaane se, aur kaafi vitamin D. Weight-bearing exercise, smoking na karna aur girne se bachav supplements jitne hi zaroori hain.** **Halki girne par haddi tootne, height kam hone, ya menopause, lambe samay ke steroid ya parivaar mein itihaas jaise khatre hon to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Kise Zyada Khatra Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khatre ka kaaran",
+          "Kyun zaroori hai"
+        ],
+        "rows": [
+          [
+            "Menopause ke baad ki aurtein",
+            "Oestrogen girne se haddi ka kamzor hona tez hota hai, khaaskar menopause ya jaldi menopause ke baad ke pehle saalon mein"
+          ],
+          [
+            "Badi umar, purush aur mahila dono",
+            "Umar ke saath haddi ki ghanata dheere-dheere girti hai"
+          ],
+          [
+            "Parivaar ka itihaas",
+            "Mata-pita ka kulha tootna, ya osteoporosis hona"
+          ],
+          [
+            "Kam wajan ya bahut kam calorie wali diet",
+            "Shuru se hi haddi ka dravyaman kam"
+          ],
+          [
+            "Kam calcium ya vitamin D",
+            "India mein aam hai, kuch dhoop kam milne aur diet ki wajah se"
+          ],
+          [
+            "Smoking aur zyada sharaab",
+            "Dono haddi kamzor karte hain"
+          ],
+          [
+            "Lambe samay ki steroid goliyan",
+            "Steroids se haddi ghat sakti hai. Khud band na karein, doctor se poochhein"
+          ],
+          [
+            "Kuch bimariyan aur dawaiyan",
+            "Thyroid ya parathyroid ki dikkat, diabetes, coeliac disease, kidney ki bimari, aur kuch doosri dawaiyan"
+          ],
+          [
+            "Lambe samay tak nishkriya rehna",
+            "Haddiyon ko mazboot rehne ke liye bhaar chahiye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kin Sanketon Par Dhyaan Dein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Halki girne ya takraane se fracture**",
+          "**Saalon mein height kam hona,** ya peeth jhuk jaana",
+          "**Achanak peeth dard,** jo reedh ki haddi ke chhote dhansne ka sanket ho sakta hai",
+          "**Aksar koi lakshan nahi,** isliye khatre ki jaanch zaroori hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bone Density (DEXA) Scan"
+      },
+      {
+        "type": "paragraph",
+        "text": "DEXA scan bahut kam matra ki X-ray se kulhe aur reedh ki haddi ki ghanata naapta hai. Ismein kuch minute lagte hain aur dard nahi hota. Natija T-score mein diya jaata hai."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "T-score",
+          "Matlab"
+        ],
+        "rows": [
+          [
+            "-1.0 ya usse upar",
+            "Haddi ki ghanata normal"
+          ],
+          [
+            "-1.0 aur -2.5 ke beech",
+            "Kam ghanata (osteopenia)"
+          ],
+          [
+            "-2.5 ya usse neeche",
+            "Osteoporosis"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Doctor aam taur par menopause ke baad ki auraton aur badi umar ke purushon ko, ya jinhe khatre ke kaaran, halki girne par fracture, ya lambe samay ke steroid ka itihaas ho, DEXA scan ki salah dete hain. Kise aur kab dobara chahiye, yeh doctor tay karte hain."
+      },
+      {
+        "type": "heading",
+        "text": "Calcium Aur Vitamin D"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Calcium:** zyadatar adults ko roz lagbhag 1,000 mg chahiye. Koshish karein ki khaane se mile: doodh, dahi, paneer, ragi, til, badam, aur naram haddi wali machhli. Hari patedaar sabziyan thoda aur jodti hain",
+          "**Vitamin D** sharir ko calcium istemal karne mein madad karta hai. Dhoop mukhya srot hai, aur India mein kai logon mein kam hota hai. Ande, machhli aur fortified khaane thoda jodte hain",
+          "**Vitamin D ki zyada dose lene se pehle blood test karayein.** Dose doctor tay karein",
+          "**Calcium ki goliyan akeli osteoporosis ka ilaaj nahi hain.** Goliyon se zyada calcium faydemand nahi aur kuch logon mein pathri ya kabz kar sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kisi Bhi Umar Mein Haddiyan Mazboot Rakhein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Weight-bearing exercise:** tez paidal chalna, seedhiyan chadhna, halki daud, dance ya khel. Hafte ke zyadatar dino mein karein",
+          "**Strength exercise:** halke weights, resistance bands ya apne wajan ki exercises, hafte mein do ya teen baar",
+          "**Balance exercise,** jaise yoga ya tai chi, girne ka khatra kam karne ke liye",
+          "**Smoking na karein,** aur sharaab kam rakhein",
+          "**Poora protein aur calories lein.** Crash diet aur bahut kam wajan haddiyon ko nuksaan pahunchate hain",
+          "**Teenagers aur jawan log** lagbhag 30 saal ki umar tak peak bone mass banate hain, isliye tab calcium, activity aur dhoop sabse zaroori hain",
+          "**Girne se bachav:** achhi roshni, dheele kaaleen nahi, bathroom mein pakadne ki rod, phisalne se bachane wale joote, aur niyamit aankhon ki jaanch"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ilaaj"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar osteoporosis ho, to doctor aisi dawaiyan de sakte hain jo haddi ka kamzor hona dheema karti hain ya haddi banane mein madad karti hain. Yeh goliyan ya injection hote hain, jo saalon tak nigrani mein lene hote hain, calcium, vitamin D aur exercise ke saath. Yeh fracture ka khatra kam karte hain. Ilaaj aapki umar, scan ke natije aur fracture ke khatre par nirbhar karta hai, isliye khud shuru ya band na karein. Dental procedure se pehle apne dentist aur doctor ko dawaiyon ke baare mein batayein."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Osteoporosis sirf budhi auraton ko hota hai.\"",
+            "Purush aur jawan log bhi ho sakte hain. Menopause ke baad ki auraton mein sabse zyada khatra hota hai"
+          ],
+          [
+            "\"Doodh peena haddiyon ko bachane ke liye kaafi hai.\"",
+            "Calcium madad karta hai, lekin vitamin D, exercise, smoking na karna aur poori diet bhi zaroori hain"
+          ],
+          [
+            "\"Sabko calcium ki goliyan leni chahiye.\"",
+            "Khaana sabse achha srot hai. Goliyan unke liye hain jo kaafi nahi le paate, aur doctor ki salah se leni chahiye"
+          ],
+          [
+            "\"X-ray osteoporosis ko jaldi dikha dega.\"",
+            "Aam X-ray tabhi dikhata hai jab haddi ka ghatna badh chuka ho. DEXA scan ghanata naapta hai"
+          ],
+          [
+            "\"Kamzor haddi hai to exercise se bachna chahiye.\"",
+            "Surakshit, niyamit exercise madad karti hai. Physiotherapist sahi tarah batayenge, aur agar reedh kamzor ho to achanak marodna ya bhaari aage jhukna na karein"
+          ],
+          [
+            "\"Dard nahi hai to haddiyan theek hain.\"",
+            "Osteoporosis chupi hui bimari hai. Pehla sanket fracture ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Koi khatre ka kaaran nahi, active hain, doodh ke utpaad ya calcium wale khaane ke saath santulit diet",
+            "Chalte-phirte rahein, thodi dhoop lein, aur smoking se bachein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Menopause ho chuka, jaldi menopause, lambe samay se steroid, parivaar ka itihaas, thyroid ya kidney ki dikkat, height kam ho rahi hai, ya halki girne par fracture hua",
+            "Doctor se milein. DEXA scan, vitamin D aur calcium tests ki salah mil sakti hai"
+          ],
+          [
+            "🔴 Emergency",
+            "Girne ke baad kulhe ya jaangh mein tez dard aur khade na ho paana, ya achanak tez peeth dard ke saath pairon mein sunnapan ya kamzori",
+            "Aspataal jayein ya 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** tay karne mein madad kar sakti hai ki aapko DEXA scan ya vitamin D test chahiye ya nahi, aur surakshit exercise plan kaise banayein. (Hamare 50 ke baad ki mazboot haddiyan, vitamin D, calcium wale khaane, menopause aur ragi-millets ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (national health services, T-score ke anusaar WHO ki osteoporosis ki paribhasha, aur calcium par Indian dietary guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Kamzor haddiyon ki chinta? Bone density test ke baare mein doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "varicose-veins-treatment-compression-stockings-sclerotherapy-laser-surgery-complications-prevention-guide",
+    "title": "Varicose Veins Treatment: Compression Stockings, Sclerotherapy, Laser, Surgery, Complications and Prevention",
+    "description": "Varicose veins treatment options explained: self-care, compression stockings, sclerotherapy, laser, glue and surgery, plus complications such as ulcers and DVT, and prevention.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-13",
+    "readTime": "7 min",
+    "image": "🦵",
+    "content": [
+      {
+        "type": "intro",
+        "text": "If the twisted, bulging veins on your legs are bothering you, the main question is usually, \"what can be done about it?\" The answer ranges from simple everyday steps to day-care procedures. Most varicose veins are not dangerous, but some cause pain, swelling, skin changes or ulcers, and a few signs need urgent care. This guide explains the treatment options, what the tests show, complications to watch for, and how to prevent them. For what varicose veins are, see our guide on varicose veins."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Varicose veins are swollen leg veins whose valves no longer work well, so blood pools. Many people need only self-care and compression stockings. If veins cause pain, swelling, skin changes or ulcers, modern day-care treatments (sclerotherapy, laser or radiofrequency, glue, or surgery) can close or remove them.** **A painful, swollen, warm calf in one leg, or sudden breathlessness or chest pain, is an emergency. It can be a blood clot.** **See a doctor for skin darkening, eczema, a sore that does not heal, or bleeding from a vein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Do I Need Treatment?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Situation",
+          "Usual approach"
+        ],
+        "rows": [
+          [
+            "Cosmetic only",
+            "Visible veins, but no pain or swelling",
+            "Self-care and compression stockings. Treatment is optional, mainly for appearance"
+          ],
+          [
+            "Symptoms",
+            "Aching, heaviness, swelling, cramps, itching, or restless legs, worse by evening",
+            "Self-care and stockings first. Procedures if symptoms continue"
+          ],
+          [
+            "Complications",
+            "Skin darkening or hardening, eczema, a venous ulcer, repeated clots or bleeding",
+            "Needs a proper assessment and usually a procedure to treat the cause"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Tests"
+      },
+      {
+        "type": "paragraph",
+        "text": "A **duplex ultrasound** of the leg is the key test. It is painless and shows which veins have leaking valves and whether the deep veins are healthy. It guides the choice of treatment."
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "What it is",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Self-care",
+            "Walking, leg raising, weight control, avoiding long standing or sitting",
+            "Helps symptoms. Does not remove veins"
+          ],
+          [
+            "Compression stockings",
+            "Special graded stockings worn through the day",
+            "Relieve aching and swelling and help prevent skin problems. They need correct size, and are not suitable for everyone, for example if leg arteries are blocked, so ask your doctor"
+          ],
+          [
+            "Sclerotherapy",
+            "An injection into small veins or spider veins that makes them close",
+            "Used for smaller veins. May need more than one session"
+          ],
+          [
+            "Endovenous laser or radiofrequency ablation",
+            "A thin tube inside the vein heats and closes it, done under local anaesthetic",
+            "Common for larger veins. Usually day-care with quick recovery"
+          ],
+          [
+            "Medical glue closure",
+            "A special glue closes the vein",
+            "An option in some centres. Needs less compression after"
+          ],
+          [
+            "Surgery (ligation and stripping, or removal of small veins)",
+            "The faulty vein is tied off or removed",
+            "Used for some cases. Needs longer recovery"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The best option depends on the size and position of your veins, your health, and what the ultrasound shows. New varicose veins can appear later, so treatment reduces symptoms but does not make you immune."
+      },
+      {
+        "type": "heading",
+        "text": "Complications to Watch For"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Skin changes:** darkening, itching, eczema, or hardening around the ankle",
+          "**Venous ulcer:** a sore near the ankle that is slow to heal",
+          "**Bleeding:** a vein can bleed heavily after a knock. Press firmly with a clean cloth, raise the leg and seek care",
+          "**Superficial thrombophlebitis:** a red, tender, hard cord along a vein",
+          "**Deep vein thrombosis (DVT):** a painful, swollen, warm leg, often one calf. This is an emergency",
+          "**Pulmonary embolism:** sudden breathlessness, chest pain, or coughing blood. This is an emergency"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Prevention and Daily Habits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Move often:** do not stand or sit for hours. Walk and flex your ankles regularly, because the calf muscle helps pump blood",
+          "**Raise your legs** above the level of the heart for 15 to 20 minutes when you can",
+          "**Keep a healthy weight,** and eat enough fibre to avoid constipation and straining",
+          "**Avoid very tight clothes** around the waist and thighs",
+          "**Wear compression stockings** if your doctor advises them, putting them on in the morning before swelling builds up",
+          "**Moisturise the skin** of the legs, and treat small cuts early"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Varicose veins are only a women's problem.\"",
+            "They are more common in women, but men get them too"
+          ],
+          [
+            "\"Crossing your legs causes varicose veins.\"",
+            "It is not proven to cause them. Long standing, family history, pregnancy and weight are bigger factors"
+          ],
+          [
+            "\"Massaging the veins will fix them.\"",
+            "Deep or hard massage over a varicose vein is not advised, and does not cure them"
+          ],
+          [
+            "\"Surgery is always needed.\"",
+            "Many people manage with self-care and stockings. Procedures are for symptoms or complications"
+          ],
+          [
+            "\"After treatment, the veins can never come back.\"",
+            "New varicose veins can appear later, so continue healthy habits"
+          ],
+          [
+            "\"A swollen painful leg is just a varicose vein.\"",
+            "A sudden painful swollen leg can be a blood clot (DVT). Get it checked the same day"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Visible veins with mild aching that settles with rest, walking and leg raising",
+            "Self-care. Consider compression stockings"
+          ],
+          [
+            "🟡 Consult",
+            "Constant pain or heaviness, swelling, itching, skin darkening or eczema, a sore near the ankle, or veins that bother you daily",
+            "See a doctor. A duplex ultrasound may be advised, and treatment can be planned"
+          ],
+          [
+            "🔴 Emergency",
+            "A painful swollen warm calf in one leg, sudden breathlessness or chest pain, or bleeding that does not stop with pressure",
+            "Go to hospital at once or call 108 or 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you decide whether you need an ultrasound or a procedure, and how to use compression stockings safely. (See our guides on varicose veins, swollen legs, and sitting too long at a desk job.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (patient information on varicose veins, chronic venous disease, venous ulcers and DVT from national health services and vascular societies). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Painful or bulging leg veins? Consult a doctor online about the right treatment."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Agar pairon ki ubhri, tedhi-medhi nasein aapko pareshaan kar rahi hain, to mukhya sawaal aksar hota hai, \"iska kya ilaaj hai?\" Jawab saadharan roz ke kadamon se lekar day-care procedures tak hai. Zyadatar varicose veins khatarnaak nahi hoti, lekin kuch dard, sujan, tvacha ke badlav ya ulcer karti hain, aur kuch sanketon par turant ilaaj chahiye. Yeh guide ilaaj ke vikalp, jaanch kya dikhati hai, kin complications par nazar rakhein, aur bachav kaise karein, batata hai. Varicose veins kya hoti hain, iske liye hamara varicose veins ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Varicose veins pairon ki sooji hui nasein hain jinke valves theek se kaam nahi karte, isliye khoon jama hota hai. Kai logon ko sirf self-care aur compression stockings chahiye. Agar nasein dard, sujan, tvacha ke badlav ya ulcer karein, to aadhunik day-care ilaaj (sclerotherapy, laser ya radiofrequency, glue, ya surgery) unhe band ya hata sakte hain.** **Ek pair ki pindli mein dardnaak, sooji, garam sujan, ya achanak saans phoolna ya seene mein dard emergency hai. Yeh khoon ka thakka ho sakta hai.** **Tvacha kaali hone, eczema, na bharne wale ghaav, ya nas se bleeding ho to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Kya Mujhe Ilaaj Chahiye?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Sthiti",
+          "Aam tareeka"
+        ],
+        "rows": [
+          [
+            "Sirf dikhne ki baat",
+            "Nasein dikhti hain, lekin dard ya sujan nahi",
+            "Self-care aur compression stockings. Ilaaj vaikalpik hai, mukhya roop se dikhne ke liye"
+          ],
+          [
+            "Lakshan",
+            "Dard, bhaaripan, sujan, ainthan, khujli, ya bechain pair, shaam ko zyada",
+            "Pehle self-care aur stockings. Lakshan rahein to procedures"
+          ],
+          [
+            "Complications",
+            "Tvacha kaali ya sakht hona, eczema, venous ulcer, baar-baar clot ya bleeding",
+            "Sahi jaanch zaroori hai aur aam taur par kaaran ke ilaaj ke liye procedure"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jaanch"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pair ka **duplex ultrasound** mukhya jaanch hai. Isme dard nahi hota aur yeh dikhata hai ki kaun si nason ke valves leak kar rahe hain aur gehri nasein theek hain ya nahi. Yeh ilaaj ke chunaav mein madad karta hai."
+      },
+      {
+        "type": "heading",
+        "text": "Ilaaj Ke Vikalp"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Vikalp",
+          "Kya hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Self-care",
+            "Chalna, pair upar karna, wajan control, der tak khade ya baithe na rehna",
+            "Lakshan mein madad karta hai. Nasein nahi hatata"
+          ],
+          [
+            "Compression stockings",
+            "Khaas graded stockings jo din bhar pehne jaate hain",
+            "Dard aur sujan mein raahat dete hain aur tvacha ki dikkat rokne mein madad karte hain. Sahi size zaroori hai, aur sab ke liye nahi, jaise pair ki dhamniyan band hon, isliye doctor se poochhein"
+          ],
+          [
+            "Sclerotherapy",
+            "Chhoti nason ya spider veins mein injection jo unhe band kar deta hai",
+            "Chhoti nason ke liye. Ek se zyada session chahiye ho sakte hain"
+          ],
+          [
+            "Endovenous laser ya radiofrequency ablation",
+            "Nas ke andar patli nali garmi se use band karti hai, local anaesthesia mein",
+            "Badi nason ke liye aam. Aam taur par day-care aur jaldi recovery"
+          ],
+          [
+            "Medical glue closure",
+            "Khaas glue nas ko band karti hai",
+            "Kuch kendron mein uplabdh. Baad mein kam compression chahiye"
+          ],
+          [
+            "Surgery (ligation aur stripping, ya chhoti nasein nikaalna)",
+            "Kharab nas ko baandha ya nikaala jaata hai",
+            "Kuch mamlon mein. Recovery mein zyada samay"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Sabse achha vikalp aapki nasein ki size aur jagah, sehat, aur ultrasound ke natije par nirbhar karta hai. Naye varicose veins baad mein aa sakti hain, isliye ilaaj lakshan kam karta hai lekin aapko hamesha ke liye surakshit nahi karta."
+      },
+      {
+        "type": "heading",
+        "text": "Kin Complications Par Nazar Rakhein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tvacha ke badlav:** takhne ke paas kaala hona, khujli, eczema, ya sakht hona",
+          "**Venous ulcer:** takhne ke paas ghaav jo dheere bharta hai",
+          "**Bleeding:** chot lagne par nas se zyada khoon beh sakta hai. Saaf kapde se zor se dabayein, pair upar rakhein aur ilaaj lein",
+          "**Superficial thrombophlebitis:** nas ke saath laal, dardnaak, sakht dori jaisi gaanth",
+          "**Deep vein thrombosis (DVT):** dardnaak, sooja hua, garam pair, aksar ek pindli. Yeh emergency hai",
+          "**Pulmonary embolism:** achanak saans phoolna, seene mein dard, ya khoon ki khansi. Yeh emergency hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bachav Aur Roz Ki Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chalte-phirte rahein:** ghanton khade ya baithe na rahein. Niyamit chalein aur takhne hilayein, kyunki pindli ki maanspeshi khoon pump karne mein madad karti hai",
+          "**Pair dil ke star se upar karein** jab ho sake to 15 se 20 minute",
+          "**Wajan theek rakhein,** aur kabz aur zor lagane se bachne ke liye fibre khaayein",
+          "**Kamar aur jaangh par bahut tang kapde na pehnein**",
+          "**Compression stockings pehnein** agar doctor salah dein, subah sujan badhne se pehle pehnein",
+          "**Pairon ki tvacha ko moisturise karein,** aur chhoti chot ka jaldi ilaaj karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Varicose veins sirf auraton ki dikkat hai.\"",
+            "Auraton mein zyada aam hain, lekin purushon ko bhi hoti hain"
+          ],
+          [
+            "\"Pair par pair chadhane se varicose veins hoti hain.\"",
+            "Yeh saabit nahi hai. Der tak khade rehna, parivaar ka itihaas, garbhavastha aur wajan bade kaaran hain"
+          ],
+          [
+            "\"Nason ki maalish se theek ho jaayegi.\"",
+            "Varicose nas par gehri ya sakht maalish ki salah nahi di jaati, aur isse theek nahi hoti"
+          ],
+          [
+            "\"Surgery hamesha zaroori hai.\"",
+            "Kai log self-care aur stockings se sambhal lete hain. Procedures lakshan ya complications ke liye hain"
+          ],
+          [
+            "\"Ilaaj ke baad nasein kabhi wapas nahi aati.\"",
+            "Naye varicose veins baad mein aa sakti hain, isliye swasth aadatein jaari rakhein"
+          ],
+          [
+            "\"Sooja, dardnaak pair bas varicose nas hai.\"",
+            "Achanak dardnaak sooja pair khoon ka thakka (DVT) ho sakta hai. Usi din jaanch karayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Dikhti nasein aur halka dard jo aaram, chalne aur pair upar karne se theek ho jaaye",
+            "Self-care. Compression stockings par vichaar karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Lagataar dard ya bhaaripan, sujan, khujli, tvacha kaali ya eczema, takhne ke paas ghaav, ya nasein jo roz pareshaan karein",
+            "Doctor se milein. Duplex ultrasound ki salah mil sakti hai, aur ilaaj ki yojana ban sakti hai"
+          ],
+          [
+            "🔴 Emergency",
+            "Ek pair ki pindli mein dardnaak, sooji, garam sujan, achanak saans phoolna ya seene mein dard, ya bleeding jo dabaane se na ruke",
+            "Turant aspataal jayein ya 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** tay karne mein madad kar sakti hai ki aapko ultrasound ya procedure chahiye ya nahi, aur compression stockings surakshit tareeke se kaise istemal karein. (Hamare varicose veins, sooje hue pair, aur desk job mein der tak baithne ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (varicose veins, chronic venous disease, venous ulcers aur DVT par national health services aur vascular societies ki patient jaankari) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Pairon ki dardnaak ya ubhri nasein? Sahi ilaaj ke liye doctor se online consult karein."
+      }
+    ]
   }
 ];

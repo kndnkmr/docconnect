@@ -530,4 +530,13 @@ export const INTERNAL_LINKS = {
   'board exam stress': 'exam-stress-students-board-exam-anxiety-sleep-study-habits-parents-when-to-get-help-guide',
   'suicidal thoughts': 'suicidal-thoughts-warning-signs-what-to-say-how-to-help-someone-helplines-india-guide',
   'suicide': 'suicidal-thoughts-warning-signs-what-to-say-how-to-help-someone-helplines-india-guide',
+  // Deeper guides on thin topics
+  'blood in stool': 'blood-in-stool-is-it-piles-piles-vs-fissure-vs-fistula-treatment-red-flags-when-to-get-checked-guide',
+  'rectal bleeding': 'blood-in-stool-is-it-piles-piles-vs-fissure-vs-fistula-treatment-red-flags-when-to-get-checked-guide',
+  'tb treatment': 'tb-treatment-in-india-how-long-free-dots-side-effects-missed-doses-drug-resistant-tb-guide',
+  'drug-resistant tb': 'tb-treatment-in-india-how-long-free-dots-side-effects-missed-doses-drug-resistant-tb-guide',
+  'dexa scan': 'osteoporosis-bone-density-dexa-test-calcium-vitamin-d-men-young-adults-treatment-guide',
+  'bone density test': 'osteoporosis-bone-density-dexa-test-calcium-vitamin-d-men-young-adults-treatment-guide',
+  'varicose veins treatment': 'varicose-veins-treatment-compression-stockings-sclerotherapy-laser-surgery-complications-prevention-guide',
+  'compression stockings': 'varicose-veins-treatment-compression-stockings-sclerotherapy-laser-surgery-complications-prevention-guide',
 };
