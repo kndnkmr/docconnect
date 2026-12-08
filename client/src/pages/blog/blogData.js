@@ -84845,5 +84845,2999 @@ export const articles = [
         "text": "Hair dye ke baad scalp mein rash ya jalan? Doctor se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "palpitations-lie-down-or-sit-what-to-do-myths-warning-signs-when-to-call-help-guide",
+    "title": "Palpitations: Should You Lie Down or Sit? What to Do, Myths and When to Call for Help",
+    "description": "Heart racing or fluttering? Whether to lie down or sit, what you can do right now, common myths, warning signs that need emergency help and when to see a doctor.",
+    "specialization": "Cardiologist",
+    "publishedDate": "2026-12-11",
+    "readTime": "6 min",
+    "image": "💓",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Your heart suddenly feels like it is **racing, pounding, fluttering or skipping a beat**. Many people then ask the same question: *should I lie down or sit up?* Family advice varies, and some of it is not helpful. This guide separates myth from fact, tells you what is safe to do right now, and explains which signs mean you need help at once. For causes and tests in full, see our guide on heart palpitations."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**There is no single right position. Sit or lie down, whichever feels more comfortable, and stay calm.** Lying on your left side can make you notice your heartbeat more, so many people prefer sitting, or lying on the back or right side. **If you feel dizzy or faint, lie down so you do not fall.** **Call 108 or 112 at once if palpitations come with chest pain or pressure, severe breathlessness, or fainting.**"
+      },
+      {
+        "type": "heading",
+        "text": "Should You Lie Down or Sit?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The position does not treat the cause. What matters is that you are safe, calm and not alone if possible."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sit in a comfortable chair,** or on the floor with your back supported, and rest. This is usually easiest if you are anxious or slightly short of breath",
+          "**Lie down if you feel dizzy or faint,** so you do not fall. Raising your legs a little can help",
+          "**Lying on your left side** can make the heartbeat feel stronger, because the heart then sits closer to the chest wall. It is not harmful, but it can add to worry",
+          "**Do not walk about, climb stairs or drive** while your heart is racing",
+          "**Do not press hard on your neck or eyes** or try tricks you saw online. They can make things worse"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What You Can Do While It Settles"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Breathe slowly:** in through the nose for 4 counts, out through the mouth for 6 counts, for a few minutes",
+          "**Sip a little water** and loosen tight clothes",
+          "**Avoid tea, coffee, energy drinks, cigarettes and alcohol** until you feel normal",
+          "**Check your pulse:** count the beats for 30 seconds and double the number. Note whether it feels regular or irregular. This helps your doctor",
+          "**Note the time** it started and stopped, and what you were doing. A short diary of episodes is very useful"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Anxiety, stress, panic",
+            "Fast heartbeat with worry, sweating or a tight chest"
+          ],
+          [
+            "Caffeine, nicotine, alcohol",
+            "Too much tea, coffee, energy drinks, cigarettes"
+          ],
+          [
+            "Fever, dehydration, anaemia",
+            "The heart beats faster to make up for it"
+          ],
+          [
+            "Overactive thyroid",
+            "Weight loss, sweating, tremor, feeling hot"
+          ],
+          [
+            "Some medicines",
+            "Certain cold medicines and asthma inhalers (check with your doctor, do not stop them on your own)"
+          ],
+          [
+            "Pregnancy, periods, menopause",
+            "Hormone changes can make you more aware of your heartbeat"
+          ],
+          [
+            "Heart rhythm problems",
+            "Very fast or irregular beats, found on an ECG"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Palpitations always mean a heart attack.\"",
+            "Most palpitations are harmless, but they need checking if they keep coming back or come with warning signs"
+          ],
+          [
+            "\"You must lie flat on your back immediately.\"",
+            "Sit or lie down, whichever is comfortable. Lie down mainly if you feel faint"
+          ],
+          [
+            "\"A home trick will stop it quickly.\"",
+            "Tricks are not reliable and some are unsafe. If it does not settle in a few minutes or you feel unwell, get medical help"
+          ],
+          [
+            "\"If my pulse feels normal now, my heart is fine.\"",
+            "Rhythm problems can come and go. A normal check does not rule them out, and an ECG or a Holter monitor may be needed"
+          ],
+          [
+            "\"Young, fit people cannot have heart rhythm problems.\"",
+            "They can. Palpitations with fainting, or a family history of sudden death, need a check at any age"
+          ],
+          [
+            "\"Only the heart causes palpitations.\"",
+            "Anxiety, caffeine, anaemia, thyroid problems and fever are all common causes"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs: Call 108 or 112"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chest pain, pressure or heaviness**",
+          "**Severe breathlessness,** or you cannot speak a full sentence",
+          "**Fainting or nearly fainting**",
+          "**Weakness of one side, a drooping face or slurred speech,** which can be signs of a stroke",
+          "**A very fast heartbeat that does not settle with rest,** especially if you already have heart disease"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A short episode after tea, coffee, stress or exercise that settles in a minute or two",
+            "Cut down caffeine, sleep well, manage stress, and keep a note of episodes"
+          ],
+          [
+            "🟡 Consult",
+            "Palpitations that keep coming back, last several minutes, feel irregular, or occur with a thyroid problem, anaemia, pregnancy, or a family history of heart disease",
+            "See a doctor soon. Tests may include an ECG, blood and thyroid tests, and a Holter monitor"
+          ],
+          [
+            "🔴 Emergency",
+            "Palpitations with chest pain, severe breathlessness, fainting, or weakness or speech trouble",
+            "Call 108 or 112 now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help decide how urgent your symptoms are and which tests you need, and a cardiologist can read your ECG. (See our guides on heart palpitations, normal heart rate and pulse, and ECG, echo and TMT tests.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (patient information on palpitations and arrhythmias from national health services and cardiology societies, and standard first-aid guidance). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Heart racing again and again? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Achanak dil **tez dhadakta, dhak-dhak karta, phadphadata ya ek dhadkan chhodta** lagta hai. Tab aksar pehla sawal aata hai: *lete jaana chahiye ya baithna?* Ghar ki salah alag-alag hoti hai, aur kuch salah kaam ki nahi hoti. Yeh guide myth aur fact alag karta hai, batata hai ki abhi kya karna surakshit hai, aur kin sanketon par turant madad leni chahiye. Kaaran aur jaanch ke poore guide ke liye hamara heart palpitations ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Koi ek sahi position nahi hai. Jo aaram de, us position mein baithein ya letein, aur shaant rahein.** Baayein karwat letne par dhadkan zyada mehsoos ho sakti hai, isliye kai log baithna ya peeth ya daayein taraf letna pasand karte hain. **Agar chakkar ya behoshi jaisa lage, to let jaayein taaki gir na jaayein.** **Seene mein dard ya dabaav, bahut tez saans ki takleef, ya behoshi ho, to turant 108 ya 112 par call karein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Lete Jaana Chahiye Ya Baithna?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Position se kaaran theek nahi hota. Zaroori yeh hai ki aap surakshit, shaant rahein aur ho sake to akele na hon."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aaramdayak kursi par baithein,** ya zameen par peeth ko sahara dekar baithein, aur aaram karein. Ghabrahat ya halki saans phoolne par aksar yehi aasaan hota hai",
+          "**Chakkar ya behoshi jaisa lage to let jaayein,** taaki gir na jaayein. Pair thode upar karne se madad mil sakti hai",
+          "**Baayein karwat letne** par dhadkan zyada tez lag sakti hai, kyunki tab dil seene ki deewar ke paas hota hai. Yeh nuksaandayak nahi, lekin chinta badha sakta hai",
+          "**Dil tez dhadakte waqt chalna-phirna, seedhiyan chadhna ya gaadi chalana** na karein",
+          "**Gardan ya aankhon par zor se na dabayein** aur online dekhe gaye nuskhe na aazmayein. Isse halat bigad sakti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Jab Tak Theek Na Ho, Kya Kar Sakte Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dheere saans lein:** naak se 4 ginti tak andar, munh se 6 ginti tak bahar, kuch minute tak",
+          "**Thoda paani ghoont-ghoont karke piyein** aur tang kapde dheele karein",
+          "**Chai, coffee, energy drink, cigarette aur sharaab** se tab tak door rahein jab tak theek na lage",
+          "**Pulse check karein:** 30 second tak dhadkan ginein aur do se guna karein. Dekhein ki yeh regular hai ya irregular. Isse doctor ko madad milti hai",
+          "**Shuru aur band hone ka samay likh lein,** aur us waqt aap kya kar rahe the. Episodes ki chhoti diary bahut kaam aati hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Kaaran"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Udaharan"
+        ],
+        "rows": [
+          [
+            "Ghabrahat, tanaav, panic",
+            "Chinta ke saath tez dhadkan, paseena ya seene mein kasaav"
+          ],
+          [
+            "Caffeine, nicotine, sharaab",
+            "Zyada chai, coffee, energy drink, cigarette"
+          ],
+          [
+            "Bukhaar, paani ki kami, anaemia",
+            "Kami poori karne ke liye dil tez dhadakta hai"
+          ],
+          [
+            "Thyroid ka zyada active hona",
+            "Wajan ghatna, paseena, haath kaanpna, garmi lagna"
+          ],
+          [
+            "Kuch dawaiyan",
+            "Kuch cold medicines aur asthma inhaler (doctor se poochhein, khud band na karein)"
+          ],
+          [
+            "Garbhavastha, periods, menopause",
+            "Hormone badlav se dhadkan zyada mehsoos ho sakti hai"
+          ],
+          [
+            "Heart rhythm ki dikkat",
+            "Bahut tez ya irregular dhadkan, jo ECG mein dikhti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Palpitations ka matlab hamesha heart attack hai.\"",
+            "Zyadatar palpitations nuksaandayak nahi hote, lekin baar-baar ho ya warning signs ke saath ho to jaanch zaroori hai"
+          ],
+          [
+            "\"Turant seedhe let jaana zaroori hai.\"",
+            "Jo aaramdayak ho, us position mein baithein ya letein. Mukhya roop se chakkar aane par letein"
+          ],
+          [
+            "\"Koi gharelu trick turant rok degi.\"",
+            "Tricks bharosemand nahi hoti aur kuch surakshit nahi hoti. Kuch minute mein theek na ho ya tabiyat kharab lage to medical madad lein"
+          ],
+          [
+            "\"Abhi pulse theek lag rahi hai to dil theek hai.\"",
+            "Rhythm ki dikkat aati-jaati hai. Ek baar normal hona usse khaarij nahi karta, ECG ya Holter ki zaroorat ho sakti hai"
+          ],
+          [
+            "\"Jawan aur fit logon ko heart rhythm ki dikkat nahi hoti.\"",
+            "Ho sakti hai. Behoshi ke saath palpitations, ya parivaar mein achanak maut ka itihaas ho to kisi bhi umar mein jaanch karayein"
+          ],
+          [
+            "\"Palpitations sirf dil ki wajah se hote hain.\"",
+            "Ghabrahat, caffeine, anaemia, thyroid aur bukhaar bhi aam kaaran hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs: 108 Ya 112 Par Call Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Seene mein dard, dabaav ya bhaaripan**",
+          "**Bahut tez saans ki takleef,** ya poora vaakya bol na paana",
+          "**Behoshi ya behoshi jaisa lagna**",
+          "**Ek taraf kamzori, chehra tedha hona ya zubaan ladkhadana,** jo stroke ke sanket ho sakte hain",
+          "**Bahut tez dhadkan jo aaram se bhi na ruke,** khaaskar agar pehle se heart ki bimari ho"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Chai, coffee, tanaav ya exercise ke baad chhota episode jo ek-do minute mein theek ho jaye",
+            "Caffeine kam karein, achhi neend lein, tanaav sambhalein aur episodes ka note rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Palpitations baar-baar hon, kai minute chalein, irregular lagein, ya thyroid ki dikkat, anaemia, garbhavastha ya parivaar mein heart disease ke saath hon",
+            "Jaldi doctor se milein. Jaanch mein ECG, blood aur thyroid tests aur Holter monitor ho sakte hain"
+          ],
+          [
+            "🔴 Turant",
+            "Palpitations ke saath seene mein dard, bahut tez saans ki takleef, behoshi, ya kamzori ya bolne mein dikkat",
+            "Abhi 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** tay karne mein madad kar sakti hai ki lakshan kitne zaroori hain aur kaun si jaanch chahiye, aur cardiologist aapka ECG padh sakte hain. (Hamare heart palpitations, normal heart rate aur pulse, aur ECG, echo aur TMT ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (national health services aur cardiology societies ki palpitations aur arrhythmia par patient jaankari, aur standard first-aid guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Dil baar-baar tez dhadakta hai? Doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "choking-myths-water-head-back-back-thumping-what-to-do-food-stuck-throat-guide",
+    "title": "Choking on Food or Water: Common Myths and What Actually Helps",
+    "description": "Food or water stuck in the throat? Why more water, tilting the head back and finger sweeps are wrong, what to do for mild and severe choking, and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-11",
+    "readTime": "6 min",
+    "image": "🆘",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Almost everyone has coughed and choked on a sip of water or a bite of food at least once. Families react with advice passed down for years: *drink more water, tilt the head back, thump the back, put a finger in the throat.* Some of this does not help, and some can make things worse. This guide explains what is happening, the myths to avoid, and what to do for **mild and severe choking**. For the full step-by-step first aid, see our guide on choking first aid."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**If the person can cough, speak or breathe, do not give more water or food. Lean them forward and encourage them to keep coughing.** **If they cannot cough, speak or breathe, or their lips and face turn blue, call 108 or 112 at once and start back blows and abdominal thrusts.** **Babies under 1 year need different steps** (back blows and chest thrusts), and a first-aid course is the best way to learn them."
+      },
+      {
+        "type": "heading",
+        "text": "What Happens When Water or Food \"Goes Down the Wrong Way\""
+      },
+      {
+        "type": "paragraph",
+        "text": "The windpipe (airway) and the food pipe lie side by side, and a small flap closes the airway when you swallow. If you talk, laugh or rush while eating or drinking, a little food or liquid can slip towards the airway. The body reacts with a strong cough to push it out. For most people this settles within a minute."
+      },
+      {
+        "type": "heading",
+        "text": "Mild vs Severe Choking"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Mild",
+          "Severe"
+        ],
+        "rows": [
+          [
+            "Cough",
+            "Strong, forceful cough",
+            "Weak, silent, or no cough"
+          ],
+          [
+            "Speech",
+            "Can talk or gasp a few words",
+            "Cannot speak or make sounds"
+          ],
+          [
+            "Breathing",
+            "Can breathe between coughs",
+            "Noisy, high-pitched sounds, or no breathing"
+          ],
+          [
+            "Colour",
+            "Normal or flushed face",
+            "Lips and face turn blue or grey"
+          ],
+          [
+            "What to do",
+            "Encourage coughing and stay beside them",
+            "Call 108 or 112 and start back blows and abdominal thrusts"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Give water to wash it down.\"",
+            "More liquid can make choking worse. Let the person cough first, and give nothing by mouth until it has settled"
+          ],
+          [
+            "\"Tilt the head back and look up.\"",
+            "This can let food slip further towards the airway. Lean forward instead"
+          ],
+          [
+            "\"Raise both arms above the head.\"",
+            "There is no good proof that this helps. Focus on coughing, and on getting help if the person cannot breathe"
+          ],
+          [
+            "\"Slap the back hard every time.\"",
+            "If the person is coughing well, leave them to cough. Back blows are for when they cannot cough, speak or breathe"
+          ],
+          [
+            "\"Put your finger in the mouth and sweep.\"",
+            "A blind sweep can push the object deeper. Remove something only if you can clearly see it"
+          ],
+          [
+            "\"Give a banana or roti to push it down.\"",
+            "Never give more food. It can block the airway further"
+          ],
+          [
+            "\"Once the coughing stops, all is well.\"",
+            "If cough, wheeze, fever or breathlessness continues over the next hours or days, see a doctor. Food or liquid in the lungs can cause infection"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Do: Mild Choking"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stay calm and stay with the person**",
+          "**Ask them to lean forward and keep coughing**",
+          "**Do not give water, food or tablets** until they are breathing easily again",
+          "**Loosen tight clothes** around the neck",
+          "**Watch closely.** If the cough becomes weak or they cannot breathe, treat it as severe choking"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Do: Severe Choking (Adult or Child Over 1 Year)"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Call 108 or 112,** or ask someone nearby to call.",
+          "**Give up to 5 back blows.** Lean the person forward and strike firmly between the shoulder blades with the heel of your hand.",
+          "**Give up to 5 abdominal thrusts.** Stand behind them, wrap your arms around the waist, make a fist just above the navel and pull sharply inwards and upwards.",
+          "**Repeat** 5 back blows and 5 abdominal thrusts until the object comes out or help arrives.",
+          "**If the person becomes unresponsive and is not breathing normally,** lay them on the floor and start CPR (chest compressions), as the emergency operator guides you."
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Babies under 1 year",
+        "text": "**Give 5 back blows with the baby face down along your forearm, head lower than the body, then 5 chest thrusts with two fingers on the breastbone.** Do not use abdominal thrusts or finger sweeps on a baby. Call 108 or 112 straight away."
+      },
+      {
+        "type": "heading",
+        "text": "How to Prevent Choking"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat slowly and chew well.** Sit upright",
+          "**Do not talk, laugh or run** while food is in the mouth",
+          "**Children under 5:** avoid whole nuts, whole grapes, hard sweets and popcorn, and cut food into small pieces",
+          "**Keep small objects** such as coins, buttons and batteries away from toddlers",
+          "**Older adults:** if swallowing has become difficult, get it checked rather than just eating more carefully"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A brief cough after a sip that settles within a minute, with no further trouble",
+            "Eat and drink slowly and sit upright"
+          ],
+          [
+            "🟡 Consult",
+            "Choking again and again, coughing while eating or drinking, food sticking in the throat or chest, weight loss, a wet-sounding voice after swallowing, a recent stroke, or cough, wheeze or fever after a choking episode",
+            "See a doctor soon. Swallowing problems can be assessed and treated"
+          ],
+          [
+            "🔴 Emergency",
+            "Cannot cough, speak or breathe, or lips and face turn blue",
+            "Call 108 or 112 now and start first aid"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help if choking keeps happening or swallowing is getting harder, and the doctor can advise which tests or specialist you need. (See our guides on choking first aid and first aid for electric shock, drowning and poisoning.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health and first-aid guidance (national health services and Red Cross first-aid guidance on choking in adults, children and babies). It does not replace first-aid training or a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Trouble swallowing or repeated choking? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Lagbhag har kisi ko kabhi na kabhi paani ya khaane ke ek niwale par khansi aur ghutan hui hai. Parivaar saalon se chali aa rahi salah deta hai: *aur paani pilao, sir peeche karo, peeth par thapki do, ungli gale mein daalo.* Isme se kuch madad nahi karta aur kuch halat bigaad sakta hai. Yeh guide batata hai ki kya ho raha hota hai, kaun se myths se bachein, aur **halki aur gambhir ghutan** mein kya karein. Poore step-by-step first aid ke liye hamara choking first aid ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Agar vyakti khaansi kar sakta hai, bol sakta hai ya saans le sakta hai, to aur paani ya khaana na dein. Use aage jhukayein aur khaansne dein.** **Agar wo khaansi nahi kar paa raha, bol nahi paa raha ya saans nahi le paa raha, ya honth aur chehra neela pad raha hai, to turant 108 ya 112 par call karein aur back blows aur abdominal thrusts shuru karein.** **1 saal se chhote bachche ke steps alag hain** (back blows aur chest thrusts), aur first-aid course unhe seekhne ka sabse achha tareeka hai."
+      },
+      {
+        "type": "heading",
+        "text": "Jab Paani Ya Khaana \"Galat Raste Chala Jaata\" Hai"
+      },
+      {
+        "type": "paragraph",
+        "text": "Saans ki nali (windpipe) aur khaane ki nali saath-saath hoti hain, aur nigalte waqt ek chhota dhakkan saans ki nali ko band kar deta hai. Khaate ya peete waqt bolne, hansne ya jaldbaazi karne par thoda khaana ya paani saans ki nali ki taraf chala jaata hai. Sharir ise bahar nikalne ke liye zor ki khansi karta hai. Zyadatar logon mein yeh ek minute mein theek ho jaata hai."
+      },
+      {
+        "type": "heading",
+        "text": "Halki Vs Gambhir Ghutan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Halki",
+          "Gambhir"
+        ],
+        "rows": [
+          [
+            "Khansi",
+            "Zor ki, mazboot khansi",
+            "Kamzor, bina awaaz ki, ya khansi nahi"
+          ],
+          [
+            "Bolna",
+            "Bol sakta hai ya kuch shabd hanph kar bolta hai",
+            "Bol nahi sakta ya awaaz nahi nikalti"
+          ],
+          [
+            "Saans",
+            "Khansi ke beech saans le sakta hai",
+            "Shor wali, tez seeti jaisi awaaz, ya saans nahi"
+          ],
+          [
+            "Rang",
+            "Normal ya laal chehra",
+            "Honth aur chehra neela ya bhoora"
+          ],
+          [
+            "Kya karein",
+            "Khansne ko protsahit karein aur saath rahein",
+            "108 ya 112 par call karein aur back blows aur abdominal thrusts shuru karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Paani pilao, neeche chala jaayega.\"",
+            "Aur paani pilane se ghutan badh sakti hai. Pehle khansne dein, aur theek hone tak munh se kuch na dein"
+          ],
+          [
+            "\"Sir peeche karo aur upar dekho.\"",
+            "Isse khaana saans ki nali ki taraf aur andar ja sakta hai. Iske bajay aage jhukayein"
+          ],
+          [
+            "\"Dono haath sir ke upar utha do.\"",
+            "Iske kaam aane ka koi achha saboot nahi hai. Khansne par dhyan dein, aur saans na aaye to madad bulayein"
+          ],
+          [
+            "\"Har baar peeth par zor se thapki maaro.\"",
+            "Agar vyakti achhe se khaansi kar raha hai to use khaansne dein. Back blows tab ke liye hain jab wo khaansi, bol ya saans na le paaye"
+          ],
+          [
+            "\"Munh mein ungli daal kar nikaalo.\"",
+            "Andhadhund ungli ghumane se cheez aur andar ja sakti hai. Sirf tab nikaalein jab saaf dikhe"
+          ],
+          [
+            "\"Kela ya roti khila do, neeche chala jaayega.\"",
+            "Kabhi aur khaana na dein. Isse saans ki nali aur band ho sakti hai"
+          ],
+          [
+            "\"Khansi ruk gayi to sab theek hai.\"",
+            "Agar agle kuch ghanton ya dino mein khansi, seeti jaisi awaaz, bukhaar ya saans ki takleef rahe to doctor se milein. Phephdon mein khaana ya paani jaane se infection ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Halki Ghutan Mein Kya Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Shaant rahein aur vyakti ke paas rahein**",
+          "**Use aage jhukne aur khaanste rehne ko kahein**",
+          "**Paani, khaana ya goli na dein** jab tak saans aasaani se na aane lage",
+          "**Gale ke aas-paas ke tang kapde dheele karein**",
+          "**Dhyan se dekhte rahein.** Agar khansi kamzor ho jaye ya saans na aaye to ise gambhir ghutan maanein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Gambhir Ghutan Mein Kya Karein (Adult Ya 1 Saal Se Bada Bachcha)"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**108 ya 112 par call karein,** ya paas ke kisi vyakti se call karwayein.",
+          "**5 tak back blows dein.** Vyakti ko aage jhukayein aur haath ki heel se shoulder blades ke beech mazbooti se maarein.",
+          "**5 tak abdominal thrusts dein.** Peeche khade ho kar kamar ke aas-paas haath lapetein, naabhi ke thoda upar mutthi banayein aur tezi se andar aur upar ki taraf kheenchein.",
+          "**Dohrayein:** 5 back blows aur 5 abdominal thrusts, jab tak cheez nikal na jaye ya madad na aa jaye.",
+          "**Agar vyakti behosh ho jaye aur normal saans na le,** use zameen par litayein aur CPR (chest compressions) shuru karein, jaisa emergency operator bataye."
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "1 saal se chhote bachche",
+        "text": "**Bachche ko apni kalaai par ulta litayein, sir sharir se neeche, 5 back blows dein, phir seene ki haddi par do ungliyon se 5 chest thrusts dein.** Bachche par abdominal thrusts ya ungli se nikalne ki koshish na karein. Turant 108 ya 112 par call karein."
+      },
+      {
+        "type": "heading",
+        "text": "Ghutan Se Kaise Bachein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dheere khaayein aur achhe se chabayein.** Seedhe baithkar khaayein",
+          "**Munh mein khaana ho to bolein, hansein ya bhaagein nahi**",
+          "**5 saal se chhote bachche:** poore mewe, poore angoor, sakht toffee aur popcorn se bachayein, aur khaana chhote tukdon mein kaatein",
+          "**Chhoti cheezein** jaise sikke, button aur battery chhote bachchon se door rakhein",
+          "**Badi umar ke log:** agar nigalna mushkil ho gaya hai to sirf zyada dhyan se khaane ke bajay jaanch karayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Ek ghoont ke baad chhoti khansi jo ek minute mein theek ho jaye, aur koi aur dikkat nahi",
+            "Dheere khaayein-piyein aur seedhe baithein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Baar-baar ghutan, khaate-peete waqt khansi, gale ya seene mein khaana atakna, wajan ghatna, nigalne ke baad geeli awaaz, haal hi mein stroke, ya ghutan ke baad khansi, seeti jaisi awaaz ya bukhaar",
+            "Jaldi doctor se milein. Nigalne ki dikkat ki jaanch aur ilaaj ho sakta hai"
+          ],
+          [
+            "🔴 Turant",
+            "Khaansi, bol ya saans nahi aa rahi, ya honth aur chehra neela pad raha hai",
+            "Abhi 108 ya 112 par call karein aur first aid shuru karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar ghutan baar-baar ho rahi hai ya nigalna mushkil hota ja raha hai to chhoti **online consultation** madad kar sakti hai, aur doctor bata sakte hain ki kaun si jaanch ya specialist chahiye. (Hamare choking first aid, aur bijli ka jhatka, doobna aur zehar ke first aid ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health aur first-aid guidance (adults, bachchon aur shishuon mein choking par national health services aur Red Cross ki first-aid guidance) par aadhaarit general jaankari hai. Yeh first-aid training ya doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Nigalne mein dikkat ya baar-baar ghutan? Doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "fish-and-milk-together-myth-white-patches-leucoderma-vitiligo-food-safety-facts-guide",
+    "title": "Fish and Milk Together: Does It Really Cause White Patches? Myth, Facts and Food Safety",
+    "description": "Is eating fish and drinking milk together harmful? The truth about white patches and vitiligo, real food-safety risks, allergies and when to see a doctor.",
+    "specialization": "Dermatologist",
+    "publishedDate": "2026-12-11",
+    "readTime": "6 min",
+    "image": "🐟",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many families follow one strict rule: **never drink milk after eating fish, or you will get white patches.** The belief is old and widely repeated, and it makes some people fear a normal meal. This guide looks at what the evidence says, what the real food-safety and allergy risks are, and when white skin patches genuinely need a doctor. For vitiligo itself, see our guide on white patches and vitiligo."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**There is no good scientific evidence that eating fish and milk together causes white patches (vitiligo or leucoderma) or any serious illness in most people.** Vitiligo is an autoimmune condition, and it is not caused by food combinations. **The real risks are different:** spoiled fish, fish or milk allergy, and lactose intolerance. **See a doctor if you notice white patches, especially a numb one, or if you get a rash, swelling or breathing trouble after eating.**"
+      },
+      {
+        "type": "heading",
+        "text": "Where Does This Belief Come From?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The idea comes from traditional food-combination rules that call some pairings \"incompatible\". These customs are part of many families' food culture, and it is fine to follow them for comfort. But medical studies have not shown that fish plus milk harms the skin, and food customs should never lead to fear or stigma. In fact, fish is cooked with curd or milk-based gravies in many kitchens (for example, doi maach in Bengali cooking), and people eat these dishes without developing white patches."
+      },
+      {
+        "type": "heading",
+        "text": "What Actually Causes White Patches?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "What it is",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Vitiligo (leucoderma)",
+            "The immune system attacks the pigment cells, and patches lose colour",
+            "Not caused by food, and not contagious. Treatment is available"
+          ],
+          [
+            "Fungal infection (tinea versicolor)",
+            "Pale or darker, slightly scaly patches, often on the neck, chest and back",
+            "Treated with antifungal medicine"
+          ],
+          [
+            "Pityriasis alba",
+            "Pale, dry patches on the face, mostly in children with dry skin or eczema",
+            "Usually fades with time. Moisturiser helps"
+          ],
+          [
+            "Leprosy",
+            "A pale or reddish patch with reduced or lost feeling",
+            "Curable with medicine, so early diagnosis matters"
+          ],
+          [
+            "After skin injury or inflammation",
+            "Lighter marks after eczema, burns or boils",
+            "Often improve slowly"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Real Risks to Know"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Spoiled fish.** Fish kept without cold storage can cause food poisoning. Some spoiled fish (such as mackerel or tuna) can cause a histamine reaction within minutes to an hour: flushing, headache, itching, rash, stomach upset. This is often wrongly blamed on \"fish and milk\"",
+          "**Fish allergy.** It can cause hives, swelling of the lips or face, vomiting or breathing trouble. A serious reaction needs emergency care",
+          "**Milk allergy or lactose intolerance.** Bloating, loose stools or cramps after milk, with or without fish",
+          "**A very heavy, oily meal** can cause acidity or indigestion, whatever you combine"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Fish and milk together cause leucoderma.\"",
+            "No study has shown this. Vitiligo is an autoimmune condition"
+          ],
+          [
+            "\"Vitiligo comes from eating the wrong food.\"",
+            "Food combinations do not cause it. Genes and immune factors play a role"
+          ],
+          [
+            "\"If I feel unwell after fish and milk, the combination is poison.\"",
+            "A reaction is more often due to spoiled fish, an allergy, or lactose intolerance"
+          ],
+          [
+            "\"Vitiligo is contagious, so keep away.\"",
+            "It is not contagious. Touching or sharing food is safe"
+          ],
+          [
+            "\"Any white patch means vitiligo.\"",
+            "Several conditions look similar, so a doctor should check"
+          ],
+          [
+            "\"Curd with fish is also dangerous.\"",
+            "Many cuisines combine them without harm. Avoid it only if it upsets your stomach"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Fish Habits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Buy fresh fish** and keep it cold until you cook it",
+          "**Cook it thoroughly,** and refrigerate leftovers quickly",
+          "**Do not eat fish** that smells strongly sour or ammonia-like, or has slimy, soft flesh",
+          "**Listen to your own body.** If milk upsets your stomach, skip it, whether or not you ate fish",
+          "**If you ever had a rash, swelling or breathing trouble after fish,** stop eating it and see a doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You enjoy fish and milk together and feel fine",
+            "No need to avoid them. Keep food fresh and hygienic"
+          ],
+          [
+            "🟡 Consult",
+            "A new white or pale patch, patches that spread, itching or scaling, a patch that feels numb, or repeated stomach upset after certain foods",
+            "See a doctor or dermatologist soon. Early treatment works best, and a check can rule out other causes"
+          ],
+          [
+            "🔴 Emergency",
+            "Swelling of the lips, face or tongue, hives with breathing trouble, dizziness or fainting after eating fish",
+            "Call 108 or 112 now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a skin specialist can help assess a white patch from a photo and decide whether you need an in-person test. (See our guides on white patches and vitiligo, lactose intolerance, and food poisoning.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (patient information on vitiligo and other causes of pale skin patches, food-allergy and food-safety guidance from national health services). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "A white patch on your skin? Consult a skin specialist online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Kai parivaaron mein ek sakht niyam hai: **machhli khane ke baad doodh kabhi na piyein, warna safed daag ho jayenge.** Yeh maanyata purani hai aur bahut dohraayi jaati hai, aur isse kuch log ek aam khaane se darne lagte hain. Yeh guide dekhta hai ki saboot kya kehte hain, asli food-safety aur allergy ke khatre kya hain, aur safed daag kab sach mein doctor ko dikhane chahiye. Vitiligo ke baare mein poori jaankari ke liye hamara safed daag aur vitiligo ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Aisa koi achha scientific saboot nahi hai ki machhli aur doodh saath khane se safed daag (vitiligo ya leucoderma) ya koi gambhir bimari hoti hai.** Vitiligo ek autoimmune condition hai aur khaane ke combination se nahi hoti. **Asli khatre alag hain:** kharab machhli, machhli ya doodh ki allergy, aur lactose intolerance. **Safed daag dikhe, khaaskar sunn daag, ya khaane ke baad rash, sujan ya saans ki takleef ho, to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Yeh Maanyata Kahan Se Aayi?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Yeh vichar paramparik khaan-paan ke niyamon se aaya hai jo kuch jodiyon ko \"viruddh\" kehte hain. Yeh rivaaj kai parivaaron ki khaan-paan sanskriti ka hissa hain, aur unhe aaram ke liye maanna theek hai. Lekin medical studies ne yeh nahi dikhaya ki machhli aur doodh skin ko nuksaan pahunchate hain, aur khaan-paan ke rivaaj dar ya stigma nahi banne chahiye. Asal mein kai rasoiyon mein machhli dahi ya doodh wali gravy ke saath pakayi jaati hai (jaise Bangla khaane mein doi maach), aur log yeh pakwaan bina safed daag ke khaate hain."
+      },
+      {
+        "type": "heading",
+        "text": "Safed Daag Asal Mein Kisse Hote Hain?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "Kya hai",
+          "Dhyan rakhein"
+        ],
+        "rows": [
+          [
+            "Vitiligo (leucoderma)",
+            "Immune system pigment cells par hamla karta hai aur daag ka rang ud jaata hai",
+            "Khaane se nahi hota aur chhoone se nahi failta. Ilaaj available hai"
+          ],
+          [
+            "Fungal infection (tinea versicolor)",
+            "Halke ya gahre, thode khurdure daag, aksar gardan, seene aur peeth par",
+            "Antifungal dawai se ilaaj hota hai"
+          ],
+          [
+            "Pityriasis alba",
+            "Chehre par halke, sookhe daag, zyadatar sookhi skin ya eczema wale bachchon mein",
+            "Aksar samay ke saath theek ho jaate hain. Moisturiser madad karta hai"
+          ],
+          [
+            "Leprosy (kushth)",
+            "Halka ya laalima wala daag jisme mehsoos karne ki kshamta kam ya khatam ho",
+            "Dawai se theek hota hai, isliye jaldi pehchaan zaroori hai"
+          ],
+          [
+            "Skin ki chot ya sujan ke baad",
+            "Eczema, jalne ya phode ke baad halke nishaan",
+            "Aksar dheere-dheere theek hote hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Asli Khatre Jo Jaanne Chahiye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kharab machhli.** Bina thande bhandaran ke rakhi machhli food poisoning kar sakti hai. Kuch kharab machhli (jaise mackerel ya tuna) kuch minute se ek ghante ke andar histamine reaction kar sakti hai: chehra laal hona, sir dard, khujli, rash, pet kharab. Ise aksar galti se \"machhli aur doodh\" par daal diya jaata hai",
+          "**Machhli ki allergy.** Isse hives, honth ya chehre par sujan, ulti ya saans ki takleef ho sakti hai. Gambhir reaction mein emergency ilaaj chahiye",
+          "**Doodh ki allergy ya lactose intolerance.** Doodh ke baad pet phoolna, patle dast ya marod, machhli ke saath ya uske bina",
+          "**Bahut bhaari, tela hua khaana** koi bhi combination ho, acidity ya apach kar sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Machhli aur doodh saath khane se leucoderma hota hai.\"",
+            "Kisi study ne yeh nahi dikhaya. Vitiligo ek autoimmune condition hai"
+          ],
+          [
+            "\"Galat khaana khane se vitiligo hota hai.\"",
+            "Khaane ke combination se nahi hota. Genes aur immune factors ka role hota hai"
+          ],
+          [
+            "\"Machhli aur doodh ke baad tabiyat kharab ho to combination zehar hai.\"",
+            "Reaction aksar kharab machhli, allergy ya lactose intolerance se hota hai"
+          ],
+          [
+            "\"Vitiligo chhoone se failta hai, door raho.\"",
+            "Yeh contagious nahi hai. Chhoone ya saath khaane mein koi khatra nahi"
+          ],
+          [
+            "\"Har safed daag vitiligo hota hai.\"",
+            "Kai conditions milti-julti dikhti hain, isliye doctor se jaanch karayein"
+          ],
+          [
+            "\"Machhli ke saath dahi bhi khatarnaak hai.\"",
+            "Kai khaane mein ise saath khaaya jaata hai aur koi nuksaan nahi hota. Sirf tab bachein jab pet kharab ho"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Machhli Khane Ki Surakshit Aadatein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Taazi machhli kharidein** aur pakane tak thandi rakhein",
+          "**Achhe se pakayein** aur bachi hui machhli jaldi fridge mein rakhein",
+          "**Aisi machhli na khaayein** jisme tez khatti ya ammonia jaisi badboo ho, ya jiska maans chipchipa aur naram ho",
+          "**Apne sharir ki suniye.** Agar doodh se pet kharab hota hai to machhli khaayein ya na khaayein, doodh na piyein",
+          "**Agar kabhi machhli khane ke baad rash, sujan ya saans ki takleef hui ho,** use band kar dein aur doctor se milein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Aap machhli aur doodh saath khate hain aur theek mehsoos karte hain",
+            "Bachne ki zaroorat nahi. Khaana taaza aur saaf rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Naya safed ya halka daag, failte hue daag, khujli ya chhilka, sunn lagne wala daag, ya kuch khaane ke baad baar-baar pet kharab",
+            "Jaldi doctor ya skin specialist se milein. Jaldi ilaaj sabse achha hota hai, aur jaanch se doosre kaaran khaarij ho sakte hain"
+          ],
+          [
+            "🔴 Turant",
+            "Machhli khane ke baad honth, chehre ya jeebh par sujan, hives ke saath saans ki takleef, chakkar ya behoshi",
+            "Abhi 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Skin specialist se chhoti **online consultation** photo se safed daag ko samajhne mein aur yeh tay karne mein madad kar sakti hai ki kya aapko in-person jaanch chahiye. (Hamare safed daag aur vitiligo, lactose intolerance aur food poisoning ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (vitiligo aur skin ke halke daagon ke doosre kaaranon par patient jaankari, national health services ki food-allergy aur food-safety guidance) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Skin par safed daag hai? Skin specialist se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "mood-swings-causes-normal-vs-worrying-what-helps-when-to-see-doctor-guide",
+    "title": "Mood Swings: Causes, When They Are Normal, What Helps and When to See a Doctor",
+    "description": "Sudden ups and downs in mood? Common causes (sleep, stress, hormones, thyroid), what is normal, what helps, and warning signs that need a doctor.",
+    "specialization": "Psychiatrist",
+    "publishedDate": "2026-12-12",
+    "readTime": "7 min",
+    "image": "🎭",
+    "content": [
+      {
+        "type": "intro",
+        "text": "One moment you feel fine, the next you feel angry, tearful or low for no clear reason. Almost everyone has mood swings now and then. But when they are frequent, intense, or start to affect your work, sleep or relationships, it is worth understanding why. This guide explains the common causes, what is normal, what helps, and when to see a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Occasional mood swings are common and are usually linked to poor sleep, stress, hormones, hunger or tiredness.** **See a doctor if they are intense, last for weeks, come with other symptoms (weight change, tremor, heavy or missed periods, extreme tiredness, or very high energy with little sleep), or affect your daily life.** **If you have thoughts of harming yourself or ending your life, reach out right now: call Tele-MANAS at 14416, or 112 in an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is a Mood Swing?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A mood swing is a quick shift in how you feel, for example from cheerful to irritable or tearful within hours. Mild shifts through the day are normal. It becomes a concern when the swings are much bigger than the situation, last a long time, or feel out of your control."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "What can happen"
+        ],
+        "rows": [
+          [
+            "Poor sleep and tiredness",
+            "A tired brain handles stress and emotions less well"
+          ],
+          [
+            "Stress and overwork",
+            "Constant pressure makes you more irritable and tearful"
+          ],
+          [
+            "Hormone changes",
+            "Periods (PMS), pregnancy, after delivery, perimenopause and menopause, and puberty"
+          ],
+          [
+            "Thyroid problems",
+            "An underactive or overactive thyroid can cause low mood, irritability or anxiety, along with changes in weight, energy and hair"
+          ],
+          [
+            "Skipped meals, low blood sugar",
+            "Hunger can make you short-tempered"
+          ],
+          [
+            "Caffeine, alcohol, nicotine",
+            "They disturb sleep and mood, and stopping them can cause irritability for a while"
+          ],
+          [
+            "Medicines and substances",
+            "Some medicines (such as steroids) and drugs can affect mood. Do not stop a prescribed medicine on your own, ask your doctor"
+          ],
+          [
+            "Anaemia and other deficiencies",
+            "Tiredness and low energy can make mood worse. A blood test can check"
+          ],
+          [
+            "Anxiety, depression, bipolar disorder",
+            "Mental health conditions can cause mood changes that need treatment"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Mood Swings Through Life"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Teenagers",
+            "Hormones and brain changes make mood swings common, and most are a normal part of growing up"
+          ],
+          [
+            "Before periods (PMS)",
+            "Irritability, low mood and tearfulness in the days before a period, easing once it starts. If it is severe, see a doctor"
+          ],
+          [
+            "Pregnancy and after delivery",
+            "Hormones change quickly. \"Baby blues\" in the first two weeks after delivery are common. Low mood or anxiety that lasts longer, or thoughts of harming yourself or the baby, need help urgently"
+          ],
+          [
+            "Perimenopause and menopause",
+            "Changing hormones can cause mood swings, hot flashes and poor sleep"
+          ],
+          [
+            "Older adults",
+            "New or sudden mood changes need a medical check, because an illness or a medicine may be the cause"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keep a regular sleep time** and aim for enough hours every night",
+          "**Eat regular meals** and avoid going many hours hungry. Cut down caffeine and alcohol",
+          "**Move every day.** A brisk walk helps both mood and stress",
+          "**Pause before reacting.** When a wave comes, take a few slow breaths, or step away for a few minutes",
+          "**Keep a mood diary for 2 to 4 weeks:** the date, your mood, what happened, and your periods if relevant. It helps your doctor see a pattern",
+          "**Talk to someone you trust** instead of carrying it alone",
+          "**Limit late-night screens,** which can cut into sleep"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Mood swings are only a woman's problem.\"",
+            "Everyone can have them. Men too can have mood changes from stress, poor sleep, hormone changes, thyroid problems or depression"
+          ],
+          [
+            "\"It is just drama or weakness.\"",
+            "Mood changes often have physical and medical causes. Asking for help is not weakness"
+          ],
+          [
+            "\"Mood swings always mean bipolar disorder.\"",
+            "Bipolar disorder is much less common. It involves separate periods of very high and very low mood that last days to weeks, not brief changes within a day. A doctor can tell the difference"
+          ],
+          [
+            "\"Just think positive and it will pass.\"",
+            "A positive outlook helps some people, but swings that keep coming need a proper look at sleep, health and stress"
+          ],
+          [
+            "\"A tablet will fix it quickly.\"",
+            "Treatment depends on the cause, and a doctor should decide it. Many people improve with sleep, routine, treating a thyroid problem, or talking therapy"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs That Need Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Thoughts of harming yourself or ending your life**",
+          "**Several days of very high energy, little need for sleep, racing thoughts or risky behaviour**",
+          "**Low mood most of the day, nearly every day, for two weeks or more**",
+          "**Hearing or seeing things that others do not,** or feeling very suspicious",
+          "**Anger that leads you to hurt someone or yourself**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Short mood dips linked to poor sleep, stress, hunger, or the days before a period, that settle on their own",
+            "Look after sleep, meals and exercise, and keep a mood diary"
+          ],
+          [
+            "🟡 Consult",
+            "Frequent or intense swings for weeks, swings that affect work, studies or relationships, low mood most days for two weeks or more, or swings with weight change, tremor, heavy or missed periods, or extreme tiredness",
+            "See a doctor. Tests may include thyroid and blood tests, and you may be referred to a psychiatrist or counsellor"
+          ],
+          [
+            "🔴 Urgent",
+            "Thoughts of harming yourself or ending your life, a wish to harm someone, or days without sleep with unusually high energy",
+            "Reach out now: Tele-MANAS 14416 or Vandrevala Foundation 1860-2662-345, or 112 in an emergency. Do not stay alone"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** can be a gentle first step. A doctor can ask about your sleep, periods and stress, advise tests such as a thyroid check, and refer you to a psychiatrist or counsellor if needed. (See our guides on PMS, thyroid, menopause, depression, anxiety and bipolar disorder.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (patient information on mood changes, hormones, thyroid disease and mental health from national health services and professional societies). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Frequent mood swings? Consult a doctor online. If you are in crisis, call Tele-MANAS 14416 now."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Ek pal aap theek hote hain, agle pal bina kisi saaf wajah ke gussa, rona ya udaasi aa jaati hai. Lagbhag har kisi ko kabhi na kabhi mood swings hote hain. Lekin jab yeh baar-baar ho, bahut tez ho, ya aapke kaam, neend ya rishton par asar daalne lage, to wajah samajhna zaroori hai. Yeh guide aam kaaran, kya normal hai, kya madad karta hai, aur doctor se kab milein, yeh batata hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Kabhi-kabhi ke mood swings aam hain aur aksar kharab neend, tanaav, hormones, bhookh ya thakan se jude hote hain.** **Doctor se milein agar wo bahut tez hon, hafton tak chalein, doosre lakshanon ke saath hon (wajan mein badlaav, haath kaanpna, bhaari ya ruke hue periods, bahut thakan, ya bahut zyada energy ke saath kam neend), ya roz ki zindagi par asar daalein.** **Agar khud ko nuksaan pahunchane ya jaan dene ke vichaar aayein, to abhi madad lein: Tele-MANAS 14416 par call karein, ya emergency mein 112.**"
+      },
+      {
+        "type": "heading",
+        "text": "Mood Swing Kya Hota Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mood swing ka matlab hai mood ka achanak badal jaana, jaise kuch ghanton mein khush se chidchide ya roanse ho jaana. Din mein halke badlaav normal hain. Chinta tab hoti hai jab badlaav halaat se bahut zyada hon, lambe samay tak rahein, ya kaabu se bahar lagein."
+      },
+      {
+        "type": "heading",
+        "text": "Aam Kaaran"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Kya ho sakta hai"
+        ],
+        "rows": [
+          [
+            "Kharab neend aur thakan",
+            "Thaka hua dimaag tanaav aur bhaavnaon ko kam achhe se sambhalta hai"
+          ],
+          [
+            "Tanaav aur zyada kaam",
+            "Lagataar dabaav se chidchidapan aur rona badh jaata hai"
+          ],
+          [
+            "Hormone badlav",
+            "Periods (PMS), garbhavastha, delivery ke baad, perimenopause aur menopause, aur puberty"
+          ],
+          [
+            "Thyroid ki dikkat",
+            "Thyroid kam ya zyada active ho to low mood, chidchidapan ya ghabrahat ho sakti hai, saath mein wajan, energy aur baalon mein badlaav"
+          ],
+          [
+            "Khaana chhodna, low blood sugar",
+            "Bhookh se gussa jaldi aa sakta hai"
+          ],
+          [
+            "Caffeine, sharaab, nicotine",
+            "Yeh neend aur mood bigaadte hain, aur chhodne par kuch samay chidchidapan ho sakta hai"
+          ],
+          [
+            "Dawaiyan aur nashe",
+            "Kuch dawaiyan (jaise steroids) aur nashe mood par asar karte hain. Likhi gayi dawai khud band na karein, doctor se poochhein"
+          ],
+          [
+            "Anaemia aur doosri kamiyan",
+            "Thakan aur kam energy mood ko aur bigaad sakti hai. Blood test se pata chal jaata hai"
+          ],
+          [
+            "Anxiety, depression, bipolar disorder",
+            "Mental health ki conditions mood badlav laa sakti hain jinka ilaaj zaroori hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zindagi Ke Alag Daur Mein Mood Swings"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daur",
+          "Kya jaanein"
+        ],
+        "rows": [
+          [
+            "Teenagers",
+            "Hormones aur dimaag ke badlav se mood swings aam hain, aur zyadatar badhne ka normal hissa hain"
+          ],
+          [
+            "Periods se pehle (PMS)",
+            "Period se pehle ke dino mein chidchidapan, low mood aur rona, jo period shuru hone par kam hota hai. Zyada ho to doctor se milein"
+          ],
+          [
+            "Garbhavastha aur delivery ke baad",
+            "Hormones tezi se badalte hain. Delivery ke pehle do hafton mein \"baby blues\" aam hain. Isse zyada chalne wala low mood ya ghabrahat, ya khud ko ya bachche ko nuksaan ke vichaar, turant madad maangte hain"
+          ],
+          [
+            "Perimenopause aur menopause",
+            "Badalte hormones se mood swings, hot flashes aur kharab neend ho sakti hai"
+          ],
+          [
+            "Badi umar",
+            "Naye ya achanak mood badlav ki medical jaanch zaroori hai, kyunki koi bimari ya dawai wajah ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Madad Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Neend ka samay tay rakhein** aur roz poori neend lein",
+          "**Samay par khaana khaayein** aur bahut der bhookhe na rahein. Caffeine aur sharaab kam karein",
+          "**Roz chalein-phirein.** Tez paidal chalna mood aur tanaav dono ke liye achha hai",
+          "**Pratikriya dene se pehle ruk jaayein.** Lehar aaye to kuch dheemi saans lein, ya kuch minute ke liye door ho jaayein",
+          "**2 se 4 hafte ki mood diary rakhein:** tareekh, mood, kya hua, aur zaroorat ho to periods. Isse doctor ko pattern samajhne mein madad milti hai",
+          "**Kisi bharosemand se baat karein,** akele na jhelein",
+          "**Raat ko der tak screen kam karein,** isse neend kam hoti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Mood swings sirf auraton ki dikkat hai.\"",
+            "Kisi ko bhi ho sakte hain. Purushon mein bhi tanaav, kharab neend, hormone badlav, thyroid ki dikkat ya depression se mood badal sakta hai"
+          ],
+          [
+            "\"Yeh bas drama ya kamzori hai.\"",
+            "Mood badlav ke aksar sharirik aur medical kaaran hote hain. Madad maangna kamzori nahi hai"
+          ],
+          [
+            "\"Mood swings ka matlab hamesha bipolar disorder hai.\"",
+            "Bipolar disorder kaafi kam hota hai. Isme bahut ooncha aur bahut neecha mood alag-alag dino se hafton tak rehta hai, ek din ke chhote badlav nahi. Doctor fark pehchaan sakte hain"
+          ],
+          [
+            "\"Bas positive socho, theek ho jayega.\"",
+            "Positive soch kuch logon ki madad karti hai, lekin baar-baar aane wale swings mein neend, sehat aur tanaav ko theek se dekhna zaroori hai"
+          ],
+          [
+            "\"Ek goli se jaldi theek ho jaata hai.\"",
+            "Ilaaj kaaran par nirbhar karta hai aur doctor ko tay karna chahiye. Kai logon ko neend, routine, thyroid ke ilaaj ya talk therapy se faayda hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs Jinme Madad Chahiye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Khud ko nuksaan pahunchane ya jaan dene ke vichaar**",
+          "**Kai din tak bahut zyada energy, kam neend ki zaroorat, tez daudte vichaar ya jokhim bhara vyavhaar**",
+          "**Din bhar, lagbhag roz, do hafte ya zyada samay tak low mood**",
+          "**Aisi aawaazein sunna ya cheezein dekhna** jo doosre nahi dekhte, ya bahut shak karna",
+          "**Aisa gussa jisme aap kisi ko ya khud ko chot pahunchayein**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Kharab neend, tanaav, bhookh, ya period se pehle ke dino se jude chhote mood dips jo apne aap theek ho jaayein",
+            "Neend, khaane aur exercise ka dhyaan rakhein aur mood diary likhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Hafton tak baar-baar ya tez swings, kaam, padhai ya rishton par asar, do hafte ya zyada samay tak roz low mood, ya wajan mein badlaav, haath kaanpna, bhaari ya ruke periods, ya bahut thakan ke saath swings",
+            "Doctor se milein. Jaanch mein thyroid aur blood tests ho sakte hain, aur psychiatrist ya counsellor ke paas bheja ja sakta hai"
+          ],
+          [
+            "🔴 Turant",
+            "Khud ko nuksaan pahunchane ya jaan dene ke vichaar, kisi ko chot pahunchane ki ichha, ya kai din bina neend ke asaamaanya roop se zyada energy",
+            "Abhi madad lein: Tele-MANAS 14416 ya Vandrevala Foundation 1860-2662-345, ya emergency mein 112. Akele na rahein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ek private **online consultation** nazuk pehla kadam ho sakti hai. Doctor aapki neend, periods aur tanaav ke baare mein poochh sakte hain, thyroid jaisi jaanch bata sakte hain, aur zaroorat ho to psychiatrist ya counsellor ke paas bhej sakte hain. (Hamare PMS, thyroid, menopause, depression, anxiety aur bipolar disorder ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (mood badlav, hormones, thyroid ki bimari aur mental health par national health services aur professional societies ki patient jaankari) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Baar-baar mood swings? Doctor se online consult karein. Agar aap crisis mein hain, to abhi Tele-MANAS 14416 par call karein."
+      }
+    ]
+  },
+  {
+    "slug": "perimenopause-signs-in-40s-irregular-periods-mood-hot-flashes-sleep-when-to-see-doctor-guide",
+    "title": "Perimenopause: Signs in Your 40s, Irregular Periods, Mood Changes and When to See a Doctor",
+    "description": "The years before menopause: irregular or heavy periods, hot flashes, poor sleep and mood swings. What is normal, what helps, contraception and when to see a doctor.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-12",
+    "readTime": "7 min",
+    "image": "🌡️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "You are in your 40s (sometimes late 30s), and things feel different. Periods come early, late or heavy. You sleep badly, feel hot at night, and your mood swings more than before. Many women are told \"it is just stress\" or worry that something serious is wrong. Often it is **perimenopause**, the years of change before menopause. This guide explains what to expect, what helps, and which signs need a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Perimenopause is the transition before menopause, usually starting in the 40s and lasting several years.** Hormones rise and fall, so periods become irregular and you may get hot flashes, poor sleep and mood changes. **You can still get pregnant.** **See a doctor for very heavy bleeding, bleeding between periods or after sex, periods that last longer than a week, or if symptoms are hard to cope with.** **Menopause is confirmed after 12 months without a period.**"
+      },
+      {
+        "type": "heading",
+        "text": "Perimenopause vs Menopause"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Perimenopause",
+          "Menopause"
+        ],
+        "rows": [
+          [
+            "What it is",
+            "The years of changing hormones before periods stop",
+            "Reached after 12 months in a row with no period"
+          ],
+          [
+            "Periods",
+            "Irregular: shorter, longer, lighter, heavier, or skipped",
+            "No periods"
+          ],
+          [
+            "Typical age",
+            "Often the 40s (can start earlier), lasting several years",
+            "Often the late 40s to early 50s"
+          ],
+          [
+            "Pregnancy possible?",
+            "Yes, less likely but still possible",
+            "No"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Irregular periods:** gaps get longer or shorter, flow becomes lighter or heavier, or you skip a month",
+          "**Hot flashes and night sweats**",
+          "**Poor sleep,** or waking in the night",
+          "**Mood changes:** irritability, anxiety, low mood, or mood swings",
+          "**Tiredness and trouble concentrating** (\"brain fog\")",
+          "**Vaginal dryness** and discomfort, or lower interest in sex",
+          "**Headaches, joint aches or heart racing** can also happen"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Other Causes of Irregular Periods in the 40s"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not every change is perimenopause. Thyroid problems, PCOS, fibroids, anaemia, pregnancy, stress, and sudden weight change can also disturb periods. This is why a doctor's check is useful, rather than assuming."
+      },
+      {
+        "type": "heading",
+        "text": "What Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sleep routine:** a cool, dark room and fixed sleep time. Keep tea and coffee for the morning",
+          "**Move daily:** walking, yoga and strength exercises help mood, sleep and bones",
+          "**Eat regularly,** with enough protein, calcium-rich foods and vegetables",
+          "**Dress in layers** and keep a fan or water nearby for hot flashes",
+          "**Note your periods and symptoms** in a diary for a few months",
+          "**Slow breathing, a short walk or talking to a friend** when mood dips",
+          "**Do not smoke,** and limit alcohol, which can worsen hot flashes and sleep"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If symptoms are troublesome, doctors can discuss treatment options, including hormone treatment for some women. These are decided case by case, after checking your health and risks, so do not start or stop anything without medical advice."
+      },
+      {
+        "type": "heading",
+        "text": "Do You Still Need Contraception?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Yes, if you do not want a pregnancy. Ovulation can still happen on and off during perimenopause, even when periods are irregular. Ask your doctor how long to continue contraception."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Irregular periods in my 40s always mean menopause.\"",
+            "Often perimenopause, but thyroid problems, fibroids, PCOS, pregnancy and other causes are possible. Get it checked"
+          ],
+          [
+            "\"I cannot get pregnant now.\"",
+            "Pregnancy is less likely but still possible until menopause is confirmed"
+          ],
+          [
+            "\"Mood swings at this age are all in the mind.\"",
+            "Hormone changes and poor sleep are real causes. Help is available"
+          ],
+          [
+            "\"Everyone needs hormone tablets.\"",
+            "Many women manage with lifestyle changes. Treatment depends on symptoms and health, and is decided with a doctor"
+          ],
+          [
+            "\"Heavy bleeding is normal at this age.\"",
+            "Heavy or long bleeding can be caused by fibroids or other conditions and should be checked"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Very heavy bleeding,** such as soaking a pad every hour for several hours",
+          "**Bleeding between periods or after sex**",
+          "**Periods lasting longer than 7 days,** or coming much closer than usual",
+          "**Any bleeding after 12 months with no period**",
+          "**Severe low mood, or thoughts of harming yourself**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild irregularity, occasional hot flashes or poor sleep that you can manage",
+            "Follow the lifestyle steps above and keep a symptom diary"
+          ],
+          [
+            "🟡 Consult",
+            "Heavy or long periods, bleeding between periods, symptoms that disturb sleep, work or mood, or periods before your late 30s that become irregular",
+            "See a gynaecologist. Tests may include blood count, thyroid tests and a scan"
+          ],
+          [
+            "🔴 Emergency",
+            "Heavy bleeding with dizziness or fainting, or thoughts of harming yourself",
+            "Go to the nearest hospital or call 112. For emotional crisis, Tele-MANAS 14416"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you decide if your symptoms look like perimenopause and which tests you need, and a gynaecologist can advise treatment. (See our guides on menopause, irregular periods, heavy periods, mood swings and thyroid.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (patient information on perimenopause and menopause from national health services and gynaecology and menopause societies). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Irregular periods or hot flashes in your 40s? Consult a gynaecologist online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aap 40 ke dashak mein hain (kabhi-kabhi 30 ke aakhir mein), aur sab kuch alag lagta hai. Periods jaldi, der se ya bhaari aate hain. Neend kharab hoti hai, raat ko garmi lagti hai, aur mood pehle se zyada badalta hai. Kai auraton ko kaha jaata hai \"bas tanaav hai\" ya wo darti hain ki kuch gambhir hai. Aksar yeh **perimenopause** hota hai, menopause se pehle badlav ke saal. Yeh guide batata hai ki kya ummeed rakhein, kya madad karta hai, aur kin sanketon par doctor chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Perimenopause menopause se pehle ka badlav ka daur hai, jo aksar 40 ke dashak mein shuru hota hai aur kai saal chalta hai.** Hormones upar-neeche hote hain, isliye periods irregular ho jaate hain aur hot flashes, kharab neend aur mood badlav ho sakte hain. **Aap ab bhi pregnant ho sakti hain.** **Bahut zyada bleeding, periods ke beech ya sambandh ke baad bleeding, ek hafte se zyada chalne wale periods, ya sambhalna mushkil lage to doctor se milein.** **Menopause 12 mahine bina period ke baad pakka maana jaata hai.**"
+      },
+      {
+        "type": "heading",
+        "text": "Perimenopause Vs Menopause"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Perimenopause",
+          "Menopause"
+        ],
+        "rows": [
+          [
+            "Kya hai",
+            "Periods band hone se pehle hormones ke badalne ke saal",
+            "12 mahine lagataar bina period ke baad ki avastha"
+          ],
+          [
+            "Periods",
+            "Irregular: chhote, lambe, halke, bhaari, ya chhoot jaana",
+            "Period nahi aate"
+          ],
+          [
+            "Aam umar",
+            "Aksar 40 ke dashak mein (pehle bhi ho sakta hai), kai saal chalta hai",
+            "Aksar 40 ke aakhir se 50 ke shuruaat tak"
+          ],
+          [
+            "Pregnancy ho sakti hai?",
+            "Haan, kam sambhavna lekin ho sakti hai",
+            "Nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Sanket"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Irregular periods:** gap lamba ya chhota hona, flow halka ya bhaari hona, ya ek mahina chhoot jaana",
+          "**Hot flashes aur night sweats**",
+          "**Kharab neend,** ya raat mein baar-baar jaagna",
+          "**Mood badlav:** chidchidapan, ghabrahat, low mood, ya mood swings",
+          "**Thakan aur dhyaan lagane mein dikkat** (\"brain fog\")",
+          "**Vaginal sookhapan** aur bechaini, ya sambandh mein kam ruchi",
+          "**Sir dard, jodon mein dard ya dhadkan tez hona** bhi ho sakta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "40 Ke Dashak Mein Irregular Periods Ke Doosre Kaaran"
+      },
+      {
+        "type": "paragraph",
+        "text": "Har badlav perimenopause nahi hota. Thyroid ki dikkat, PCOS, fibroids, anaemia, garbhavastha, tanaav aur achanak wajan badlav bhi periods bigaad sakte hain. Isliye maan lene ke bajay doctor se jaanch karwana faydemand hai."
+      },
+      {
+        "type": "heading",
+        "text": "Kya Madad Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Neend ka routine:** thanda, andhera kamra aur tay samay par sona. Chai-coffee sirf subah",
+          "**Roz chalein-phirein:** paidal chalna, yoga aur strength exercises mood, neend aur haddiyon ke liye achhe hain",
+          "**Samay par khaayein,** achhi matra mein protein, calcium wale khaane aur sabziyan lein",
+          "**Parton mein kapde pehnein** aur hot flash ke liye paas mein pankha ya paani rakhein",
+          "**Kuch mahine tak periods aur lakshan diary mein likhein**",
+          "**Mood girne par dheemi saans, chhoti sair ya kisi dost se baat** karein",
+          "**Smoking na karein,** aur sharaab kam karein, jo hot flashes aur neend bigaad sakti hai"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar lakshan pareshaan karein, to doctor ilaaj ke vikalp bata sakte hain, kuch auraton ke liye hormone treatment bhi. Yeh har mareez ke liye alag se, sehat aur khatre dekh kar tay hota hai, isliye doctor ki salah ke bina kuch shuru ya band na karein."
+      },
+      {
+        "type": "heading",
+        "text": "Kya Abhi Bhi Contraception Chahiye?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Haan, agar aap pregnancy nahi chahtin. Perimenopause mein periods irregular hone par bhi kabhi-kabhi ovulation ho sakta hai. Doctor se poochhein ki contraception kab tak jaari rakhna hai."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"40 ke dashak mein irregular period ka matlab hamesha menopause hai.\"",
+            "Aksar perimenopause hota hai, lekin thyroid, fibroids, PCOS, garbhavastha aur doosre kaaran bhi ho sakte hain. Jaanch karayein"
+          ],
+          [
+            "\"Ab main pregnant nahi ho sakti.\"",
+            "Sambhavna kam hoti hai lekin menopause pakka hone tak ho sakti hai"
+          ],
+          [
+            "\"Is umar ke mood swings sirf dimaag ki baat hain.\"",
+            "Hormone badlav aur kharab neend asli kaaran hain. Madad uplabdh hai"
+          ],
+          [
+            "\"Sabko hormone ki goliyan chahiye.\"",
+            "Kai auraton ko lifestyle badlav se aaram milta hai. Ilaaj lakshan aur sehat par nirbhar karta hai, aur doctor ke saath tay hota hai"
+          ],
+          [
+            "\"Is umar mein zyada bleeding normal hai.\"",
+            "Zyada ya lambi bleeding fibroids ya doosri conditions se ho sakti hai, isliye jaanch karayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bahut zyada bleeding,** jaise kai ghante tak har ghante pad bhig jaana",
+          "**Periods ke beech ya sambandh ke baad bleeding**",
+          "**7 din se zyada chalne wale periods,** ya bahut jaldi-jaldi aana",
+          "**12 mahine bina period ke baad koi bhi bleeding**",
+          "**Gehra low mood, ya khud ko nuksaan ke vichaar**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Halki irregularity, kabhi-kabhi hot flashes ya kharab neend jo aap sambhal lein",
+            "Upar ke lifestyle kadam apnayein aur lakshan diary rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Bhaari ya lambe periods, periods ke beech bleeding, aise lakshan jo neend, kaam ya mood bigaadein, ya 30 ke aakhir se pehle periods irregular hona",
+            "Gynaecologist se milein. Jaanch mein blood count, thyroid test aur scan ho sakte hain"
+          ],
+          [
+            "🔴 Emergency",
+            "Chakkar ya behoshi ke saath bhaari bleeding, ya khud ko nuksaan ke vichaar",
+            "Najdeeki aspataal jayein ya 112 par call karein. Emotional crisis mein Tele-MANAS 14416"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chhoti **online consultation** tay karne mein madad kar sakti hai ki aapke lakshan perimenopause jaise hain ya nahi aur kaun si jaanch chahiye, aur gynaecologist ilaaj bata sakti hain. (Hamare menopause, irregular periods, heavy periods, mood swings aur thyroid ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (perimenopause aur menopause par national health services aur gynaecology aur menopause societies ki patient jaankari) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "40 ke dashak mein irregular periods ya hot flashes? Gynaecologist se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "loneliness-feeling-alone-effects-on-health-what-helps-when-to-seek-help-guide",
+    "title": "Loneliness: Why It Hurts, Effects on Health, What Helps and When to Seek Help",
+    "description": "Feeling alone even around people? What loneliness is, who is at risk, how it affects sleep and health, simple steps that help and when to talk to a doctor.",
+    "specialization": "Psychiatrist",
+    "publishedDate": "2026-12-12",
+    "readTime": "6 min",
+    "image": "🌧️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "You can feel lonely in a crowded house, at a busy workplace, or in a marriage. Loneliness is not just about being alone. It is the painful feeling that the connection you have is less than the connection you need. It is common, it is nothing to be ashamed of, and it can affect sleep, mood and health. This guide explains why it happens, what it does to the body, what helps, and when to ask for help."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Loneliness is the distress of wanting more connection than you have. You can feel it even around people.** **Small, regular steps help most: a daily call to one person, a group or class you attend, time outdoors, and a routine.** **Talk to a doctor if loneliness comes with low mood, anxiety or poor sleep for two weeks or more.** **If you feel hopeless or have thoughts of ending your life, call Tele-MANAS at 14416 now, or 112 in an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "Alone vs Lonely"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Being alone",
+          "Feeling lonely"
+        ],
+        "rows": [
+          [
+            "Meaning",
+            "Having no one around at the moment",
+            "A painful gap between the connection you want and what you have"
+          ],
+          [
+            "Feeling",
+            "Can feel peaceful and chosen",
+            "Feels empty, sad or unseen"
+          ],
+          [
+            "Can happen in a crowd?",
+            "No",
+            "Yes"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is More at Risk?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Older adults,** especially after losing a spouse or friends, or when children live far away",
+          "**People who have moved** to a new city, or students living away from home",
+          "**New mothers** and people caring for a sick family member at home",
+          "**People after retirement,** job loss, divorce or bereavement",
+          "**People with long-term illness, disability** or anxiety about socialising",
+          "**Night-shift and remote workers** who have little contact with others"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Loneliness Affects Health"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sleep:** it is harder to fall asleep and sleep stays lighter",
+          "**Mood:** loneliness is linked with low mood and anxiety, and it can feed depression",
+          "**Stress:** the body stays on alert, with tension, headaches and tiredness",
+          "**Habits:** some people eat, drink, smoke or scroll more to cope",
+          "**Long-term health:** studies link long-lasting loneliness with a higher risk of heart disease and other problems. This shows a link, not that loneliness alone causes illness"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Contact one person every day:** a call, a voice note or a short visit",
+          "**Join something regular:** a prayer or satsang group, a walking group, a class, a hobby club, or volunteering",
+          "**Keep a daily routine** with a fixed time to wake, eat, walk and sleep",
+          "**Go outdoors:** a walk in a park or a chat with neighbours counts",
+          "**Use phones kindly:** video calls with family help, while hours of passive scrolling often make loneliness worse",
+          "**Help someone else:** small acts of kindness build a sense of connection",
+          "**Consider a pet,** if it suits your home and health",
+          "**Talk to a counsellor or doctor** if the feeling will not lift"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Lonely people are weak or boring.\"",
+            "Loneliness is a common human feeling. It says nothing about your worth"
+          ],
+          [
+            "\"Only old people feel lonely.\"",
+            "Young people, students and new parents report loneliness very often"
+          ],
+          [
+            "\"If I stay busy, the feeling will go.\"",
+            "Busy is not the same as connected. Meaningful contact matters more than a full schedule"
+          ],
+          [
+            "\"Social media fixes loneliness.\"",
+            "It can help you stay in touch, but passive scrolling and comparing often leave people feeling more alone"
+          ],
+          [
+            "\"Nobody wants to hear about it.\"",
+            "Most people feel relieved when someone opens up, and many have felt the same"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Low mood, tearfulness or emptiness on most days for two weeks or more**",
+          "**Not eating or sleeping properly,** or losing interest in everything",
+          "**Pulling away from all contact**",
+          "**Feeling hopeless, or thinking life is not worth living**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Feeling lonely at times, for example after a move or a change, and it eases when you reach out",
+            "Use the steps above and build small contacts"
+          ],
+          [
+            "🟡 Consult",
+            "Loneliness with low mood, anxiety or poor sleep for two weeks or more, or it is affecting work, studies or health",
+            "See a doctor or counsellor. Talking therapy and treating low mood or anxiety help"
+          ],
+          [
+            "🔴 Urgent",
+            "Hopelessness, or thoughts of harming yourself or ending your life",
+            "Reach out now: Tele-MANAS 14416 or Vandrevala Foundation 1860-2662-345, or 112 in an emergency. Tell someone you trust and do not stay alone"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** can be an easy first step if you find it hard to go to a clinic. A doctor can listen, check for low mood, anxiety or physical causes, and suggest counselling or treatment if needed. (See our guides on depression, anxiety, stress and burnout, grief, and caring for a sick family member.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (national health services and public health bodies on loneliness, social connection and mental health). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Feeling very alone for weeks? Consult a doctor online. In crisis, call Tele-MANAS 14416."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aap bhare hue ghar, vyast office ya shaadi mein bhi akela mehsoos kar sakte hain. Akelapan sirf akele hone ki baat nahi hai. Yeh dardnaak ehsaas hai ki jo judaav aapke paas hai, wo aapki zaroorat se kam hai. Yeh aam hai, ismein sharm ki koi baat nahi, aur yeh neend, mood aur sehat par asar daal sakta hai. Yeh guide batata hai ki aisa kyun hota hai, sharir par kya asar hota hai, kya madad karta hai, aur madad kab maangein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Akelapan (loneliness) woh dukh hai jab aap jitna judaav chahte hain, utna nahi milta. Yeh logon ke beech bhi mehsoos ho sakta hai.** **Chhote, niyamit kadam sabse zyada madad karte hain: roz ek vyakti ko call, kisi group ya class mein jaana, bahar samay bitana aur routine.** **Agar akelapan ke saath low mood, ghabrahat ya kharab neend do hafte ya zyada ho, to doctor se baat karein.** **Agar nirasha ho ya jaan dene ke vichaar aayein, to abhi Tele-MANAS 14416 par call karein, ya emergency mein 112.**"
+      },
+      {
+        "type": "heading",
+        "text": "Akele Hona Vs Akelapan Mehsoos Karna"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Akele hona",
+          "Akelapan mehsoos karna"
+        ],
+        "rows": [
+          [
+            "Matlab",
+            "Is samay aas-paas koi na hona",
+            "Aap jo judaav chahte hain aur jo aapke paas hai, uske beech dard bhara faasla"
+          ],
+          [
+            "Ehsaas",
+            "Sukoon bhara aur chuna hua ho sakta hai",
+            "Khaali, udaas ya anjaana lagta hai"
+          ],
+          [
+            "Bheed mein ho sakta hai?",
+            "Nahi",
+            "Haan"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kiske Liye Khatra Zyada Hai?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Badi umar ke log,** khaaskar jeevansathi ya doston ko khone ke baad, ya jab bachche door rehte hon",
+          "**Naye shehar mein gaye log,** ya ghar se door rehne wale students",
+          "**Nayi maayein** aur ghar mein bimar parivaar ke sadasya ki dekhbhaal karne wale log",
+          "**Retirement, naukri jaane, talaak ya shok** ke baad ke log",
+          "**Lambi bimari, viklangta** ya logon se milne ki ghabrahat wale log",
+          "**Night-shift aur ghar se kaam karne wale log,** jinka doosron se kam sampark hota hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Akelapan Sehat Par Kaise Asar Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Neend:** neend aana mushkil hota hai aur neend halki rehti hai",
+          "**Mood:** akelapan low mood aur ghabrahat se juda hai, aur depression ko badha sakta hai",
+          "**Tanaav:** sharir alert rehta hai, tanaav, sir dard aur thakan ke saath",
+          "**Aadatein:** kuch log sambhalne ke liye zyada khaate, peete, smoking karte ya scroll karte hain",
+          "**Lambe samay ki sehat:** studies mein lambe samay ke akelapan ko dil ki bimari aur doosri dikkaton ke zyada khatre se joda gaya hai. Yeh sirf judaav dikhata hai, yeh nahi ki akelapan akela bimari karta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Madad Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Roz ek vyakti se sampark karein:** call, voice note ya chhoti mulaqaat",
+          "**Kisi niyamit cheez se judein:** pooja ya satsang group, walking group, class, hobby club ya volunteering",
+          "**Roz ka routine rakhein:** uthne, khaane, chalne aur sone ka tay samay",
+          "**Bahar jaayein:** park mein sair ya padosiyon se baat bhi gini jaati hai",
+          "**Phone ko samajhdaari se istemal karein:** parivaar ke saath video call madad karti hai, jabki ghanton tak scroll karne se akelapan aksar badhta hai",
+          "**Kisi aur ki madad karein:** chhote achhe kaam judaav ka ehsaas badhate hain",
+          "**Pet par vichaar karein,** agar aapke ghar aur sehat ke anukool ho",
+          "**Counsellor ya doctor se baat karein** agar ehsaas na jaaye"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Akele mehsoos karne wale kamzor ya bore hote hain.\"",
+            "Akelapan ek aam insaani ehsaas hai. Isse aapki keemat par koi asar nahi padta"
+          ],
+          [
+            "\"Sirf buzurg akele mehsoos karte hain.\"",
+            "Jawan log, students aur naye parents bhi bahut baar akelapan batate hain"
+          ],
+          [
+            "\"Vyast rahunga to ehsaas chala jayega.\"",
+            "Vyast hona judaav ke barabar nahi hai. Bhare schedule se zyada arthpoorn sampark zaroori hai"
+          ],
+          [
+            "\"Social media akelapan door karta hai.\"",
+            "Yeh judne mein madad kar sakta hai, lekin chup-chap scroll karna aur tulna karna aksar logon ko aur akela mehsoos karata hai"
+          ],
+          [
+            "\"Koi sunna nahi chahta.\"",
+            "Zyadatar log jab koi khulta hai to halka mehsoos karte hain, aur kai ne bhi yahi mehsoos kiya hota hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do hafte ya zyada samay tak lagbhag roz low mood, rona ya khaalipan**",
+          "**Theek se na khaana-sona,** ya har cheez mein dilchaspi khatam hona",
+          "**Sabse sampark todna**",
+          "**Nirasha, ya lagna ki zindagi jeene layak nahi**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Kabhi-kabhi akelapan, jaise shift ya badlav ke baad, aur sampark karne par kam ho jaye",
+            "Upar ke kadam apnayein aur chhote sampark banayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Akelapan ke saath low mood, ghabrahat ya kharab neend do hafte ya zyada, ya kaam, padhai ya sehat par asar",
+            "Doctor ya counsellor se milein. Talk therapy aur low mood ya ghabrahat ka ilaaj madad karta hai"
+          ],
+          [
+            "🔴 Turant",
+            "Nirasha, ya khud ko nuksaan pahunchane ya jaan dene ke vichaar",
+            "Abhi madad lein: Tele-MANAS 14416 ya Vandrevala Foundation 1860-2662-345, ya emergency mein 112. Kisi bharosemand ko batayein aur akele na rahein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar clinic jaana mushkil lage to ek private **online consultation** aasaan pehla kadam ho sakti hai. Doctor sun sakte hain, low mood, ghabrahat ya sharirik kaaran dekh sakte hain, aur zaroorat ho to counselling ya ilaaj bata sakte hain. (Hamare depression, anxiety, stress aur burnout, grief, aur bimar parivaar ke sadasya ki dekhbhaal ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (loneliness, social connection aur mental health par national health services aur public health bodies) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Hafton se bahut akela mehsoos kar rahe hain? Doctor se online consult karein. Crisis mein Tele-MANAS 14416 par call karein."
+      }
+    ]
+  },
+  {
+    "slug": "exam-stress-students-board-exam-anxiety-sleep-study-habits-parents-when-to-get-help-guide",
+    "title": "Exam Stress in Students: Signs, Study and Sleep Habits, How Parents Can Help and When to Get Help",
+    "description": "Board or entrance exams making you anxious? Signs of exam stress, what helps before and during the exam, how parents can support, and warning signs that need help.",
+    "specialization": "Psychiatrist",
+    "publishedDate": "2026-12-12",
+    "readTime": "7 min",
+    "image": "📚",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Board exams, entrance exams and class tests bring pressure for millions of students in India, and for their parents too. A little nervousness is normal and can even help you focus. But when stress takes over, it can cause sleepless nights, stomach aches, panic and a blank mind. This guide helps students manage exam stress, helps parents support them, and explains which warning signs need help."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Some exam nerves are normal. What helps most is a steady routine, enough sleep, regular meals, short study blocks with breaks, and talking to someone.** **Parents help most by listening, not comparing, and praising effort.** **Get help if a student feels hopeless, stops eating or sleeping, withdraws, or talks about not wanting to live. Call Tele-MANAS at 14416, or 112 in an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "Signs of Exam Stress"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Body",
+            "Headaches, stomach ache, nausea, tight chest, tiredness, loss of appetite or overeating"
+          ],
+          [
+            "Thoughts",
+            "Mind going blank, \"I will fail\", comparing with others, trouble concentrating"
+          ],
+          [
+            "Feelings",
+            "Irritability, tearfulness, worry, feeling overwhelmed"
+          ],
+          [
+            "Behaviour",
+            "Poor sleep, avoiding study, staying up all night, snapping at family, withdrawing from friends"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "For Students: What Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Make a realistic timetable** with small daily goals, and include rest",
+          "**Study in blocks** of 25 to 50 minutes, with short breaks to stretch, drink water or breathe",
+          "**Sleep properly.** Teenagers usually need around 8 to 10 hours. All-night study often hurts memory and mood",
+          "**Eat regular meals** and drink enough water. Limit energy drinks and too much tea or coffee",
+          "**Move every day:** a 20-30 minute walk, cycling or a sport clears the mind",
+          "**Practise with past papers** under timed conditions, so the real exam feels familiar",
+          "**Use slow breathing** when you feel panic: breathe in for 4 counts, out for 6, a few times",
+          "**Talk to a friend, teacher, parent or counsellor** about worries instead of keeping them inside"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Night Before and Exam Day"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Night before:** do light revision only, pack your things, and sleep on time",
+          "**Morning:** eat breakfast, drink water, reach early, and avoid last-minute discussions that raise panic",
+          "**In the exam:** read the paper calmly, plan your time, start with questions you know, and breathe slowly if your mind blanks",
+          "**After the exam:** do not over-analyse answers. Rest and prepare for the next paper"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "For Parents: How to Support"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ask and listen** (\"How are you feeling about it?\") without lecturing",
+          "**Do not compare** with siblings, cousins or neighbours' children",
+          "**Praise effort,** not only marks",
+          "**Avoid threats and heavy pressure** such as \"you must become a doctor or engineer\"",
+          "**Keep home calm:** regular meals, fixed sleep time, and short breaks together",
+          "**Watch for warning signs** (below) and take them seriously"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"More hours of study always means better marks.\"",
+            "Tired, sleepless study is less effective. Rest and sleep help memory"
+          ],
+          [
+            "\"Exam stress is just laziness or drama.\"",
+            "It is real, and it can cause physical symptoms and low mood"
+          ],
+          [
+            "\"Coffee or energy drinks help you study longer.\"",
+            "They can disturb sleep and increase anxiety. Water, food and sleep work better"
+          ],
+          [
+            "\"All stress is bad.\"",
+            "A little stress can motivate. Help is needed when it becomes overwhelming"
+          ],
+          [
+            "\"One exam decides a whole life.\"",
+            "There are many paths. Marks matter, but a student's health and worth matter more"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs: Get Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Talking about not wanting to live,** being a burden, or hurting themselves",
+          "**Hopelessness,** or a sudden calm after days of distress",
+          "**Not eating or sleeping for days,** or constant crying",
+          "**Withdrawing from family and friends,** or giving away belongings",
+          "**Panic attacks,** or physical symptoms that keep coming back"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Normal nerves, some poor sleep before the exam, that ease with routine and breaks",
+            "Follow the steps above and talk it through"
+          ],
+          [
+            "🟡 Consult",
+            "Stress that lasts weeks, affects sleep, eating or study, causes panic or stomach and headache problems, or the student seems low most days",
+            "See a doctor or counsellor. Counselling and treatment of anxiety or low mood help"
+          ],
+          [
+            "🔴 Urgent",
+            "Thoughts of self-harm or ending life, talk of not wanting to live, or hopelessness",
+            "Reach out now: Tele-MANAS 14416 or Vandrevala Foundation 1860-2662-345, or 112 in an emergency. Stay with the student and do not leave them alone"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** can help a student or parent decide whether it is ordinary exam stress or something that needs more support, and a doctor can refer to a counsellor or psychiatrist. (See our guides on anxiety, panic attacks, stress and burnout, sleep, and the teenage health guide.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (national health services and child and adolescent mental health organisations on exam stress, sleep and anxiety). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Exam stress affecting sleep or mood? Consult a doctor online. In crisis, call Tele-MANAS 14416."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Board exams, entrance exams aur class tests India mein lakhon students aur unke parents par dabaav laate hain. Thodi ghabrahat normal hai aur dhyaan lagane mein madad bhi karti hai. Lekin jab tanaav haavi ho jaye, to neend udna, pet dard, panic aur dimaag khaali hona ho sakta hai. Yeh guide students ko exam stress sambhalne mein, parents ko saath dene mein madad karta hai, aur batata hai ki kin warning signs par madad leni chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Exam ki thodi ghabrahat normal hai. Sabse zyada madad karta hai tay routine, poori neend, samay par khaana, chhote study blocks ke beech break, aur kisi se baat karna.** **Parents sabse zyada madad karte hain sunkar, tulna na karke aur koshish ki tareef karke.** **Agar student nirash ho, khaana-sona chhod de, sabse door ho jaye, ya jeene ki ichha na hone ki baat kare, to madad lein. Tele-MANAS 14416 par call karein, ya emergency mein 112.**"
+      },
+      {
+        "type": "heading",
+        "text": "Exam Stress Ke Sanket"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Udaharan"
+        ],
+        "rows": [
+          [
+            "Sharir",
+            "Sir dard, pet dard, ji michlana, seene mein kasaav, thakan, bhookh na lagna ya zyada khaana"
+          ],
+          [
+            "Vichaar",
+            "Dimaag khaali hona, \"main fail ho jaunga\", doosron se tulna, dhyaan lagane mein dikkat"
+          ],
+          [
+            "Bhaavnayein",
+            "Chidchidapan, rona, chinta, sab kuch bhaari lagna"
+          ],
+          [
+            "Vyavhaar",
+            "Kharab neend, padhai se bachna, raat bhar jaagna, ghar waalon par chidchidana, doston se door hona"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Students Ke Liye: Kya Madad Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vyavharik timetable banayein** jisme chhote roz ke lakshya aur aaram ho",
+          "**25 se 50 minute ke blocks mein padhein,** beech mein chhote break lekar stretch karein, paani piyein ya saans lein",
+          "**Poori neend lein.** Teenagers ko aam taur par lagbhag 8 se 10 ghante chahiye. Raat bhar padhne se aksar yaaddasht aur mood bigadte hain",
+          "**Samay par khaayein** aur paani piyein. Energy drinks aur zyada chai-coffee kam karein",
+          "**Roz chalein-phirein:** 20-30 minute paidal chalna, cycle chalana ya khel dimaag saaf karta hai",
+          "**Pichhle saalon ke papers ka abhyaas** samay lagakar karein, taaki asli exam jaana-pehchana lage",
+          "**Panic mein dheemi saans lein:** 4 ginti tak andar, 6 tak bahar, kuch baar",
+          "**Dost, teacher, parent ya counsellor se baat karein,** chinta andar na rakhein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Exam Se Pehli Raat Aur Exam Ka Din"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pehli raat:** sirf halka revision karein, saamaan rakh lein, aur samay par sona",
+          "**Subah:** nashta karein, paani piyein, jaldi pahunchein, aur aakhri pal ki charcha se bachein jo panic badhaati hai",
+          "**Exam mein:** paper shaanti se padhein, samay baantein, jo aata hai wahan se shuru karein, aur dimaag khaali ho to dheemi saans lein",
+          "**Exam ke baad:** jawab zyada na khangaalein. Aaram karein aur agle paper ki taiyari karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Parents Ke Liye: Kaise Saath Dein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Poochhein aur sunein** (\"Tum kaisa mehsoos kar rahe ho?\"), bhaashan diye bina",
+          "**Tulna na karein** bhai-behen, cousins ya padosi ke bachchon se",
+          "**Koshish ki tareef karein,** sirf marks ki nahi",
+          "**Dhamki aur bhaari dabaav se bachein,** jaise \"tumhe doctor ya engineer banna hi hai\"",
+          "**Ghar ka maahaul shaant rakhein:** samay par khaana, tay neend ka samay, aur saath mein chhote break",
+          "**Neeche diye warning signs par dhyaan dein** aur unhe gambhirta se lein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Zyada ghante padhne ka matlab hamesha behtar marks.\"",
+            "Thake, bina neend ke padhna kam asardaar hai. Aaram aur neend yaaddasht mein madad karte hain"
+          ],
+          [
+            "\"Exam stress bas aalas ya drama hai.\"",
+            "Yeh asli hai, aur sharirik lakshan aur low mood laa sakta hai"
+          ],
+          [
+            "\"Coffee ya energy drink se zyada der padh sakte hain.\"",
+            "Yeh neend bigaad sakte aur ghabrahat badha sakte hain. Paani, khaana aur neend behtar kaam karte hain"
+          ],
+          [
+            "\"Har tanaav bura hota hai.\"",
+            "Thoda tanaav prerit kar sakta hai. Madad tab chahiye jab wo bhaari ho jaye"
+          ],
+          [
+            "\"Ek exam poori zindagi tay karta hai.\"",
+            "Kai raaste hote hain. Marks zaroori hain, lekin student ki sehat aur keemat zyada zaroori hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs: Madad Lein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Jeene ki ichha na hone,** bojh hone ya khud ko chot pahunchane ki baat karna",
+          "**Nirasha,** ya kai din ke dukh ke baad achanak shaanti",
+          "**Kai din tak na khaana-sona,** ya lagataar rona",
+          "**Parivaar aur doston se door hona,** ya saamaan baant dena",
+          "**Panic attacks,** ya sharirik lakshan jo baar-baar aayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Normal ghabrahat, exam se pehle kuch kharab neend, jo routine aur break se kam ho jaye",
+            "Upar ke kadam apnayein aur baat karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Hafton chalne wala tanaav jo neend, khaane ya padhai par asar kare, panic ya pet-sir dard ki dikkat laaye, ya student zyadatar din low lage",
+            "Doctor ya counsellor se milein. Counselling aur ghabrahat ya low mood ka ilaaj madad karta hai"
+          ],
+          [
+            "🔴 Turant",
+            "Khud ko nuksaan ya jaan dene ke vichaar, jeene ki ichha na hone ki baat, ya nirasha",
+            "Abhi madad lein: Tele-MANAS 14416 ya Vandrevala Foundation 1860-2662-345, ya emergency mein 112. Student ke saath rahein aur use akela na chhodein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ek private **online consultation** student ya parent ko tay karne mein madad kar sakti hai ki yeh aam exam stress hai ya aur madad chahiye, aur doctor counsellor ya psychiatrist ke paas bhej sakte hain. (Hamare anxiety, panic attacks, stress aur burnout, neend, aur teenage health guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (exam stress, neend aur anxiety par national health services aur bal aur kishor mental health sansthayein) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Exam stress neend ya mood bigaad raha hai? Doctor se online consult karein. Crisis mein Tele-MANAS 14416 par call karein."
+      }
+    ]
+  },
+  {
+    "slug": "suicidal-thoughts-warning-signs-what-to-say-how-to-help-someone-helplines-india-guide",
+    "title": "Thoughts of Suicide: Warning Signs, What to Say, How to Help Someone and Helplines in India",
+    "description": "If you or someone you know is thinking of ending their life: warning signs, what to say and not say, how to help safely, helplines in India and when to call emergency services.",
+    "specialization": "Psychiatrist",
+    "publishedDate": "2026-12-12",
+    "readTime": "7 min",
+    "image": "🤝",
+    "content": [
+      {
+        "type": "intro",
+        "text": "If you are reading this because you are having thoughts of ending your life, or you are worried about someone else, please read slowly. **You are not alone, and these feelings can change with support.** Many people who have had these thoughts are glad later that they reached out. This guide explains warning signs, what to say, how to help someone safely, and where to get help in India. It does not describe methods, on purpose."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ If you need help right now",
+        "text": "**Call Tele-MANAS at 14416 (free, 24 hours), or Vandrevala Foundation at 1860-2662-345. If someone is in immediate danger, call 112 or 108, or go to the nearest hospital.** **Tell one person you trust, and stay with someone. Move away from anything you might use to hurt yourself.**"
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs in Someone Else"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Talking about wanting to die,** being a burden, or having no reason to live",
+          "**Hopelessness,** feeling trapped, or extreme guilt or shame",
+          "**Pulling away** from family, friends and things they enjoyed",
+          "**Giving away belongings,** saying goodbye, or sudden unusual calm after a long period of distress",
+          "**Big changes** in sleep, eating, or in drinking or drug use",
+          "**Reckless behaviour,** or recent loss, failure, debt, abuse or a breakup"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What To Say, And What Not To Say"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Helpful",
+          "Not helpful"
+        ],
+        "rows": [
+          [
+            "\"I am worried about you. I am here and I want to listen.\"",
+            "\"Think about your family.\" or \"You have so much to live for.\""
+          ],
+          [
+            "Ask directly and calmly: \"Are you thinking of ending your life?\"",
+            "Changing the subject or acting shocked or angry"
+          ],
+          [
+            "Listen without judging, and let them talk",
+            "Arguing, lecturing, or saying \"it is silly\" or \"others have it worse\""
+          ],
+          [
+            "\"You are not alone. We will find help together.\"",
+            "Promising to keep it a secret. Safety comes first"
+          ],
+          [
+            "Stay with them, or make sure someone else does",
+            "Leaving them alone when you are worried they may act"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Help Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Take it seriously.** Every talk about suicide needs a response.",
+          "**Ask directly,** with care. Asking does not put the idea in someone's head. Many people feel relief at being asked.",
+          "**Listen** more than you speak, and let them know they matter to you.",
+          "**Do not leave them alone** if you think they are in danger. Stay, or arrange for a trusted person to stay.",
+          "**Reduce access to things they might use to hurt themselves,** and ask a family member to help. You do not need to ask for details.",
+          "**Get professional help:** call Tele-MANAS 14416, take them to a doctor or psychiatrist, or go to the nearest hospital. In immediate danger call 112 or 108.",
+          "**Follow up** in the next days. Keep checking in, and help them keep their appointment."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Are the One Having These Thoughts"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tell someone today:** a friend, a family member, a teacher, a doctor, or a helpline",
+          "**Call Tele-MANAS 14416** or Vandrevala Foundation 1860-2662-345. Talking to a trained person helps",
+          "**Do not be alone** while the feelings are strong. Go where other people are",
+          "**Keep away from things you might use to hurt yourself,** and ask someone to hold them for now",
+          "**Remember:** the strongest feelings often pass, even when it does not feel that way. Treatment for depression, anxiety and other conditions works"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Talking about suicide gives people the idea.\"",
+            "Asking and talking openly does not increase the risk. It often brings relief and opens the way to help"
+          ],
+          [
+            "\"People who talk about it will not do it.\"",
+            "Most people who attempt have shown some warning signs. Always take talk of suicide seriously"
+          ],
+          [
+            "\"Only weak or mentally ill people think of it.\"",
+            "Anyone in great pain can have these thoughts. Many causes are treatable, such as depression, anxiety, or the effects of a crisis"
+          ],
+          [
+            "\"Nothing can help.\"",
+            "Support, counselling and treatment help many people recover. Crises can pass"
+          ],
+          [
+            "\"If someone is determined, you cannot stop them.\"",
+            "Reaching out, staying with them and getting help can save a life"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟡 Consult",
+            "Low mood, hopelessness, or \"I wish I was not here\" thoughts without any plan",
+            "Talk to a doctor or counsellor soon, and tell a trusted person. Call Tele-MANAS 14416 any time"
+          ],
+          [
+            "🔴 Urgent",
+            "Thoughts of ending your life, a plan, or someone you know in danger",
+            "Call 112 or 108 now, or go to the nearest hospital. Call Tele-MANAS 14416 or Vandrevala Foundation 1860-2662-345. Do not leave them alone"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** can be a first step towards help, but in an emergency do not wait for an appointment. Call a helpline or emergency services. (See our guides on depression, anxiety, grief, PTSD, and when to get help for mental health.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health and suicide-prevention guidance (national health services, WHO and Indian government mental health helpline information). It does not replace professional help or emergency care."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "You deserve support right now",
+        "text": "Call Tele-MANAS 14416 now. If someone is in danger, call 112 or 108."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Agar aap yeh isliye padh rahe hain kyunki aapko jaan dene ke vichaar aa rahe hain, ya aap kisi aur ke liye chintit hain, to kripya dheere-dheere padhein. **Aap akele nahi hain, aur madad se yeh ehsaas badal sakte hain.** Jinhe aise vichaar aaye hain, unme se kai baad mein khush hote hain ki unhone madad maangi. Yeh guide warning signs, kya kahein, kisi ki surakshit tareeke se madad kaise karein, aur India mein madad kahan milegi, yeh batata hai. Ismein jaanbujhkar koi tareeke nahi bataye gaye hain."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Agar aapko abhi madad chahiye",
+        "text": "**Tele-MANAS 14416 par call karein (free, 24 ghante), ya Vandrevala Foundation 1860-2662-345 par. Agar kisi ko turant khatra hai, to 112 ya 108 par call karein, ya najdeeki aspataal jayein.** **Kisi ek bharosemand ko batayein, aur kisi ke saath rahein. Un cheezon se door ho jaayein jinse aap khud ko chot pahunchaa sakte hain.**"
+      },
+      {
+        "type": "heading",
+        "text": "Kisi Aur Mein Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Marne ki ichha,** bojh hone, ya jeene ki koi wajah na hone ki baat karna",
+          "**Nirasha,** funse hone ka ehsaas, ya bahut zyada glaani ya sharm",
+          "**Parivaar, doston aur pasandida cheezon se door hona**",
+          "**Saamaan baant dena,** alvida kehna, ya lambe dukh ke baad achanak asaamaanya shaanti",
+          "**Neend, khaane ya sharaab aur nashe mein bade badlav**",
+          "**Jokhim bhara vyavhaar,** ya haal hi mein koi nuksaan, asafalta, karz, dushvyavhaar ya breakup"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Kahein Aur Kya Na Kahein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Madadgaar",
+          "Madadgaar nahi"
+        ],
+        "rows": [
+          [
+            "\"Mujhe tumhari chinta hai. Main yahan hoon aur sunna chahta hoon.\"",
+            "\"Apne parivaar ke baare mein socho.\" ya \"Tumhare paas jeene ke liye bahut kuch hai.\""
+          ],
+          [
+            "Seedhe aur shaanti se poochhein: \"Kya tum jaan dene ke baare mein soch rahe ho?\"",
+            "Baat badal dena ya hairaan ya gusse mein aa jaana"
+          ],
+          [
+            "Bina nyay kiye sunein, aur unhe bolne dein",
+            "Behes karna, bhaashan dena, ya \"yeh bevakoofi hai\" ya \"doosron ka haal bura hai\" kehna"
+          ],
+          [
+            "\"Tum akele nahi ho. Hum saath mein madad dhoondhenge.\"",
+            "Raaz rakhne ka vaada karna. Surakshaa sabse pehle"
+          ],
+          [
+            "Unke saath rahein, ya pakka karein ki koi aur rahe",
+            "Khatra lage to unhe akela chhod dena"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Surakshit Tareeke Se Madad Kaise Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ise gambhirta se lein.** Aatmahatya ki har baat ka jawab dena zaroori hai.",
+          "**Seedhe, dhyaan se poochhein.** Poochhne se kisi ke dimaag mein vichaar nahi aata. Kai log poochhe jaane par halka mehsoos karte hain.",
+          "**Bolne se zyada sunein,** aur unhe bataiye ki wo aapke liye zaroori hain.",
+          "**Khatra lage to akela na chhodein.** Khud rahein, ya kisi bharosemand ko rukne ke liye kahein.",
+          "**Un cheezon tak pahunch kam karein jinse wo khud ko chot pahunchaa sakte hain,** aur parivaar ke kisi sadasya se madad lein. Vivran poochhne ki zaroorat nahi.",
+          "**Peshevar madad lein:** Tele-MANAS 14416 par call karein, doctor ya psychiatrist ke paas le jaayein, ya najdeeki aspataal jayein. Turant khatre mein 112 ya 108.",
+          "**Agle dino mein follow up karein.** Haal poochhte rahein aur unki appointment mein madad karein."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Aapko Hi Aise Vichaar Aa Rahe Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aaj hi kisi ko batayein:** dost, parivaar ka sadasya, teacher, doctor, ya helpline",
+          "**Tele-MANAS 14416** ya Vandrevala Foundation 1860-2662-345 par call karein. Prashikshit vyakti se baat karna madad karta hai",
+          "**Jab ehsaas tez ho to akele na rahein.** Wahan jayein jahan aur log hon",
+          "**Un cheezon se door rahein jinse aap khud ko chot pahunchaa sakte hain,** aur kisi se unhe filhaal apne paas rakhne ko kahein",
+          "**Yaad rakhein:** sabse tez ehsaas aksar guzar jaate hain, bhale hi aisa na lage. Depression, ghabrahat aur doosri conditions ka ilaaj kaam karta hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Aatmahatya ki baat karne se logon ko vichaar milta hai.\"",
+            "Khulkar poochhne aur baat karne se khatra nahi badhta. Isse aksar raahat milti hai aur madad ka raasta khulta hai"
+          ],
+          [
+            "\"Jo baat karte hain wo karte nahi.\"",
+            "Koshish karne wale zyadatar logon ne kuch warning signs dikhaye hote hain. Aatmahatya ki baat ko hamesha gambhirta se lein"
+          ],
+          [
+            "\"Sirf kamzor ya mansik rogi aisa sochte hain.\"",
+            "Bahut dard mein kisi ko bhi aise vichaar aa sakte hain. Kai kaaran ilaaj yogya hain, jaise depression, ghabrahat, ya crisis ka asar"
+          ],
+          [
+            "\"Kuch madad nahi kar sakta.\"",
+            "Support, counselling aur ilaaj se kai log theek hote hain. Crisis guzar sakta hai"
+          ],
+          [
+            "\"Jo thaan le, use roka nahi ja sakta.\"",
+            "Pahunchna, saath rehna aur madad dilana jaan bacha sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟡 Consultation lein",
+            "Low mood, nirasha, ya \"kaash main na hota\" jaise vichaar bina kisi yojana ke",
+            "Jaldi doctor ya counsellor se baat karein, aur kisi bharosemand ko batayein. Kabhi bhi Tele-MANAS 14416 par call karein"
+          ],
+          [
+            "🔴 Turant",
+            "Jaan dene ke vichaar, koi yojana, ya jaan-pehchaan wale kisi vyakti ko khatra",
+            "Abhi 112 ya 108 par call karein, ya najdeeki aspataal jayein. Tele-MANAS 14416 ya Vandrevala Foundation 1860-2662-345 par call karein. Unhe akela na chhodein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ek private **online consultation** madad ki taraf pehla kadam ho sakti hai, lekin emergency mein appointment ka intezaar na karein. Helpline ya emergency services ko call karein. (Hamare depression, anxiety, grief, PTSD aur mental health mein madad kab lein, ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health aur aatmahatya rokne ki guidance (national health services, WHO aur Indian sarkar ki mental health helpline jaankari) par aadhaarit general jaankari hai. Yeh peshevar madad ya emergency care ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Aap abhi support ke haqdaar hain",
+        "text": "Abhi Tele-MANAS 14416 par call karein. Agar kisi ko khatra hai, to 112 ya 108 par call karein."
+      }
+    ]
   }
 ];

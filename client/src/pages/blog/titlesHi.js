@@ -524,4 +524,12 @@ export const titlesHi = {
   "fenugreek-methi-seeds-benefits-blood-sugar-side-effects-pregnancy-breastfeeding-guide": "Methi Dana (Fenugreek Seeds): Blood Sugar Ke Fayde, Side Effects, Garbhavastha Aur Stanpan Mein Suraksha",
   "cold-drinks-soda-cola-diet-soda-health-risks-sugar-teeth-healthier-alternatives-guide": "Cold Drinks, Soda Aur Diet Soda: Cheeni, Daant, Wajan Aur Diabetes Ke Khatre, Aur Behtar Vikalp",
   "hair-dye-safety-ppd-allergy-black-henna-patch-test-pregnancy-safer-options-guide": "Hair Dye Ki Suraksha: PPD Allergy, Black Henna, Patch Test, Garbhavastha Aur Behtar Vikalp",
+  "palpitations-lie-down-or-sit-what-to-do-myths-warning-signs-when-to-call-help-guide": "Palpitations Mein Lete Ya Baithein? Kya Karein, Myths Aur Kab Madad Bulayein",
+  "choking-myths-water-head-back-back-thumping-what-to-do-food-stuck-throat-guide": "Gale Mein Paani Ya Khaana Atakna: Aam Myths Aur Asal Mein Kya Madad Karta Hai",
+  "fish-and-milk-together-myth-white-patches-leucoderma-vitiligo-food-safety-facts-guide": "Machhli Aur Doodh Saath Khane Se Kya Safed Daag Hote Hain? Myth, Sach Aur Food Safety",
+  "mood-swings-causes-normal-vs-worrying-what-helps-when-to-see-doctor-guide": "Mood Swings: Kaaran, Kab Normal Hain, Kya Madad Karta Hai Aur Doctor Se Kab Milein",
+  "perimenopause-signs-in-40s-irregular-periods-mood-hot-flashes-sleep-when-to-see-doctor-guide": "Perimenopause: 40 Ke Dashak Ke Sanket, Irregular Periods, Mood Badlav Aur Doctor Se Kab Milein",
+  "loneliness-feeling-alone-effects-on-health-what-helps-when-to-seek-help-guide": "Akelapan (Loneliness): Kyun Dukhta Hai, Sehat Par Asar, Kya Madad Karta Hai Aur Madad Kab Maangein",
+  "exam-stress-students-board-exam-anxiety-sleep-study-habits-parents-when-to-get-help-guide": "Students Mein Exam Stress: Sanket, Padhai Aur Neend Ki Aadatein, Parents Kaise Madad Karein Aur Madad Kab Lein",
+  "suicidal-thoughts-warning-signs-what-to-say-how-to-help-someone-helplines-india-guide": "Jaan Dene Ke Vichaar: Warning Signs, Kya Kahein, Kisi Ki Madad Kaise Karein Aur India Mein Helplines",
 };

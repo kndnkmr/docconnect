@@ -514,4 +514,20 @@ export const INTERNAL_LINKS = {
   'hair dye': 'hair-dye-safety-ppd-allergy-black-henna-patch-test-pregnancy-safer-options-guide',
   'ppd allergy': 'hair-dye-safety-ppd-allergy-black-henna-patch-test-pregnancy-safer-options-guide',
   'black henna': 'hair-dye-safety-ppd-allergy-black-henna-patch-test-pregnancy-safer-options-guide',
+  // Myth articles
+  'fish and milk': 'fish-and-milk-together-myth-white-patches-leucoderma-vitiligo-food-safety-facts-guide',
+  'milk after fish': 'fish-and-milk-together-myth-white-patches-leucoderma-vitiligo-food-safety-facts-guide',
+  'machhli aur doodh': 'fish-and-milk-together-myth-white-patches-leucoderma-vitiligo-food-safety-facts-guide',
+  'palpitations lie down': 'palpitations-lie-down-or-sit-what-to-do-myths-warning-signs-when-to-call-help-guide',
+  'choking myths': 'choking-myths-water-head-back-back-thumping-what-to-do-food-stuck-throat-guide',
+  // Mental-health and hormone gap articles
+  'mood swings': 'mood-swings-causes-normal-vs-worrying-what-helps-when-to-see-doctor-guide',
+  'mood swing': 'mood-swings-causes-normal-vs-worrying-what-helps-when-to-see-doctor-guide',
+  'perimenopause': 'perimenopause-signs-in-40s-irregular-periods-mood-hot-flashes-sleep-when-to-see-doctor-guide',
+  'loneliness': 'loneliness-feeling-alone-effects-on-health-what-helps-when-to-seek-help-guide',
+  'feeling lonely': 'loneliness-feeling-alone-effects-on-health-what-helps-when-to-seek-help-guide',
+  'exam stress': 'exam-stress-students-board-exam-anxiety-sleep-study-habits-parents-when-to-get-help-guide',
+  'board exam stress': 'exam-stress-students-board-exam-anxiety-sleep-study-habits-parents-when-to-get-help-guide',
+  'suicidal thoughts': 'suicidal-thoughts-warning-signs-what-to-say-how-to-help-someone-helplines-india-guide',
+  'suicide': 'suicidal-thoughts-warning-signs-what-to-say-how-to-help-someone-helplines-india-guide',
 };
