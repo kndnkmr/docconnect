@@ -1,14 +1,21 @@
 # ============================================
 # Uptime check — is promedicoz.in up?
 # ============================================
-# Every ~10 minutes GitHub checks the website and the server (incl. the
-# database). If a check still fails after 3 tries (~1 min apart), this run
-# FAILS and GitHub emails the repo owner ("Run failed: Uptime check").
-# No accounts or keys needed. Covers "whole site down", which the server
-# can't report about itself (server-side alerts: server/utils/healthWatch.js).
+# GitHub checks the website and the server (incl. the database). If a check
+# still fails after 3 tries (~1 min apart), this run FAILS and GitHub emails
+# the repo owner ("Run failed: Uptime check"). No accounts or keys needed.
+# Covers "whole site down", which the server can't report about itself
+# (server-side alerts: server/utils/healthWatch.js).
 #
-# Note: GitHub may start scheduled runs a few minutes late at busy times.
-# To pause: GitHub → Actions → Uptime check → ⋯ → Disable workflow.
+# IMPORTANT, measured 2026-12-09: the schedule says every 10 minutes, but
+# GitHub delays scheduled jobs on quiet repositories. Over 6 weeks it really
+# ran about 3 times a day (typical gap ~7 hours, longest 26 hours). So treat
+# this as a SAFETY NET, not as fast alerting. For alerts within minutes, add a
+# free outside monitor (UptimeRobot or similar, 5-minute checks) on:
+#   https://www.promedicoz.in/                  (expect HTTP 200)
+#   https://docconnect-sg.onrender.com/api/health  (keyword: Connected)
+# and set the Render health-check path to /api/health.
+# To pause this one: GitHub → Actions → Uptime check → ⋯ → Disable workflow.
 
 name: Uptime check
 
