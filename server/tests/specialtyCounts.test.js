@@ -26,9 +26,10 @@ test('synonyms and spellings count towards the specialty (like the list)', () =>
   assert.strictEqual(c['General Physician'], 4);
   assert.strictEqual(c.Neurologist, 2);
   assert.strictEqual(c.Microbiologist, 1);
-  // "Pediatrician" is a contains-match, so "Paediatrician" isn't counted —
-  // exactly what the doctor list would show for ?specialization=Pediatrician.
-  assert.strictEqual(c.Pediatrician, 1);
+  // British and American spellings are one synonym group, so "Paediatrician"
+  // counts for "Pediatrician" here AND in the doctor list (both use the same
+  // groups in utils/specializationSynonyms.js).
+  assert.strictEqual(c.Pediatrician, 2);
 });
 
 test('a specialty only matches at the start of a word (Urologist ≠ Neurologist)', () => {

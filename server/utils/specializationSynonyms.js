@@ -41,6 +41,30 @@ const SYNONYM_GROUPS = [
   // one against the other. This is a LAB specialty, kept separate from clinical
   // GP care on purpose (a microbiologist is not a substitute general physician).
   ['Microbiologist', 'Microbiology'],
+  // The same pattern for the other specialties: doctors write the person
+  // ("Ophthalmologist") or the field ("Ophthalmology"), or a British/American
+  // spelling, and a plain substring search would not link one to the other.
+  // (Found when "Ophthalmology" doctors did not appear on the Ophthalmologist
+  // page.) Only whole specialty words are listed. Short abbreviations such as
+  // "ENT" are deliberately left out because they sit inside other words
+  // ("dENTist").
+  ['Ophthalmologist', 'Ophthalmology'],
+  ['Anesthesiologist', 'Anaesthesiologist', 'Anesthesiology', 'Anaesthesiology'],
+  ['Cardiologist', 'Cardiology'],
+  ['Dermatologist', 'Dermatology'],
+  ['Neurologist', 'Neurology'],
+  ['Psychiatrist', 'Psychiatry'],
+  ['Urologist', 'Urology'],
+  ['Nephrologist', 'Nephrology'],
+  ['Endocrinologist', 'Endocrinology'],
+  ['Gastroenterologist', 'Gastroenterology'],
+  ['Pulmonologist', 'Pulmonology'],
+  ['Rheumatologist', 'Rheumatology'],
+  ['Oncologist', 'Oncology'],
+  ['Pediatrician', 'Paediatrician', 'Pediatrics', 'Paediatrics'],
+  ['Orthopedic', 'Orthopaedic'],
+  ['Dentist', 'Dentistry', 'Dental Surgeon'],
+  ['Dietitian', 'Dietician'],
 ];
 
 // Given a searched specialization term, return the list of equivalent terms

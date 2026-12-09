@@ -94,11 +94,11 @@ test('seed: adds only what is not already recorded', async () => {
 test('undo: removes the last entry and rewinds "posted today" to the last real post', async () => {
   let set = null;
   ChannelPost.findById = () => ({ lean: async () => ({ posts: [
-    { key: 'tip:1', kind: 'tip', day: '2026-12-09' }, { key: 'tip:2', kind: 'tip', day: DAY },
+    { key: 'tip:1', kind: 'tip', day: '2026-01-15' }, { key: 'tip:2', kind: 'tip', day: DAY },
   ], lastPostedDay: DAY }) });
   ChannelPost.findOneAndUpdate = (f, u) => { set = u.$set; return { lean: async () => ({ posts: u.$set.posts, lastPostedDay: u.$set.lastPostedDay }) }; };
   const r = await cp.undo();
   assert.equal(set.posts.length, 1);
-  assert.equal(set.lastPostedDay, '2026-12-09');
+  assert.equal(set.lastPostedDay, '2026-01-15');
   assert.equal(r.postedToday, false);
 });

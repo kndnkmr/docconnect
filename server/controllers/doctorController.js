@@ -15,6 +15,7 @@ const Appointment = require('../models/Appointment');
 const Review = require('../models/Review');
 const { safeContainsRegex, nameRegex, specialtyRegex, getPagination } = require('../utils/queryHelpers');
 const { getSpecializationSynonyms } = require('../utils/specializationSynonyms');
+const { mergeCities } = require('../utils/cityTidy');
 const { countBySpecialty } = require('../utils/specialtyCounts');
 const { formatIndianPhone } = require('../utils/formatPhone');
 const { uploadFile } = require('../utils/uploadFile');
@@ -392,16 +393,15 @@ const getDoctorCities = async (req, res) => {
 
     const rows = await User.aggregate([
       { $match: match },
-      // Group case-insensitively (so "Delhi" and "delhi" count as one), but
-      // keep an actual original spelling to display.
-      { $group: { _id: { $toLower: '$city' }, city: { $first: '$city' }, count: { $sum: 1 } } },
+      // Group case-insensitively and ignoring stray spaces (so "Delhi", "delhi"
+      // and "Delhi " count as one), keeping an actual original spelling.
+      // Remaining variants ("New delhi", "locality ,City") are merged below.
+      { $group: { _id: { $toLower: { $trim: { input: '$city' } } }, city: { $first: { $trim: { input: '$city' } } }, count: { $sum: 1 } } },
       { $sort: { count: -1, _id: 1 } },
       { $limit: 100 }
     ]);
 
-    const cities = rows
-      .map((r) => ({ city: (r.city || '').trim(), count: r.count }))
-      .filter((r) => r.city.length > 0);
+    const cities = mergeCities(rows.map((r) => ({ city: (r.city || '').trim(), count: r.count })));
 
     res.json({ cities });
   } catch (error) {
