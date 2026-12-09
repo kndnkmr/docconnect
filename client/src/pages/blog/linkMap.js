@@ -539,4 +539,11 @@ export const INTERNAL_LINKS = {
   'bone density test': 'osteoporosis-bone-density-dexa-test-calcium-vitamin-d-men-young-adults-treatment-guide',
   'varicose veins treatment': 'varicose-veins-treatment-compression-stockings-sclerotherapy-laser-surgery-complications-prevention-guide',
   'compression stockings': 'varicose-veins-treatment-compression-stockings-sclerotherapy-laser-surgery-complications-prevention-guide',
+  // Emotional eating, trying to conceive, toilet training
+  'emotional eating': 'emotional-stress-eating-why-we-eat-when-stressed-hunger-vs-craving-how-to-stop-guide',
+  'stress eating': 'emotional-stress-eating-why-we-eat-when-stressed-hunger-vs-craving-how-to-stop-guide',
+  'trying to conceive': 'trying-to-conceive-how-long-to-wait-when-to-see-doctor-fertility-tests-both-partners-guide',
+  'fertility tests': 'trying-to-conceive-how-long-to-wait-when-to-see-doctor-fertility-tests-both-partners-guide',
+  'toilet training': 'toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide',
+  'potty training': 'toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide',
 };

@@ -89595,5 +89595,1242 @@ export const articles = [
         "text": "Pairon ki dardnaak ya ubhri nasein? Sahi ilaaj ke liye doctor se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "emotional-stress-eating-why-we-eat-when-stressed-hunger-vs-craving-how-to-stop-guide",
+    "title": "Emotional Eating: Why You Eat When Stressed, Bored or Sad, and How to Stop",
+    "description": "Eating when you are not hungry? Emotional vs physical hunger, common triggers, what actually helps, myths, and when emotional eating needs a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-14",
+    "readTime": "7 min",
+    "image": "🍫",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A hard day at work, an argument at home, a boring evening, and suddenly you are eating biscuits, namkeen or sweets, even though you are not really hungry. This is **emotional eating**: using food to handle feelings. It is very common, and it is not a lack of willpower. This guide explains why it happens, how to tell it from real hunger, what actually helps, and when it may be something more that needs support."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Emotional hunger comes suddenly, wants a specific comfort food, and is not satisfied when your stomach is full. Physical hunger builds slowly and any food will do.** **Helpful steps: pause for 10 minutes, eat regular meals with protein and fibre, sleep enough, and have other ways to handle stress (a walk, a call, slow breathing).** **Crash diets and \"banned\" foods usually make it worse.** **See a doctor if you eat large amounts quickly, feel out of control or ashamed, or hide your eating.**"
+      },
+      {
+        "type": "heading",
+        "text": "Emotional Hunger vs Physical Hunger"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Physical hunger",
+          "Emotional hunger"
+        ],
+        "rows": [
+          [
+            "How it starts",
+            "Slowly, a few hours after a meal",
+            "Suddenly, often after a feeling or a trigger"
+          ],
+          [
+            "What you want",
+            "Almost any food will do",
+            "A specific food, often sweet, salty or fried"
+          ],
+          [
+            "Where you feel it",
+            "In the stomach: rumbling, emptiness",
+            "In the mind: a craving, a \"need\" for comfort"
+          ],
+          [
+            "When you stop",
+            "When you are comfortably full",
+            "You may keep eating past full"
+          ],
+          [
+            "After eating",
+            "You feel satisfied",
+            "You may feel guilty or ashamed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Triggers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stress and worry,** such as work pressure, exams, money or family problems",
+          "**Boredom** or an empty evening, especially with a phone or TV",
+          "**Loneliness, sadness or anger**",
+          "**Tiredness and poor sleep,** which raise hunger and cravings",
+          "**Skipping meals or strict dieting,** which leads to strong hunger and rebound eating later",
+          "**Habit and surroundings:** snacks within reach, eating in front of a screen, festival and party food",
+          "**Hormone changes,** such as the days before a period"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pause before you eat.** Wait 10 minutes and ask: \"Am I hungry in my stomach, or is this a feeling?\" The urge often passes",
+          "**Eat regular meals and snacks** that include protein and fibre (dal, curd, eggs, paneer, sprouts, vegetables, fruit). Long gaps make cravings stronger",
+          "**Sit down and eat without a screen,** so you notice when you are full",
+          "**Do not ban foods.** Allow a small portion of what you like. Strict rules often lead to overeating later",
+          "**Keep trigger foods out of sight** and keep fruit, nuts or roasted chana easy to reach",
+          "**Name the feeling:** \"I am stressed\" or \"I am lonely\". Write it down in one line",
+          "**Try another response first:** a short walk, a glass of water, a call to a friend, a few slow breaths, or a hobby",
+          "**Protect your sleep,** because tired people crave more sugar and fat",
+          "**Be kind to yourself.** Guilt tends to fuel the next episode"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"It is just a lack of willpower.\"",
+            "It is a common way of coping with feelings. Understanding the trigger works better than force"
+          ],
+          [
+            "\"If I cut out sweets completely, the problem will go.\"",
+            "Strict bans often increase cravings and bingeing. A balanced, regular pattern works better"
+          ],
+          [
+            "\"Only women eat emotionally.\"",
+            "Men and teenagers do it too, though they may not talk about it"
+          ],
+          [
+            "\"Eating less all day will keep me in control.\"",
+            "Skipping meals makes evening overeating more likely"
+          ],
+          [
+            "\"Everyone who eats when stressed has an eating disorder.\"",
+            "Most emotional eating is not an eating disorder. It becomes a concern when it is frequent, out of control and distressing"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eating a large amount quickly** with a feeling of losing control",
+          "**Eating in secret,** or feeling intense guilt, shame or disgust afterwards",
+          "**Making yourself vomit,** using laxatives, or fasting to make up for eating",
+          "**Weight, mood or health being affected,** such as constant low mood, anxiety or poor sleep",
+          "**Thoughts of harming yourself.** Call Tele-MANAS 14416 or 112 right away"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Occasional comfort eating after a bad day that you can manage",
+            "Use the steps above and keep regular meals and sleep"
+          ],
+          [
+            "🟡 Consult",
+            "Frequent emotional eating, rapid weight change, bingeing, hiding food, or strong guilt, low mood or anxiety",
+            "See a doctor, psychologist or dietitian. Talking therapy and nutrition guidance help"
+          ],
+          [
+            "🔴 Urgent",
+            "Vomiting, laxative use, extreme fasting, fainting, or thoughts of harming yourself",
+            "Get medical help the same day. Tele-MANAS 14416, or 112 in an emergency"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** can be a comfortable first step if you feel embarrassed. A doctor can listen, check your health, and refer you to a counsellor or dietitian. (See our guides on stress and burnout, eating disorders, healthy weight loss, and sleep.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (patient information on emotional eating, stress and binge eating from national health services and mental health organisations). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Eating out of control or feeling guilty after meals? Consult a doctor online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Kaam ka mushkil din, ghar mein behes, boring shaam, aur achanak aap biscuit, namkeen ya mithai kha rahe hain, jabki asal mein bhookh nahi hai. Yeh **emotional eating** hai: bhaavnaon ko sambhalne ke liye khaane ka sahara. Yeh bahut aam hai aur willpower ki kami nahi hai. Yeh guide batata hai ki aisa kyun hota hai, ise asli bhookh se kaise alag karein, kya sach mein madad karta hai, aur kab yeh kuch aur ho sakta hai jisme madad chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Emotional bhookh achanak aati hai, kisi khaas aaram dene wale khaane ki ichha hoti hai, aur pet bharne par bhi santusht nahi hoti. Sharirik bhookh dheere badhti hai aur koi bhi khaana chalta hai.** **Madadgaar kadam: 10 minute ruk jaayein, protein aur fibre ke saath samay par khaayein, poori neend lein, aur tanaav sambhalne ke doosre tareeke rakhein (sair, call, dheemi saans).** **Crash diet aur \"mana\" khaane aksar halat bigaadte hain.** **Agar aap tezi se zyada khaate hain, kaabu se bahar ya sharminda mehsoos karte hain, ya chhup kar khaate hain, to doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Emotional Bhookh Vs Sharirik Bhookh"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Sharirik bhookh",
+          "Emotional bhookh"
+        ],
+        "rows": [
+          [
+            "Kaise shuru hoti hai",
+            "Dheere, khaane ke kuch ghante baad",
+            "Achanak, aksar kisi bhaavna ya trigger ke baad"
+          ],
+          [
+            "Kya khaane ka mann",
+            "Lagbhag koi bhi khaana chalta hai",
+            "Koi khaas cheez, aksar meethi, namkeen ya tali hui"
+          ],
+          [
+            "Kahan mehsoos hoti hai",
+            "Pet mein: gurgurahat, khaalipan",
+            "Dimaag mein: craving, aaram ki \"zaroorat\""
+          ],
+          [
+            "Kab rukte hain",
+            "Jab aaram se pet bhar jaye",
+            "Pet bharne ke baad bhi khaate rehte hain"
+          ],
+          [
+            "Khaane ke baad",
+            "Santusht lagta hai",
+            "Glaani ya sharm mehsoos ho sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Triggers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tanaav aur chinta,** jaise kaam ka dabaav, exam, paise ya parivaar ki pareshaaniyan",
+          "**Bore hona** ya khaali shaam, khaaskar phone ya TV ke saath",
+          "**Akelapan, udaasi ya gussa**",
+          "**Thakan aur kharab neend,** jisse bhookh aur craving badhti hai",
+          "**Khaana chhodna ya sakht dieting,** jisse tez bhookh aur baad mein zyada khaana hota hai",
+          "**Aadat aur maahaul:** haath ke paas snacks, screen ke saamne khaana, tyohaar aur party ka khaana",
+          "**Hormone badlav,** jaise period se pehle ke din"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Madad Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Khaane se pehle ruk jaayein.** 10 minute rukein aur poochhein: \"Kya pet mein bhookh hai, ya yeh koi bhaavna hai?\" Ichha aksar guzar jaati hai",
+          "**Samay par khaana aur snacks lein** jisme protein aur fibre ho (dal, dahi, ande, paneer, ankurit anaaj, sabziyan, phal). Lambe gap se craving badhti hai",
+          "**Baithkar, bina screen ke khaayein,** taaki pata chale ki pet kab bhara",
+          "**Khaane par pabandi na lagayein.** Pasand ki cheez thodi matra mein lein. Sakht niyam aksar baad mein zyada khaane laate hain",
+          "**Trigger wale khaane nazar se door rakhein** aur phal, mewe ya bhune chane haath ke paas rakhein",
+          "**Bhaavna ko naam dein:** \"Main tanaav mein hoon\" ya \"Main akela hoon\". Ek line mein likh lein",
+          "**Pehle doosra jawab aazmayein:** chhoti sair, ek glass paani, kisi dost ko call, kuch dheemi saans, ya koi hobby",
+          "**Neend ka dhyaan rakhein,** kyunki thake log zyada meetha aur chikna chahte hain",
+          "**Apne prati naram rahein.** Glaani agle episode ko hawa deti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yeh bas willpower ki kami hai.\"",
+            "Yeh bhaavnaon se nipatne ka aam tareeka hai. Trigger samajhna zor lagane se behtar kaam karta hai"
+          ],
+          [
+            "\"Meetha poori tarah chhod dun to dikkat chali jayegi.\"",
+            "Sakht pabandi aksar craving aur zyada khaana badhati hai. Santulit, niyamit tareeka behtar hai"
+          ],
+          [
+            "\"Sirf auraton ko emotional eating hoti hai.\"",
+            "Purush aur teenagers bhi aisa karte hain, bhale hi baat na karein"
+          ],
+          [
+            "\"Din bhar kam khaane se kaabu rahega.\"",
+            "Khaana chhodne se shaam ko zyada khaane ki sambhavna badhti hai"
+          ],
+          [
+            "\"Jo tanaav mein khaata hai use eating disorder hai.\"",
+            "Zyadatar emotional eating eating disorder nahi hoti. Chinta tab hoti hai jab yeh baar-baar ho, kaabu se bahar ho aur pareshaan kare"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kaabu kho dene ke ehsaas ke saath tezi se bahut khaana**",
+          "**Chhup kar khaana,** ya baad mein bahut glaani, sharm ya ghin",
+          "**Khud se ulti karna,** julab (laxatives) lena, ya khaane ki bharpaai ke liye upvaas karna",
+          "**Wajan, mood ya sehat par asar,** jaise lagataar low mood, ghabrahat ya kharab neend",
+          "**Khud ko nuksaan ke vichaar.** Turant Tele-MANAS 14416 ya 112 par call karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Kharab din ke baad kabhi-kabhi aaram dene wala khaana jo aap sambhal lein",
+            "Upar ke kadam apnayein aur samay par khaana aur neend rakhein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Baar-baar emotional eating, achanak wajan badlav, bahut khaana, khaana chhupana, ya tez glaani, low mood ya ghabrahat",
+            "Doctor, psychologist ya dietitian se milein. Talk therapy aur poshan salah madad karte hain"
+          ],
+          [
+            "🔴 Turant",
+            "Ulti, julab ka istemal, behad upvaas, behoshi, ya khud ko nuksaan ke vichaar",
+            "Usi din medical madad lein. Tele-MANAS 14416, ya emergency mein 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar sharm aaye to ek private **online consultation** aaramdayak pehla kadam ho sakti hai. Doctor sun sakte hain, sehat dekh sakte hain, aur counsellor ya dietitian ke paas bhej sakte hain. (Hamare stress aur burnout, eating disorders, healthy weight loss, aur neend ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (emotional eating, tanaav aur binge eating par national health services aur mental health sansthayein ki patient jaankari) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Khaana kaabu se bahar ya khaane ke baad glaani? Doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "trying-to-conceive-how-long-to-wait-when-to-see-doctor-fertility-tests-both-partners-guide",
+    "title": "Trying to Conceive: How Long to Wait, When to See a Doctor and Basic Fertility Tests for Both Partners",
+    "description": "Trying for a baby? How long conception normally takes, how to time sex, basic fertility tests for both partners, healthy steps, myths and when not to wait.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-14",
+    "readTime": "8 min",
+    "image": "👶",
+    "content": [
+      {
+        "type": "intro",
+        "text": "You have been trying for a baby for some months and nothing has happened. Family members ask, friends give advice, and you start to worry. The first question is usually, \"how long should we wait, and when should we see a doctor?\" This guide explains how long conception normally takes, how to time sex, which basic tests are done for both partners, and when you should not wait. For treatment options, see our guide on IVF and IUI."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Most healthy couples conceive within a year of regular, unprotected sex.** **See a doctor after 12 months of trying if the woman is under 35, and after 6 months if she is 35 or older.** **Do not wait that long if periods are very irregular or absent, there is a known problem (such as PCOS, endometriosis, blocked tubes, fibroids, a past pelvic infection or surgery), the woman is over 40, there is a history of miscarriages, or the man has had testicular, hernia or genital problems.** **Both partners should be checked. A semen test is simple and should be done early.**"
+      },
+      {
+        "type": "heading",
+        "text": "How Long Does It Normally Take?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Time trying",
+          "Roughly what to expect"
+        ],
+        "rows": [
+          [
+            "Within 3 months",
+            "A good share of couples conceive"
+          ],
+          [
+            "Within 6 months",
+            "More than half conceive"
+          ],
+          [
+            "Within 12 months",
+            "Most couples (about 8 or 9 in 10) conceive"
+          ],
+          [
+            "Beyond 12 months",
+            "Worth a check, as a cause may be found and treated"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These are general figures. Chances fall with age, especially for women after 35, so waiting too long can cost valuable time."
+      },
+      {
+        "type": "heading",
+        "text": "Timing Sex Well"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**The fertile window** is about 5 days before ovulation and the day of ovulation. Ovulation usually happens around 14 days before the next period",
+          "**Have sex every 1 to 2 days** in this window. Sex every 2 to 3 days through the whole cycle also works and is less stressful",
+          "**Track your cycle:** a calendar, ovulation test strips, or changes in cervical mucus (clear and stretchy near ovulation). Our ovulation calculator can help",
+          "**No special position is needed.** Lying with the legs raised afterwards has no proven benefit",
+          "**Do not let it become a chore.** Stress and a tight schedule can strain the relationship"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Where Can the Problem Be?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "In the woman",
+            "Irregular or no ovulation (such as PCOS or thyroid problems), blocked tubes, endometriosis, fibroids, age"
+          ],
+          [
+            "In the man",
+            "Low sperm count, poor sperm movement or shape, blockage, past infections, varicocele (swollen veins in the scrotum), hormone problems"
+          ],
+          [
+            "In both",
+            "Sometimes more than one factor is present"
+          ],
+          [
+            "No cause found",
+            "In some couples tests are normal. This is called unexplained infertility and many still conceive with help"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Problems can be in the woman, the man, both, or unexplained. This is why both partners should be assessed, and why it is not only a \"woman's problem\"."
+      },
+      {
+        "type": "heading",
+        "text": "Basic Tests"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "For",
+          "Common tests"
+        ],
+        "rows": [
+          [
+            "The woman",
+            "Cycle history and ovulation check, thyroid and prolactin blood tests, sometimes AMH (an ovarian reserve test), a pelvic ultrasound, and a test to check that the tubes are open (HSG), if advised"
+          ],
+          [
+            "The man",
+            "A semen analysis. It is done after 2 to 5 days without sex, and repeated if abnormal. A doctor may also examine and advise hormone tests"
+          ],
+          [
+            "Both",
+            "Review of health, medicines, habits and any past infections or surgery"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What You Can Do Now"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Start folic acid** at least a month before conception, as your doctor advises (commonly 400 micrograms a day)",
+          "**Aim for a healthy weight.** Being very underweight or overweight can affect ovulation and sperm",
+          "**Stop smoking and tobacco,** and cut down alcohol, for both partners",
+          "**Limit caffeine** (a couple of cups of tea or coffee a day at most)",
+          "**Check old conditions:** diabetes, thyroid and blood pressure should be well controlled. Ask your doctor whether any medicine needs to change",
+          "**Check vaccines** such as rubella and chickenpox, if you have not had them",
+          "**Do not rely on unproven remedies,** supplements or \"fertility\" powders. Some are unsafe, and they can delay proper care",
+          "**Look after your mind.** The wait is stressful, and counselling helps many couples"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Infertility is a woman's problem.\"",
+            "In many couples the cause is in the man, or in both. Both partners need to be checked"
+          ],
+          [
+            "\"Age does not matter if you feel healthy.\"",
+            "Fertility falls with age, especially for women after 35, and for men more slowly"
+          ],
+          [
+            "\"Lying with your legs up after sex helps.\"",
+            "There is no proof. It will not harm, but it does not increase the chance"
+          ],
+          [
+            "\"Irregular periods mean you can never conceive.\"",
+            "Many women with irregular periods conceive, often with simple treatment"
+          ],
+          [
+            "\"Birth control pills damage fertility.\"",
+            "They do not cause lasting infertility. Fertility usually returns once they are stopped"
+          ],
+          [
+            "\"IVF is the only answer.\"",
+            "Many couples need only simple treatment, such as ovulation tablets or IUI. The right option depends on the cause"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Severe or one-sided lower tummy pain,** especially with a missed period or bleeding (possible ectopic pregnancy)",
+          "**Very heavy bleeding,** or periods that are very painful or missing for months",
+          "**Fever with pelvic pain or unusual discharge**",
+          "**A painful, swollen or heavy scrotum** in the man"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Trying for less than 12 months (or 6 months if 35 or older), regular periods, no known problem",
+            "Time sex well, follow the healthy steps above, and start folic acid"
+          ],
+          [
+            "🟡 Consult",
+            "No pregnancy after 12 months (6 months if 35 or older), irregular or absent periods, painful periods, past pelvic infection or surgery, previous miscarriages, a man with testicular or genital problems",
+            "See a gynaecologist or fertility specialist. Both partners should be tested"
+          ],
+          [
+            "🔴 Emergency",
+            "Severe one-sided pain with a missed period or bleeding, fainting, or very heavy bleeding",
+            "Go to hospital or call 108 or 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** can help you plan the right tests, and it is often easier for couples to talk openly from home. (See our guides on ovulation and fertile days, PCOS, IVF and IUI, miscarriage, and semen and male health.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (national health services and reproductive medicine societies on how long conception takes, when to seek help, and basic fertility tests). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Trying for a baby for a while? Consult a doctor online about the right tests for both of you."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aap kuch mahino se baby ke liye koshish kar rahe hain aur kuch nahi hua. Ghar waale poochte hain, dost salah dete hain, aur aap chinta karne lagte hain. Pehla sawaal aksar hota hai, \"kitna intezaar karein aur doctor ko kab dikhayein?\" Yeh guide batata hai ki garbh theherne mein aam taur par kitna samay lagta hai, sambandh ka samay kaise tay karein, dono partners ke liye kaun si basic jaanch hoti hai, aur kab intezaar nahi karna chahiye. Ilaaj ke vikalp ke liye hamara IVF aur IUI ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zyadatar swasth couples ek saal ke andar niyamit, bina suraksha ke sambandh se garbhwati ho jaate hain.** **Agar mahila 35 se kam umar ki hai to 12 mahine ki koshish ke baad, aur 35 ya zyada ki hai to 6 mahine ke baad doctor se milein.** **Itna intezaar na karein agar periods bahut irregular ya band hain, koi jaana-pehchana dikkat hai (jaise PCOS, endometriosis, band tubes, fibroids, pehle pelvic infection ya surgery), mahila 40 se upar hai, miscarriage ka itihaas hai, ya purush ko testicular, hernia ya gupt ang ki dikkat rahi hai.** **Dono partners ki jaanch honi chahiye. Semen test aasaan hai aur jaldi karwana chahiye.**"
+      },
+      {
+        "type": "heading",
+        "text": "Aam Taur Par Kitna Samay Lagta Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Koshish ka samay",
+          "Lagbhag kya ummeed rakhein"
+        ],
+        "rows": [
+          [
+            "3 mahine ke andar",
+            "Kai couples garbhwati ho jaate hain"
+          ],
+          [
+            "6 mahine ke andar",
+            "Aadhe se zyada garbhwati ho jaate hain"
+          ],
+          [
+            "12 mahine ke andar",
+            "Zyadatar couples (lagbhag 10 mein se 8 ya 9) garbhwati ho jaate hain"
+          ],
+          [
+            "12 mahine ke baad",
+            "Jaanch karwana faydemand hai, kyunki kaaran milkar ilaaj ho sakta hai"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Yeh aam aankde hain. Umar ke saath sambhavna ghatti hai, khaaskar 35 ke baad auraton mein, isliye bahut intezaar karne se keemti samay nikal sakta hai."
+      },
+      {
+        "type": "heading",
+        "text": "Sambandh Ka Sahi Samay"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fertile window** ovulation se lagbhag 5 din pehle aur ovulation wale din tak hoti hai. Ovulation aam taur par agle period se lagbhag 14 din pehle hota hai",
+          "**Is window mein har 1 se 2 din mein sambandh** banayein. Poore cycle mein har 2 se 3 din mein banana bhi kaam karta hai aur kam tanaav wala hai",
+          "**Cycle track karein:** calendar, ovulation test strips, ya cervical mucus mein badlav (ovulation ke paas saaf aur khinchne wala). Hamara ovulation calculator madad kar sakta hai",
+          "**Koi khaas position zaroori nahi.** Baad mein pair upar karke lete rehne ka koi saabit faayda nahi",
+          "**Ise kaam na banne dein.** Tanaav aur kasi hui schedule rishte par dabaav daal sakti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Dikkat Kahan Ho Sakti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kaaran",
+          "Udaharan"
+        ],
+        "rows": [
+          [
+            "Mahila mein",
+            "Irregular ya ovulation na hona (jaise PCOS ya thyroid ki dikkat), band tubes, endometriosis, fibroids, umar"
+          ],
+          [
+            "Purush mein",
+            "Kam sperm count, sperm ki kamzor gati ya aakaar, rukaawat, pehle ke infection, varicocele (scrotum ki nason ki sujan), hormone ki dikkat"
+          ],
+          [
+            "Dono mein",
+            "Kabhi ek se zyada kaaran hote hain"
+          ],
+          [
+            "Koi kaaran nahi mila",
+            "Kuch couples mein jaanch normal aati hai. Ise unexplained infertility kehte hain aur kai madad se garbhwati ho jaate hain"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Dikkat mahila mein, purush mein, dono mein, ya samajh na aane wali ho sakti hai. Isliye dono partners ki jaanch honi chahiye, aur yeh sirf \"aurat ki dikkat\" nahi hai."
+      },
+      {
+        "type": "heading",
+        "text": "Basic Jaanch"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Kiske liye",
+          "Aam jaanch"
+        ],
+        "rows": [
+          [
+            "Mahila",
+            "Cycle ka itihaas aur ovulation ki jaanch, thyroid aur prolactin blood tests, kabhi AMH (ovarian reserve test), pelvic ultrasound, aur agar kahein to tubes khuli hain ya nahi dekhne wala test (HSG)"
+          ],
+          [
+            "Purush",
+            "Semen analysis. Yeh 2 se 5 din bina sambandh ke baad hota hai, aur asaamaanya ho to dohraya jaata hai. Doctor jaanch aur hormone tests bhi bata sakte hain"
+          ],
+          [
+            "Dono",
+            "Sehat, dawaiyon, aadaton aur pehle ke infection ya surgery ka review"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Abhi Kya Kar Sakte Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Folic acid shuru karein** garbh theherne se kam se kam ek mahina pehle, doctor ki salah se (aam taur par 400 microgram roz)",
+          "**Swasth wajan rakhein.** Bahut kam ya zyada wajan ovulation aur sperm par asar daal sakta hai",
+          "**Smoking aur tambaakoo band karein,** aur sharaab kam karein, dono partners",
+          "**Caffeine kam rakhein** (zyada se zyada din mein do kap chai ya coffee)",
+          "**Purani bimariyan dekhein:** diabetes, thyroid aur BP kaabu mein hone chahiye. Doctor se poochhein ki koi dawai badalni hai ya nahi",
+          "**Vaccines dekhein** jaise rubella aur chickenpox, agar nahi lagi hon",
+          "**Bina saboot ke nuskhon, supplements ya \"fertility\" churn par bharosa na karein.** Kuch surakshit nahi hote, aur sahi ilaaj mein der kar sakte hain",
+          "**Apne mann ka dhyaan rakhein.** Intezaar tanaav wala hai, aur counselling kai couples ki madad karti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Bachcha na hona aurat ki dikkat hai.\"",
+            "Kai couples mein kaaran purush mein ya dono mein hota hai. Dono ki jaanch zaroori hai"
+          ],
+          [
+            "\"Swasth lagta hai to umar se fark nahi padta.\"",
+            "Umar ke saath fertility ghatti hai, khaaskar 35 ke baad auraton mein, aur purushon mein dheere"
+          ],
+          [
+            "\"Sambandh ke baad pair upar karke lete rehne se madad milti hai.\"",
+            "Iska saboot nahi hai. Nuksaan nahi karta, lekin sambhavna nahi badhata"
+          ],
+          [
+            "\"Irregular periods ka matlab kabhi garbh nahi theherta.\"",
+            "Irregular periods wali kai auratein garbhwati hoti hain, aksar saadharan ilaaj se"
+          ],
+          [
+            "\"Birth control pills fertility bigaadti hain.\"",
+            "Yeh lambe samay ka bandhapan nahi laati. Band karne par aam taur par fertility wapas aa jaati hai"
+          ],
+          [
+            "\"IVF hi ekmatra raasta hai.\"",
+            "Kai couples ko sirf saadharan ilaaj chahiye, jaise ovulation ki goliyan ya IUI. Sahi vikalp kaaran par nirbhar karta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pet ke neeche tez ya ek taraf ka dard,** khaaskar ruke hue period ya bleeding ke saath (ectopic pregnancy ho sakti hai)",
+          "**Bahut zyada bleeding,** ya bahut dardnaak ya kai mahine band periods",
+          "**Pelvic dard ya asaamaanya discharge ke saath bukhaar**",
+          "**Purush mein scrotum mein dard, sujan ya bhaaripan**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "12 mahine se kam ki koshish (ya 35 ya zyada hone par 6 mahine), niyamit periods, koi jaana-pehchana dikkat nahi",
+            "Sambandh ka samay sahi rakhein, upar ke swasth kadam apnayein, aur folic acid shuru karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "12 mahine baad bhi garbh nahi (35 ya zyada par 6 mahine), irregular ya band periods, dardnaak periods, pehle pelvic infection ya surgery, pehle miscarriage, ya purush ko testicular ya gupt ang ki dikkat",
+            "Gynaecologist ya fertility specialist se milein. Dono partners ki jaanch ho"
+          ],
+          [
+            "🔴 Emergency",
+            "Ruke hue period ya bleeding ke saath tez ek taraf ka dard, behoshi, ya bahut zyada bleeding",
+            "Aspataal jayein ya 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ek private **online consultation** sahi jaanch ki yojana banane mein madad kar sakti hai, aur couples ke liye ghar se khulkar baat karna aksar aasaan hota hai. (Hamare ovulation aur fertile days, PCOS, IVF aur IUI, miscarriage, aur semen aur purush sehat ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (garbh theherne mein lagne wale samay, madad kab lein, aur basic fertility jaanch par national health services aur reproductive medicine societies) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Kuch samay se baby ki koshish kar rahe hain? Dono ke liye sahi jaanch ke baare mein doctor se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide",
+    "title": "Toilet Training: When to Start, Readiness Signs, Step-by-Step Plan, Accidents and Night-Time Dryness",
+    "description": "When to start toilet training, signs your child is ready, a simple step-by-step plan, handling accidents and night-time wetting, constipation, and when to see a doctor.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-12-14",
+    "readTime": "7 min",
+    "image": "🚽",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Every parent wonders, \"when should my child give up nappies?\" Relatives may say to start at one year, and nursery admission may add pressure. The truth is that toilet training goes best when the child is **ready**, not when the calendar says so. This guide explains the readiness signs, a simple step-by-step plan, how to handle accidents and night-time wetting, and when to ask a doctor. For night-time wetting in older children, see our guide on bedwetting."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Most children are ready between about 18 months and 3 years. Look for signs of readiness before you start.** **Use a calm, praise-based routine, expect accidents, and never punish.** **Daytime control usually comes first, and night-time dryness can take until age 5 to 7 or later.** **See a doctor for pain or blood with stool or urine, constant dribbling, repeated urine infections, severe constipation, or no bladder or bowel control by age 4 to 5.**"
+      },
+      {
+        "type": "heading",
+        "text": "Signs Your Child Is Ready"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stays dry for about 2 hours** or more, or wakes dry from a nap",
+          "**Shows interest** in the toilet or in other people using it",
+          "**Tells you** before, during or after a wee or poo, or hides or goes quiet when passing stool",
+          "**Dislikes a wet or dirty nappy** and wants it changed",
+          "**Can follow simple instructions** and can walk to the toilet and sit",
+          "**Can pull clothes up and down,** at least with a little help",
+          "**Is not in a time of big change,** such as a new baby, a house move or starting nursery"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Simple Step-by-Step Plan"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Choose a calm time** with a few days at home and no major changes.",
+          "**Get the right equipment:** a child-sized potty or a toilet seat reducer with a footstool, so the child's feet are supported.",
+          "**Let your child get used to it** by sitting on the potty fully dressed, reading a book or playing, with no pressure.",
+          "**Build a routine:** sit on the potty for a few minutes after meals, after waking, and before bath and bed.",
+          "**Dress in easy clothes** such as loose pants or a skirt. Avoid belts, tight jeans and complicated buttons.",
+          "**Praise effort,** not just results. Small rewards like a sticker can help, but food rewards are best avoided.",
+          "**Stay calm about accidents.** Clean up without scolding, and say \"next time, tell me\".",
+          "**Teach hand washing** every time, with soap and water."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Day and Night"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What is typical"
+        ],
+        "rows": [
+          [
+            "Daytime control",
+            "Often learned within a few days to a few months of starting when the child is ready. Most children are dry by day by about age 3 to 4"
+          ],
+          [
+            "Night-time dryness",
+            "Comes later, as the body matures. Many children stay dry at night only by age 5 to 7, and some later. Night wetting is not a failure of training"
+          ],
+          [
+            "Pull-ups at night",
+            "Reasonable until the child is regularly dry at night. Use normal underwear by day"
+          ],
+          [
+            "Accidents",
+            "Normal, especially when the child is busy, tired, ill or stressed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Problems and What Helps"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Refuses to sit",
+            "Stop for a week or two and try again later. Pressure makes it worse"
+          ],
+          [
+            "Holds the poo, or is afraid of it",
+            "Make stools soft with fibre, fruit, water and a daily routine. Painful stools lead to withholding. See a doctor if it continues"
+          ],
+          [
+            "Goes back to accidents after being trained",
+            "Common with a new baby, illness or a move. Stay calm and go back a step. Check for constipation or a urine infection if it continues"
+          ],
+          [
+            "Afraid of the flush or toilet",
+            "Flush after the child leaves. Let them practise with a potty first"
+          ],
+          [
+            "Wees but will not poo on the potty",
+            "Common. Allow poo in a nappy for a while, and move the nappy to the bathroom gradually"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Start at 1 year or the child will be late.\"",
+            "Starting before the child is ready usually takes longer. Control comes with maturity, not early practice"
+          ],
+          [
+            "\"Scolding or punishing speeds it up.\"",
+            "It causes fear and can lead to withholding and constipation"
+          ],
+          [
+            "\"Boys and girls train at the same age.\"",
+            "Girls are often a little earlier than boys on average, but every child is different"
+          ],
+          [
+            "\"If the child is not trained by nursery age, something is wrong.\"",
+            "Many children are not fully trained at 3. Check with a doctor only if there are warning signs"
+          ],
+          [
+            "\"Night wetting at 5 means the training failed.\"",
+            "Night dryness is a separate skill that follows bladder maturity"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pain, crying or fear with passing stool or urine,** or blood in the stool",
+          "**Hard stools, very large stools, or stools only every few days** with tummy pain",
+          "**Constant dribbling,** or a child who always seems wet",
+          "**Repeated urine infections,** or fever with burning urine",
+          "**No bladder or bowel control by age 4 to 5,** or loss of control after being fully trained for a long time"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Child shows readiness, has accidents, is slow to get dry at night",
+            "Stay patient, keep a routine, and avoid pressure"
+          ],
+          [
+            "🟡 Consult",
+            "Constipation or withholding, regular daytime wetting after age 4 to 5, loss of training after being dry for months, or pain on passing urine or stool",
+            "See a paediatrician. Constipation or an infection often needs treatment"
+          ],
+          [
+            "🔴 Emergency",
+            "Fever with burning urine and a very unwell child, or blood in urine or stool with severe pain",
+            "Go to hospital or call 108 or 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a paediatrician can help if toilet training is stuck, your child is constipated, or you are not sure whether something is wrong. (See our guides on bedwetting in children, constipation in children, and toddler tantrums.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "This is general information based on trusted public health guidance (national health services and paediatric societies on toilet training readiness, constipation and night-time wetting). It does not replace a doctor's assessment."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Toilet training not going well, or constipation? Consult a paediatrician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Har parent sochta hai, \"mera bachcha nappy kab chhodega?\" Rishtedaar kehte hain ki ek saal mein shuru karo, aur nursery admission bhi dabaav badha sakta hai. Sach yeh hai ki toilet training tab sabse achhi hoti hai jab bachcha **taiyaar** ho, calendar ke hisaab se nahi. Yeh guide taiyari ke sanket, saral step-by-step yojana, accidents aur raat ki geelepan ko kaise sambhalein, aur doctor se kab poochhein, batata hai. Badi umar ke bachchon mein raat ke geelepan ke liye hamara bedwetting ka guide dekhein."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zyadatar bachche lagbhag 18 mahine se 3 saal ke beech taiyaar hote hain. Shuru karne se pehle taiyari ke sanket dekhein.** **Shaant, tareef par aadhaarit routine rakhein, accidents ki ummeed rakhein, aur kabhi saza na dein.** **Din mein control pehle aata hai, aur raat mein sookha rehna 5 se 7 saal ya baad tak lag sakta hai.** **Stool ya peshab ke saath dard ya khoon, lagataar boondein tapakna, baar-baar urine infection, gambhir kabz, ya 4 se 5 saal tak peshab ya stool par control na hone par doctor se milein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Bachcha Taiyaar Hone Ke Sanket"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Lagbhag 2 ghante ya zyada sookha rehta hai,** ya jhapki se sookha uthta hai",
+          "**Toilet mein dilchaspi dikhata hai** ya doosron ko jaate dekhta hai",
+          "**Aapko batata hai** peshab ya potty se pehle, dauraan ya baad mein, ya stool karte waqt chhup jaata ya chup ho jaata hai",
+          "**Geele ya gande nappy se pareshaan hota hai** aur badalwana chahta hai",
+          "**Saral nirdesh samajh sakta hai** aur toilet tak chal kar baith sakta hai",
+          "**Kapde upar-neeche kar sakta hai,** kam se kam thodi madad se",
+          "**Badi uthal-puthal ke samay mein nahi hai,** jaise naya bachcha, ghar badalna ya nursery shuru karna"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Saral Step-By-Step Yojana"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Shaant samay chunein,** jab kuch din ghar par hon aur koi bada badlav na ho.",
+          "**Sahi saamaan lein:** bachche ke naap ki potty ya toilet seat reducer ke saath footstool, taaki bachche ke pair tike rahein.",
+          "**Bachche ko aadat dalne dein:** poore kapdon mein potty par baithna, kitaab padhna ya khelna, bina dabaav ke.",
+          "**Routine banayein:** khaane ke baad, uthne par, aur nahane aur sone se pehle kuch minute potty par baithayein.",
+          "**Aasaan kapde pehnayein** jaise dheeli pant ya skirt. Belt, tang jeans aur jatil button se bachein.",
+          "**Koshish ki tareef karein,** sirf natije ki nahi. Sticker jaise chhote inaam madad kar sakte hain, lekin khaane ke inaam se bachein.",
+          "**Accidents par shaant rahein.** Daante bina saaf karein, aur kahein \"agli baar mujhe bata dena\".",
+          "**Haath dhona sikhayein** har baar saabun aur paani se."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Din Aur Raat"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aam taur par kya hota hai"
+        ],
+        "rows": [
+          [
+            "Din ka control",
+            "Bachcha taiyaar ho to aksar shuru karne ke kuch din se kuch mahine mein seekh jaata hai. Zyadatar bachche lagbhag 3 se 4 saal tak din mein sookhe rehte hain"
+          ],
+          [
+            "Raat ka sookhapan",
+            "Baad mein aata hai, sharir ke paripakv hone par. Kai bachche 5 se 7 saal tak, aur kuch baad mein raat mein sookhe rehte hain. Raat ka geelapan training ki vifalta nahi hai"
+          ],
+          [
+            "Raat mein pull-ups",
+            "Jab tak bachcha niyamit raat mein sookha na rahe, theek hai. Din mein aam underwear"
+          ],
+          [
+            "Accidents",
+            "Aam hain, khaaskar jab bachcha vyast, thaka, bimar ya tanaav mein ho"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aam Dikkatein Aur Kya Madad Karta Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Dikkat",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Baithne se mana karta hai",
+            "Ek-do hafte ruk jaayein aur baad mein dobara koshish karein. Dabaav se halat bigadti hai"
+          ],
+          [
+            "Potty rokta hai ya darta hai",
+            "Fibre, phal, paani aur roz ke routine se stool naram rakhein. Dardnaak stool se rokne ki aadat padti hai. Jaari rahe to doctor se milein"
+          ],
+          [
+            "Seekhne ke baad dobara accidents",
+            "Naye bachche, bimari ya ghar badalne par aam hai. Shaant rahein aur ek kadam peeche jaayein. Jaari rahe to kabz ya urine infection dekhein"
+          ],
+          [
+            "Flush ya toilet se darta hai",
+            "Bachche ke jaane ke baad flush karein. Pehle potty par abhyaas karne dein"
+          ],
+          [
+            "Peshab karta hai lekin potty par stool nahi",
+            "Aam hai. Kuch samay nappy mein stool ki ijaazat dein, aur dheere-dheere nappy bathroom mein le jaayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"1 saal mein shuru karo warna bachcha der se seekhega.\"",
+            "Taiyaari se pehle shuru karne par aksar zyada samay lagta hai. Control paripakvata se aata hai, jaldi abhyaas se nahi"
+          ],
+          [
+            "\"Daantne ya saza dene se jaldi hota hai.\"",
+            "Isse darr hota hai aur rokne aur kabz ki aadat pad sakti hai"
+          ],
+          [
+            "\"Ladke aur ladkiyan ek hi umar mein seekhte hain.\"",
+            "Aam taur par ladkiyan ladkon se thodi jaldi seekhti hain, lekin har bachcha alag hota hai"
+          ],
+          [
+            "\"Nursery ki umar tak na seekhe to kuch gadbad hai.\"",
+            "Kai bachche 3 saal mein poori tarah nahi seekhte. Sirf warning signs hon to doctor se milein"
+          ],
+          [
+            "\"5 saal mein raat ka geelapan matlab training fail.\"",
+            "Raat ka sookhapan alag kaushal hai jo bladder ke paripakv hone ke saath aata hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stool ya peshab karte waqt dard, rona ya darr,** ya stool mein khoon",
+          "**Sakht stool, bahut bade stool, ya kai din mein ek baar** pet dard ke saath",
+          "**Lagataar boondein tapakna,** ya bachcha hamesha geela rehna",
+          "**Baar-baar urine infection,** ya jalan wale peshab ke saath bukhaar",
+          "**4 se 5 saal tak peshab ya stool par control na hona,** ya lambe samay tak poori tarah seekhne ke baad control chhoot jaana"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Bachcha taiyaar dikhta hai, accidents hote hain, raat mein sookha hone mein der hai",
+            "Dhairya rakhein, routine rakhein, aur dabaav na daalein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Kabz ya rokna, 4 se 5 saal ke baad din mein niyamit geelapan, mahino sookha rehne ke baad control chhoot jaana, ya peshab ya stool mein dard",
+            "Paediatrician se milein. Kabz ya infection ko aksar ilaaj chahiye"
+          ],
+          [
+            "🔴 Emergency",
+            "Jalan wale peshab ke saath bukhaar aur bahut bimar bachcha, ya tez dard ke saath peshab ya stool mein khoon",
+            "Aspataal jayein ya 108 ya 112 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar toilet training atak gayi hai, bachcha kabz mein hai, ya pata nahi ki kuch gadbad hai, to paediatrician se chhoti **online consultation** madad kar sakti hai. (Hamare bachchon mein bedwetting, bachchon mein kabz, aur toddler tantrums ke guide dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (toilet training ki taiyari, kabz aur raat ke geelepan par national health services aur paediatric societies) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Toilet training theek nahi chal rahi, ya kabz? Paediatrician se online consult karein."
+      }
+    ]
   }
 ];

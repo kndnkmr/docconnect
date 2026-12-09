@@ -536,4 +536,7 @@ export const titlesHi = {
   "tb-treatment-in-india-how-long-free-dots-side-effects-missed-doses-drug-resistant-tb-guide": "India Mein TB Ka Ilaaj: Kitna Samay Lagta Hai, Free Ilaaj, Side Effects, Chhute Dose Aur Drug-Resistant TB",
   "osteoporosis-bone-density-dexa-test-calcium-vitamin-d-men-young-adults-treatment-guide": "Osteoporosis: Kise Bone Density (DEXA) Test Chahiye, Calcium Aur Vitamin D, Purush Aur Jawan Log, Aur Ilaaj",
   "varicose-veins-treatment-compression-stockings-sclerotherapy-laser-surgery-complications-prevention-guide": "Varicose Veins Ka Ilaaj: Compression Stockings, Sclerotherapy, Laser, Surgery, Complications Aur Bachav",
+  "emotional-stress-eating-why-we-eat-when-stressed-hunger-vs-craving-how-to-stop-guide": "Emotional Eating: Tanaav, Boredom Ya Udaasi Mein Kyun Khaate Hain Aur Ise Kaise Rokein",
+  "trying-to-conceive-how-long-to-wait-when-to-see-doctor-fertility-tests-both-partners-guide": "Baby Ki Koshish: Kitna Intezaar Karein, Doctor Se Kab Milein Aur Dono Partners Ki Basic Fertility Jaanch",
+  "toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide": "Toilet Training: Kab Shuru Karein, Taiyari Ke Sanket, Step-By-Step Yojana, Accidents Aur Raat Ka Sookhapan",
 };
