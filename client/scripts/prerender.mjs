@@ -26,7 +26,7 @@
 
 import { readFile, writeFile, mkdir, unlink } from 'node:fs/promises';
 import { existsSync, readdirSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 import { citySearchTitle, cityHeading, citySummary, cityGuide, cityFaqs, hoursSummary, nearbyCitySlugs, modesText } from "../src/utils/cityPage.js";
 import { formatDoctorName as appDoctorName } from "../src/utils/formatName.js";
@@ -1000,7 +1000,9 @@ async function attachListingBodies(routes, articles, specializationData) {
       latest.map((a) => {
         const hi = Array.isArray(a.contentHi) && a.contentHi.length
           ? ` (<a href="/blog/${escText(a.slug)}/hi">${escText(TITLES_HI[a.slug] || 'Hindi mein')}</a>)` : '';
-        return `<li><a href="/blog/${escText(a.slug)}">${escText(a.title)}</a>${hi} — ${escText(a.specialization || '')}</li>`;
+        const teT = TELUGU.get(a.slug);
+        const teLink = teT ? ` (<a href="/blog/${escText(a.slug)}/te">${escText(teT.title)}</a>)` : '';
+        return `<li><a href="/blog/${escText(a.slug)}">${escText(a.title)}</a>${hi}${teLink} — ${escText(a.specialization || '')}</li>`;
       }).join('') +
       `</ul></main>`;
   }
@@ -1149,12 +1151,26 @@ const SPECIALIZATIONS = {
   'physiotherapist': { title: 'Physiotherapist', description: 'Physiotherapists help you recover movement and reduce pain through exercise, posture correction, and therapy — for back pain, injuries, and after surgery.' },
 };
 
+// Telugu (తెలుగు) article translations, keyed by slug (src/pages/blog/telugu/<slug>.js).
+// Filled in buildRoutes; used for the /blog/:slug/te pages, the hreflang set and the /blog list.
+let TELUGU = new Map();
+async function loadTelugu() {
+  const dir = join(CLIENT_DIR, 'src', 'pages', 'blog', 'telugu');
+  const out = new Map();
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.js'))) {
+    const mod = await import(pathToFileURL(join(dir, f)).href);
+    if (mod.default && Array.isArray(mod.default.content)) out.set(f.replace(/\.js$/, ''), mod.default);
+  }
+  return out;
+}
 // ---- Build the list of routes to prerender ----
 async function buildRoutes() {
   // Blog articles — single source of truth from blogData.js (plain data module).
   const { articles } = await import('../src/pages/blog/blogData.js');
   // Hinglish titles for the Hindi article pages (plain data module).
   ({ titlesHi: TITLES_HI } = await import('../src/pages/blog/titlesHi.js'));
+  TELUGU = await loadTelugu();
   const specializationData = SPECIALIZATIONS;
 
   const routes = [];
@@ -1185,8 +1201,10 @@ async function buildRoutes() {
     const urlHi = `${url}/hi`;
     // hreflang pair: tells Google the English and Hinglish pages are
     // translations of each other, so it shows the right one per searcher.
-    const hreflang = hasHindi
-      ? [{ lang: 'en', href: url }, { lang: 'hi', href: urlHi }, { lang: 'x-default', href: url }]
+    const te = TELUGU.get(a.slug);
+    const urlTe = `${url}/te`;
+    const hreflang = hasHindi || te
+      ? [{ lang: 'en', href: url }, ...(hasHindi ? [{ lang: 'hi', href: urlHi }] : []), ...(te ? [{ lang: 'te', href: urlTe }] : []), { lang: 'x-default', href: url }]
       : null;
 
     // Hinglish sibling page (/blog/:slug/hi) — its own indexable URL with the
@@ -1238,6 +1256,48 @@ async function buildRoutes() {
       });
     }
 
+    // Telugu sibling page (/blog/:slug/te): same idea as the Hinglish page.
+    if (te) {
+      routes.push({
+        path: `/blog/${a.slug}/te`,
+        title: te.title,
+        description: te.description,
+        type: 'article',
+        ogImage: card,
+        htmlLang: 'te',
+        hreflang,
+        bodyHtml:
+          `<article lang="te"><h1>${inlineHtml(te.title)}</h1><p>${inlineHtml(te.description)}</p>\n` +
+          `${blocksToHtml(te.content)}\n` +
+          `<p><a href="/blog/${a.slug}">Read in English</a> · <a href="/blog/${a.slug}/hi">Hinglish</a> · <a href="/doctors">డాక్టర్‌ను కనుగొనండి</a></p></article>`,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            '@id': `${urlTe}#article`,
+            headline: te.title,
+            description: te.description,
+            image: card,
+            datePublished: a.publishedDate,
+            dateModified: a.publishedDate,
+            inLanguage: 'te',
+            articleSection: a.specialization,
+            author: { '@type': 'Organization', name: SITE_NAME, url: SITE },
+            publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: `${SITE}/og-image.png` } },
+            mainEntityOfPage: urlTe,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+              { '@type': 'ListItem', position: 2, name: 'Health Blog', item: `${SITE}/blog` },
+              { '@type': 'ListItem', position: 3, name: te.title, item: urlTe },
+            ],
+          },
+        ],
+      });
+    }
     routes.push({
       path: `/blog/${a.slug}`,
       title: a.title,
@@ -1333,7 +1393,7 @@ async function buildRoutes() {
   const today = new Date().toISOString().slice(0, 10);
   const pubBySlug = new Map(articles.map((a) => [a.slug, a.publishedDate]));
   for (const r of routes) {
-    const m = r.path.match(/^\/blog\/([^/]+)(\/hi)?$/);
+    const m = r.path.match(/^\/blog\/([^/]+)(\/hi|\/te)?$/);
     if (m && pubBySlug.has(m[1])) {
       const d = String(pubBySlug.get(m[1]) || '').slice(0, 10);
       r.lastmod = /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= today ? d : today;

@@ -41,6 +41,7 @@ import useSpecialtyCounts from '../../utils/useSpecialtyCounts';
 import { fallbackFor } from '../../utils/specialtyAvailability';
 import { hasArticle, loadArticleBody, readyArticle, prefetchArticle, articleFailed, whenArticleSettles } from './articleBodies';
 import { blogViewAPI } from '../../services/api';
+import { hasTelugu } from './teAvailable';
 import { INTERNAL_LINKS } from './linkMap';
 import { trackEvent } from '../../components/Analytics';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
@@ -693,6 +694,17 @@ function BlogArticle({ defaultLang = 'en' }) {
             <span aria-hidden="true">{saved ? '⭐' : '☆'}</span>
             {saved ? 'Saved' : (hiUi ? 'Baad me padhein' : 'Save')}
           </button>
+          {/* Only on articles that have a Telugu version (see teAvailable.js). */}
+          {hasTelugu(slug) && (
+            <Link
+              to={`/blog/${slug}/te`}
+              lang="te"
+              onClick={() => trackEvent('telugu_button_click', { article_slug: slug })}
+              className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}
+            >
+              <span aria-hidden="true">🌐</span>తెలుగు
+            </Link>
+          )}
         </div>
 
         {/* Jump chips: warning signs first (red), then the article's sections. */}

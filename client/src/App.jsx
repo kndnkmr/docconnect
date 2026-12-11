@@ -86,6 +86,8 @@ function PageFallback() {
   return <div className="flex-grow flex items-center justify-center py-20 text-gray-500">Loading…</div>;
 }
 const BlogArticle = lazy(() => import('./pages/blog/BlogArticle'));
+// Telugu (తెలుగు) version of an article, /blog/:slug/te. Separate chunk so English and Hindi pages stay as they are.
+const BlogArticleTe = lazy(() => import('./pages/blog/BlogArticleTe'));
 
 // Pages most visitors never open on their first visit are also loaded on
 // demand, so the first download (Home / doctor list / doctor profile /
@@ -220,6 +222,7 @@ function App() {
               searches). Same component, opened in Hindi; the in-page toggle
               still works. /blog/:slug above is unchanged. */}
           <Route path="/blog/:slug/hi" element={<BlogArticle defaultLang="hi" />} />
+          <Route path="/blog/:slug/te" element={<BlogArticleTe />} />
           {/* Pregnancy due-date calculator: English, Hindi, and the share-link
               landing (/tools/due-date-calculator/2027-03). React Router ranks the
               static "/hi" above the ":month" param, so they never clash. */}
