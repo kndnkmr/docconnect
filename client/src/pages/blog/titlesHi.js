@@ -539,4 +539,5 @@ export const titlesHi = {
   "emotional-stress-eating-why-we-eat-when-stressed-hunger-vs-craving-how-to-stop-guide": "Emotional Eating: Tanaav, Boredom Ya Udaasi Mein Kyun Khaate Hain Aur Ise Kaise Rokein",
   "trying-to-conceive-how-long-to-wait-when-to-see-doctor-fertility-tests-both-partners-guide": "Baby Ki Koshish: Kitna Intezaar Karein, Doctor Se Kab Milein Aur Dono Partners Ki Basic Fertility Jaanch",
   "toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide": "Toilet Training: Kab Shuru Karein, Taiyari Ke Sanket, Step-By-Step Yojana, Accidents Aur Raat Ka Sookhapan",
+  "copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide": "Tambe Ke Bartan Ka Paani: Kya Sach Hai, Surakshit Tareeke Se Kaise Piyein Aur Kise Nahi Peena Chahiye",
 };

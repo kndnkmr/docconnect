@@ -546,4 +546,10 @@ export const INTERNAL_LINKS = {
   'fertility tests': 'trying-to-conceive-how-long-to-wait-when-to-see-doctor-fertility-tests-both-partners-guide',
   'toilet training': 'toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide',
   'potty training': 'toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide',
+  // Copper vessel water
+  'copper vessel': 'copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide',
+  'copper water': 'copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide',
+  'tamba water': 'copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide',
+  'copper bottle': 'copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide',
+  'how much water to drink': 'how-much-water-hydration-myths',
 };

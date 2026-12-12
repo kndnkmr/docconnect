@@ -90832,5 +90832,438 @@ export const articles = [
         "text": "Toilet training theek nahi chal rahi, ya kabz? Paediatrician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide",
+    "title": "Drinking Water from Copper Vessels (Tamba Water): What Is True, How to Use It Safely and Who Should Avoid It",
+    "description": "Does tamba water help digestion, weight or thyroid? What research shows about copper vessels, how long to store water, what never to keep in copper, and who should avoid it.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-15",
+    "readTime": "7 min",
+    "image": "🏺",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many Indian homes keep a copper jug or lota (tamba) for drinking water, and family forwards claim it fixes everything from gas to thyroid and belly fat. Others warn that copper is poisonous. Both claims are exaggerated. What is actually known: **copper can help keep stored water cleaner**, **only a small amount dissolves into plain water**, and **most of the bigger health claims are unproven**. This guide explains what the research shows, how to use a copper vessel safely, and who should skip it."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Plain water kept overnight (about 8 to 16 hours) in a clean copper vessel can kill many germs, and only a small amount of copper dissolves into it, well under the safety limit.** **There is no good evidence that it helps weight loss, thyroid, cholesterol, arthritis, cancer or ageing.** **It does not make unsafe water safe: boil or filter your water first if it is not already safe.** **Never keep lemon water, juice, milk, curd or buttermilk in plain copper, and do not give babies milk or water stored in copper.** **Avoid it if you have Wilson's disease or a liver problem unless your doctor agrees.**"
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Actually Shows"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Claim",
+          "What is known"
+        ],
+        "rows": [
+          [
+            "Kills germs in stored water",
+            "Laboratory studies from India (including a 2012 study in the Journal of Health, Population and Nutrition) added diarrhoea-causing bacteria such as cholera, Shigella, E. coli and Salmonella Typhi to water. After about 16 hours in a copper pot, none could be recovered. This was a lab test with known bacteria, not a real kitchen, and viruses and chemical pollutants were not tested"
+          ],
+          [
+            "Better digestion, less gas or acidity",
+            "No good human studies. Drinking enough water helps constipation, but copper has not been shown to add anything"
+          ],
+          [
+            "Weight loss or belly fat",
+            "No evidence. Weight change comes from food, activity and sleep"
+          ],
+          [
+            "Thyroid, cholesterol, BP, sugar, arthritis",
+            "No good human trials. These conditions need tests and proper treatment. Never stop your medicines for copper water"
+          ],
+          [
+            "Cancer prevention, anti-ageing, glowing skin, immunity",
+            "Based on copper's role in the body, not on proof that extra copper from water helps. Normal food already gives most people enough copper"
+          ],
+          [
+            "Gives you copper your body needs",
+            "Copper is an essential mineral, but most people get enough from nuts, seeds, pulses and whole grains. Water from a copper pot gives only a small share of the roughly 1 mg a day an adult needs"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Copper Gets Into the Water?"
+      },
+      {
+        "type": "paragraph",
+        "text": "In the 2012 lab study, tap water kept 16 hours in a copper pot picked up about **0.18 mg of copper per litre**. The WHO guideline limit for drinking water is **2 mg per litre**, and India's drinking-water standard (IS 10500) allows up to **1.5 mg per litre** where no better source exists. So plain water in a clean copper vessel stays well under the limits."
+      },
+      {
+        "type": "paragraph",
+        "text": "The key word is **plain**. Acidic liquids, hot liquids and many days of storage pull far more copper out of the metal, and that is when copper turns from harmless to harmful."
+      },
+      {
+        "type": "heading",
+        "text": "How to Use a Copper Vessel Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check that the inside is bare copper.** Some bottles have a steel or plastic liner, or are only copper-coloured, and give no copper contact at all.",
+          "**Start with safe water.** Copper does not remove dirt, pesticides, arsenic, fluoride or other chemicals. If your tap, borewell or tanker water is not safe, boil or filter it first, then store it in copper if you wish.",
+          "**Fill with plain room-temperature water** and keep it for about 8 to 16 hours, for example overnight.",
+          "**Drink it through the day and refill daily.** Empty and rinse the vessel every day. Do not keep the same water for several days.",
+          "**Clean it properly.** Scrub with half a lemon and salt, or tamarind, then rinse well and dry. Remove any green or black layer before use.",
+          "**Stop using it** if the vessel is leaking, badly dented with cracked inner surface, or you feel stomach upset after drinking from it."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Never Put These in Plain Copper"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Lemon water, juice, sherbet, buttermilk, curd, milk, tea and fizzy drinks.** Acids dissolve much more copper, which can cause nausea, vomiting and stomach pain",
+          "**Hot water or hot food.** Heat dissolves more copper",
+          "**Water kept for days.** Refill every day",
+          "**Milk or water for babies.** Milk boiled or stored in corroded copper or brass vessels has been linked to a serious liver illness in young children in India (Indian childhood cirrhosis)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid It"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Wilson's disease** (the body cannot clear copper): avoid copper water completely",
+          "**Liver disease or abnormal liver tests:** ask your doctor first",
+          "**Babies under 1 year:** no. **Young children:** not needed, ordinary boiled or filtered water is enough",
+          "**Pregnancy:** not needed. Ask your doctor if you are unsure",
+          "**Anyone who feels sick after drinking it:** stop and see a doctor"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Tamba water melts belly fat.\"",
+            "There is no evidence for this. Steady weight loss needs food changes, activity and sleep"
+          ],
+          [
+            "\"Copper water cures thyroid.\"",
+            "Thyroid problems need a blood test (TSH) and often tablets. Copper water does not treat them"
+          ],
+          [
+            "\"The longer it stays in copper, the better.\"",
+            "After the first day little more is gained, and more copper dissolves"
+          ],
+          [
+            "\"A copper-coloured steel bottle works the same.\"",
+            "Only bare copper touching the water has the germ-killing effect"
+          ],
+          [
+            "\"With copper water I do not need to boil or filter.\"",
+            "Copper does not remove chemical pollutants, and it has not been shown to remove viruses. Make sure the water is safe first"
+          ],
+          [
+            "\"Lemon water in a copper glass is extra healthy.\"",
+            "Acid pulls out a lot of copper. Use steel or glass for anything sour"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nausea, vomiting, stomach pain or loose motions** after drinking from copper, or a strong metallic taste",
+          "**Blue-green colour in the water,** or green or black crust inside the vessel that you have not cleaned",
+          "**Yellow eyes or skin, dark urine, tremor, or new behaviour changes,** especially with a family history of liver disease or Wilson's disease",
+          "**A baby or young child who is drowsy, vomiting or yellow** after milk stored in copper or brass"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Plain water kept in a clean copper vessel, no symptoms",
+            "Use it as above and refill daily"
+          ],
+          [
+            "🟡 Consultation",
+            "Stomach upset after copper water, liver disease or Wilson's disease in the family, you are pregnant, or you want to use copper for a child",
+            "Stop copper water for now and book a consultation"
+          ],
+          [
+            "🔴 Urgent",
+            "Repeated vomiting, severe stomach pain, yellow eyes or skin, dark urine, drowsiness or confusion after an acidic drink kept in copper, or an unwell baby",
+            "Go to hospital or call 108"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What you stored in copper** (water, lemon water, milk, curd) and for how long",
+          "**Your symptoms** and when they began",
+          "**Liver problems, jaundice or Wilson's disease** in you or your family",
+          "**Medicines and supplements** you take",
+          "**Your water source** (tap, borewell, tanker, RO or filter)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help if you have stomach symptoms after copper water, a liver condition, or questions about whether your family's drinking water is safe. (See our guides on how much water to drink, safe cooking utensils, and liver function tests.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance and research (WHO drinking-water guideline for copper, Bureau of Indian Standards IS 10500, Sudha et al. laboratory studies on copper pots (2009, 2012), Merck Manual on copper toxicity). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Stomach upset after copper water, a liver condition, or worried about your family's drinking water? Consult a general physician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Bahut se gharon mein peene ke paani ke liye tambe ka lota ya jug hota hai, aur family forwards kehte hain ki isse gas se lekar thyroid aur pet ki charbi tak sab theek ho jaata hai. Kuch log yeh bhi kehte hain ki tamba zehreela hota hai. Dono baatein badha-chadha kar kahi jaati hain. Sach yeh hai: **tamba rakhe hue paani ko saaf rakhne mein madad kar sakta hai**, **saade paani mein tamba bahut kam ghulta hai**, aur **zyadatar bade health daave saabit nahi hain**. Yeh guide batata hai ki research kya kehti hai, tambe ka bartan surakshit tareeke se kaise istemaal karein, aur kise ise nahi lena chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Saaf tambe ke bartan mein raat bhar (lagbhag 8 se 16 ghante) rakha saada paani kai keetanu maar sakta hai, aur usme tamba bahut thoda ghulta hai, jo safety limit se kaafi neeche hai.** **Wajan ghatne, thyroid, cholesterol, jodon ke dard, cancer ya budhape mein faayde ke achhe saboot nahi hain.** **Yeh asurakshit paani ko surakshit nahi banata: paani pehle se surakshit na ho to pehle ubaalein ya filter karein.** **Nimbu paani, juice, doodh, dahi ya chhaachh ko saade tambe mein kabhi na rakhein, aur bachchon ko tambe mein rakha doodh ya paani na dein.** **Wilson's disease ya liver ki samasya ho to doctor ki ijaazat ke bina na lein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Research Asal Mein Kya Kehti Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Daava",
+          "Kya pata hai"
+        ],
+        "rows": [
+          [
+            "Rakhe hue paani ke keetanu maarta hai",
+            "Bharat ki lab studies (jisme 2012 ki Journal of Health, Population and Nutrition ki study bhi hai) mein paani mein cholera, Shigella, E. coli aur Salmonella Typhi jaise dast karne wale bacteria daale gaye. Tambe ke bartan mein lagbhag 16 ghante baad inme se koi bhi wapas nahi mila. Yeh lab test tha jisme jaane-pehchaane bacteria the, asli rasoi nahi, aur virus tatha chemical pradushan ki jaanch nahi hui"
+          ],
+          [
+            "Paachan behtar, gas ya acidity kam",
+            "Insaano par achhi studies nahi hain. Kaafi paani peene se kabz mein madad milti hai, lekin tambe se kuch zyada faayda saabit nahi hua"
+          ],
+          [
+            "Wajan ghatna ya pet ki charbi",
+            "Koi saboot nahi. Wajan khaane, activity aur neend se badalta hai"
+          ],
+          [
+            "Thyroid, cholesterol, BP, sugar, jodon ka dard",
+            "Insaano par achhe trials nahi hain. In samasyaon ke liye jaanch aur sahi ilaaj chahiye. Tambe ke paani ke liye apni dawai kabhi band na karein"
+          ],
+          [
+            "Cancer se bachaav, budhapa rokna, chamakti twacha, immunity",
+            "Yeh sharir mein tambe ki bhoomika par aadhaarit hain, is saboot par nahi ki paani se mila extra tamba madad karta hai. Aam khaane se zyadatar logon ko kaafi tamba mil jaata hai"
+          ],
+          [
+            "Sharir ko zaroori tamba deta hai",
+            "Tamba ek zaroori khanij hai, lekin zyadatar logon ko mewe, beej, daalein aur sabut anaaj se kaafi mil jaata hai. Tambe ke bartan ke paani se vayask ko roz chahiye lagbhag 1 mg ka sirf chhota hissa milta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Paani Mein Kitna Tamba Aata Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "2012 ki lab study mein tambe ke bartan mein 16 ghante rakhe nal ke paani mein lagbhag **0.18 mg tamba prati litre** aaya. Peene ke paani ke liye WHO ki guideline limit **2 mg prati litre** hai, aur Bharat ka drinking-water standard (IS 10500) jahan behtar source na ho wahan **1.5 mg prati litre** tak ki ijaazat deta hai. Isliye saaf tambe ke bartan ka saada paani in limits se kaafi neeche rehta hai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Yahan sabse zaroori shabd hai **saada**. Khatti cheezein, garam cheezein aur kai din ka storage dhaatu se kahin zyada tamba nikaalte hain, aur tabhi tamba nuksaan-rahit se nuksaandeh ban jaata hai."
+      },
+      {
+        "type": "heading",
+        "text": "Tambe Ka Bartan Surakshit Tareeke Se Kaise Istemaal Karein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check karein ki andar se asli tamba hai.** Kuch bottles mein steel ya plastic ki lining hoti hai, ya sirf tambe ke rang ki hoti hain, aur paani ko tambe se sampark milta hi nahi.",
+          "**Pehle surakshit paani lein.** Tamba mitti, keetnashak, arsenic, fluoride ya doosre chemicals nahi hatata. Agar nal, borewell ya tanker ka paani surakshit nahi hai to pehle ubaalein ya filter karein, phir chahein to tambe mein rakhein.",
+          "**Saada kamre ke taapmaan ka paani bharein** aur lagbhag 8 se 16 ghante, jaise raat bhar, rakhein.",
+          "**Din bhar piyein aur roz dobara bharein.** Roz bartan khaali karke dho lein. Wahi paani kai din na rakhein.",
+          "**Ise theek se saaf karein.** Aadhe nimbu aur namak ya imli se ragdein, phir achhe se dho kar sukhaayein. Upyog se pehle hari ya kaali parat hata dein.",
+          "**Istemaal band karein** agar bartan leak kar raha hai, bahut dhanka hua aur andar se phata hai, ya usse paani peekar pet kharab hota hai."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Saade Tambe Mein Yeh Kabhi Na Rakhein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nimbu paani, juice, sharbat, chhaachh, dahi, doodh, chai aur fizzy drinks.** Khatti cheezein bahut zyada tamba ghol deti hain, jisse ji michlana, ulti aur pet dard ho sakta hai",
+          "**Garam paani ya garam khaana.** Garmi se zyada tamba ghulta hai",
+          "**Kai din purana paani.** Roz naya bharein",
+          "**Bachchon ka doodh ya paani.** Zang lage tambe ya peetal ke bartan mein ubaala ya rakha doodh Bharat mein chhote bachchon mein gambhir liver bimari (Indian childhood cirrhosis) se joda gaya hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Isse Door Rehna Chahiye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Wilson's disease** (sharir tamba nikaal nahi paata): tambe ka paani bilkul na lein",
+          "**Liver ki bimari ya liver test gadbad:** pehle doctor se poochein",
+          "**1 saal se chhote bachche:** nahi. **Chhote bachche:** zaroorat nahi, aam ubaala ya filter kiya paani kaafi hai",
+          "**Garbhavastha:** zaroorat nahi. Shak ho to doctor se poochein",
+          "**Jise peekar tabiyat kharab ho:** band karein aur doctor se milein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Tambe ka paani pet ki charbi pighla deta hai.\"",
+            "Iska koi saboot nahi hai. Wajan ghatne ke liye khaana, activity aur neend badalni padti hai"
+          ],
+          [
+            "\"Tambe ka paani thyroid theek karta hai.\"",
+            "Thyroid ke liye blood test (TSH) aur aksar goliyan chahiye. Tambe ka paani ise theek nahi karta"
+          ],
+          [
+            "\"Jitni der tambe mein rahe, utna achha.\"",
+            "Pehle din ke baad zyada faayda nahi hota, aur tamba zyada ghulta hai"
+          ],
+          [
+            "\"Tambe ke rang ki steel bottle bhi wahi kaam karti hai.\"",
+            "Sirf asli tamba jo paani ko chhoota hai, wahi keetanu maarta hai"
+          ],
+          [
+            "\"Tambe ka paani ho to ubaalne ya filter ki zaroorat nahi.\"",
+            "Tamba chemical pradushan nahi hatata, aur virus hatane ka saboot nahi hai. Pehle paani ko surakshit banayein"
+          ],
+          [
+            "\"Tambe ke glass mein nimbu paani aur bhi healthy hai.\"",
+            "Khatta tamba bahut zyada nikaalta hai. Khatti cheezon ke liye steel ya kaanch use karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tambe se peene ke baad ji michlana, ulti, pet dard ya loose motions,** ya tez dhaatu jaisa swaad",
+          "**Paani mein neela-hara rang,** ya bartan ke andar hari ya kaali parat jo saaf nahi ki gayi",
+          "**Aankhein ya twacha peeli, gehra peshab, haath kaanpna, ya vyavhaar mein naya badlaav,** khaaskar jab family mein liver bimari ya Wilson's disease ka itihaas ho",
+          "**Tambe ya peetal mein rakha doodh peene ke baad bachcha susti mein, ulti karta hua ya peela ho**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Saaf tambe ke bartan mein saada paani, koi lakshan nahi",
+            "Upar bataye tareeke se use karein aur roz dobara bharein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Tambe ka paani peekar pet kharab, family mein liver bimari ya Wilson's disease, aap garbhvati hain, ya aap bachche ke liye tamba use karna chahte hain",
+            "Abhi tambe ka paani band karein aur consultation book karein"
+          ],
+          [
+            "🔴 Emergency",
+            "Baar-baar ulti, tez pet dard, peeli aankhein ya twacha, gehra peshab, tambe mein rakhe khatte drink ke baad susti ya uljhan, ya bimar bachcha",
+            "Aspataal jayein ya 108 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tambe mein kya rakha** (paani, nimbu paani, doodh, dahi) aur kitni der",
+          "**Aapke lakshan** aur kab shuru hue",
+          "**Liver ki samasya, jaundice ya Wilson's disease** aapko ya family mein",
+          "**Dawaiyan aur supplements** jo aap lete hain",
+          "**Aapke paani ka source** (nal, borewell, tanker, RO ya filter)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Agar tambe ka paani peekar pet ke lakshan hain, liver ki bimari hai, ya shak hai ki aapke parivaar ka peene ka paani surakshit hai ya nahi, to general physician se chhoti **online consultation** madad kar sakti hai. (Hamare kitna paani peena chahiye, surakshit cooking utensils, aur liver function test ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance aur research (tambe ke liye WHO drinking-water guideline, Bureau of Indian Standards IS 10500, tambe ke bartan par Sudha aur saathiyon ki lab studies (2009, 2012), copper toxicity par Merck Manual) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Tambe ka paani peekar pet kharab hai, liver ki samasya hai, ya apne parivaar ke peene ke paani ko le kar chinta hai? General physician se online consult karein."
+      }
+    ]
   }
 ];
