@@ -20,6 +20,7 @@ import { searchArticles } from '../../utils/blogSearch';
 import { KITCHEN_SLUGS } from './kitchenArticles';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { getContinue, getSaved } from '../../utils/blogReading';
+import { teSlugs } from './teAvailable';
 // Fetch-ahead helpers, themselves loaded after the list has shown (the map of
 // all article files is ~12 KB; the list's first paint shouldn't wait for it).
 const bodies = () => import('./articleBodies');
@@ -68,8 +69,13 @@ const KITCHEN_TAB = { key: 'kitchen', en: 'Kitchen & Food', hi: 'रसोई �
 // has doctors for come first, then Kitchen & Food, then every other topic in
 // its usual order.
 const FIRST_TABS = ['all', 'women', 'general', 'brain'];
+// "తెలుగు" tab: the articles that have a Telugu version (opens /blog/:slug/te).
+const TE_TAB = { key: 'te', en: 'తెలుగు', hi: 'తెలుగు', icon: '📖', specs: null, te: true };
+const TE_SET = new Set(teSlugs);
 const TOPIC_TABS = [
-  ...FIRST_TABS.map((k) => CATEGORIES.find((c) => c.key === k)),
+  CATEGORIES[0],
+  TE_TAB,
+  ...FIRST_TABS.filter((k) => k !== 'all').map((k) => CATEGORIES.find((c) => c.key === k)),
   KITCHEN_TAB,
   ...CATEGORIES.filter((c) => !FIRST_TABS.includes(c.key)),
 ].map((c) => (c.key === 'general' ? { ...c, en: 'General Physician', hi: 'सामान्य चिकित्सक' } : c));
@@ -108,6 +114,7 @@ function BlogList() {
   const [voiceOk] = useState(() => isVoiceSupported());
   const [cont] = useState(() => getContinue());
   const [saved] = useState(() => getSaved());
+  const [teTitles, setTeTitles] = useState(null);
   const sentinel = useRef(null);
 
   // Read counts (non-blocking; the page works without them).
@@ -123,8 +130,14 @@ function BlogList() {
     import('./titlesHi').then((m) => setTitlesHi(m.titlesHi)).catch(() => {});
   }, [hi, query, titlesHi]);
 
-  const titleOf = (a) => (hi && titlesHi && titlesHi[a.slug]) || a.title;
-  const hrefOf = (slug) => `/blog/${slug}${hi ? '/hi' : ''}`;
+  // Telugu titles (one small generated file) only when the తెలుగు tab is opened.
+  useEffect(() => {
+    if (category !== 'te' || teTitles) return;
+    import('./teTitles').then((m) => setTeTitles(m.teTitles)).catch(() => {});
+  }, [category, teTitles]);
+  const teTab = category === 'te';
+  const titleOf = (a) => (teTab && teTitles && teTitles[a.slug]) || (hi && titlesHi && titlesHi[a.slug]) || a.title;
+  const hrefOf = (slug) => (teTab ? `/blog/${slug}/te` : `/blog/${slug}${hi ? '/hi' : ''}`);
   const catLabel = (c) => (c ? (hi ? c.hi : c.en) : '');
 
   const sorted = useMemo(() => [...articles].sort((a, b) => new Date(b.publishedDate) - new Date(a.publishedDate)), []);
@@ -132,9 +145,10 @@ function BlogList() {
   const active = TOPIC_TABS.find((c) => c.key === category) || TOPIC_TABS[0];
   const list = useMemo(() => {
     const base = q ? searchArticles(sorted, q, titlesHi || {}) : sorted;
+    if (active.te) return base.filter((a) => TE_SET.has(a.slug)).sort((x, y) => (views[y.slug] || 0) - (views[x.slug] || 0));
     if (active.slugs) return base.filter((a) => active.slugs.has(a.slug));
     return active.specs ? base.filter((a) => active.specs.includes(a.specialization)) : base;
-  }, [q, sorted, titlesHi, active]);
+  }, [q, sorted, titlesHi, active, views]);
   useEffect(() => { setShown(PAGE); }, [q, category]);
 
   // Draw more as the reader nears the end (button stays as a fallback).
@@ -183,7 +197,7 @@ function BlogList() {
         <span className="min-w-0 flex-1">
           <span className="block font-semibold text-gray-900 leading-snug line-clamp-2">{titleOf(a)}</span>
           <span className="block text-xs text-gray-600 mt-1">
-            {[catLabel(c) || a.specialization, `${a.readTime} ${t.min}`, views[a.slug] > 0 ? `👁 ${formatViews(views[a.slug])}` : ''].filter(Boolean).join(' · ')}
+            {[teTab ? '' : (catLabel(c) || a.specialization), teTab ? `${parseInt(a.readTime, 10) || a.readTime} నిమిషాలు` : `${a.readTime} ${t.min}`, views[a.slug] > 0 ? `👁 ${formatViews(views[a.slug])}` : ''].filter(Boolean).join(' · ')}
           </span>
         </span>
       </Link>
@@ -241,7 +255,7 @@ function BlogList() {
         {/* Topics: one swipeable row (doctor specialties first). */}
         <div className="-mx-4 px-4 py-3 flex gap-2 overflow-x-auto snap-x" role="tablist" aria-label="Topics">
           {TOPIC_TABS.map((c) => (
-            <button key={c.key} type="button" role="tab" aria-selected={category === c.key} onClick={() => setCategory(c.key)}
+            <button key={c.key} type="button" role="tab" aria-selected={category === c.key} onClick={() => { setCategory(c.key); if (c.te) trackEvent('telugu_tab_click', { source: 'blog_list_tab' }); }}
               className={`snap-start flex-shrink-0 px-3.5 py-2 rounded-full text-sm font-medium border transition-colors ${category === c.key ? 'bg-primary-600 border-primary-600 text-white' : 'bg-white border-gray-300 text-gray-800 hover:border-primary-400'}`}>
               <span aria-hidden="true">{c.icon}</span> {hi ? c.hi : c.en}
             </button>
@@ -259,6 +273,16 @@ function BlogList() {
           </Link>
         )}
 
+        {isDefault && TE_SET.size > 0 && (
+          <button type="button" onClick={() => { setCategory('te'); trackEvent('telugu_tab_click', { source: 'blog_list_banner' }); }} className="mb-4 w-full flex items-center gap-3 rounded-2xl border-2 border-primary-200 bg-primary-50 p-4 text-left hover:bg-primary-100 transition-colors">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary-600 text-white text-lg" aria-hidden="true">తె</span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-sm font-bold text-primary-900">తెలుగులో ఆరోగ్య వ్యాసాలు చదవండి</span>
+              <span className="block text-xs text-primary-800 mt-0.5">{TE_SET.size} వ్యాసాలు తెలుగులో · Telugu health articles</span>
+            </span>
+            <span className="text-primary-700 font-bold" aria-hidden="true">→</span>
+          </button>
+        )}
         {isDefault && <WhatsAppChannelCard lang={hi ? 'hi' : 'en'} variant="list" />}
         {isDefault && saved.length > 0 && (
           <section className="mb-5" aria-label={t.saved}>
@@ -293,8 +317,9 @@ function BlogList() {
         )}
 
         <section id="blog-results" className="scroll-mt-20">
+          {teTab && !q && <p className="text-xs text-gray-600 mb-2">తెలుగు వ్యాసాలు, ఎక్కువ చదివినవి మొదట. ఇవి జాగ్రత్తగా తెలుగులోకి అనువదించినవి; తెలుగు పాఠకుల సమీక్ష జరుగుతోంది.</p>}
           <h2 className="text-base font-bold text-gray-900 mb-2">
-            {q ? t.resultsFor(list.length, q) : category === 'all' ? t.latest : t.topicArticles(hi ? active.hi : active.en)}
+            {q ? t.resultsFor(list.length, q) : category === 'all' ? t.latest : teTab ? `తెలుగు వ్యాసాలు (${list.length})` : t.topicArticles(hi ? active.hi : active.en)}
           </h2>
           {list.length === 0 ? (
             <div className="text-center py-12 bg-white rounded-2xl border border-gray-100">

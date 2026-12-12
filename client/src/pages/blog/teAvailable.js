@@ -13,3 +13,5 @@ export function loadTelugu(slug) {
   const load = files[`./telugu/${slug}.js`];
   return load ? load().then((m) => m.default) : Promise.resolve(null);
 }
+// How many / which articles have a Telugu version (for the blog list's తెలుగు tab).
+export const teSlugs = [...slugs];

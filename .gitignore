@@ -50,3 +50,4 @@ client/src/pages/blog/specialtyArticles.js
 # On-phone report reader files (Tesseract.js worker, cores, English data).
 # Copied from node_modules by scripts/copy-tesseract.mjs on every build/dev.
 client/public/tesseract/
+client/src/pages/blog/teTitles.js
