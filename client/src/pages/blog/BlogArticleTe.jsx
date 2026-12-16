@@ -14,6 +14,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import toast from 'react-hot-toast';
 import SEO from '../../components/SEO';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from './blogMeta';
@@ -167,6 +168,30 @@ export default function BlogArticleTe() {
   }
   if (!te) return <div className="container mx-auto px-4 max-w-3xl py-16 text-center text-gray-500" lang="te">లోడ్ అవుతోంది…</div>;
 
+  // Sharing: the link is the Telugu page, so whoever opens it lands on Telugu.
+  const teUrl = `${en}/te`;
+  const shareText = `${te.title} — ProMedicoz\n${teUrl}`;
+  const track = (method) => trackEvent('share_article', { article_slug: slug, method, language: 'te' });
+  const copyLink = async () => {
+    track('copy_link');
+    try { await navigator.clipboard.writeText(teUrl); toast.success('లింక్ కాపీ అయింది!'); }
+    catch { window.prompt('ఈ లింక్ కాపీ చేయండి:', teUrl); }
+  };
+  const nativeShare = async () => {
+    track('native_share');
+    if (navigator.share) {
+      try { await navigator.share({ title: te.title, text: shareText, url: teUrl }); return; } catch { /* cancelled */ }
+    }
+    copyLink();
+  };
+  const shareInstagram = async () => {
+    track('instagram');
+    if (navigator.share) {
+      try { await navigator.share({ title: te.title, text: shareText, url: teUrl }); return; } catch { /* cancelled */ }
+    }
+    try { await navigator.clipboard.writeText(teUrl); } catch { window.prompt('ఈ లింక్ కాపీ చేయండి:', teUrl); }
+    toast('లింక్ కాపీ అయింది. Instagram తెరిచి మీ Story లేదా bio లో పేస్ట్ చేయండి 📸', { icon: '📸' });
+  };
   return (
     <div lang="te" className="container mx-auto px-4 py-8">
       <SEO title={te.title} description={te.description} path={`/blog/${slug}/te`} type="article" />
@@ -193,6 +218,7 @@ export default function BlogArticleTe() {
           </div>
           <Link to={`/blog/${slug}`} lang="en" className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>English</Link>
           <Link to={`/blog/${slug}/hi`} lang="hi" className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>हिंदी</Link>
+          <button type="button" onClick={nativeShare} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}>📤 షేర్</button>
         </div>
         <p className="mb-6 text-xs text-gray-500">ఇది ఇంగ్లీష్ వ్యాసానికి తెలుగు అనువాదం. ఏదైనా తేడా ఉంటే ఇంగ్లీష్ వ్యాసమే ప్రామాణికం.</p>
         <div className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
@@ -202,6 +228,19 @@ export default function BlogArticleTe() {
           <p className="text-lg font-bold text-gray-800 mb-1">డాక్టర్‌తో మాట్లాడాలనుకుంటున్నారా?</p>
           <p className="text-gray-600 mb-4 text-sm">ProMedicozలో వెరిఫై చేసిన డాక్టర్లతో వీడియో, ఫోన్ లేదా క్లినిక్ కన్సల్టేషన్ బుక్ చేసుకోండి.</p>
           <Link to="/doctors" className="btn btn-primary">డాక్టర్‌ను కనుగొనండి</Link>
+        </div>
+        <div className="mt-8 p-5 bg-primary-50 border border-primary-100 rounded-xl">
+          <p className="text-base font-semibold text-gray-800">ఈ వ్యాసం ఉపయోగపడిందా? ❤</p>
+          <p className="mt-1 text-sm text-gray-600">మంచి ఆరోగ్య సమాచారం ఇతరులకూ చేరాలి. ఇది మీకు ఉపయోగపడితే, మీ కుటుంబం, స్నేహితులతో షేర్ చేయండి. మీకు తెలిసినవారికి ఈరోజే ఇది అవసరం కావచ్చు.</p>
+        </div>
+        <div className="mt-4 mb-8 flex flex-wrap items-center gap-3">
+          <span className="text-sm font-medium text-gray-700">ఈ వ్యాసాన్ని షేర్ చేయండి:</span>
+          <a href={`https://wa.me/?text=${encodeURIComponent(shareText)}`} onClick={() => track('whatsapp')} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-green-500 text-white rounded-lg text-sm font-medium hover:bg-green-600">💬 WhatsApp</a>
+          <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(teUrl)}`} onClick={() => track('facebook')} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-[#1877F2] text-white rounded-lg text-sm font-medium hover:bg-[#0d65d9]">📘 Facebook</a>
+          <button type="button" onClick={shareInstagram} className="px-4 py-2 text-white rounded-lg text-sm font-medium bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] hover:opacity-90">📸 Instagram</button>
+          <a href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(`${te.title} — ProMedicoz`)}&url=${encodeURIComponent(teUrl)}`} onClick={() => track('twitter')} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-black text-white rounded-lg text-sm font-medium hover:bg-gray-800">𝕏 Twitter</a>
+          <button type="button" onClick={nativeShare} className="px-4 py-2 bg-primary-600 text-white rounded-lg text-sm font-medium hover:bg-primary-700">📤 షేర్</button>
+          <button type="button" onClick={copyLink} className="px-4 py-2 border border-gray-300 text-gray-700 rounded-lg text-sm font-medium hover:bg-gray-50">🔗 లింక్ కాపీ</button>
         </div>
         <p className="text-xs text-gray-500 mb-10">ఇది సాధారణ సమాచారం మాత్రమే, డాక్టర్ సలహాకు ప్రత్యామ్నాయం కాదు. అత్యవసర పరిస్థితిలో 112 లేదా 108 కు కాల్ చేయండి.</p>
       </div>
