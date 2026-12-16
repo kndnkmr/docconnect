@@ -578,4 +578,8 @@ export const INTERNAL_LINKS = {
   'catch up on sleep': 'weekend-catch-up-sleep-social-jetlag-sleep-debt-regular-schedule-guide',
   'social jetlag': 'weekend-catch-up-sleep-social-jetlag-sleep-debt-regular-schedule-guide',
   'sleep debt': 'weekend-catch-up-sleep-social-jetlag-sleep-debt-regular-schedule-guide',
+  'premature grey hair': 'premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide',
+  'premature greying': 'premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide',
+  'grey hair in teenagers': 'premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide',
+  'white hair at young age': 'premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide',
 };

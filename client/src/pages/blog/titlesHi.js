@@ -547,4 +547,5 @@ export const titlesHi = {
   "sleepy-after-lunch-post-lunch-dip-food-coma-causes-fixes-when-to-see-doctor-guide": "Lunch Ke Baad Neend Kyon Aati Hai: Dopahar Ki Susti Ke Karan, Upay Aur Doctor Kab Dikhayein",
   "how-fit-are-you-6-simple-home-checks-pulse-waist-height-ratio-bmi-talk-test-guide": "Aap Kitne Fit Hain? 6 Aasaan Ghar Ki Jaanchein: Nabz, Kamar Ka Naap, Kamar-Lambai Anupaat, BMI Aur Talk Test",
   "weekend-catch-up-sleep-social-jetlag-sleep-debt-regular-schedule-guide": "Kya Weekend Par Neend Poori Ho Sakti Hai? Sleep Debt, Social Jetlag Aur Niyamit Schedule",
+  "premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide": "Teenagers Aur Yuvaon Mein Jaldi Safed Baal: Karan, Jaanch, Kya Madad Karta Hai Aur Kya Nahi",
 };

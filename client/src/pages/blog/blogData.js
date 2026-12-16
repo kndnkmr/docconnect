@@ -94376,5 +94376,550 @@ export const articles = [
         "text": "Hamesha thakaan ya kharab neend? General physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide",
+    "title": "Premature Grey Hair in Teenagers and Young Adults: Causes, Tests, What Helps and What Does Not",
+    "description": "Grey hair before 25? Causes (genes, low B12, vitamin D, iron, thyroid, smoking, stress), tests worth doing, safe ways to cover grey hair, myths, and tips for parents.",
+    "specialization": "Dermatologist",
+    "publishedDate": "2026-12-17",
+    "readTime": "8 min",
+    "image": "💇",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A teenager looks in the mirror and finds a few white strands. Friends tease, relatives say \"too much tension\" or \"you eat the wrong food\", and the first thought is to pluck them or buy a hair dye. Premature grey hair is common and, in most young people, it is harmless and runs in the family. In some, it points to a deficiency or a thyroid or autoimmune problem that is easy to check. This guide explains the causes, which tests are worth doing, what really helps, what does not, and how parents can support a teenager who feels self-conscious."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Grey hair is called premature if it starts before about 25 years of age in Indians (earlier than 20 in white people and 30 in Africans). The most common cause is family history.** **Other causes include low vitamin B12, low vitamin D, low iron, thyroid problems, smoking and, in some people, long-term stress. Rarely, it is linked to vitiligo or another autoimmune condition.** **A doctor can check for the fixable causes with simple blood tests. Correcting a real deficiency may stop new greying and, in some people, partly bring back colour. If the cause is genetic, no oil, food or tablet can restore the colour of strands that have already turned grey.** **Do not pluck grey hair, and do not start vitamin tablets, \"hair gummies\" or home remedies as a cure without testing. See a doctor if greying starts early, spreads fast, or comes with tiredness, weight change, white skin patches or hair fall.**"
+      },
+      {
+        "type": "heading",
+        "text": "Why Hair Turns Grey"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hair gets its colour from melanin, made by pigment cells (melanocytes) in the hair root. When these cells slow down or stop, new hair grows out without colour and looks grey or white. Hair that has already grown does not change colour overnight. Once the strand is out of the scalp, its colour is fixed until it falls and a new hair grows."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes in Teenagers and Young Adults"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "What to know",
+          "What you can do"
+        ],
+        "rows": [
+          [
+            "Family history (genes)",
+            "The strongest and most common cause. If a parent or grandparent went grey early, the child often does too",
+            "Nothing needed medically. Hair colour cannot be restored, but there are safe cosmetic options"
+          ],
+          [
+            "Low vitamin B12",
+            "Small Indian studies of young people with early greying found low B12 in a large share. More common in vegetarians",
+            "Get a blood test. If low, treatment as advised by a doctor. See our vitamin B12 guide"
+          ],
+          [
+            "Low vitamin D",
+            "Also common in Indians who stay indoors, and often found together with low B12",
+            "Test, then sunlight and a supplement only if low. See our vitamin D guide"
+          ],
+          [
+            "Low iron or anaemia",
+            "Seen in some young people with greying, especially girls with heavy periods",
+            "CBC and ferritin test. See our anaemia guide"
+          ],
+          [
+            "Thyroid problems",
+            "An underactive or overactive thyroid can be linked to early greying, and often brings tiredness, weight change or hair fall",
+            "TSH test. See our thyroid guides"
+          ],
+          [
+            "Smoking and tobacco",
+            "Smoking is linked with early greying and harms hair and skin",
+            "Quit. Ask a doctor for help"
+          ],
+          [
+            "Long-term stress and poor sleep",
+            "Research shows stress hormones can affect pigment cells, and in a small study some greying reversed when stress eased. It is not proof that stress is the cause in every teenager",
+            "Sleep, exercise, talking to someone. See our stress and sleep guides"
+          ],
+          [
+            "Autoimmune conditions (rare)",
+            "Vitiligo, alopecia areata and some thyroid diseases can come with white hair, or patchy colour loss",
+            "Doctor visit for skin and thyroid check. See our vitiligo guide"
+          ],
+          [
+            "Rare genetic conditions",
+            "Grey or white hair from early childhood with other signs, such as skin patches or hearing or vision problems",
+            "See a pediatrician or dermatologist"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tests a Doctor May Suggest"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Complete blood count (CBC)** and **ferritin** for anaemia and iron",
+          "**Vitamin B12** and **vitamin D (25-OH)**",
+          "**TSH** (thyroid) and sometimes thyroid antibodies",
+          "**Blood sugar** or other tests if your doctor sees a reason",
+          "A **skin and scalp check** for vitiligo, alopecia areata or other patches"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tests are most useful if greying is early, fast, widespread, or comes with symptoms. If you have only a few grey strands and a family history, tests may not be needed. Your doctor will decide."
+      },
+      {
+        "type": "heading",
+        "text": "What Actually Helps"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Find and treat the cause.** If tests show low B12, vitamin D, iron or a thyroid problem, treating it can stop new greying and may bring back some colour in a few people. Do this with a doctor, not on your own.",
+          "**Eat a balanced diet** with dal, eggs or dairy, vegetables, fruit, nuts and whole grains. Vegetarians should ask about B12.",
+          "**Do not smoke or use tobacco.**",
+          "**Sleep 8 to 10 hours** if you are a teenager, and keep a regular routine.",
+          "**Manage stress.** Exercise, hobbies, time with friends and someone to talk to help. Exam stress is real and treatable.",
+          "**Be gentle with your hair.** Avoid frequent bleaching, harsh straightening and very hot styling tools.",
+          "**Be patient and consistent.** Hair grows about 1 to 1.5 cm a month, so any change after treatment takes months to show."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Ways to Cover or Style Grey Hair"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Do nothing",
+            "Many young people choose to leave it. A confident style and a good haircut often make it a non-issue"
+          ],
+          [
+            "Pure henna (mehndi)",
+            "A plant dye that colours grey hair reddish-brown. Use pure henna only. **Avoid \"black henna\" and ready \"kali mehndi\",** which often contain PPD and cause severe allergies"
+          ],
+          [
+            "Temporary colour (spray, wax, shampoo, hair mascara)",
+            "Washes out. Good for events. Patch test first"
+          ],
+          [
+            "Semi-permanent or permanent dye",
+            "Do a patch test 48 hours before every use. Read our hair dye safety guide. Many dermatologists advise waiting until the late teens and using a gentler product"
+          ],
+          [
+            "A short cut or a style change",
+            "Short or layered hair can make a few grey strands less visible"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Do a patch test every time",
+        "text": "Hair dye allergy can be serious. If you get itching, redness, swelling or blisters on the scalp, face or neck after colouring, wash it off and see a doctor the same day."
+      },
+      {
+        "type": "heading",
+        "text": "For Parents: How to Support a Teenager"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Take it seriously but calmly.** Do not joke about it, and stop relatives from teasing",
+          "**Listen first.** Ask how they feel and if anyone at school is making comments",
+          "**Offer choices,** not orders. Let them decide whether to colour, cover or leave it",
+          "**Do not blame food, stress or habits.** Genes are the most common cause and nobody is at fault",
+          "**Watch for low mood,** withdrawal from friends, or refusal to go to school. These need a talk with a counsellor or doctor. If a young person is in distress, Tele-MANAS (14416) is a free helpline"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Plucking one grey hair makes two more grow.\"",
+            "Not true. Each follicle grows one hair. But repeated plucking can irritate and damage the follicle, so trim or leave them"
+          ],
+          [
+            "\"Too much tension turns hair grey overnight.\"",
+            "A strand that has already grown does not change colour overnight. Long-term stress may play a part in some people, but not in everyone"
+          ],
+          [
+            "\"Oiling, shampoo or hard water causes grey hair.\"",
+            "Genes and nutrition matter far more. Oils and shampoos do not decide hair colour"
+          ],
+          [
+            "\"Amla, curry leaves, onion juice or coconut oil can bring back black hair.\"",
+            "There is little good evidence. They may help hair care but cannot restore pigment lost to genes"
+          ],
+          [
+            "\"Vitamin or biotin tablets will fix grey hair.\"",
+            "They help only if you are truly deficient, and biotin can disturb thyroid test results. Test first"
+          ],
+          [
+            "\"Dyeing hair makes it go grey faster.\"",
+            "Dye does not cause greying, but harsh or repeated colouring can damage hair and cause allergies"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A few grey strands in a teenager or young adult, family history, no other symptoms",
+            "Keep a balanced diet, good sleep and gentle hair care. Choose a cosmetic option if you want"
+          ],
+          [
+            "🟡 Consultation",
+            "Greying before about 20, many grey hairs for the age, fast spread, hair fall, tiredness, weight change, pale skin, heavy periods, tingling, or you are a vegetarian",
+            "Book a consultation and ask about CBC, ferritin, B12, vitamin D and TSH"
+          ],
+          [
+            "🟡 See a dermatologist",
+            "White patches on the skin, patchy hair loss, itching or flaky scalp, or white hair from early childhood",
+            "Book a dermatologist or pediatrician consultation"
+          ],
+          [
+            "🔴 Same day",
+            "Swelling of the face, severe itching, blisters or breathing trouble after using hair dye or black henna",
+            "Go to a doctor or hospital now. Call 108 for breathing trouble"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**When the grey hair started** and how quickly it has increased",
+          "**Family history** of early greying, thyroid disease or vitiligo",
+          "**Diet** (especially vegetarian or vegan), sleep and stress levels",
+          "**Other symptoms:** tiredness, hair fall, weight changes, period problems, skin patches",
+          "**Anything you apply or take:** dyes, henna, oils, supplements and medicines",
+          "**Recent reports** of blood tests, if any"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a dermatologist or general physician can help you decide whether tests are needed, check your diet and routine, and suggest a safe way to deal with the colour. For a child, a pediatrician can guide you. (See our guides on hair fall, hair dye safety, vitamin B12, vitamin D, thyroid and teenage health.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on published reviews on premature greying in Indian and international journals (International Journal of Trichology, Indian Dermatology Online Journal), a Columbia University study on stress and hair colour (eLife, 2021), and trusted public health sources. Research on causes is mostly observational. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about early grey hair in your teenager or yourself? Consult a dermatologist or general physician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Ek teenager sheeshe mein dekhta hai aur kuch safed baal mil jaate hain. Dost chhedte hain, rishtedaar kehte hain \"bahut tension leta hai\" ya \"galat khaana khaata hai\", aur pehla khayal hota hai unhein ukhaadna ya hair dye lana. Samay se pehle safed baal aam hain aur zyadatar yuvaon mein nuksaan-rahit aur parivaar mein chalne wale hote hain. Kuch mein yeh kami ya thyroid ya autoimmune samasya ka sanket hota hai jise aasani se jaanchaa ja sakta hai. Yeh guide karan, kaun si jaanch karni chahiye, sach mein kya madad karta hai, kya nahi, aur mata-pita khud mein sankoch karne wale teenager ka saath kaise dein, yeh batata hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Bharatiyon mein lagbhag 25 saal se pehle baal safed hone lagein to ise samay se pehle safed hona kehte hain (goron mein 20 se pehle aur African logon mein 30 se pehle). Sabse aam karan parivaar ka itihaas hai.** **Doosre karan hain vitamin B12 ki kami, vitamin D ki kami, iron ki kami, thyroid ki samasya, dhoomrapan, aur kuch logon mein lambe samay ka tanav. Kabhi-kabhi yeh vitiligo ya kisi aur autoimmune bimari se jouda hota hai.** **Doctor saral blood test se theek hone wale karan jaanch sakte hain. Sach mein kami hone par use theek karne se naye safed baal ruk sakte hain aur kuch logon mein thoda rang wapas aa sakta hai. Agar karan genetic hai to koi tel, khaana ya goli pehle se safed ho chuke baalon ka rang wapas nahi la sakti.** **Safed baal ukhaadein nahi, aur bina jaanch ke vitamin ki goliyan, \"hair gummies\" ya gharelu nuskhe ilaaj ki tarah shuru na karein. Agar safed hona jaldi shuru ho, tezi se fele, ya thakaan, wajan mein badlaav, safed daag ya baal jhadne ke saath ho to doctor ko dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Baal Safed Kyon Hote Hain"
+      },
+      {
+        "type": "paragraph",
+        "text": "Baalon ko rang melanin se milta hai, jo jad mein maujood pigment cells (melanocytes) banate hain. Jab yeh cells dheere ho jaate hain ya ruk jaate hain, to naye baal bina rang ke ugte hain aur safed ya chandi jaise dikhte hain. Jo baal pehle se ug chuka hai woh raaton-raat rang nahi badalta. Scalp se nikalne ke baad us tinke ka rang tab tak tay rehta hai jab tak woh jhad na jaaye aur naya baal na uge."
+      },
+      {
+        "type": "heading",
+        "text": "Teenagers Aur Yuvaon Mein Aam Karan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Karan",
+          "Kya jaanein",
+          "Kya kar sakte hain"
+        ],
+        "rows": [
+          [
+            "Parivaar ka itihaas (genes)",
+            "Sabse mazboot aur aam karan. Agar mata-pita ya dada-dadi ke baal jaldi safed hue, to bachche ke bhi aksar hote hain",
+            "Medical roop se kuch zaroori nahi. Baalon ka rang wapas nahi laaya ja sakta, lekin surakshit cosmetic vikalp hain"
+          ],
+          [
+            "Vitamin B12 ki kami",
+            "Jaldi safed hote yuvaon par chhoti Indian studies mein bahut se mein B12 kam mila. Shakahariyon mein zyada aam",
+            "Blood test karayein. Kam ho to doctor ki salah se ilaaj. Hamara vitamin B12 guide dekhein"
+          ],
+          [
+            "Vitamin D ki kami",
+            "Ghar ke andar rehne wale Bharatiyon mein bhi aam, aur aksar kam B12 ke saath milti hai",
+            "Test karayein, phir dhoop aur supplement sirf kam hone par. Hamara vitamin D guide dekhein"
+          ],
+          [
+            "Iron ki kami ya anaemia",
+            "Jaldi safed hone wale kuch yuvaon mein, khaaskar zyada mahavari wali ladkiyon mein dikhti hai",
+            "CBC aur ferritin test. Hamara anaemia guide dekhein"
+          ],
+          [
+            "Thyroid ki samasya",
+            "Kam ya zyada thyroid jaldi safed hone se jouda ho sakta hai, aur aksar thakaan, wajan mein badlaav ya baal jhadne ke saath aata hai",
+            "TSH test. Hamare thyroid guides dekhein"
+          ],
+          [
+            "Dhoomrapan aur tambaku",
+            "Dhoomrapan jaldi safed hone se jouda hai aur baalon aur twacha ko nuksaan pahunchata hai",
+            "Chhodein. Doctor se madad maangein"
+          ],
+          [
+            "Lambe samay ka tanav aur kam neend",
+            "Research batati hai ki tanav ke hormone pigment cells ko prabhavit kar sakte hain, aur ek chhoti study mein tanav kam hone par kuch safedi wapas gayi. Yeh har teenager mein tanav ko karan sabit nahi karta",
+            "Neend, exercise, kisi se baat karna. Hamare tanav aur neend ke guides dekhein"
+          ],
+          [
+            "Autoimmune sthitiyan (durlabh)",
+            "Vitiligo, alopecia areata aur kuch thyroid bimariyan safed baal ya rang ke daag ke saath aa sakti hain",
+            "Twacha aur thyroid jaanch ke liye doctor se milein. Hamara vitiligo guide dekhein"
+          ],
+          [
+            "Durlabh genetic sthitiyan",
+            "Bachpan se safed baal ke saath doosre sanket, jaise twacha ke daag ya sunne ya dekhne ki samasya",
+            "Pediatrician ya dermatologist ko dikhayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Kaun Si Jaanch Suggest Kar Sakte Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Complete blood count (CBC)** aur **ferritin**, anaemia aur iron ke liye",
+          "**Vitamin B12** aur **vitamin D (25-OH)**",
+          "**TSH** (thyroid) aur kabhi-kabhi thyroid antibodies",
+          "**Blood sugar** ya doosre test agar doctor ko karan dikhe",
+          "Vitiligo, alopecia areata ya doosre daag ke liye **twacha aur scalp ki jaanch**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Jaanch tab sabse upyogi hai jab safedi jaldi ho, tezi se bade, zyada faile, ya lakshanon ke saath ho. Agar sirf kuch safed baal hon aur parivaar mein itihaas ho to jaanch ki zaroorat nahi bhi ho sakti. Doctor tay karenge."
+      },
+      {
+        "type": "heading",
+        "text": "Sach Mein Kya Madad Karta Hai"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Karan khojein aur theek karein.** Jaanch mein B12, vitamin D, iron ya thyroid ki kami mile to ilaaj se naye safed baal ruk sakte hain aur kuch logon mein thoda rang wapas aa sakta hai. Yeh doctor ke saath karein, khud se nahi.",
+          "**Santulit khaana khayein:** dal, ande ya dairy, sabzi, phal, mewe aur sabut anaaj. Shakaahari B12 ke baare mein poochein.",
+          "**Dhoomrapan ya tambaku na karein.**",
+          "**Teenager hain to 8 se 10 ghante soyein** aur niyamit routine rakhein.",
+          "**Tanav sambhalein.** Exercise, shauk, doston ke saath samay aur kisi se baat karna madad karta hai. Exam ka tanav asli hai aur ilaaj yogya hai.",
+          "**Baalon ke saath narm rahein.** Baar-baar bleach, kadi straightening aur bahut garam styling tools se bachein.",
+          "**Sabr aur niyamitta rakhein.** Baal lagbhag 1 se 1.5 cm prati mahina badhte hain, isliye ilaaj ke baad kisi bhi badlaav mein mahine lagte hain."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safed Baalon Ko Dhakne Ya Style Karne Ke Surakshit Tareeke"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Vikalp",
+          "Jaanne layak baat"
+        ],
+        "rows": [
+          [
+            "Kuch na karein",
+            "Kai yuva ise waise hi chhodna chunte hain. Aatmavishwas bhari style aur achha haircut aksar ise koi mudda nahi rehne deta"
+          ],
+          [
+            "Shuddh henna (mehndi)",
+            "Paudhe ka rang jo safed baalon ko laal-bhoora rang deta hai. Sirf shuddh henna lein. **\"Black henna\" aur tayyar \"kali mehndi\" se bachein,** jinmein aksar PPD hota hai aur gambhir allergy hoti hai"
+          ],
+          [
+            "Asthayi rang (spray, wax, shampoo, hair mascara)",
+            "Dhul jaata hai. Samaroh ke liye achha. Pehle patch test karein"
+          ],
+          [
+            "Semi-permanent ya permanent dye",
+            "Har istemaal se 48 ghante pehle patch test karein. Hamara hair dye safety guide dekhein. Kai dermatologist late teens tak rukne aur halka product lene ki salah dete hain"
+          ],
+          [
+            "Chhota cut ya style badalna",
+            "Chhote ya layered baal kuch safed tinke kam dikhate hain"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Har baar patch test karein",
+        "text": "Hair dye ki allergy gambhir ho sakti hai. Rang karne ke baad scalp, chehre ya gardan par khujli, laali, sujan ya chhale hon to use dho dein aur usi din doctor ko dikhayein."
+      },
+      {
+        "type": "heading",
+        "text": "Mata-Pita Ke Liye: Teenager Ka Saath Kaise Dein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ise gambhirta se lekin shaanti se lein.** Mazaak na udayein, aur rishtedaaron ko chhedne se rokein",
+          "**Pehle sunein.** Poochein ki unhein kaisa lagta hai aur school mein koi comment to nahi karta",
+          "**Vikalp dein,** aadesh nahi. Rang karna, dhakna ya chhod dena, unhein tay karne dein",
+          "**Khaane, tanav ya aadaton ko dosh na dein.** Genes sabse aam karan hain aur kisi ki galti nahi",
+          "**Udaasi, doston se door hona,** ya school jaane se mana karna dekhein. Inke liye counsellor ya doctor se baat zaroori hai. Agar koi yuva pareshani mein ho to Tele-MANAS (14416) ek muft helpline hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Ek safed baal ukhaadne se do aur ugte hain.\"",
+            "Sach nahi. Har follicle ek hi baal ugata hai. Lekin baar-baar ukhaadne se follicle mein jalan aur nuksaan ho sakta hai, isliye kaat dein ya rehne dein"
+          ],
+          [
+            "\"Zyada tension se baal raaton-raat safed ho jaate hain.\"",
+            "Jo tinka pehle se ug chuka hai woh raaton-raat rang nahi badalta. Lambe samay ka tanav kuch logon mein bhoomika nibha sakta hai, sabmein nahi"
+          ],
+          [
+            "\"Tel lagana, shampoo ya hard water safed baal karte hain.\"",
+            "Genes aur poshan kahin zyada mayne rakhte hain. Tel aur shampoo baalon ka rang tay nahi karte"
+          ],
+          [
+            "\"Amla, curry patta, pyaaz ka ras ya nariyal ka tel kaale baal wapas la sakte hain.\"",
+            "Achhe saboot kam hain. Yeh baalon ki dekhbhaal mein madad kar sakte hain lekin genes se gaye pigment ko wapas nahi la sakte"
+          ],
+          [
+            "\"Vitamin ya biotin ki goliyan safed baal theek kar dengi.\"",
+            "Yeh tabhi madad karti hain jab sach mein kami ho, aur biotin thyroid test ke nateeje bigaad sakta hai. Pehle jaanch karein"
+          ],
+          [
+            "\"Baal rangne se woh jaldi safed hote hain.\"",
+            "Dye safed hone ka karan nahi, lekin kadi ya baar-baar rangai baalon ko nuksaan aur allergy de sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Teenager ya yuva mein kuch safed tinke, parivaar ka itihaas, koi aur lakshan nahi",
+            "Santulit khaana, achhi neend aur narm hair care rakhein. Chahein to cosmetic vikalp chunein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "20 se pehle safedi, umar ke hisaab se bahut safed baal, tezi se failna, baal jhadna, thakaan, wajan mein badlaav, peeli twacha, zyada mahavari, jhunjhuni, ya aap shakahari hain",
+            "Consultation book karein aur CBC, ferritin, B12, vitamin D aur TSH ke baare mein poochein"
+          ],
+          [
+            "🟡 Dermatologist ko dikhayein",
+            "Twacha par safed daag, hisson mein baal jhadna, khujli ya pappadi wala scalp, ya bachpan se safed baal",
+            "Dermatologist ya pediatrician se consultation book karein"
+          ],
+          [
+            "🔴 Usi din",
+            "Hair dye ya black henna ke baad chehre par sujan, tez khujli, chhale ya saans mein dikkat",
+            "Abhi doctor ya aspataal jayein. Saans ki takleef mein 108 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Safed baal kab shuru hue** aur kitni tezi se badhe",
+          "**Parivaar mein** jaldi safedi, thyroid ki bimari ya vitiligo ka itihaas",
+          "**Khaana** (khaaskar shakahari ya vegan), neend aur tanav ka star",
+          "**Doosre lakshan:** thakaan, baal jhadna, wajan mein badlaav, mahavari ki samasya, twacha ke daag",
+          "**Aap jo lagate ya lete hain:** dye, henna, tel, supplement aur dawaiyan",
+          "**Haal ki blood test reports,** agar hon"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Dermatologist ya general physician se chhoti **online consultation** aapko yeh tay karne mein madad kar sakti hai ki jaanch ki zaroorat hai ya nahi, aapka khaana aur routine dekhne mein, aur rang se nipatne ka surakshit tareeka batane mein. Bachche ke liye pediatrician margdarshan kar sakte hain. (Hamare baal jhadna, hair dye safety, vitamin B12, vitamin D, thyroid aur teenage health ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh samay se pehle safed hone par Bharatiya aur antarrashtriya patrikaon mein prakashit reviews (International Journal of Trichology, Indian Dermatology Online Journal), tanav aur baalon ke rang par Columbia University ki study (eLife, 2021), aur trusted public health sources par aadhaarit general jaankari hai. Karanon par research zyadatar observational hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Apne teenager ya khud ke jaldi safed baalon ki chinta? Dermatologist ya general physician se online consult karein."
+      }
+    ]
   }
 ];
