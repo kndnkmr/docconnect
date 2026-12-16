@@ -92151,5 +92151,2230 @@ export const articles = [
         "text": "Yatra ke baad bukhaar ya kisi sampark ki chinta? General physician se online consult karein. Gambhir lakshan hon to apni swasthya helpline ya 108 par call karein."
       }
     ]
+  },
+  {
+    "slug": "dietary-fibre-how-much-do-you-need-indian-high-fibre-foods-add-without-gas-guide",
+    "title": "Dietary Fibre: How Much You Need, Indian High-Fibre Foods and How to Add Fibre Without Gas",
+    "description": "How much fibre do you need each day? Easy Indian sources (dal, whole wheat, millets, fruit), a sample day, how to avoid gas and bloating, myths, and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-17",
+    "readTime": "7 min",
+    "image": "🌾",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Everyone says \"eat more fibre\", but few of us know how much, from which Indian foods, or why a sudden change causes gas. Fibre is the part of plant food that your body cannot digest. It keeps stools soft, feeds the good bacteria in your gut, slows the rise of blood sugar after meals and helps you feel full for longer. This guide gives you a simple daily target, easy Indian sources, and a gentle way to add fibre without bloating."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Most adults need about 25 to 30 g of fibre a day, and many Indian diets fall short, especially with polished rice, maida and few vegetables.** **The easy way: choose whole grains over refined ones, add dal or beans to most meals, fill half your plate with vegetables, and eat 1 to 2 whole fruits a day.** **Increase fibre slowly over 2 to 3 weeks and drink enough water, or you will get gas and bloating.** **See a doctor for blood in the stool, black stools, constipation that lasts for weeks, unexplained weight loss or severe tummy pain.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Fibre Does for You"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keeps your bowels regular** and helps prevent and ease constipation",
+          "**Slows the rise of blood sugar** after a meal, which helps people with diabetes or prediabetes",
+          "**Helps lower cholesterol,** especially the soluble fibre in oats, beans, dals and fruit",
+          "**Keeps you full,** so you snack less between meals",
+          "**Feeds the good gut bacteria.** A diet rich in fibre is linked with better heart and bowel health"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Two Kinds of Fibre, and You Need Both"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "What it does",
+          "Where you find it"
+        ],
+        "rows": [
+          [
+            "Soluble fibre",
+            "Dissolves in water and forms a soft gel. Helps cholesterol and blood sugar",
+            "Oats, dals, rajma, chana, lobia, guava, apple, orange, flaxseed"
+          ],
+          [
+            "Insoluble fibre",
+            "Adds bulk and moves food along. Helps constipation",
+            "Whole wheat atta with bran, millets, vegetables with skin, nuts, seeds"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Easy Indian Sources"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "Why it helps",
+          "Simple way to eat more"
+        ],
+        "rows": [
+          [
+            "Dals and whole pulses (rajma, chana, lobia, whole moong)",
+            "High in fibre and protein",
+            "One katori a day. Try sprouts, chana chaat or rajma in place of a part of the rice"
+          ],
+          [
+            "Whole wheat atta (chakki)",
+            "Keeps the bran that maida removes",
+            "Do not sieve out the chokar. Choose whole wheat over maida bread and naan"
+          ],
+          [
+            "Millets (ragi, jowar, bajra) and oats or dalia",
+            "Whole grains with more fibre than polished rice",
+            "Mix 1 part millet with 3 parts wheat atta, or have dalia or oats for breakfast"
+          ],
+          [
+            "Vegetables, especially green leafy",
+            "Fibre, water and many vitamins",
+            "Half of every lunch and dinner plate. Keep the skin on where safe, such as in cucumber or carrot"
+          ],
+          [
+            "Whole fruits (guava, apple, pear, papaya, orange)",
+            "Fibre sits in the pulp and skin, and juice removes it",
+            "1 to 2 whole fruits a day, not fruit juice"
+          ],
+          [
+            "Nuts and seeds (almonds, flaxseed, chia)",
+            "Small amounts add fibre and healthy fats",
+            "A small handful or a spoon a day. They are also calorie-dense"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Day With More Fibre (Example)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Meal",
+          "Swap to try"
+        ],
+        "rows": [
+          [
+            "Breakfast",
+            "Vegetable poha, besan chilla with vegetables, oats or dalia, instead of white bread or biscuits"
+          ],
+          [
+            "Lunch",
+            "Whole wheat roti, dal, a vegetable and salad, with less white rice"
+          ],
+          [
+            "Snack",
+            "A guava or apple, or roasted chana, instead of namkeen or biscuits"
+          ],
+          [
+            "Dinner",
+            "Mixed vegetable sabzi with dal and a millet or wheat roti"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Add Fibre Without Gas and Bloating"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Go slowly.** Add one change every few days and give your gut 2 to 3 weeks to adjust.",
+          "**Drink enough water.** Fibre needs water to work. Without it, it can make constipation worse.",
+          "**Cook pulses well.** Soak rajma and chana overnight, discard the soaking water and cook until soft.",
+          "**Chew slowly** and eat in smaller portions at first.",
+          "**Keep moving.** A walk after meals helps food and gas move along.",
+          "**Be careful with powders and supplements.** Isabgol (psyllium husk) can help constipation if taken with plenty of water, but ask your doctor or pharmacist about timing if you take regular medicines."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Brown bread is high in fibre.\"",
+            "Many brown breads are mostly maida with colouring. Check that whole wheat is the first ingredient on the label"
+          ],
+          [
+            "\"Fruit juice gives the same fibre as fruit.\"",
+            "Juicing removes most of the fibre and concentrates the sugar. Eat the whole fruit"
+          ],
+          [
+            "\"Fibre causes constipation.\"",
+            "Too little water with a sudden jump in fibre can. Added gradually with water, fibre usually helps"
+          ],
+          [
+            "\"A salad a day is enough.\"",
+            "A small salad adds little. Whole grains, dals and fruit together matter more"
+          ],
+          [
+            "\"Fibre supplements are as good as food.\"",
+            "Food gives fibre along with vitamins, minerals and protein. Use supplements only if your doctor suggests them"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Careful"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Irritable bowel syndrome (IBS):** some foods may trigger symptoms. A dietitian can help plan a gentle increase",
+          "**Crohn's disease or ulcerative colitis, especially during a flare,** and **anyone with a narrowed bowel or bowel obstruction:** ask your doctor before adding a lot of fibre",
+          "**Difficulty swallowing:** do not use fibre powders without medical advice",
+          "**Kidney disease or on a special diet:** ask your doctor, since some high-fibre foods are rich in potassium or phosphorus",
+          "**Children and older adults:** increase fibre gradually and make sure they drink enough fluid"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Slow constipation or low fibre diet, no warning signs",
+            "Add fibre gradually, drink water and stay active"
+          ],
+          [
+            "🟡 Consultation",
+            "Constipation or bloating that lasts more than 3 weeks despite changes, or you want a diet plan for diabetes, cholesterol or IBS",
+            "Book a consultation and a diet review"
+          ],
+          [
+            "🔴 Urgent",
+            "Blood in stool, black stools, severe tummy pain with vomiting, a swollen tummy, or unexplained weight loss",
+            "See a doctor today or go to hospital"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What you eat in a typical day,** including bread, rice, dal, vegetables and fruit",
+          "**How often you pass stool** and what it looks like",
+          "**How much water** you drink",
+          "**Symptoms** such as pain, bloating or weight loss, and how long they have lasted",
+          "**Medicines and supplements** you take"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help you review your diet, check whether constipation or bloating needs tests, and plan a gentle fibre increase. (See our guides on constipation, a balanced plate, millets, gut health and how to read a food label.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO, NHS, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024). It does not replace an assessment by a doctor or dietitian."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Constipation, bloating or confused about your diet? Consult a general physician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Sab kehte hain \"zyada fibre khaiye\", lekin kam log jaante hain ki kitna, kaun se Indian khaane se, aur achanak badlaav se gas kyon hoti hai. Fibre paudhon ke khaane ka woh hissa hai jo aapka sharir pacha nahi paata. Yeh stool naram rakhta hai, pet ke achhe bacteria ko khaana deta hai, khaane ke baad sugar ka badhna dheemi karta hai aur der tak pet bhara rakhta hai. Yeh guide rozana ka simple lakshya, aasaan Indian sources, aur bina bloating ke fibre badhane ka narm tareeka batata hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zyadatar vayask ko rozana lagbhag 25 se 30 g fibre chahiye, aur kai Indian khaane mein kam hota hai, khaaskar polished chawal, maida aur kam sabziyon ke saath.** **Aasaan tareeka: refined ke bajaye sabut anaaj lein, zyadatar bhojan mein dal ya beans jodein, plate ka aadha hissa sabziyon se bharein, aur rozana 1 se 2 sabut phal khayein.** **Fibre dheere-dheere 2 se 3 hafton mein badhayein aur paani khoob piyein, warna gas aur bloating hogi.** **Stool mein khoon, kaala stool, hafton tak kabz, bina wajah wajan ghatna ya tez pet dard ho to doctor ko dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Fibre Aapke Liye Kya Karta Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aapki aant ko niyamit rakhta hai** aur kabz rokne aur kam karne mein madad karta hai",
+          "**Khaane ke baad sugar ka badhna dheemi karta hai,** jo diabetes ya prediabetes wale logon ke liye achha hai",
+          "**Cholesterol kam karne mein madad karta hai,** khaaskar oats, beans, dal aur phal ka soluble fibre",
+          "**Pet bhara rakhta hai,** isliye beech mein kam snack khaate hain",
+          "**Pet ke achhe bacteria ko khaana deta hai.** Fibre se bharpoor khaana dil aur aant ki behtar sehat se jouda hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Fibre Do Prakar Ke, Dono Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prakar",
+          "Kya karta hai",
+          "Kahan milta hai"
+        ],
+        "rows": [
+          [
+            "Soluble fibre",
+            "Paani mein ghulkar naram jel banata hai. Cholesterol aur sugar mein madad",
+            "Oats, dal, rajma, chana, lobia, amrood, seb, santra, alsi"
+          ],
+          [
+            "Insoluble fibre",
+            "Stool ko bulk deta hai aur khaana aage badhata hai. Kabz mein madad",
+            "Chokar wala gehun ka atta, motte anaaj, chhilke wali sabziyan, mewe, beej"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Aasaan Indian Sources"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Khaana",
+          "Kyon madad karta hai",
+          "Zyada khaane ka aasaan tareeka"
+        ],
+        "rows": [
+          [
+            "Dal aur sabut daalein (rajma, chana, lobia, sabut moong)",
+            "Fibre aur protein dono zyada",
+            "Rozana ek katori. Sprouts, chana chaat ya chawal ke ek hisse ki jagah rajma try karein"
+          ],
+          [
+            "Gehun ka atta (chakki)",
+            "Woh chokar rakhta hai jo maida nikal deta hai",
+            "Chokar chhaanein nahi. Maida bread aur naan ke bajaye gehun ka atta chunein"
+          ],
+          [
+            "Motte anaaj (ragi, jowar, bajra) aur oats ya dalia",
+            "Sabut anaaj, polished chawal se zyada fibre",
+            "1 hissa motta anaaj, 3 hisse gehun ke atta mein milayein, ya nashte mein dalia ya oats lein"
+          ],
+          [
+            "Sabziyan, khaaskar hari patte wali",
+            "Fibre, paani aur kai vitamin",
+            "Har lunch aur dinner ki plate ka aadha. Jahan surakshit ho chhilka rakhein, jaise kheera ya gajar mein"
+          ],
+          [
+            "Sabut phal (amrood, seb, nashpati, papita, santra)",
+            "Fibre gooda aur chhilke mein hota hai, juice mein nikal jaata hai",
+            "Rozana 1 se 2 sabut phal, juice nahi"
+          ],
+          [
+            "Mewe aur beej (badam, alsi, chia)",
+            "Thodi matra mein fibre aur achhe fat deta hai",
+            "Ek chhoti mutthi ya ek chammach rozana. Inmein calorie bhi zyada hoti hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Zyada Fibre Wala Ek Din (Udaharan)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Bhojan",
+          "Badalkar dekhein"
+        ],
+        "rows": [
+          [
+            "Nashta",
+            "Sabziyon wala poha, sabziyon ke saath besan chilla, oats ya dalia, safed bread ya biscuit ki jagah"
+          ],
+          [
+            "Lunch",
+            "Gehun ki roti, dal, ek sabzi aur salad, safed chawal kam"
+          ],
+          [
+            "Snack",
+            "Amrood ya seb, ya bhuna chana, namkeen ya biscuit ki jagah"
+          ],
+          [
+            "Dinner",
+            "Mili-juli sabzi, dal aur motte anaaj ya gehun ki roti"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Gas Aur Bloating Ke Bina Fibre Kaise Badhayein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Dheere chalein.** Har kuch din mein ek badlaav karein aur pet ko 2 se 3 hafte dein.",
+          "**Kaafi paani piyein.** Fibre ko kaam karne ke liye paani chahiye. Bina paani ke kabz badh sakta hai.",
+          "**Daalein achhe se pakayein.** Rajma aur chana raat bhar bhigoyein, bhigone ka paani phenk dein aur naram hone tak pakayein.",
+          "**Dheere chabayein** aur shuru mein chhoti matra mein khayein.",
+          "**Chalte rahein.** Khaane ke baad tehalna khaana aur gas ko aage badhane mein madad karta hai.",
+          "**Powder aur supplement mein savdhaani.** Isabgol (psyllium husk) bahut paani ke saath lene par kabz mein madad kar sakta hai, lekin agar roz dawai lete hain to samay ke baare mein doctor ya chemist se poochein."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Brown bread mein bahut fibre hota hai.\"",
+            "Kai brown bread zyadatar maida hote hain, bas rang daala hota hai. Label par pehli cheez gehun ka atta (whole wheat) ho, yeh dekhein"
+          ],
+          [
+            "\"Phal ka juice phal jitna fibre deta hai.\"",
+            "Juice banane se zyadatar fibre nikal jaata hai aur sugar kendrit ho jaati hai. Sabut phal khayein"
+          ],
+          [
+            "\"Fibre se kabz hota hai.\"",
+            "Achanak zyada fibre aur kam paani se ho sakta hai. Dheere aur paani ke saath badhane par aam taur par madad milti hai"
+          ],
+          [
+            "\"Rozana ek salad kaafi hai.\"",
+            "Chhoti salad se thoda hi fibre milta hai. Sabut anaaj, dal aur phal milkar zyada maayne rakhte hain"
+          ],
+          [
+            "\"Fibre supplement khaane jitna hi achha hai.\"",
+            "Khaane se fibre ke saath vitamin, khanij aur protein bhi milte hain. Supplement tabhi lein jab doctor kahein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kise Savdhaan Rehna Chahiye"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Irritable bowel syndrome (IBS):** kuch khaane lakshan badha sakte hain. Dietitian narm badhotri ki yojana bana sakte hain",
+          "**Crohn's ya ulcerative colitis, khaaskar flare ke dauran,** aur **jinki aant sankari ho ya aant mein rukavat ho:** zyada fibre jodne se pehle doctor se poochein",
+          "**Nigalne mein dikkat:** doctor ki salah ke bina fibre powder na lein",
+          "**Kidney ki bimari ya khaas diet:** doctor se poochein, kyonki kuch zyada fibre wale khaane potassium ya phosphorus mein bhare hote hain",
+          "**Bachche aur buzurg:** fibre dheere badhayein aur dekhein ki woh kaafi paani piyen"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Halka kabz ya kam fibre wala khaana, koi chetavani sanket nahi",
+            "Fibre dheere badhayein, paani piyein aur chalte rahein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Badlaav ke baad bhi 3 hafte se zyada kabz ya bloating, ya aap diabetes, cholesterol ya IBS ke liye diet plan chahte hain",
+            "Consultation aur diet review book karein"
+          ],
+          [
+            "🔴 Emergency",
+            "Stool mein khoon, kaala stool, ulti ke saath tez pet dard, phoola hua pet, ya bina wajah wajan ghatna",
+            "Aaj hi doctor se milein ya aspataal jayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ek aam din mein aap kya khaate hain,** bread, chawal, dal, sabzi aur phal sahit",
+          "**Aap kitni baar stool jaate hain** aur woh kaisa dikhta hai",
+          "**Aap kitna paani piyte hain**",
+          "**Lakshan** jaise dard, bloating ya wajan ghatna, aur kitne samay se",
+          "**Aap jo dawaiyan aur supplement lete hain**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki diet dekhne, kabz ya bloating ke liye jaanch ki zaroorat batane aur narm tareeke se fibre badhane ki yojana banane mein madad kar sakti hai. (Hamare kabz, santulit plate, motte anaaj, gut health aur food label kaise padhein ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO, NHS, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024) par aadhaarit general jaankari hai. Yeh doctor ya dietitian ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Kabz, bloating ya diet ko le kar uljhan? General physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "sugar-cravings-junk-food-cravings-why-they-happen-how-to-reduce-guide",
+    "title": "Sugar and Junk Food Cravings: Why They Happen and How to Reduce Them Without Willpower Battles",
+    "description": "Why do we crave sweets and snacks? The triggers (skipped meals, poor sleep, stress, habit), a simple plan, Indian swaps, myths, and when cravings are a health signal.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-17",
+    "readTime": "7 min",
+    "image": "🍫",
+    "content": [
+      {
+        "type": "intro",
+        "text": "It is 4 pm, the chai is ready and your hand is already reaching for biscuits. Or it is 11 pm and you want something sweet \"just once\". Cravings are not a sign of weak willpower. They come from a mix of body signals, habits, sleep, stress and easy access to food. This guide explains why cravings happen, simple ways to calm them without banning everything you enjoy, and the signs that a craving may be a health signal."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Cravings usually come from long gaps between meals, refined foods that spike and drop blood sugar, poor sleep, stress, and habits tied to a time or place.** **What helps most: regular meals with protein and fibre, 7 to 9 hours of sleep, a short walk or a glass of water when a craving hits, and keeping fewer sweets and snacks within reach.** **Cut down gradually. ICMR-NIN advises that added sugar stay under about 5% of your daily calories, roughly 5 teaspoons a day for most adults.** **See a doctor if strong cravings come with a lot of thirst, frequent urination, weight loss or tiredness, or if eating feels out of control.**"
+      },
+      {
+        "type": "heading",
+        "text": "Why Cravings Happen"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Trigger",
+          "What happens",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Long gaps or skipped meals",
+            "Blood sugar dips and the body asks for quick energy, usually sugar",
+            "Eat on time. Do not go more than about 4 to 5 hours without food"
+          ],
+          [
+            "Refined foods (maida, biscuits, sweets, sugary drinks)",
+            "Blood sugar rises fast and then falls, which can bring more hunger",
+            "Choose whole grains, dal, vegetables and fruit, which digest slowly"
+          ],
+          [
+            "Short or poor sleep",
+            "Studies link too little sleep with stronger hunger and a pull towards sugary and fatty food",
+            "Aim for 7 to 9 hours. A regular bedtime helps"
+          ],
+          [
+            "Stress or low mood",
+            "Sugary and fatty \"comfort foods\" seem to dampen stress feelings, so we reach for them again",
+            "Try a walk, a call to a friend or slow breathing first. See our guide on emotional eating"
+          ],
+          [
+            "Habit and cues",
+            "Chai with biscuits, a sweet after dinner, snacks with the TV. The time or place triggers the craving",
+            "Change the routine or the setting, not only the food"
+          ],
+          [
+            "Easy access",
+            "Sweets on the table and snacks at the desk are hard to ignore",
+            "Keep treats out of sight and out of the house if you can"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Simple Plan to Calm Cravings"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Eat regular meals with protein and fibre** (dal, curd, paneer, eggs, sprouts, vegetables, whole grains). They keep you full for longer.",
+          "**Do not skip breakfast and keep a planned snack.** A small, planned snack such as roasted chana, a fruit or a handful of nuts is better than an unplanned biscuit binge.",
+          "**Sleep first.** One bad night can make cravings louder the next day.",
+          "**Pause for 10 minutes** when a craving hits. Drink a glass of water, walk a little or do a small task. Many cravings fade.",
+          "**Reduce sugar slowly.** Cut half a spoon of sugar from your chai every week instead of stopping overnight.",
+          "**Plan a small treat** instead of banning sweets. One piece of mithai after a full meal is easier to manage than a full ban followed by a binge.",
+          "**Notice your trigger.** Tired, bored, stressed or just habit? A note in your phone for a week is enough to show a pattern."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Smart Swaps That Work in Indian Homes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "The craving",
+          "Try this"
+        ],
+        "rows": [
+          [
+            "Chai with 2 spoons of sugar and biscuits",
+            "Less sugar each week, and roasted chana, makhana or nuts in place of biscuits"
+          ],
+          [
+            "Sweet after every meal",
+            "One small piece after a full meal, or a fruit, or curd with a little fruit"
+          ],
+          [
+            "Cold drink in the afternoon",
+            "Nimbu pani with less sugar, salted buttermilk (chhaachh) or plain water with lemon"
+          ],
+          [
+            "Late-night ice cream or chocolate",
+            "Curd with fruit, or a small portion eaten at the table, not from the box"
+          ],
+          [
+            "Namkeen and fried snacks with the TV",
+            "Pop a portion into a bowl instead of eating from the packet, and add a fruit"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Note: sweeteners and \"sugar-free\" products can keep the sweet taste habit going. WHO advises not to rely on them for weight loss. See our guides on hidden sugar and sweeteners."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Cravings mean I am weak.\"",
+            "Cravings come from biology, habit and surroundings. Changing meals, sleep and routine works better than willpower alone"
+          ],
+          [
+            "\"I must cut all sugar overnight.\"",
+            "A gradual cut works for many people and is easier to keep. Strict bans often end in a binge"
+          ],
+          [
+            "\"The sugar in fruit is as bad as sugar in sweets.\"",
+            "Whole fruit has fibre and water and fills you up. Added sugar in sweets and drinks is the main problem"
+          ],
+          [
+            "\"Jaggery or honey cravings are healthier.\"",
+            "They are still sugar. Count them in your daily limit"
+          ],
+          [
+            "\"Craving sweets means my body needs sugar.\"",
+            "Your body needs energy, not added sugar. A balanced meal supplies it"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When a Craving May Be a Health Signal"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Intense sweet cravings with a lot of thirst, frequent urination, weight loss or tiredness:** get your blood sugar checked",
+          "**Cravings with constant tiredness, hair fall or feeling cold:** ask about thyroid, iron and vitamin tests",
+          "**Cravings during the week before your period** are common and usually settle after bleeding starts. See a doctor if they are severe or come with low mood",
+          "**Eating a large amount in a short time, feeling out of control or guilty afterwards:** this can be binge eating. Talk to a doctor or counsellor, because help works"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Occasional cravings you can manage with regular meals, sleep and small treats",
+            "Follow the plan above"
+          ],
+          [
+            "🟡 Consultation",
+            "Cravings most days despite changes, weight gain, a family history of diabetes, or you want a personal plan",
+            "Book a consultation and ask about a sugar check"
+          ],
+          [
+            "🔴 Urgent",
+            "Very high thirst and urination with vomiting, drowsiness or confusion, or thoughts of harming yourself because of eating or weight",
+            "Go to hospital now or call 108. For distress, call Tele-MANAS 14416"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**When the cravings come** (time of day, after which meal) and what you reach for",
+          "**Your usual meals,** sleep hours and stress levels",
+          "**Weight changes,** thirst, urination and tiredness",
+          "**Family history** of diabetes or thyroid problems",
+          "**Any recent sugar, HbA1c or thyroid reports**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** with a general physician can help you look at your pattern, decide whether a sugar or thyroid test is needed, and make a plan you can actually follow. (See our guides on hidden sugar, emotional eating, healthy snacking, sleep and diabetes tests.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO, NHS, Harvard T.H. Chan School of Public Health Nutrition Source). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Constant sweet cravings, or worried about your sugar? Consult a general physician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Shaam ke 4 baje chai taiyaar hai aur haath apne aap biscuit ki taraf ja raha hai. Ya raat ke 11 baje \"bas ek baar\" kuch meetha chahiye. Cravings kamzor iccha-shakti ka sanket nahi hain. Yeh sharir ke sanketon, aadaton, neend, tanav aur khaane tak aasaan pahunch ka mel hain. Yeh guide batata hai ki cravings kyon hoti hain, apni pasand ki sab cheezein band kiye bina unhein kaise shaant karein, aur kab craving sehat ka sanket ho sakti hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Cravings aam taur par bhojan ke beech lambe gap, refined khaane (jo sugar ko tezi se badhate aur girate hain), kam neend, tanav, aur samay ya jagah se jude aadaton se aati hain.** **Sabse zyada madad: protein aur fibre ke saath niyamit bhojan, 7 se 9 ghante ki neend, craving aane par chhoti sair ya ek glass paani, aur meethe aur snacks ko nazar se door rakhna.** **Dheere-dheere kam karein. ICMR-NIN ke anusaar jodi gayi chini rozana ki calorie ke lagbhag 5% se kam ho, yaani zyadatar vayask ke liye lagbhag 5 chammach.** **Agar tez cravings ke saath bahut pyaas, baar-baar peshab, wajan ghatna ya thakaan ho, ya khaana control se bahar lage, to doctor ko dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Cravings Kyon Hoti Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Karan",
+          "Kya hota hai",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Lambe gap ya chhoote bhojan",
+            "Blood sugar girti hai aur sharir turant energy maangta hai, aksar chini",
+            "Samay par khayein. Lagbhag 4 se 5 ghante se zyada bina khaaye na rahein"
+          ],
+          [
+            "Refined khaana (maida, biscuit, mithai, meethe drinks)",
+            "Blood sugar tezi se badhti aur phir girti hai, jisse aur bhookh lag sakti hai",
+            "Sabut anaaj, dal, sabzi aur phal chunein, jo dheere pachte hain"
+          ],
+          [
+            "Kam ya kharab neend",
+            "Studies mein bahut kam neend ko zyada bhookh aur meethe aur chikne khaane ki taraf khinchaav se joda gaya hai",
+            "7 se 9 ghante ka lakshya rakhein. Niyamit sone ka samay madad karta hai"
+          ],
+          [
+            "Tanav ya udaasi",
+            "Meethe aur chikne \"comfort food\" tanav ki bhavna ko dabate lagte hain, isliye hum baar-baar unki taraf jaate hain",
+            "Pehle sair, kisi dost se baat ya dheemi saans try karein. Hamara emotional eating guide dekhein"
+          ],
+          [
+            "Aadat aur sanket",
+            "Biscuit ke saath chai, raat ke khaane ke baad meetha, TV ke saath snacks. Samay ya jagah craving jagaati hai",
+            "Sirf khaana nahi, routine ya jagah badlein"
+          ],
+          [
+            "Aasaan pahunch",
+            "Mez par mithai aur desk par snacks ko anadekha karna mushkil hai",
+            "Treats ko nazar se door aur ho sake to ghar se bahar rakhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cravings Shaant Karne Ki Simple Yojana"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Protein aur fibre ke saath niyamit bhojan lein** (dal, dahi, paneer, ande, sprouts, sabzi, sabut anaaj). Yeh der tak pet bhara rakhte hain.",
+          "**Nashta na chhodein aur ek tay snack rakhein.** Bhuna chana, ek phal ya mutthi bhar mewe jaisa chhota tay snack, bina soche biscuit khaane se behtar hai.",
+          "**Pehle neend.** Ek kharab raat agle din cravings badha sakti hai.",
+          "**Craving aane par 10 minute ruken.** Ek glass paani piyein, thoda tehlein ya koi chhota kaam karein. Kai cravings khud kam ho jaati hain.",
+          "**Chini dheere kam karein.** Achanak band karne ke bajaye har hafte chai se aadha chammach chini kam karein.",
+          "**Mithai par rok ke bajaye ek chhota treat tay karein.** Bhar pet khaane ke baad mithai ka ek tukda, poori rok ke baad binge se sambhalna aasaan hai.",
+          "**Apna trigger pehchaniye.** Thake hain, bore hain, tanav mein hain ya bas aadat? Ek hafte phone mein note likhna pattern dikhane ke liye kaafi hai."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Indian Gharon Mein Kaam Karne Wale Smart Badlaav"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Craving",
+          "Yeh try karein"
+        ],
+        "rows": [
+          [
+            "2 chammach chini wali chai aur biscuit",
+            "Har hafte kam chini, aur biscuit ki jagah bhuna chana, makhana ya mewe"
+          ],
+          [
+            "Har bhojan ke baad meetha",
+            "Bhar pet khaane ke baad ek chhota tukda, ya ek phal, ya thode phal ke saath dahi"
+          ],
+          [
+            "Dopahar mein cold drink",
+            "Kam chini ka nimbu paani, namkeen chhaachh ya nimbu wala saada paani"
+          ],
+          [
+            "Raat ko ice cream ya chocolate",
+            "Phal ke saath dahi, ya ek chhota hissa mez par baithkar, dabbe se nahi"
+          ],
+          [
+            "TV ke saath namkeen aur talla hua snack",
+            "Packet se nahi, ek katori mein ek hissa nikalein, aur saath mein ek phal lein"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Dhyaan rahe: sweeteners aur \"sugar-free\" cheezein meethe swaad ki aadat banaye rakh sakti hain. WHO wajan ghatane ke liye inpar bharosa na karne ki salah deta hai. Hamare hidden sugar aur sweeteners ke guides dekhein."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Cravings ka matlab main kamzor hoon.\"",
+            "Cravings sharir, aadat aur maahaul se aati hain. Sirf iccha-shakti se zyada bhojan, neend aur routine badalna kaam karta hai"
+          ],
+          [
+            "\"Mujhe ek raat mein sari chini band kar deni chahiye.\"",
+            "Kai logon ke liye dheere kam karna aasaan aur tikaau hota hai. Kadi rok aksar binge par khatam hoti hai"
+          ],
+          [
+            "\"Phal ki chini mithai ki chini jitni buri hai.\"",
+            "Sabut phal mein fibre aur paani hota hai aur pet bharta hai. Asli samasya mithai aur drinks mein jodi gayi chini hai"
+          ],
+          [
+            "\"Gud ya shahad ki craving zyada achhi hai.\"",
+            "Woh bhi chini hain. Unhein apni rozana ki seema mein ginein"
+          ],
+          [
+            "\"Meetha chahna matlab sharir ko chini chahiye.\"",
+            "Sharir ko energy chahiye, jodi gayi chini nahi. Santulit bhojan woh deta hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kab Craving Sehat Ka Sanket Ho Sakti Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bahut pyaas, baar-baar peshab, wajan ghatna ya thakaan ke saath tez meethe ki craving:** blood sugar jaanch karayein",
+          "**Lagataar thakaan, baal jhadne ya thand lagne ke saath cravings:** thyroid, iron aur vitamin ki jaanch ke baare mein poochein",
+          "**Mahavari se pehle hafte mein cravings** aam hain aur aam taur par ruk jaati hain. Tez ho ya udaasi ke saath ho to doctor ko dikhayein",
+          "**Thode samay mein bahut zyada khaana, control kho dena ya baad mein dosh mehsoos karna:** yeh binge eating ho sakti hai. Doctor ya counsellor se baat karein, kyonki madad kaam karti hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Kabhi-kabhi cravings jo niyamit bhojan, neend aur chhote treat se sambhal jaati hain",
+            "Upar ki yojana apnayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Badlaav ke baad bhi lagbhag rozana cravings, wajan badhna, parivaar mein diabetes ka itihaas, ya aap vyaktigat yojana chahte hain",
+            "Consultation book karein aur sugar jaanch ke baare mein poochein"
+          ],
+          [
+            "🔴 Emergency",
+            "Bahut pyaas aur peshab ke saath ulti, susti ya uljhan, ya khaane ya wajan ke karan khud ko nuksaan pahunchane ke vichar",
+            "Aspataal jayein ya 108 par call karein. Pareshani mein Tele-MANAS 14416 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Cravings kab aati hain** (din ka samay, kaun se bhojan ke baad) aur aap kya khaate hain",
+          "**Aapke aam bhojan,** neend ke ghante aur tanav ka star",
+          "**Wajan mein badlaav,** pyaas, peshab aur thakaan",
+          "**Parivaar mein** diabetes ya thyroid ka itihaas",
+          "**Haal ki sugar, HbA1c ya thyroid reports**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se **online consultation** aapka pattern dekhne, sugar ya thyroid test ki zaroorat tay karne, aur aisi yojana banane mein madad kar sakti hai jise aap sach mein nibha sakein. (Hamare hidden sugar, emotional eating, healthy snacking, neend aur diabetes tests ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO, NHS, Harvard T.H. Chan School of Public Health Nutrition Source) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Lagataar meethe ki craving, ya sugar ko le kar chinta? General physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "sleepy-after-lunch-post-lunch-dip-food-coma-causes-fixes-when-to-see-doctor-guide",
+    "title": "Sleepy After Lunch? Why the Afternoon Slump Happens, How to Fix It and When to See a Doctor",
+    "description": "Why you feel sleepy after lunch: the body-clock dip, big meals, short sleep. A better lunch plate, a 10-minute walk, naps, myths, and signs it may be something else.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-17",
+    "readTime": "6 min",
+    "image": "😴",
+    "content": [
+      {
+        "type": "intro",
+        "text": "You finish lunch, go back to your desk, and your eyelids feel heavy. The screen blurs, and the next meeting feels very far away. This afternoon slump is one of the most common complaints at work and at home. In most people it is normal and has simple causes. This guide explains why it happens, how to feel more awake without more chai, and when sleepiness may be a sign of something else."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Feeling sleepy after lunch is common and usually normal. Part of it is your body clock, which dips in the early afternoon even if you skip lunch, and part is the meal itself. Sleepiness after eating usually peaks 1 to 2 hours later and is stronger after large, high-energy meals.** **What helps: a lighter, balanced lunch with vegetables, dal and fewer refined carbs, a 10-minute walk or some daylight after eating, enough water, and good sleep at night.** **A short nap of about 10 to 20 minutes, early in the afternoon, can help.** **See a doctor if you feel very sleepy most of the day, fall asleep while sitting or driving, snore loudly with pauses in breathing, or have excess thirst and urination.**"
+      },
+      {
+        "type": "heading",
+        "text": "Why You Feel Sleepy After Lunch"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Reason",
+          "What is going on",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Your body clock",
+            "Alertness naturally dips in the early afternoon, even in people who skip lunch",
+            "Plan harder tasks for the morning, and keep light, active tasks for the afternoon"
+          ],
+          [
+            "A large, heavy meal",
+            "Sleepiness after eating is stronger after bigger, higher-energy meals",
+            "Eat a smaller lunch and avoid going back for seconds"
+          ],
+          [
+            "Mostly refined carbs",
+            "A lunch of white rice, maida or sweets can leave you drowsy and hungry again soon",
+            "Add dal, vegetables, curd or paneer, and use whole grains"
+          ],
+          [
+            "Short sleep at night",
+            "Poor sleep makes the afternoon dip much worse",
+            "Aim for 7 to 9 hours. See our sleep guides"
+          ],
+          [
+            "Not enough water, or a hot, closed room",
+            "Mild dehydration and warm, stuffy rooms add to tiredness",
+            "Drink water, open a window or step outside"
+          ],
+          [
+            "Sitting still after eating",
+            "Staying seated in a dim room keeps the body in \"rest\" mode",
+            "Walk for a few minutes and get some daylight"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Feel More Awake in the Afternoon"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Keep lunch balanced and moderate.** Half the plate vegetables or salad, a katori of dal, curd, one or two rotis or a small portion of rice.",
+          "**Do not skip breakfast.** A very large lunch after a skipped meal makes the slump worse.",
+          "**Walk for 10 minutes after eating,** ideally outside, so you also get daylight. Even a few minutes helps.",
+          "**Drink water** with and after the meal, and keep a bottle at your desk.",
+          "**Take a short nap if you can.** About 10 to 20 minutes, early in the afternoon (before about 3 pm), is enough. Longer or later naps can spoil night sleep.",
+          "**Be careful with tea and coffee.** One cup can help, but caffeine late in the afternoon can keep you awake at night, which makes tomorrow's slump worse.",
+          "**Fix the night first.** Regular sleep and wake times do more than any lunch trick."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Better Lunch Plate (Indian Example)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plate part",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Half: vegetables and salad",
+            "Mixed sabzi, a leafy vegetable, cucumber and tomato salad"
+          ],
+          [
+            "A quarter: protein",
+            "Dal, rajma or chana, curd, paneer, egg or fish"
+          ],
+          [
+            "A quarter: whole grains",
+            "1 or 2 whole wheat rotis, or a small portion of rice, millets"
+          ],
+          [
+            "Go easy on",
+            "Large amounts of white rice, fried snacks, mithai and sugary drinks at lunch"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"If I skip lunch, I will not feel sleepy.\"",
+            "The early afternoon dip still happens. A balanced, moderate lunch is better than skipping"
+          ],
+          [
+            "\"Feeling sleepy after eating means something is wrong with me.\"",
+            "A mild dip is normal and has a medical name, postprandial somnolence"
+          ],
+          [
+            "\"More chai will fix it.\"",
+            "A little caffeine helps some people, but too much, especially late, hurts night sleep"
+          ],
+          [
+            "\"Lying down right after lunch is the best way to digest.\"",
+            "A short walk is better. Lying down flat straight after a meal can cause acidity and reflux"
+          ],
+          [
+            "\"A long afternoon nap is healthy.\"",
+            "A short nap helps. A long one, or one very late in the day, can make night sleep worse"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Never drive or run machinery when drowsy",
+        "text": "If you feel very sleepy, pull over safely or ask someone else to drive. Sleepiness behind the wheel is dangerous, even for a few seconds."
+      },
+      {
+        "type": "heading",
+        "text": "When Sleepiness May Be Something Else"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sleepy most of the day, even after a full night's sleep:** this can be sleep apnoea, anaemia, thyroid problems, depression, or a medicine side effect",
+          "**Loud snoring, pauses in breathing at night, or waking with a headache:** sleep apnoea is possible, so see a doctor (see our snoring guide)",
+          "**Strong tiredness after meals with a lot of thirst or frequent urination:** get your blood sugar checked",
+          "**Falling asleep suddenly during activity,** or while talking or eating: needs medical review"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild sleepiness 1 to 3 pm that improves with a lighter lunch, a walk and good sleep",
+            "Try the steps above"
+          ],
+          [
+            "🟡 Consultation",
+            "Sleepy most days despite 7 to 9 hours of sleep, loud snoring, weight gain, low mood or feeling tired all the time",
+            "Book a consultation. Blood tests and a sleep review may help"
+          ],
+          [
+            "🔴 Urgent",
+            "Falling asleep while driving or at work, confusion, or tiredness with breathlessness or chest pain",
+            "See a doctor today. Do not drive. Call 108 for chest pain or severe breathlessness"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Your sleep hours** and wake-up time, and whether you snore",
+          "**What you eat for lunch** and when the sleepiness starts",
+          "**How long it has been going on** and whether it is every day",
+          "**Thirst, urination, weight change or mood changes**",
+          "**Medicines you take,** including allergy and sleep medicines"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help you review your sleep and meals, decide whether blood tests are needed, and tell you if you should see a sleep specialist. (See our guides on better sleep, snoring and sleep apnoea, a healthy bedtime routine, meal timing and always feeling tired.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health and sleep medicine sources (Sleep Foundation, Cleveland Clinic, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Feeling sleepy most of the day, or tired all the time? Consult a general physician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aap lunch karke wapas desk par aate hain aur palkein bhaari lagne lagti hain. Screen dhundhli ho jaati hai aur agli meeting bahut door lagti hai. Dopahar ki yeh susti kaam aur ghar par sabse aam shikayaton mein se ek hai. Zyadatar logon mein yeh normal hai aur iske saral karan hain. Yeh guide batata hai ki aisa kyon hota hai, zyada chai ke bina kaise chust rahein, aur kab sustee kisi aur cheez ka sanket ho sakti hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Lunch ke baad neend aana aam baat hai aur aam taur par normal hai. Iska ek hissa aapki body clock hai, jo dopahar ki shuruaat mein girti hai chahe aap lunch na bhi karein, aur ek hissa khaana khud hai. Khaane ke baad neend aam taur par 1 se 2 ghante baad sabse zyada hoti hai aur bade, zyada energy wale bhojan ke baad aur tez hoti hai.** **Kya madad karta hai: sabzi, dal aur kam refined carbs wala halka santulit lunch, khaane ke baad 10 minute ki sair ya thodi dhoop, kaafi paani, aur raat ki achhi neend.** **Dopahar mein jaldi 10 se 20 minute ki chhoti jhapki madad kar sakti hai.** **Agar din ka zyadatar hissa bahut neend aaye, baithe ya gaadi chalate hue so jayein, zor se kharrate lein aur saans mein rukavat ho, ya bahut pyaas aur peshab ho, to doctor ko dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Lunch Ke Baad Neend Kyon Aati Hai"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Karan",
+          "Kya ho raha hai",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Aapki body clock",
+            "Dopahar ki shuruaat mein chaukannapan swabhavik roop se girta hai, un logon mein bhi jo lunch nahi karte",
+            "Mushkil kaam subah ke liye rakhein, aur halke, chalte-phirte kaam dopahar ke liye"
+          ],
+          [
+            "Bada, bhaari bhojan",
+            "Bade, zyada energy wale bhojan ke baad khaane ke baad ki neend tez hoti hai",
+            "Chhota lunch karein aur doosri baar na lein"
+          ],
+          [
+            "Zyadatar refined carbs",
+            "Safed chawal, maida ya mithai wala lunch susti de sakta hai aur jaldi phir bhookh lagti hai",
+            "Dal, sabzi, dahi ya paneer jodein, aur sabut anaaj lein"
+          ],
+          [
+            "Raat ko kam neend",
+            "Kharab neend dopahar ki susti ko bahut badha deti hai",
+            "7 se 9 ghante ka lakshya rakhein. Hamare neend ke guides dekhein"
+          ],
+          [
+            "Kam paani, ya garam, band kamra",
+            "Halki dehydration aur garam, ghutan wale kamre thakaan badhate hain",
+            "Paani piyein, khidki kholein ya bahar jayein"
+          ],
+          [
+            "Khaane ke baad baithe rehna",
+            "Andhere kamre mein baithe rehna sharir ko \"rest\" mode mein rakhta hai",
+            "Kuch minute tehlein aur thodi dhoop lein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Dopahar Mein Zyada Chust Kaise Rahein"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Lunch santulit aur sanyamit rakhein.** Aadhi plate sabzi ya salad, ek katori dal, dahi, ek ya do roti ya thoda chawal.",
+          "**Nashta na chhodein.** Chhoote bhojan ke baad bahut bada lunch susti ko aur badha deta hai.",
+          "**Khaane ke baad 10 minute tehlein,** behtar hai bahar, taaki dhoop bhi mile. Kuch minute bhi madad karte hain.",
+          "**Paani piyein** khaane ke saath aur baad mein, aur desk par bottle rakhein.",
+          "**Ho sake to chhoti jhapki lein.** Dopahar mein jaldi (lagbhag 3 baje se pehle) 10 se 20 minute kaafi hai. Lambi ya der se ki jhapki raat ki neend bigaad sakti hai.",
+          "**Chai aur coffee mein savdhaani.** Ek cup madad kar sakta hai, lekin dopahar ke baad der se caffeine raat ko jagaye rakh sakta hai, jisse kal ki susti aur badhti hai.",
+          "**Pehle raat theek karein.** Niyamit sone aur uthne ka samay kisi bhi lunch trick se zyada kaam karta hai."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Behtar Lunch Plate (Indian Udaharan)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plate ka hissa",
+          "Udaharan"
+        ],
+        "rows": [
+          [
+            "Aadha: sabzi aur salad",
+            "Mili-juli sabzi, hari patte wali sabzi, kheera aur tamatar salad"
+          ],
+          [
+            "Ek chauthai: protein",
+            "Dal, rajma ya chana, dahi, paneer, anda ya machhli"
+          ],
+          [
+            "Ek chauthai: sabut anaaj",
+            "1 ya 2 gehun ki roti, ya thoda chawal, motte anaaj"
+          ],
+          [
+            "In par haath halka rakhein",
+            "Lunch mein bahut safed chawal, talle snacks, mithai aur meethe drinks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Lunch chhod dein to neend nahi aayegi.\"",
+            "Dopahar ki shuruaat ki susti phir bhi hoti hai. Chhodne se behtar santulit, sanyamit lunch hai"
+          ],
+          [
+            "\"Khaane ke baad neend aana matlab mujhe kuch bimari hai.\"",
+            "Halki susti normal hai aur iska ek medical naam hai, postprandial somnolence"
+          ],
+          [
+            "\"Zyada chai se theek ho jaayega.\"",
+            "Thoda caffeine kuch logon ki madad karta hai, lekin zyada, khaaskar der se, raat ki neend bigaadta hai"
+          ],
+          [
+            "\"Lunch ke turant baad let jaana pachane ka sabse achha tareeka hai.\"",
+            "Chhoti sair behtar hai. Khaane ke turant baad seedhe leta jaana acidity aur reflux kar sakta hai"
+          ],
+          [
+            "\"Dopahar mein lambi neend sehat ke liye achhi hai.\"",
+            "Chhoti jhapki madad karti hai. Lambi, ya din mein bahut der se, raat ki neend kharab kar sakti hai"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Neend mein gaadi ya machine kabhi na chalayein",
+        "text": "Agar bahut neend aa rahi ho to surakshit jagah gaadi rokein ya kisi aur ko chalane dein. Gaadi chalate hue neend, kuch second ke liye bhi, khatarnak hai."
+      },
+      {
+        "type": "heading",
+        "text": "Jab Neend Kisi Aur Cheez Ka Sanket Ho"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Poori raat sone ke baad bhi din bhar neend:** yeh sleep apnoea, anaemia, thyroid ki samasya, udaasi ya dawai ka asar ho sakta hai",
+          "**Zor ke kharrate, raat ko saans mein rukavat, ya sir dard ke saath uthna:** sleep apnoea sambhav hai, doctor ko dikhayein (hamara kharrate ka guide dekhein)",
+          "**Khaane ke baad bahut thakaan ke saath zyada pyaas ya baar-baar peshab:** blood sugar jaanch karayein",
+          "**Kaam karte, baat karte ya khaate hue achanak so jaana:** medical review zaroori hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "1 se 3 baje halki neend jo halke lunch, sair aur achhi neend se sudharti hai",
+            "Upar ke kadam apnayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "7 se 9 ghante sone ke baad bhi zyadatar din susti, zor ke kharrate, wajan badhna, udaasi ya hamesha thakaan",
+            "Consultation book karein. Blood test aur neend ka review madad kar sakte hain"
+          ],
+          [
+            "🔴 Emergency",
+            "Gaadi chalate ya kaam par so jaana, uljhan, ya saans phoolne ya seene mein dard ke saath thakaan",
+            "Aaj hi doctor se milein. Gaadi na chalayein. Seene ke dard ya tez saans phoolne par 108 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aapki neend ke ghante** aur uthne ka samay, aur kharrate lete hain ya nahi",
+          "**Lunch mein aap kya khaate hain** aur susti kab shuru hoti hai",
+          "**Kitne samay se hai** aur rozana hai ya nahi",
+          "**Pyaas, peshab, wajan mein badlaav ya mood mein badlaav**",
+          "**Aap jo dawaiyan lete hain,** allergy aur neend ki dawai sahit"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapki neend aur bhojan dekhne, blood test ki zaroorat tay karne, aur yeh batane mein madad kar sakti hai ki sleep specialist ko dikhana chahiye ya nahi. (Hamare behtar neend, kharrate aur sleep apnoea, sone se pehle ki aadatein, bhojan ka samay aur hamesha thakaan ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health aur sleep medicine sources (Sleep Foundation, Cleveland Clinic, NHS) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Din bhar neend aati hai, ya hamesha thakaan rehti hai? General physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "how-fit-are-you-6-simple-home-checks-pulse-waist-height-ratio-bmi-talk-test-guide",
+    "title": "How Fit Are You? 6 Simple Home Checks: Pulse, Waist Size, Waist-to-Height Ratio, BMI and the Talk Test",
+    "description": "Check your fitness at home in 15 minutes: resting pulse, waist size with Indian cut-offs, waist-to-height ratio, BMI, the talk test and weekly exercise. What the numbers mean.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-17",
+    "readTime": "7 min",
+    "image": "📏",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Am I fit?\" Most people answer with the weighing scale, but weight alone is a poor measure. A person can have a normal weight and still carry fat around the belly, or feel breathless on one flight of stairs. This guide gives you six simple checks you can do at home in 15 minutes with a tape, a watch and a calculator. None of them is a diagnosis, but together they show where you stand and what to work on first."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Six home checks: resting pulse, waist size, waist-to-height ratio, BMI (with Indian cut-offs), the talk test and your weekly exercise minutes.** **Targets: resting pulse 60 to 100 beats a minute, waist under 90 cm for men and 80 cm for women, waist less than half your height, BMI 18.5 to 22.9, and 150 minutes of moderate activity a week plus strength work on 2 days.** **These checks do not replace blood tests for sugar, cholesterol and blood pressure.** **Do not do exercise-based checks if you have chest pain, fainting or breathlessness on mild effort. See a doctor first.**"
+      },
+      {
+        "type": "heading",
+        "text": "The 6 Checks"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Check",
+          "How to do it",
+          "Good sign",
+          "Needs attention"
+        ],
+        "rows": [
+          [
+            "1. Resting pulse",
+            "Sit quietly for 5 minutes. Count the beats at your wrist for 30 seconds and multiply by 2, ideally in the morning",
+            "60 to 100 beats a minute",
+            "Often above 100, or below 50 with dizziness or fainting"
+          ],
+          [
+            "2. Waist size",
+            "Stand, breathe out normally, and place the tape level around the belly, midway between the lowest rib and the top of the hip bone. Do not pull tight",
+            "Under 90 cm (men) or 80 cm (women)",
+            "90 cm or more (men), 80 cm or more (women): more belly fat and higher risk for Indians"
+          ],
+          [
+            "3. Waist-to-height ratio",
+            "Divide your waist by your height, using the same unit (cm or inches)",
+            "Under 0.5 (waist less than half your height)",
+            "0.5 to 0.59 means raised risk, 0.6 or more means high risk"
+          ],
+          [
+            "4. BMI",
+            "Weight in kg divided by height in metres, squared",
+            "18.5 to 22.9",
+            "23 to 24.9 is overweight and 25 or more is obese on Indian cut-offs. Below 18.5 is underweight"
+          ],
+          [
+            "5. Talk test",
+            "During a brisk walk, can you talk but not sing?",
+            "Yes: you are at a moderate level. You should still be able to speak in sentences",
+            "If you cannot speak a few words at an easy pace, your fitness is low or something may be wrong"
+          ],
+          [
+            "6. Weekly minutes",
+            "Add up your brisk walking, cycling, sports and other exercise in a week",
+            "150 minutes of moderate activity or 75 minutes of vigorous, plus strength work on 2 days",
+            "Under 60 minutes a week: start small and build up"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Read Your Results"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A good pulse, but a large waist:** belly fat matters even when weight looks normal. Focus on food, walking and strength work",
+          "**A normal waist and BMI, but you are breathless on mild effort:** your stamina is low. Build up walking slowly and see a doctor if it is new or severe",
+          "**A high pulse at rest:** check for stress, poor sleep, caffeine, fever, anaemia or thyroid problems. See a doctor if it stays high",
+          "**All numbers fine:** keep it up, and still get your regular blood pressure, sugar and cholesterol checked"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Quick Strength Check (Optional)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sit on a sturdy chair with your arms folded and stand up and sit down 5 times without using your hands. If this feels hard, your leg strength may be low. It is not a diagnosis, but it is a good reason to start simple leg exercises (see our strength training guide) and to mention it to your doctor if you also have falls, pain or dizziness."
+      },
+      {
+        "type": "heading",
+        "text": "What Home Checks Cannot Tell You"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood sugar, cholesterol, kidney and liver health:** need blood tests",
+          "**Blood pressure:** needs a proper cuff. Below 120/80 is the usual healthy target (see our blood pressure guide)",
+          "**Heart problems:** need a doctor's examination, especially if you get chest pain, palpitations or fainting",
+          "**Fitness for hard exercise or sport:** needs a check-up if you are over 40, have a long-term condition, or have been inactive for years"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Improve Each Check"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "If this is your weak spot",
+          "Start with"
+        ],
+        "rows": [
+          [
+            "High resting pulse",
+            "Better sleep, less caffeine, stress control, and regular brisk walking"
+          ],
+          [
+            "Large waist",
+            "Smaller portions, less sugar and refined food, and walking after meals. See our walking and weight loss guides"
+          ],
+          [
+            "Low stamina (fails the talk test)",
+            "Start with 10 minutes of easy walking a day and add 5 minutes each week"
+          ],
+          [
+            "Few weekly minutes",
+            "Break it up: 3 walks of 10 minutes also count"
+          ],
+          [
+            "Weak legs",
+            "Chair stands, wall sits and calf raises 2 or 3 times a week"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"My weight is normal, so I am healthy.\"",
+            "Waist size, stamina and blood tests tell you more than the scale alone"
+          ],
+          [
+            "\"BMI cut-offs are the same for everyone.\"",
+            "Indians tend to carry more risk at a lower BMI, so cut-offs of 23 and 25 are used"
+          ],
+          [
+            "\"A low pulse is always good.\"",
+            "A low pulse is fine in fit people, but below 50 with dizziness or fainting needs a check"
+          ],
+          [
+            "\"Gym is the only way to get fit.\"",
+            "Brisk walking, cycling, stairs, sports and housework all count"
+          ],
+          [
+            "\"I can feel if my sugar or BP is high.\"",
+            "Often there are no symptoms. Only a test tells you"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Most checks are in the good range",
+            "Keep going and get a yearly check-up"
+          ],
+          [
+            "🟡 Consultation",
+            "Large waist, BMI of 23 or more, low stamina, a pulse often above 100, or you are over 40 and starting a new exercise plan",
+            "Book a consultation for blood tests and a plan"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain, fainting, severe breathlessness or an irregular racing heartbeat, with exercise or at rest",
+            "Stop exercising and go to hospital. Call 108"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Your six numbers:** pulse, waist, height, weight, and your weekly exercise minutes",
+          "**How you feel on mild effort:** breathlessness, chest discomfort or dizziness",
+          "**Family history** of heart disease, diabetes or high blood pressure",
+          "**Recent reports:** blood pressure, sugar, cholesterol",
+          "**Medicines you take**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help you read your numbers, decide which blood tests you need and set a safe starting plan. (See our guides on BMI and obesity, normal heart rate, blood pressure numbers, walking and beginner exercise.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO physical activity guidelines, NICE and British Heart Foundation on waist-to-height ratio, Indian consensus statements on waist circumference and BMI for Asian Indians, CDC talk test, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want help reading your numbers or starting exercise safely? Consult a general physician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "\"Kya main fit hoon?\" Zyadatar log iska jawab weighing scale se dete hain, lekin akela wajan achha paimana nahi hai. Koi vyakti normal wajan ka ho sakta hai aur phir bhi pet ke aas-paas charbi rakhta ho, ya ek manzil seedhiyan chadhne par hamphne lage. Yeh guide aapko ghar par 15 minute mein tape, ghadi aur calculator se hone wali chhah saral jaanchein deta hai. Inmein se koi bhi nidaan nahi hai, lekin milkar yeh dikhati hain ki aap kahan hain aur pehle kis par kaam karna hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ghar ki chhah jaanchein: aaram ki nabz, kamar ka naap, kamar-lambai anupaat, BMI (Indian seemaon ke saath), talk test aur hafte bhar ke exercise minute.** **Lakshya: aaram ki nabz 60 se 100 dhadkan prati minute, kamar purushon ke liye 90 cm aur mahilaon ke liye 80 cm se kam, kamar apni lambai ke aadhe se kam, BMI 18.5 se 22.9, aur hafte mein 150 minute madhyam gatividhi saath mein 2 din taakat ka kaam.** **Yeh jaanchein sugar, cholesterol aur blood pressure ke blood test ki jagah nahi leti.** **Seene mein dard, behoshi ya halke prayas par saans phoolne ki sthiti mein exercise wali jaanchein na karein. Pehle doctor ko dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Chhah Jaanchein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Jaanch",
+          "Kaise karein",
+          "Achha sanket",
+          "Dhyaan dene layak"
+        ],
+        "rows": [
+          [
+            "1. Aaram ki nabz",
+            "5 minute shaant baithein. 30 second kalai par dhadkan ginein aur 2 se guna karein, behtar hai subah",
+            "60 se 100 dhadkan prati minute",
+            "Aksar 100 se upar, ya 50 se neeche chakkar ya behoshi ke saath"
+          ],
+          [
+            "2. Kamar ka naap",
+            "Khade hon, aaram se saans bahar chhodein, aur tape ko pet par sabse neeche ki pasli aur kulhe ki haddi ke upar ke beech mein barabar rakhein. Kasein nahi",
+            "Purushon mein 90 cm aur mahilaon mein 80 cm se kam",
+            "Purush 90 cm ya zyada, mahila 80 cm ya zyada: pet ki charbi zyada aur Bharatiyon mein khatra zyada"
+          ],
+          [
+            "3. Kamar-lambai anupaat",
+            "Kamar ko apni lambai se bhaag dein, dono ek hi ikai mein (cm ya inch)",
+            "0.5 se kam (kamar lambai ke aadhe se kam)",
+            "0.5 se 0.59 matlab badha hua khatra, 0.6 ya zyada matlab zyada khatra"
+          ],
+          [
+            "4. BMI",
+            "Wajan kilo mein, lambai meter mein, uska varg karke bhaag dein",
+            "18.5 se 22.9",
+            "Indian seemaon par 23 se 24.9 overweight aur 25 ya zyada obese hai. 18.5 se kam underweight hai"
+          ],
+          [
+            "5. Talk test",
+            "Tez chalte hue kya aap baat kar sakte hain lekin gaa nahi sakte?",
+            "Haan: aap madhyam star par hain. Aap vaakya bol paane chahiye",
+            "Aaram ki raftaar par kuch shabd bhi na bol paayein to fitness kam hai ya kuch gadbad ho sakti hai"
+          ],
+          [
+            "6. Hafte ke minute",
+            "Hafte mein tez chalna, cycle, khel aur doosre exercise ko jod lein",
+            "150 minute madhyam ya 75 minute tez gatividhi, saath mein 2 din taakat ka kaam",
+            "Hafte mein 60 minute se kam: chhote se shuru karein aur badhayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Apne Nateeje Kaise Padhein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nabz achhi, lekin kamar badi:** wajan normal dikhne par bhi pet ki charbi mayne rakhti hai. Khaane, chalne aur taakat ke kaam par dhyaan dein",
+          "**Kamar aur BMI normal, lekin halke prayas par saans phoolti hai:** aapki stamina kam hai. Chalna dheere badhayein, aur agar nayi ya tez ho to doctor ko dikhayein",
+          "**Aaram mein nabz tez:** tanav, kam neend, caffeine, bukhaar, anaemia ya thyroid dekhein. Tez bani rahe to doctor ko dikhayein",
+          "**Sab numbers theek:** jaari rakhein, aur phir bhi niyamit blood pressure, sugar aur cholesterol ki jaanch karayein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Taakat Ki Ek Jaldi Jaanch (Vaikalpik)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mazboot kursi par haath mode kar baithein aur haathon ka istemaal kiye bina 5 baar uthein aur baithein. Agar yeh mushkil lage, to aapki taangon ki taakat kam ho sakti hai. Yeh nidaan nahi hai, lekin saral taang ke exercise (hamara strength training guide dekhein) shuru karne aur, agar girna, dard ya chakkar bhi ho, to doctor ko batane ka achha karan hai."
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Ki Jaanchein Kya Nahi Bata Sakti"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood sugar, cholesterol, kidney aur liver ki sehat:** blood test chahiye",
+          "**Blood pressure:** sahi cuff chahiye. 120/80 se neeche aam swasth lakshya hai (hamara blood pressure guide dekhein)",
+          "**Dil ki samasya:** doctor ki jaanch chahiye, khaaskar seene mein dard, dhadkan tez hone ya behoshi ho to",
+          "**Kadi exercise ya khel ke liye fitness:** 40 se upar, lambi bimari, ya saalon se nishkriya hone par check-up chahiye"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Har Jaanch Mein Sudhar Kaise Karein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Agar yeh aapka kamzor pehlu hai",
+          "Yahan se shuru karein"
+        ],
+        "rows": [
+          [
+            "Aaram ki nabz tez",
+            "Behtar neend, kam caffeine, tanav par kaabu, aur niyamit tez chalna"
+          ],
+          [
+            "Badi kamar",
+            "Chhoti matra, kam chini aur refined khaana, aur khaane ke baad chalna. Hamare chalne aur wajan ghatane ke guides dekhein"
+          ],
+          [
+            "Kam stamina (talk test mein fail)",
+            "Rozana 10 minute aasaan chalne se shuru karein aur har hafte 5 minute badhayein"
+          ],
+          [
+            "Hafte ke kam minute",
+            "Tod kar karein: 10 minute ki 3 sair bhi ginti mein aati hain"
+          ],
+          [
+            "Kamzor taangein",
+            "Kursi se uthna-baithna, deewar ke sahare baithna aur edi uthana, hafte mein 2 ya 3 baar"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Mera wajan normal hai, isliye main swasth hoon.\"",
+            "Kamar ka naap, stamina aur blood test akele scale se zyada batate hain"
+          ],
+          [
+            "\"BMI ki seemaen sabke liye ek jaisi hain.\"",
+            "Bharatiyon mein kam BMI par bhi khatra zyada hota hai, isliye 23 aur 25 ki seemaen use hoti hain"
+          ],
+          [
+            "\"Kam nabz hamesha achhi hai.\"",
+            "Fit logon mein kam nabz theek hai, lekin 50 se neeche chakkar ya behoshi ke saath ho to jaanch zaroori hai"
+          ],
+          [
+            "\"Fit hone ka ekmaatra tareeka gym hai.\"",
+            "Tez chalna, cycle, seedhiyan, khel aur ghar ka kaam sab ginti mein aate hain"
+          ],
+          [
+            "\"Mujhe mehsoos hota hai agar sugar ya BP zyada ho.\"",
+            "Aksar koi lakshan nahi hote. Sirf jaanch batati hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Zyadatar jaanchein achhe daayre mein",
+            "Jaari rakhein aur saalana check-up karayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Badi kamar, BMI 23 ya zyada, kam stamina, aksar 100 se upar nabz, ya 40 se upar hain aur naya exercise shuru kar rahe hain",
+            "Blood test aur yojana ke liye consultation book karein"
+          ],
+          [
+            "🔴 Emergency",
+            "Exercise ke dauran ya aaram mein seene mein dard, behoshi, tez saans phoolna ya tez anyamit dhadkan",
+            "Exercise rok kar aspataal jayein. 108 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aapke chhah numbers:** nabz, kamar, lambai, wajan, aur hafte ke exercise minute",
+          "**Halke prayas par aap kaisa mehsoos karte hain:** saans phoolna, seene mein asahajta ya chakkar",
+          "**Parivaar mein** dil ki bimari, diabetes ya high blood pressure ka itihaas",
+          "**Haal ki reports:** blood pressure, sugar, cholesterol",
+          "**Aap jo dawaiyan lete hain**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapke numbers padhne, kaun se blood test chahiye tay karne, aur surakshit shuruaati yojana banane mein madad kar sakti hai. (Hamare BMI aur motapa, normal heart rate, blood pressure numbers, chalna aur beginner exercise ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO physical activity guidelines, kamar-lambai anupaat par NICE aur British Heart Foundation, Asian Indians ke liye kamar aur BMI par Indian consensus statements, CDC talk test, NHS) par aadhaarit general jaankari hai. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Apne numbers samajhne ya surakshit tareeke se exercise shuru karne mein madad chahiye? General physician se online consult karein."
+      }
+    ]
+  },
+  {
+    "slug": "weekend-catch-up-sleep-social-jetlag-sleep-debt-regular-schedule-guide",
+    "title": "Can You Catch Up on Sleep on Weekends? Sleep Debt, Social Jetlag and a Regular Schedule That Works",
+    "description": "Does sleeping in on Sunday repay lost sleep? What sleep debt and social jetlag are, what research shows, and a simple plan for students, workers and parents.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-17",
+    "readTime": "7 min",
+    "image": "🛏",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Five days of late nights and early alarms, then a long sleep-in on Sunday: it feels like you have paid back the debt. Many of us live this way. But sleep does not work like a bank account. This guide explains what sleep debt is, whether weekend catch-up sleep really helps, why a changing sleep schedule (called social jetlag) matters, and a simple plan that works for students, office workers and parents."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Most adults need 7 to 9 hours of sleep a night. A long sleep-in can help you feel better for a day or two, but it does not fully undo weeks of short sleep, and research suggests it is hard to recover performance after chronic sleep loss.** **A big gap between your weekday and weekend sleep times (social jetlag) is linked in studies with poorer mood and health, and sleep experts stress regular sleep and wake times.** **Best plan: fix a wake-up time you can keep every day, allow at most about an hour or two of extra sleep on weekends, add an early-afternoon nap of 20 minutes if needed, and get morning light.** **See a doctor if you are tired despite 7 to 9 hours, snore loudly with pauses, or cannot sleep for more than 3 months.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is Sleep Debt?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sleep debt is the gap between the sleep you need and the sleep you get. If you need 8 hours and sleep 6 hours on weekdays, you lose about 10 hours by Friday. It builds up quietly, and the usual signs are sleepiness in the day, poor concentration, low mood, irritability and craving sugary food."
+      },
+      {
+        "type": "heading",
+        "text": "Does Catch-Up Sleep Work?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What is known"
+        ],
+        "rows": [
+          [
+            "Do I feel better after a long sleep-in?",
+            "Yes, usually for a day or two. A long sleep reduces sleepiness"
+          ],
+          [
+            "Does it fully repay a week of short sleep?",
+            "Not fully. Studies suggest that performance and alertness do not completely recover after chronic sleep loss, even with extra sleep at weekends"
+          ],
+          [
+            "Is it better than not sleeping extra at all?",
+            "A modest extra sleep (1 to 2 hours) is better than staying short. Very long sleep-ins, though, shift your body clock and make Sunday night and Monday morning harder"
+          ],
+          [
+            "What matters more?",
+            "Getting enough sleep on most nights, and keeping sleep and wake times regular. Sleep experts call this sleep regularity"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Social Jetlag?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Social jetlag is the difference between your body clock on weekdays and on weekends. If you sleep at 11 pm and wake at 6 am on weekdays, but go to bed at 2 am and wake at 10 am on weekends, your body behaves as if you flew across several time zones every weekend, and then flew back. Studies link a large gap with tiredness, poorer mood, and less healthy eating and weight. These studies show a link, not proof of cause, but the advice to keep a regular schedule is sensible and safe."
+      },
+      {
+        "type": "heading",
+        "text": "A Simple Plan"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Pick a wake-up time you can keep 7 days a week,** and try to keep your weekend wake-up within about an hour or two of it.",
+          "**Count back 7 to 9 hours** to find your bedtime. Protect it like an appointment.",
+          "**Use the weekend for a little extra, not a lot.** If you are short on sleep, 1 to 2 extra hours is fine, but avoid sleeping until noon.",
+          "**Add an early afternoon nap of 10 to 20 minutes** if you are sleepy, before about 3 pm.",
+          "**Get morning light.** Step outside or open the curtains soon after waking. It helps set your body clock.",
+          "**Dim lights and screens in the last hour before bed,** and stop caffeine after the early afternoon.",
+          "**Fix the cause on weekdays.** If you must stay up late on weekdays for work or exams, look for the one thing you can cut or move, rather than relying on the weekend to repay it."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "For Different Groups"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "If you are...",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "A student or exam taker",
+            "Sleep is part of studying. Memory is stored during sleep, so cutting sleep to study late often backfires. Keep a fixed bedtime and wake time, and study in the daytime where you can"
+          ],
+          [
+            "An office worker with long commutes",
+            "Protect a fixed bedtime, and use the commute to unwind, not to scroll. A short walk in the morning light helps"
+          ],
+          [
+            "A new parent",
+            "Sleep in shifts if there are two of you, and nap when the baby naps. This phase passes. Ask for help from family"
+          ],
+          [
+            "A shift worker",
+            "Keep the same sleep timing on days off as far as you can, use a dark room and see our night shift guide"
+          ],
+          [
+            "Over 60",
+            "Naps and regular timing matter more than long sleeps. See a doctor if you sleep much less than before"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"I can sleep 5 hours all week and fix it on Sunday.\"",
+            "Sunday sleep helps a little, but it does not fully undo a week of short sleep"
+          ],
+          [
+            "\"Sleeping in until noon is the best catch-up.\"",
+            "A very late wake-up shifts your body clock and makes Monday harder"
+          ],
+          [
+            "\"Some people are fine on 4 or 5 hours.\"",
+            "Very few people truly need that little. Most adults do best with 7 to 9 hours"
+          ],
+          [
+            "\"A nap ruins night sleep.\"",
+            "A short nap early in the afternoon usually does not. Long or late naps can"
+          ],
+          [
+            "\"Coffee can replace sleep.\"",
+            "Caffeine hides sleepiness for a while. It does not repay the debt"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Short sleep on some weekdays, but you feel alert and keep a fairly regular schedule",
+            "Use the plan above"
+          ],
+          [
+            "🟡 Consultation",
+            "Tired despite 7 to 9 hours, loud snoring or pauses in breathing, trouble sleeping for more than 3 months, or needing more than 9 to 10 hours regularly",
+            "Book a consultation and ask about a sleep review"
+          ],
+          [
+            "🔴 Urgent",
+            "Falling asleep while driving or at work, or severe low mood with thoughts of self-harm",
+            "Do not drive. See a doctor today. For distress call Tele-MANAS 14416 or 108"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Your bedtime and wake-up time** on weekdays and on weekends",
+          "**Total hours slept** and how you feel in the day",
+          "**Caffeine, alcohol and screen use** before bed",
+          "**Snoring or pauses in breathing** (ask someone at home)",
+          "**Medicines you take,** and your mood and stress levels"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help you review your sleep pattern, look for causes such as snoring, stress, anaemia or thyroid problems, and plan a schedule that fits your life. (See our guides on better sleep, a bedtime routine, night shift work, sleepiness after lunch and snoring and sleep apnoea.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health and sleep medicine sources (Sleep Foundation, National Sleep Foundation consensus on sleep regularity, CDC, published reviews on social jetlag). Research on catch-up sleep is mixed, and many findings show association, not proof of cause. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Always tired or sleeping badly? Consult a general physician online."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Paanch din der raat tak jaagna aur subah jaldi alarm, phir Sunday ko lambi neend: lagta hai karz chuka diya. Hum mein se kai log aise hi jeete hain. Lekin neend bank account ki tarah kaam nahi karti. Yeh guide batata hai ki sleep debt kya hai, kya weekend ki catch-up neend sach mein madad karti hai, badalta sone ka samay (jise social jetlag kehte hain) kyon mayne rakhta hai, aur chhatron, office kaam karne walon aur mata-pita ke liye ek saral yojana."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Zyadatar vayask ko roz raat 7 se 9 ghante ki neend chahiye. Lambi neend ek-do din achha mehsoos kara sakti hai, lekin hafton ki kam neend ko poori tarah nahi mitati, aur research batati hai ki lambe samay tak kam neend ke baad performance wapas pana mushkil hai.** **Hafte ke din aur weekend ke sone ke samay mein bada antar (social jetlag) studies mein kharab mood aur sehat se jouda hai, aur neend ke visheshagya niyamit sone aur uthne ke samay par zor dete hain.** **Behtar yojana: ek aisa uthne ka samay tay karein jo har din nibha sakein, weekend par zyada se zyada ek-do ghante ki atirikt neend lein, zaroorat ho to dopahar ki shuruaat mein 20 minute ki jhapki lein, aur subah ki roshni lein.** **7 se 9 ghante sone ke baad bhi thakaan ho, zor ke kharrate aur saans mein rukavat ho, ya 3 mahine se zyada neend na aaye to doctor ko dikhayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Sleep Debt Kya Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sleep debt woh antar hai jo aapki zaroorat ki neend aur aapko milne wali neend ke beech hota hai. Agar aapko 8 ghante chahiye aur hafte ke dinon mein 6 ghante sote hain, to Friday tak lagbhag 10 ghante ka nuksaan ho jaata hai. Yeh chupchaap jama hota hai, aur aam sanket hain din mein neend, dhyaan na lagna, udaasi, chidchidapan aur meethe ki craving."
+      },
+      {
+        "type": "heading",
+        "text": "Kya Catch-Up Neend Kaam Karti Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sawal",
+          "Kya pata hai"
+        ],
+        "rows": [
+          [
+            "Kya lambi neend ke baad achha lagta hai?",
+            "Haan, aam taur par ek-do din ke liye. Lambi neend sustee kam karti hai"
+          ],
+          [
+            "Kya yeh ek hafte ki kam neend poori tarah chukati hai?",
+            "Poori tarah nahi. Studies batati hai ki lambe samay ki kam neend ke baad weekend par zyada sone se bhi performance aur chaukannapan poori tarah wapas nahi aata"
+          ],
+          [
+            "Kya yeh bilkul na sone se behtar hai?",
+            "Thodi zyada neend (1 se 2 ghante) kam rehne se behtar hai. Lekin bahut lambi neend body clock ko khisaka deti hai aur Sunday raat aur Monday subah mushkil kar deti hai"
+          ],
+          [
+            "Zyada mayne kya rakhta hai?",
+            "Zyadatar raaton ko kaafi neend lena, aur sone aur uthne ka samay niyamit rakhna. Neend ke visheshagya ise sleep regularity kehte hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Social Jetlag Kya Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Social jetlag hafte ke dinon aur weekend par aapki body clock ka antar hai. Agar aap hafte ke dinon mein 11 baje sote aur 6 baje uthte hain, lekin weekend par raat 2 baje soke subah 10 baje uthte hain, to aapka sharir aise vyavhaar karta hai jaise aap har weekend kai time zone paar karke gaye aur phir laute. Studies bade antar ko thakaan, kharab mood, aur kam swasth khaane aur wajan se jodti hain. Yeh studies sambandh dikhati hain, karan ka saboot nahi, lekin niyamit schedule rakhne ki salah samajhdaar aur surakshit hai."
+      },
+      {
+        "type": "heading",
+        "text": "Ek Saral Yojana"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Ek aisa uthne ka samay chunein jo hafte ke saaton din nibha sakein,** aur weekend par uthne ka samay usse lagbhag ek-do ghante ke andar rakhein.",
+          "**7 se 9 ghante peeche ginkar** sone ka samay nikalein. Ise apointment ki tarah bachayein.",
+          "**Weekend ka istemaal thodi si atirikt neend ke liye karein, zyada nahi.** Agar neend kam hai to 1 se 2 ghante zyada theek hai, lekin dopahar tak sone se bachein.",
+          "**Dopahar ki shuruaat mein 10 se 20 minute ki jhapki jodein** agar neend aa rahi ho, lagbhag 3 baje se pehle.",
+          "**Subah ki roshni lein.** Uthne ke kuch der baad bahar jayein ya parde kholein. Yeh body clock tay karne mein madad karta hai.",
+          "**Sone se pichhle ek ghante mein roshni aur screen kam karein,** aur dopahar ki shuruaat ke baad caffeine band karein.",
+          "**Hafte ke dinon mein hi karan theek karein.** Agar kaam ya exam ke liye der tak jaagna padta hai to weekend par bharosa karne ke bajaye koi ek cheez kaatein ya khisakayein."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Alag-Alag Logon Ke Liye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Agar aap...",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Chhaatra ya exam dene wale",
+            "Neend padhai ka hissa hai. Yaadasht neend mein jama hoti hai, isliye der raat tak padhne ke liye neend kaatna aksar ulta padta hai. Sone aur uthne ka samay tay rakhein, aur jahan ho sake din mein padhein"
+          ],
+          [
+            "Lambi commute wale office karmi",
+            "Sone ka samay tay rakhein, aur commute ko scroll karne ke bajaye aaram ke liye use karein. Subah ki roshni mein chhoti sair madad karti hai"
+          ],
+          [
+            "Naye mata-pita",
+            "Agar dono hain to baari-baari se soyein, aur bachche ke sote waqt jhapki lein. Yeh daur guzar jaata hai. Parivaar se madad maangein"
+          ],
+          [
+            "Shift mein kaam karne wale",
+            "Chhutti ke dinon mein bhi sone ka samay jahan tak ho sake wahi rakhein, andhera kamra rakhein aur hamara night shift guide dekhein"
+          ],
+          [
+            "60 se upar",
+            "Jhapkiyan aur niyamit samay lambi neend se zyada mayne rakhte hain. Pehle se bahut kam sone lage hon to doctor ko dikhayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Hafte bhar 5 ghante soyein aur Sunday ko theek kar lein.\"",
+            "Sunday ki neend thodi madad karti hai, lekin ek hafte ki kam neend ko poori tarah nahi mitati"
+          ],
+          [
+            "\"Dopahar tak sona sabse achhi catch-up hai.\"",
+            "Bahut der se uthna body clock khisaka deta hai aur Monday mushkil kar deta hai"
+          ],
+          [
+            "\"Kuch log 4 ya 5 ghante mein bhi theek rehte hain.\"",
+            "Bahut kam logon ko sach mein itni kam chahiye. Zyadatar vayask 7 se 9 ghante mein behtar rehte hain"
+          ],
+          [
+            "\"Jhapki raat ki neend bigaad deti hai.\"",
+            "Dopahar ki shuruaat ki chhoti jhapki aam taur par nahi bigaadti. Lambi ya der se ki jhapki bigaad sakti hai"
+          ],
+          [
+            "\"Coffee neend ki jagah le sakti hai.\"",
+            "Caffeine thodi der ke liye neend chhupa deta hai. Karz nahi chukata"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par theek",
+            "Kuch din kam neend, lekin aap chust hain aur kaafi niyamit schedule rakhte hain",
+            "Upar ki yojana apnayein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "7 se 9 ghante sone ke baad bhi thakaan, zor ke kharrate ya saans mein rukavat, 3 mahine se zyada neend ki dikkat, ya niyamit roop se 9 se 10 ghante se zyada ki zaroorat",
+            "Consultation book karein aur neend review ke baare mein poochein"
+          ],
+          [
+            "🔴 Emergency",
+            "Gaadi chalate ya kaam par so jaana, ya khud ko nuksaan pahunchane ke vichar ke saath tez udaasi",
+            "Gaadi na chalayein. Aaj hi doctor se milein. Pareshani mein Tele-MANAS 14416 ya 108 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Hafte ke dinon aur weekend par aapka sone aur uthne ka samay**",
+          "**Kul soye gaye ghante** aur din mein aap kaisa mehsoos karte hain",
+          "**Sone se pehle caffeine, sharab aur screen ka upyog**",
+          "**Kharrate ya saans mein rukavat** (ghar mein kisi se poochein)",
+          "**Aap jo dawaiyan lete hain,** aur aapka mood aur tanav ka star"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** aapka neend ka pattern dekhne, kharrate, tanav, anaemia ya thyroid jaise karan khojne, aur aapki zindagi ke anukool schedule banane mein madad kar sakti hai. (Hamare behtar neend, sone se pehle ki routine, night shift, lunch ke baad neend aur kharrate aur sleep apnoea ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health aur sleep medicine sources (Sleep Foundation, sleep regularity par National Sleep Foundation consensus, CDC, social jetlag par prakashit reviews) par aadhaarit general jaankari hai. Catch-up neend par research mili-juli hai, aur kai nishkarsh sambandh dikhate hain, karan ka saboot nahi. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Hamesha thakaan ya kharab neend? General physician se online consult karein."
+      }
+    ]
   }
 ];

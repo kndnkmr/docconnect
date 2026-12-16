@@ -542,4 +542,9 @@ export const titlesHi = {
   "copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide": "Tambe Ke Bartan Ka Paani: Kya Sach Hai, Surakshit Tareeke Se Kaise Piyein Aur Kise Nahi Peena Chahiye",
   "nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide": "Nipah Virus: Telangana Outbreak, Lakshan, Toddy Aur Taad Ke Ras Ka Khatra, Aur Kya Karein",
   "ebola-bundibugyo-outbreak-2026-symptoms-spread-travel-india-risk-what-to-know-guide": "Ebola Outbreak 2026 (Bundibugyo Virus): Yeh Kya Hai, Lakshan, Bharat Mein Khatra Aur Yatriyon Ko Kya Karna Chahiye",
+  "dietary-fibre-how-much-do-you-need-indian-high-fibre-foods-add-without-gas-guide": "Dietary Fibre: Kitna Chahiye, Indian High-Fibre Khaane Aur Bina Gas Ke Fibre Kaise Badhayein",
+  "sugar-cravings-junk-food-cravings-why-they-happen-how-to-reduce-guide": "Meethe Aur Junk Food Ki Craving: Kyon Hoti Hai Aur Kaise Kam Karein",
+  "sleepy-after-lunch-post-lunch-dip-food-coma-causes-fixes-when-to-see-doctor-guide": "Lunch Ke Baad Neend Kyon Aati Hai: Dopahar Ki Susti Ke Karan, Upay Aur Doctor Kab Dikhayein",
+  "how-fit-are-you-6-simple-home-checks-pulse-waist-height-ratio-bmi-talk-test-guide": "Aap Kitne Fit Hain? 6 Aasaan Ghar Ki Jaanchein: Nabz, Kamar Ka Naap, Kamar-Lambai Anupaat, BMI Aur Talk Test",
+  "weekend-catch-up-sleep-social-jetlag-sleep-debt-regular-schedule-guide": "Kya Weekend Par Neend Poori Ho Sakti Hai? Sleep Debt, Social Jetlag Aur Niyamit Schedule",
 };
