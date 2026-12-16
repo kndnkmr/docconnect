@@ -540,4 +540,6 @@ export const titlesHi = {
   "trying-to-conceive-how-long-to-wait-when-to-see-doctor-fertility-tests-both-partners-guide": "Baby Ki Koshish: Kitna Intezaar Karein, Doctor Se Kab Milein Aur Dono Partners Ki Basic Fertility Jaanch",
   "toilet-training-when-to-start-readiness-signs-steps-accidents-night-dryness-guide": "Toilet Training: Kab Shuru Karein, Taiyari Ke Sanket, Step-By-Step Yojana, Accidents Aur Raat Ka Sookhapan",
   "copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide": "Tambe Ke Bartan Ka Paani: Kya Sach Hai, Surakshit Tareeke Se Kaise Piyein Aur Kise Nahi Peena Chahiye",
+  "nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide": "Nipah Virus: Telangana Outbreak, Lakshan, Toddy Aur Taad Ke Ras Ka Khatra, Aur Kya Karein",
+  "ebola-bundibugyo-outbreak-2026-symptoms-spread-travel-india-risk-what-to-know-guide": "Ebola Outbreak 2026 (Bundibugyo Virus): Yeh Kya Hai, Lakshan, Bharat Mein Khatra Aur Yatriyon Ko Kya Karna Chahiye",
 };

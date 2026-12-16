@@ -91265,5 +91265,891 @@ export const articles = [
         "text": "Tambe ka paani peekar pet kharab hai, liver ki samasya hai, ya apne parivaar ke peene ke paani ko le kar chinta hai? General physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide",
+    "title": "Nipah Virus: Telangana Outbreak, Symptoms, Toddy and Palm Sap Risk, and What to Do",
+    "description": "Nipah virus cases in Telangana: how it spreads from bats through toddy, palm sap and fruit, symptoms to watch for, how to lower your risk, myths, and when to go to hospital.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-16",
+    "readTime": "8 min",
+    "image": "🦇",
+    "content": [
+      {
+        "type": "intro",
+        "text": "In December 2026, Nipah virus cases and deaths were reported in Jagtial and Karimnagar districts of Telangana, and the news has spread fast on WhatsApp, with a lot of fear and a lot of wrong information. Nipah is a **serious but rare** infection that **starts in fruit bats**. It does **not** spread easily from person to person in everyday life, and there are clear steps that lower your risk. This guide explains what Nipah is, what is happening now, the warning signs, and what to do (and not do), based on WHO and Indian government advisories."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Nipah is caused by a virus that lives in fruit bats. People catch it from food contaminated by bats (raw date palm sap, neera, toddy, fruit bitten by bats), from sick animals such as pigs, or from close contact with a sick person.** **Early signs are fever, headache, cough, breathlessness, vomiting and drowsiness or confusion, usually 3 to 14 days after exposure.** **There is no approved vaccine or specific medicine, so early hospital care is what saves lives.** **If you have fever with headache, confusion or breathing trouble, especially after drinking toddy or fresh palm sap, or after caring for a sick person, go to a hospital straight away and tell the doctor about the exposure.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is Happening Now (Situation as of 15 December 2026)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**These numbers change every day. Please check the Telangana Health Department, the Union Health Ministry (MoHFW), NCDC or WHO for the latest.** The points below are from news reports and government statements up to 15 December 2026."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Where:** Jagtial and Karimnagar districts, Telangana. Health officials believe the outbreak began after people drank **palm toddy that bats had contaminated** at a gathering in Jagtial district last month",
+          "**Cases and deaths:** Reports on 15 December put the total at **7 confirmed cases and 5 deaths**, with **2 patients under treatment and stable**, and **no new cases** that day",
+          "**Contacts:** Several hundred contacts were traced and quarantined or isolated in hospital, and a large number of samples have tested negative",
+          "**Response:** The Union Health Ministry sent a National Joint Outbreak Response Team and a mobile testing laboratory. The state asked people to avoid raw palm sap, neera and toddy. Central experts later allowed toddy tapping to restart with bat-protection measures, but restricted sale in two mandals of Jagtial",
+          "**Other states:** Some deaths among people travelling from Telangana to Haryana were being investigated, and a group in Madhya Pradesh was quarantined. As of the latest reports, these were **not confirmed as Nipah**, and the confirmed outbreak was limited to Jagtial and Karimnagar",
+          "**Earlier in 2026:** Nipah was also reported in West Bengal (January) and Kerala (June)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Nipah Virus?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nipah is a **zoonotic virus**, meaning it passes from animals to people. Its natural hosts are **fruit bats (flying foxes)**, which carry the virus without falling ill. It was first found in Malaysia in 1998. India has had repeated, **local** outbreaks since 2001, especially in Kerala and West Bengal. WHO says the virus has not shown sustained spread beyond outbreak settings."
+      },
+      {
+        "type": "heading",
+        "text": "How Does It Spread?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Way",
+          "How it happens"
+        ],
+        "rows": [
+          [
+            "From bats, through food",
+            "Bats drink from or lick **date palm sap, neera and toddy collection pots**, or bite fruit. Their saliva or urine can contaminate it. Raw sap, neera and toddy are the main route in Bangladesh and in this outbreak"
+          ],
+          [
+            "From sick animals",
+            "Close contact with infected **pigs or horses**, or their body fluids"
+          ],
+          [
+            "From person to person",
+            "**Close contact** with a sick person, mostly family members and caregivers, and in hospitals where infection control is poor. It is not like a cold that spreads in a bus or market"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms to Watch For"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fever, headache, cough, sore throat, difficulty breathing**",
+          "**Vomiting, diarrhoea, chills, tiredness, dizziness, drowsiness**",
+          "**Confusion, unusual sleepiness, fits (seizures)** or sudden behaviour change. These mean the brain is involved (encephalitis) and need emergency care",
+          "Symptoms usually start **3 to 14 days** after exposure, and rarely up to 45 days. Some people have no symptoms at all"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Why early care matters",
+        "text": "WHO estimates that **40% to 75% of people** with Nipah die, but the figure varies from outbreak to outbreak. Good hospital care (oxygen, breathing support, fluids, managing brain swelling) can improve survival. About **1 in 5 survivors** have long-term nerve problems."
+      },
+      {
+        "type": "heading",
+        "text": "How to Lower Your Risk"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Avoid raw date palm sap, fresh palm juice (neera) and toddy** while the advisory is in place. Collection pots on trees can be contaminated by bat saliva or urine. WHO says that where sap is used, fresh juice should at least be boiled, and bats must be kept away from the pots",
+          "**Do not eat fallen or half-eaten fruit,** or fruit with bite marks. Throw it away. **Wash fruit well and peel it** before eating, and do not rely on washing alone",
+          "**Stay away from bat roosts,** caves and abandoned wells, and do not touch bats or sick animals",
+          "**Wash hands with soap and water** often, especially after visiting or caring for a sick person",
+          "**If you must care for a sick person,** use a well-fitting mask and gloves, avoid close contact with their saliva, blood and other body fluids, and wash hands afterwards. Let the hospital handle patients with suspected Nipah",
+          "**Stay calm and avoid unverified videos and forwards.** Rely on advisories from your state health department, MoHFW and WHO"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What To Do If You Think You May Be Exposed"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Had toddy, sap or neera, or contact with a Nipah patient, and now feel well:** watch for symptoms for **21 days** and follow your local health team's instructions if you were listed as a contact",
+          "**Fever, headache, cough, breathing trouble, vomiting or confusion:** go to the nearest government hospital or designated facility. If you can, **call ahead**, wear a mask, and **tell staff about the toddy, sap, animal or patient contact**",
+          "**In Jagtial district, the state health department has shared the helpline 8500434042** for reporting suspected cases",
+          "**Do not self-treat with antibiotics or fever tablets and wait at home.** Early testing (PCR) is the only way to confirm Nipah"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Nipah spreads like COVID, so everyone needs masks.\"",
+            "Nipah spreads mainly through contaminated food and close contact with a sick person. It has not shown sustained spread in communities. There is no need for masks in daily life outside affected areas"
+          ],
+          [
+            "\"Washing fruit makes it completely safe.\"",
+            "Washing helps, but peeling and throwing away bat-bitten or fallen fruit matter more"
+          ],
+          [
+            "\"A Nipah infection always means death.\"",
+            "The fatality rate is high (40% to 75%), but many people recover, especially with early hospital care"
+          ],
+          [
+            "\"There is a Nipah vaccine or medicine, so we can wait at home.\"",
+            "There is no approved vaccine or specific medicine. Early supportive care in hospital is the treatment, so do not delay"
+          ],
+          [
+            "\"Everyone in Telangana is at risk.\"",
+            "The confirmed cases are limited to two districts. Risk is highest for people who drank raw sap or toddy there or had close contact with patients"
+          ],
+          [
+            "\"Toddy tappers and people who drink toddy are to blame.\"",
+            "Bats can contaminate any open collection pot. Tapping can restart with protective covers, and the focus is on prevention, not blame"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Low risk",
+            "No exposure, no symptoms",
+            "Follow the prevention steps and stay informed from official sources"
+          ],
+          [
+            "🟡 Consultation",
+            "Had raw sap or toddy, bat-bitten fruit or contact with a patient, but feel well, or you have anxiety about it",
+            "Book an online consultation for advice, and follow your health team's instructions"
+          ],
+          [
+            "🔴 Urgent",
+            "Fever with headache, cough, breathlessness, vomiting, drowsiness, confusion or fits, especially with the exposure above",
+            "Go to hospital now. Call ahead and tell them about the exposure. Call 108 if the person is confused, fitting or struggling to breathe"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**When and what you consumed:** toddy, raw sap, neera or fruit, and where from",
+          "**Contact with any sick person or animal,** and the dates",
+          "**Your symptoms** and the day they started",
+          "**Where you live or travelled** in the last 3 weeks",
+          "**Any quarantine instructions** you have been given"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** with a general physician can help you understand your exposure and your symptoms, and whether you need to go to a hospital for testing. It does not replace testing or emergency care. If you have any warning sign above, go to hospital first. (See our guides on viral fever, dengue warning signs, swine flu and when to go to an emergency.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health sources and news reports up to 15 December 2026 (WHO Nipah virus fact sheet, Telangana Health Department advisory, Union Health Ministry statements, NCDC, The Hindu, Times of India, Al Jazeera). Outbreak numbers change daily. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about toddy, fruit or a contact, or have fever and other symptoms? Consult a general physician online. For warning signs, go to a hospital."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "December 2026 mein Telangana ke Jagtial aur Karimnagar zilon mein Nipah virus ke cases aur maut ki khabar aayi hai, aur yeh WhatsApp par tezi se phail rahi hai, bahut darr aur bahut galat jaankari ke saath. Nipah ek **gambhir lekin durlabh** sankraman hai jo **chamgadar (fruit bats) se shuru hota hai**. Yeh rozmarra ki zindagi mein ek insaan se doosre mein **aasani se nahi** phailta, aur khatra kam karne ke saaf tareeke hain. Yeh guide WHO aur sarkari advisories ke aadhaar par batata hai ki Nipah kya hai, abhi kya ho raha hai, chetavani ke sanket kya hain, aur kya karein (aur kya na karein)."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Nipah ek virus se hota hai jo fruit bats mein rehta hai. Log ise bats se doosit khaane (kachha taad ka ras, neera, taadi/toddy, bat ke kaate hue phal), bimar jaanwaron jaise suar, ya bimar insaan ke kareebi sampark se pakadte hain.** **Shuruaati lakshan hain bukhaar, sar dard, khaansi, saans phoolna, ulti aur susti ya uljhan, aam taur par sampark ke 3 se 14 din baad.** **Koi manjoor vaccine ya khaas dawai nahi hai, isliye jaldi aspataal ka ilaaj hi jaan bachata hai.** **Bukhaar ke saath sar dard, uljhan ya saans ki takleef ho, khaaskar toddy ya taaza taad ka ras peene ke baad, ya bimar ki dekhbhaal ke baad, to turant aspataal jayein aur doctor ko sampark ke baare mein batayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Abhi Kya Ho Raha Hai (15 December 2026 Tak Ki Sthiti)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Yeh sankhyaein roz badalti hain. Taaza jaankari ke liye Telangana Health Department, Union Health Ministry (MoHFW), NCDC ya WHO dekhein.** Neeche ki baatein 15 December 2026 tak ki news reports aur sarkari bayanon se hain."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kahan:** Jagtial aur Karimnagar zile, Telangana. Swasthya adhikariyon ka maanna hai ki yeh outbreak pichhle mahine Jagtial zile mein ek sabha mein **bats se doosit taad ki taadi (toddy)** peene ke baad shuru hua",
+          "**Cases aur maut:** 15 December ki reports ke anusaar kul **7 pushta cases aur 5 maut**, **2 mareez ilaaj mein aur sthir**, aur us din **koi naya case nahi**",
+          "**Sampark mein aaye log:** Kai sau logon ka pata lagaakar quarantine ya aspataal mein isolate kiya gaya, aur bahut se samples negative aaye hain",
+          "**Karyavahi:** Union Health Ministry ne National Joint Outbreak Response Team aur mobile jaanch lab bheji. Rajya ne kachha taad ka ras, neera aur toddy se bachne ko kaha. Baad mein kendriya visheshagyon ne bats se bachaav ke upaayon ke saath toddy nikalna dobara shuru karne ki ijaazat di, lekin Jagtial ke do mandals mein bikri par rok rakhi",
+          "**Doosre rajya:** Telangana se Haryana jaa rahe logon ki kuch maut ki jaanch ho rahi thi, aur Madhya Pradesh mein ek samooh ko quarantine kiya gaya. Taaza reports ke anusaar yeh **Nipah ke roop mein pushta nahi** the, aur pushta outbreak sirf Jagtial aur Karimnagar tak seemit tha",
+          "**2026 mein pehle:** Nipah West Bengal (January) aur Kerala (June) mein bhi report hua tha"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Nipah Virus Kya Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nipah ek **zoonotic virus** hai, yaani jaanwaron se insaanon mein aata hai. Iske praakritik host **fruit bats (chamgadar)** hain, jo bina bimar hue virus le jaate hain. Yeh pehli baar 1998 mein Malaysia mein mila tha. Bharat mein 2001 se baar-baar, **sthaaniya** outbreaks hue hain, khaaskar Kerala aur West Bengal mein. WHO ke anusaar virus ne outbreak ki jagah ke baahar lagataar phailna nahi dikhaya hai."
+      },
+      {
+        "type": "heading",
+        "text": "Yeh Kaise Phailta Hai?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tareeka",
+          "Kaise hota hai"
+        ],
+        "rows": [
+          [
+            "Bats se, khaane ke zariye",
+            "Bats **taad ke ras, neera aur toddy ke ikatthe karne ke matkon** se peete ya chaatate hain, ya phal kaatate hain. Unki laar ya peshab se yeh doosit ho sakta hai. Bangladesh mein aur is outbreak mein kachha ras, neera aur toddy mukhya raasta hain"
+          ],
+          [
+            "Bimar jaanwaron se",
+            "Sankramit **suar ya ghode** ya unke sharir ke tarl ke kareebi sampark se"
+          ],
+          [
+            "Insaan se insaan",
+            "Bimar insaan ke **kareebi sampark** se, zyadatar parivaar ke sadasya aur dekhbhaal karne wale, aur aise aspataalon mein jahan infection control kamzor ho. Yeh bus ya bazaar mein phailne wale zukaam jaisa nahi hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kin Lakshanon Par Nazar Rakhein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bukhaar, sar dard, khaansi, gale mein dard, saans lene mein takleef**",
+          "**Ulti, dast, kaanpi, thakaan, chakkar, susti**",
+          "**Uljhan, asaamaanya neend, daure (fits)** ya achanak vyavhaar mein badlaav. Iska matlab dimaag prabhavit hai (encephalitis) aur emergency ilaaj chahiye",
+          "Lakshan aam taur par sampark ke **3 se 14 din** baad shuru hote hain, kabhi-kabhi 45 din tak. Kuch logon mein koi lakshan hota hi nahi"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Jaldi ilaaj kyon zaroori",
+        "text": "WHO ka anumaan hai ki Nipah se **40% se 75% marij** mar jaate hain, lekin yeh sankhya har outbreak mein alag hoti hai. Achha aspataal ilaaj (oxygen, saans ka sahara, tarl, dimaag ki sujan sambhalna) jaan bachane ki sambhavna badhata hai. Ubar chuke **5 mein se lagbhag 1** logon ko lambi avadhi ki nason ki samasya hoti hai."
+      },
+      {
+        "type": "heading",
+        "text": "Khatra Kam Karne Ke Tareeke"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Advisory chalne tak kachha taad ka ras, taaza taad ka juice (neera) aur toddy na lein.** Ped par laga matka bats ki laar ya peshab se doosit ho sakta hai. WHO kehta hai ki jahan ras use hota hai wahan taaza juice ko kam se kam ubaalna chahiye, aur matkon se bats ko door rakhna chahiye",
+          "**Zameen par gire ya aadhe khaaye phal na khayein,** ya jin par kaatne ke nishan hon. Unhe phenk dein. **Phal ko achhe se dhoyein aur chhilke utaarein,** sirf dhone par bharosa na karein",
+          "**Bats ke thikaanon,** gufaon aur chhodi gayi baaoliyon se door rahein, aur bats ya bimar jaanwaron ko na chhuyein",
+          "**Saabun aur paani se haath dhoyein,** khaaskar bimar se milne ya dekhbhaal ke baad",
+          "**Agar bimar ki dekhbhaal karni hi pade,** to achhe se fit hone wala mask aur gloves lagayein, unki laar, khoon aur doosre tarl se kareebi sampark se bachein, aur baad mein haath dhoyein. Nipah ke shak wale mareezon ko aspataal par chhodein",
+          "**Shaant rahein aur bina saty-pramanit videos aur forwards se bachein.** Apne rajya ke swasthya vibhag, MoHFW aur WHO ki advisories par bharosa karein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Shak Ho Ki Aap Sampark Mein Aaye Hain To Kya Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Toddy, ras ya neera piya ho, ya Nipah mareez ke sampark mein aaye hon, lekin ab theek hain:** **21 din** tak lakshanon par nazar rakhein, aur agar aap contact list mein hain to sthaaniya swasthya team ke nirdesh maanein",
+          "**Bukhaar, sar dard, khaansi, saans ki takleef, ulti ya uljhan:** sabse paas ke sarkari aspataal ya nirdharit suvidha par jayein. Ho sake to **pehle phone karein**, mask lagayein, aur **staff ko toddy, ras, jaanwar ya mareez ke sampark ke baare mein batayein**",
+          "**Jagtial zile ke liye rajya swasthya vibhag ne shak wale cases batane ke liye helpline 8500434042** di hai",
+          "**Khud antibiotic ya bukhaar ki goli le kar ghar par intezaar na karein.** Nipah ki pushti ka ekmaatra tareeka jaldi jaanch (PCR) hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Nipah COVID ki tarah phailta hai, isliye sabko mask chahiye.\"",
+            "Nipah mukhya roop se doosit khaane aur bimar ke kareebi sampark se phailta hai. Isne samuday mein lagataar phailna nahi dikhaya hai. Prabhavit ilaakon ke baahar rozmarra mein mask ki zaroorat nahi"
+          ],
+          [
+            "\"Phal dhone se poori tarah surakshit ho jaate hain.\"",
+            "Dhona madad karta hai, lekin chhilka utaarna aur bat ke kaate ya gire phal phenkna zyada zaroori hai"
+          ],
+          [
+            "\"Nipah ka matlab hamesha maut.\"",
+            "Maut ki dar zyada hai (40% se 75%), lekin kai log theek ho jaate hain, khaaskar jaldi aspataal ilaaj se"
+          ],
+          [
+            "\"Nipah ka vaccine ya dawai hai, isliye ghar par ruk sakte hain.\"",
+            "Koi manjoor vaccine ya khaas dawai nahi hai. Aspataal mein jaldi sahayak ilaaj hi ilaaj hai, isliye der na karein"
+          ],
+          [
+            "\"Telangana mein sab khatre mein hain.\"",
+            "Pushta cases do zilon tak seemit hain. Khatra unhe sabse zyada hai jinhone wahan kachha ras ya toddy piya ya mareezon ke kareebi sampark mein aaye"
+          ],
+          [
+            "\"Toddy nikalne aur peene wale doshi hain.\"",
+            "Bats khule matkon ko doosit kar sakte hain. Suraksha dhakkanon ke saath nikalna dobara shuru ho sakta hai, aur dhyaan bachaav par hai, dosh dene par nahi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Kam khatra",
+            "Koi sampark nahi, koi lakshan nahi",
+            "Bachaav ke kadam apnayein aur sarkari sources se jaankari lete rahein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Kachha ras ya toddy, bat ke kaate phal piye ya mareez ke sampark mein aaye lekin theek hain, ya is baare mein chinta hai",
+            "Salah ke liye online consultation book karein, aur apni swasthya team ke nirdesh maanein"
+          ],
+          [
+            "🔴 Emergency",
+            "Bukhaar ke saath sar dard, khaansi, saans phoolna, ulti, susti, uljhan ya daure, khaaskar upar ke sampark ke saath",
+            "Turant aspataal jayein. Pehle phone karein aur sampark ke baare mein batayein. Agar vyakti uljha ho, daure pad rahe hon ya saans lene mein takleef ho to 108 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kab aur kya piya ya khaaya:** toddy, kachha ras, neera ya phal, aur kahan se",
+          "**Kisi bimar insaan ya jaanwar ke sampark** mein aaye, aur tareekhein",
+          "**Aapke lakshan** aur kis din shuru hue",
+          "**Aap kahan rehte hain ya pichhle 3 hafton mein kahan gaye**",
+          "**Aapko mile koi bhi quarantine nirdesh**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se **online consultation** aapko apne sampark aur lakshanon ko samajhne mein, aur yeh jaanne mein madad kar sakti hai ki jaanch ke liye aspataal jaana zaroori hai ya nahi. Yeh jaanch ya emergency ilaaj ki jagah nahi leti. Upar ka koi bhi chetavani sanket ho to pehle aspataal jayein. (Hamare viral fever, dengue ke chetavani sanket, swine flu aur emergency mein kab jaana hai ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health sources aur 15 December 2026 tak ki news reports (WHO Nipah virus fact sheet, Telangana Health Department advisory, Union Health Ministry ke bayan, NCDC, The Hindu, Times of India, Al Jazeera) par aadhaarit general jaankari hai. Outbreak ki sankhyaein roz badalti hain. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Toddy, phal ya kisi sampark ko le kar chinta hai, ya bukhaar aur doosre lakshan hain? General physician se online consult karein. Chetavani sanket hon to aspataal jayein."
+      }
+    ]
+  },
+  {
+    "slug": "ebola-bundibugyo-outbreak-2026-symptoms-spread-travel-india-risk-what-to-know-guide",
+    "title": "Ebola Outbreak 2026 (Bundibugyo Virus): What It Is, Symptoms, India Risk and What Travellers Should Do",
+    "description": "The 2026 Ebola outbreak in Congo: latest figures, how it spreads, symptoms, whether it is in India, airport rules, and what travellers and families should do.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-16",
+    "readTime": "8 min",
+    "image": "🧬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "You may have seen forwards saying \"Ebola is coming to India\". The truth is calmer. Since May 2026 there has been a very large **Ebola outbreak caused by the Bundibugyo virus**, mostly in the **Democratic Republic of the Congo (DRC)**, and WHO has declared it a **public health emergency of international concern**. **India has not reported any Ebola case in the official statements we could find**, and the risk to people in India who have not travelled to the affected countries is very low. India has put airport screening and travel advisories in place. This guide explains what Ebola is, the latest numbers, the signs, and what travellers and families should do."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ebola spreads by direct contact with the blood or body fluids of a sick or dead person, not through the air like a cold, and a person without symptoms does not spread it.** **Signs are sudden fever, weakness, headache, muscle pain, sore throat, vomiting, diarrhoea and sometimes unexplained bleeding, usually within 21 days of exposure.** **There is no approved vaccine or specific medicine for the Bundibugyo strain, so early hospital care matters.** **If you have been to DRC, Uganda or South Sudan in the last 21 days and get fever or the signs above, tell the airport health officer or call your health authority at once, and do not go to a regular clinic without calling ahead.** **Everyone else in India does not need to change their daily life.**"
+      },
+      {
+        "type": "heading",
+        "text": "The Situation Now (Figures Up to Mid-December 2026)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Numbers change daily. Check WHO, Africa CDC and the Union Health Ministry (MoHFW) for the latest.**"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What:** Ebola disease caused by the **Bundibugyo virus**. The outbreak was declared in DRC on **15 May 2026** and remains a WHO public health emergency of international concern (re-confirmed on 18 November 2026)",
+          "**Scale:** WHO reported **12,550 confirmed cases and 6,209 deaths** (about 49.5% of confirmed cases) as of 2 December 2026, across 69 health zones in 8 provinces of DRC. Africa CDC reported about **13,200 confirmed cases and 6,600 deaths** in DRC as of 12 December. Ituri and Nord Kivu are the worst-hit areas, and conflict and insecurity make the response harder",
+          "**Other countries:** Cases have also been reported in **Uganda, Kenya, Nigeria and France**",
+          "**India:** The Health Ministry has said that **no case has been reported in India**, and has strengthened surveillance. The Government of India has advised Indian citizens to **avoid non-essential travel to DRC, Uganda and South Sudan**",
+          "**Vaccines and treatment:** The Health Ministry has said that **no vaccine or specific treatment is approved for Ebola caused by the Bundibugyo virus**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Ebola?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ebola is a severe, often deadly viral illness that first appears in people through contact with infected wild animals (such as fruit bats or bushmeat) and then spreads between people. The Bundibugyo virus is one type of Ebola virus. Most of the spread in the current outbreak is among families, caregivers and health workers who are in close contact with very sick patients, and at funerals where the body of someone who died is handled."
+      },
+      {
+        "type": "heading",
+        "text": "How Does It Spread, and How Does It Not?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Spreads through",
+          "Does not spread through"
+        ],
+        "rows": [
+          [
+            "**Direct contact** with blood, vomit, stool, saliva, sweat, urine or other body fluids of a sick person",
+            "Casual contact such as sitting next to someone, shaking hands with a healthy person, or sharing a bus or lift"
+          ],
+          [
+            "**Contact with the body of a person who died** of Ebola (washing, touching, funeral rituals)",
+            "Air, like cold or COVID, in everyday settings"
+          ],
+          [
+            "**Needles, bedding, clothes** contaminated with body fluids, and health-care settings without protective equipment",
+            "**A person who has no symptoms.** People are infectious once they become ill"
+          ],
+          [
+            "**Infected wild animals** or their meat (in affected areas)",
+            "Mosquitoes, food in India, or imported goods"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sudden fever, weakness and tiredness**",
+          "**Headache, muscle pain and sore throat**",
+          "**Vomiting and diarrhoea**",
+          "**Unexplained bleeding or bruising** in later stages",
+          "Symptoms usually begin **within 21 days** of exposure. In India's airport advisory, travellers who develop symptoms within 21 days of arrival are asked to seek medical care at once and tell authorities about their travel"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Early Ebola looks like many common illnesses, such as malaria, typhoid or dengue. What matters is **where you have been and who you have been in contact with**."
+      },
+      {
+        "type": "heading",
+        "text": "What India Is Doing"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Airport screening** and a health advisory for passengers arriving from or transiting through affected countries, with the **Air Suvidha** health self-declaration before arrival",
+          "**Reporting rule:** passengers with symptoms or contact with an Ebola patient must report to the airport health officer before immigration",
+          "**Preparedness:** isolation beds, testing arrangements and mock drills in several states, and a standard procedure for suspected cases",
+          "**Travel advice:** avoid non-essential travel to DRC, Uganda and South Sudan"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What To Do"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "If you are...",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "**In India and have not travelled to affected countries**",
+            "No special precautions are needed beyond normal hygiene. Ignore panic forwards. Do not stigmatise people from Africa, since most are not infected"
+          ],
+          [
+            "**Planning to travel to DRC, Uganda or South Sudan**",
+            "Reconsider non-essential travel, as per the government advisory. If you must go, follow local health authority advice, avoid contact with sick people, do not handle bodies, and avoid bushmeat"
+          ],
+          [
+            "**Returning from an affected area**",
+            "Fill in the health declaration, report any symptoms or contact to the airport health officer, and **monitor your health for 21 days**"
+          ],
+          [
+            "**A returning traveller with fever or other signs**",
+            "Call your state health helpline or hospital **before** going, tell them your travel history, and avoid public transport and crowded clinics"
+          ],
+          [
+            "**A health worker or caregiver**",
+            "Use full protective equipment and strict infection control for suspected cases. Do not care for a suspected patient without training and protection"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Ebola is airborne, so everyone should wear masks in India.\"",
+            "Ebola spreads by direct contact with body fluids, not through the air in everyday situations. There is no need for masks in daily life in India"
+          ],
+          [
+            "\"Ebola has reached India.\"",
+            "As of the official statements we found, no case has been reported in India. Check MoHFW for current updates"
+          ],
+          [
+            "\"Anyone from Africa carries Ebola.\"",
+            "The outbreak is in specific areas. Most African travellers and students in India are not affected, and stigma harms everyone"
+          ],
+          [
+            "\"Home remedies, garlic or hot water can prevent or cure it.\"",
+            "No home remedy prevents or cures Ebola. Early hospital care is what helps"
+          ],
+          [
+            "\"If you have fever after travel, it is Ebola.\"",
+            "Most fevers after travel are malaria, typhoid, dengue or other common infections. A doctor and tests will decide, so seek care promptly and mention your travel"
+          ],
+          [
+            "\"Healthy-looking people can spread it.\"",
+            "People are infectious only after symptoms start"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Low risk",
+            "No travel to affected areas and no contact with patients, no symptoms",
+            "Normal hygiene. Rely on official updates"
+          ],
+          [
+            "🟡 Consultation",
+            "You returned from DRC, Uganda or South Sudan and feel well, or you are anxious about an exposure",
+            "Report to the airport health desk or your state helpline, monitor yourself for 21 days, and book an online consultation for advice"
+          ],
+          [
+            "🔴 Urgent",
+            "Fever, severe weakness, vomiting, diarrhoea or bleeding within 21 days of travel to an affected area or contact with a patient",
+            "Call your state health helpline or hospital first, and go to a designated facility. Call 108 if the person is very unwell. Avoid public transport"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Countries and places visited** in the last 21 days, with dates",
+          "**Any contact with a sick person, a body, or bushmeat**",
+          "**Your symptoms,** temperature readings and when they began",
+          "**Other illnesses in the family or in people you travelled with**",
+          "**Medicines you take,** and malaria prevention if you took any"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An **online consultation** with a general physician can help you with travel-related fever and worry about exposure, and tell you whether you need testing. It is not a replacement for the official reporting and hospital care described above. (See our guides on viral fever, dengue warning signs, typhoid and when to go to an emergency.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health sources up to mid-December 2026 (WHO Disease Outbreak News on Bundibugyo virus disease, Africa CDC, Union Health Ministry (MoHFW) statements and advisories, Directorate General of Health Services travel advisory). Numbers change daily. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Fever after travel, or worried about an exposure? Consult a general physician online. For severe symptoms, call your health helpline or 108."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Aapne shayad forwards dekhe honge ki \"Ebola Bharat aa raha hai\". Sach isse shaant hai. Mai 2026 se **Bundibugyo virus se hone wala bahut bada Ebola outbreak** chal raha hai, zyadatar **Democratic Republic of the Congo (DRC)** mein, aur WHO ne ise **antarrashtriya chinta ki saarvajanik swasthya aapatkaal** ghoshit kiya hai. **Humein jo sarkari bayan mile unmein Bharat mein koi Ebola case report nahi hua hai**, aur jinhone prabhavit deshon ki yatra nahi ki un logon ke liye Bharat mein khatra bahut kam hai. Bharat ne airport screening aur travel advisories laagu ki hain. Yeh guide batata hai ki Ebola kya hai, taaza aankde, lakshan, aur yatriyon aur parivaaron ko kya karna chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ebola bimar ya mrit vyakti ke khoon ya sharir ke tarl ke seedhe sampark se phailta hai, zukaam ki tarah hawa se nahi, aur bina lakshan wala vyakti ise nahi phailata.** **Lakshan hain achanak bukhaar, kamzori, sar dard, maanspeshiyon mein dard, gale mein dard, ulti, dast aur kabhi-kabhi bina wajah khoon bahna, aam taur par sampark ke 21 din ke andar.** **Bundibugyo strain ke liye koi manjoor vaccine ya khaas dawai nahi hai, isliye jaldi aspataal ilaaj zaroori hai.** **Agar aap pichhle 21 dinon mein DRC, Uganda ya South Sudan gaye hon aur bukhaar ya upar ke lakshan ho jaayein, to turant airport health officer ko batayein ya apni swasthya authority ko call karein, aur bina phone kiye aam clinic na jayein.** **Bharat mein baaki sabko apni rozmarra ki zindagi badalne ki zaroorat nahi hai.**"
+      },
+      {
+        "type": "heading",
+        "text": "Abhi Ki Sthiti (Mid-December 2026 Tak Ke Aankde)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Aankde roz badalte hain. Taaza jaankari ke liye WHO, Africa CDC aur Union Health Ministry (MoHFW) dekhein.**"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Kya:** **Bundibugyo virus** se hone wali Ebola bimari. Outbreak **15 May 2026** ko DRC mein ghoshit hua aur WHO ki antarrashtriya chinta ki saarvajanik swasthya aapatkaal bana hua hai (18 November 2026 ko dobara pushti hui)",
+          "**Paimana:** WHO ne 2 December 2026 tak DRC ke 8 praanton ke 69 health zones mein **12,550 pushta cases aur 6,209 maut** (pushta cases ka lagbhag 49.5%) report ki. Africa CDC ne 12 December tak DRC mein lagbhag **13,200 pushta cases aur 6,600 maut** batayi. Ituri aur Nord Kivu sabse zyada prabhavit hain, aur sangharsh aur asuraksha se karyavahi mushkil hai",
+          "**Doosre desh:** **Uganda, Kenya, Nigeria aur France** mein bhi cases report hue hain",
+          "**Bharat:** Swasthya mantralaya ne kaha hai ki **Bharat mein koi case report nahi hua hai**, aur nigrani badhayi gayi hai. Bharat sarkar ne nagrikon ko **DRC, Uganda aur South Sudan ki gair-zaroori yatra se bachne** ki salah di hai",
+          "**Vaccine aur ilaaj:** Swasthya mantralaya ne kaha hai ki **Bundibugyo virus se hone wale Ebola ke liye koi vaccine ya khaas ilaaj manjoor nahi hai**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ebola Kya Hai?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ebola ek gambhir, aksar jaanleva viral bimari hai jo pehle sankramit jangli jaanwaron (jaise fruit bats ya bushmeat) ke sampark se insaanon mein dikhti hai aur phir insaanon ke beech phailti hai. Bundibugyo virus Ebola virus ka ek prakar hai. Maujooda outbreak mein zyadatar phailaav bahut bimar mareezon ke kareeb rehne wale parivaar, dekhbhaal karne wale aur swasthya karmiyon mein, aur un antim sanskaaron mein hua hai jahan mrit vyakti ke sharir ko chhua jaata hai."
+      },
+      {
+        "type": "heading",
+        "text": "Yeh Kaise Phailta Hai, Aur Kaise Nahi"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Isse phailta hai",
+          "Isse nahi phailta"
+        ],
+        "rows": [
+          [
+            "Bimar vyakti ke **khoon, ulti, mal, laar, paseena, peshab ya doosre sharir ke tarl ke seedhe sampark** se",
+            "Aam sampark jaise kisi ke paas baithna, swasth vyakti se haath milana, ya bus ya lift saajha karna"
+          ],
+          [
+            "**Ebola se mare vyakti ke sharir ke sampark** se (nahlana, chhoona, antim sanskaar)",
+            "Rozmarra ki jagahon mein hawa se, zukaam ya COVID ki tarah"
+          ],
+          [
+            "Sharir ke tarl se doosit **sui, bistar, kapde**, aur bina suraksha upkarnon ke swasthya kendra",
+            "**Jis vyakti mein lakshan nahi hain.** Log bimar hone ke baad hi sankramak hote hain"
+          ],
+          [
+            "**Sankramit jangli jaanwar** ya unka maans (prabhavit ilaakon mein)",
+            "Machhar, Bharat mein khaana, ya aayaat kiya saamaan"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lakshan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Achanak bukhaar, kamzori aur thakaan**",
+          "**Sar dard, maanspeshiyon mein dard aur gale mein dard**",
+          "**Ulti aur dast**",
+          "Baad ke charnon mein **bina wajah khoon bahna ya neel padna**",
+          "Lakshan aam taur par sampark ke **21 din ke andar** shuru hote hain. Bharat ki airport advisory mein, aane ke 21 din ke andar lakshan hone par yatriyon se turant ilaaj lene aur adhikariyon ko apni yatra ki jaankari dene ko kaha gaya hai"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Shuruaati Ebola kai aam bimariyon jaisa dikhta hai, jaise malaria, typhoid ya dengue. Zaroori hai ki **aap kahan gaye aur kis ke sampark mein aaye**."
+      },
+      {
+        "type": "heading",
+        "text": "Bharat Kya Kar Raha Hai"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Airport screening** aur prabhavit deshon se aane ya wahan se guzarne wale yatriyon ke liye swasthya advisory, aane se pehle **Air Suvidha** par swasthya self-declaration ke saath",
+          "**Report karne ka niyam:** lakshan wale ya Ebola mareez ke sampark mein aaye yatriyon ko immigration se pehle airport health officer ko batana hoga",
+          "**Taiyaari:** kai rajyon mein isolation beds, jaanch ke intezaam aur mock drills, aur shak wale cases ke liye standard procedure",
+          "**Yatra salah:** DRC, Uganda aur South Sudan ki gair-zaroori yatra se bachein"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Kya Karein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Agar aap...",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "**Bharat mein hain aur prabhavit deshon ki yatra nahi ki**",
+            "Aam saaf-safai ke alaawa koi khaas savdhani zaroori nahi. Ghabrahat wale forwards ko anadekha karein. Africa ke logon ke saath bhedbhaav na karein, kyonki zyadatar sankramit nahi hain"
+          ],
+          [
+            "**DRC, Uganda ya South Sudan ki yatra ki yojana bana rahe hain**",
+            "Sarkari advisory ke anusaar gair-zaroori yatra par dobara vichar karein. Jaana hi pade to sthaaniya swasthya authority ki salah maanein, bimar logon se door rahein, shavon ko na chhuyein, aur bushmeat se bachein"
+          ],
+          [
+            "**Prabhavit ilaake se laut rahe hain**",
+            "Swasthya declaration bharein, koi bhi lakshan ya sampark airport health officer ko batayein, aur **21 din tak apni sehat par nazar rakhein**"
+          ],
+          [
+            "**Laute huye yatri jinhein bukhaar ya doosre lakshan hain**",
+            "Jaane se **pehle** apni rajya swasthya helpline ya aspataal ko call karein, apni yatra ka itihaas batayein, aur public transport aur bheed wale clinics se bachein"
+          ],
+          [
+            "**Swasthya karmi ya dekhbhaal karne wale**",
+            "Shak wale cases ke liye poore suraksha upkaran aur kadi infection control apnayein. Prashikshan aur suraksha ke bina shak wale mareez ki dekhbhaal na karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Ebola hawa se phailta hai, isliye Bharat mein sabko mask chahiye.\"",
+            "Ebola sharir ke tarl ke seedhe sampark se phailta hai, rozmarra ki sthitiyon mein hawa se nahi. Bharat mein rozmarra mein mask ki zaroorat nahi"
+          ],
+          [
+            "\"Ebola Bharat pahunch gaya hai.\"",
+            "Humein mile sarkari bayanon ke anusaar Bharat mein koi case report nahi hua hai. Taaza jaankari ke liye MoHFW dekhein"
+          ],
+          [
+            "\"Africa se aaya har vyakti Ebola le jaata hai.\"",
+            "Outbreak khaas ilaakon mein hai. Bharat mein zyadatar African yatri aur chhaatra prabhavit nahi hain, aur kalank sabko nuksaan pahunchata hai"
+          ],
+          [
+            "\"Gharelu nuskhe, lahsun ya garam paani ise rok ya theek kar sakte hain.\"",
+            "Koi gharelu nuskha Ebola ko rokta ya theek nahi karta. Jaldi aspataal ilaaj hi madad karta hai"
+          ],
+          [
+            "\"Yatra ke baad bukhaar ho to Ebola hi hai.\"",
+            "Yatra ke baad zyadatar bukhaar malaria, typhoid, dengue ya doosre aam infections hote hain. Doctor aur jaanch tay karenge, isliye jaldi ilaaj lein aur apni yatra ke baare mein batayein"
+          ],
+          [
+            "\"Swasth dikhne wale log ise phaila sakte hain.\"",
+            "Log lakshan shuru hone ke baad hi sankramak hote hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Kam khatra",
+            "Prabhavit ilaakon ki yatra nahi aur mareezon ke sampark mein nahi, koi lakshan nahi",
+            "Aam saaf-safai. Sarkari updates par bharosa karein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Aap DRC, Uganda ya South Sudan se laute hain aur theek hain, ya kisi sampark ko le kar chinta hai",
+            "Airport health desk ya apni rajya helpline ko batayein, 21 din tak khud par nazar rakhein, aur salah ke liye online consultation book karein"
+          ],
+          [
+            "🔴 Emergency",
+            "Prabhavit ilaake ki yatra ya mareez ke sampark ke 21 din ke andar bukhaar, tez kamzori, ulti, dast ya khoon bahna",
+            "Pehle apni rajya swasthya helpline ya aspataal ko call karein aur nirdharit suvidha par jayein. Vyakti bahut bimar ho to 108 par call karein. Public transport se bachein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pichhle 21 dinon mein gaye desh aur jagahein,** tareekhon ke saath",
+          "**Kisi bimar vyakti, shav ya bushmeat ke sampark** mein aaye ya nahi",
+          "**Aapke lakshan,** temperature ki reading aur kab shuru hue",
+          "**Parivaar mein ya saath yatra karne walon mein doosri bimariyan**",
+          "**Aap jo dawaiyan lete hain,** aur malaria se bachaav ki dawai agar li ho"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se **online consultation** yatra se jude bukhaar aur sampark ki chinta mein madad kar sakti hai, aur bata sakti hai ki jaanch ki zaroorat hai ya nahi. Yeh upar bataye sarkari reporting aur aspataal ilaaj ki jagah nahi leti. (Hamare viral fever, dengue ke chetavani sanket, typhoid aur emergency mein kab jaana hai ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh mid-December 2026 tak ke trusted public health sources (Bundibugyo virus disease par WHO Disease Outbreak News, Africa CDC, Union Health Ministry (MoHFW) ke bayan aur advisories, Directorate General of Health Services ki yatra advisory) par aadhaarit general jaankari hai. Aankde roz badalte hain. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Yatra ke baad bukhaar ya kisi sampark ki chinta? General physician se online consult karein. Gambhir lakshan hon to apni swasthya helpline ya 108 par call karein."
+      }
+    ]
   }
 ];

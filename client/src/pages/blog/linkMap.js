@@ -552,4 +552,15 @@ export const INTERNAL_LINKS = {
   'tamba water': 'copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide',
   'copper bottle': 'copper-vessel-tamba-water-benefits-myths-safe-use-who-should-avoid-guide',
   'how much water to drink': 'how-much-water-hydration-myths',
+  // nipah outbreak
+  'nipah': 'nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide',
+  'nipah virus': 'nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide',
+  'nipah outbreak': 'nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide',
+  'toddy': 'nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide',
+  'palm sap': 'nipah-virus-telangana-outbreak-symptoms-toddy-palm-sap-bats-prevention-what-to-do-guide',
+  // ebola outbreak
+  'ebola': 'ebola-bundibugyo-outbreak-2026-symptoms-spread-travel-india-risk-what-to-know-guide',
+  'ebola virus': 'ebola-bundibugyo-outbreak-2026-symptoms-spread-travel-india-risk-what-to-know-guide',
+  'ebola outbreak': 'ebola-bundibugyo-outbreak-2026-symptoms-spread-travel-india-risk-what-to-know-guide',
+  'bundibugyo': 'ebola-bundibugyo-outbreak-2026-symptoms-spread-travel-india-risk-what-to-know-guide',
 };
