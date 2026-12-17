@@ -31,6 +31,7 @@ import { dirname, join } from 'node:path';
 import { citySearchTitle, cityHeading, citySummary, cityGuide, cityFaqs, hoursSummary, nearbyCitySlugs, modesText } from "../src/utils/cityPage.js";
 import { formatDoctorName as appDoctorName } from "../src/utils/formatName.js";
 import { seoTitle, seoDescription, shortenTitle } from "../src/utils/seoText.js";
+import { SHORTS } from "../src/pages/blog/shortsMap.js";
 import { doctorExtras } from "../src/utils/doctorPageExtras.js";
 import { specialtyArticles as SPECIALTY_ARTICLES } from "../src/pages/blog/specialtyArticles.js";
 import { specializationData as SPEC_PAGE_DATA } from "../src/pages/specializationData.js";
@@ -1300,7 +1301,8 @@ async function buildRoutes() {
         searchTitle: shortenTitle(hiDev.title),
         description: hiDev.description,
         type: 'article',
-        ogImage: card,
+        // Per-article Hindi share card (public/og/a/<slug>.jpg, made locally by gen-cards); else the category card.
+        ogImage: existsSync(join(CLIENT_DIR, 'public', 'og', 'a', `${a.slug}.jpg`)) ? `${SITE}/og/a/${a.slug}.jpg` : card,
         htmlLang: 'hi',
         hreflang,
         bodyHtml:
@@ -1333,6 +1335,19 @@ async function buildRoutes() {
               { '@type': 'ListItem', position: 3, name: hiDev.title, item: urlHindi },
             ],
           },
+          // The matching YouTube Short shown on this page (src/pages/blog/shortsMap.js).
+          ...(SHORTS[a.slug] ? [{
+            '@context': 'https://schema.org',
+            '@type': 'VideoObject',
+            name: SHORTS[a.slug].title,
+            description: hiDev.description,
+            thumbnailUrl: `https://i.ytimg.com/vi/${SHORTS[a.slug].id}/hqdefault.jpg`,
+            uploadDate: SHORTS[a.slug].date,
+            contentUrl: `https://www.youtube.com/shorts/${SHORTS[a.slug].id}`,
+            embedUrl: `https://www.youtube-nocookie.com/embed/${SHORTS[a.slug].id}`,
+            inLanguage: 'hi',
+            publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: `${SITE}/og-image.png` } },
+          }] : []),
         ],
       });
     }

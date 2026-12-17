@@ -22,6 +22,8 @@ import { hasHindiDev, loadHindi } from './hindiAvailable';
 import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
+import { ShortCard, SubscribeCard } from '../../components/YouTubeCards';
+import { SHORTS } from './shortsMap';
 // Each article's generated body file also carries its 3 related articles (with Devanagari titles).
 const bodyFiles = import.meta.glob('./articles/*.js');
 
@@ -346,6 +348,7 @@ export default function BlogArticleHi() {
         <div className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
           {hi.content.map((b, i) => block(b, i))}
         </div>
+        <ShortCard slug={slug} video={SHORTS[slug]} />
         <div className="mt-10 mb-6 rounded-2xl border border-primary-200 bg-primary-50 p-5 text-center">
           <p className="text-lg font-bold text-gray-800 mb-1">डॉक्टर से बात करना चाहते हैं?</p>
           <p className="text-gray-600 mb-4 text-sm">ProMedicoz पर सत्यापित डॉक्टरों से वीडियो, फ़ोन या क्लिनिक कंसल्टेशन बुक करें।</p>
@@ -384,6 +387,7 @@ export default function BlogArticleHi() {
             )}
           </button>
         </div>
+        <SubscribeCard slug={slug} />
         <WhatsAppChannelCard lang="hi" variant="article" />
         {related.length > 0 && (
           <div className="mt-10 mb-8">
