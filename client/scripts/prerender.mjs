@@ -1002,7 +1002,9 @@ async function attachListingBodies(routes, articles, specializationData) {
           ? ` (<a href="/blog/${escText(a.slug)}/hi">${escText(TITLES_HI[a.slug] || 'Hindi mein')}</a>)` : '';
         const teT = TELUGU.get(a.slug);
         const teLink = teT ? ` (<a href="/blog/${escText(a.slug)}/te">${escText(teT.title)}</a>)` : '';
-        return `<li><a href="/blog/${escText(a.slug)}">${escText(a.title)}</a>${hi}${teLink} — ${escText(a.specialization || '')}</li>`;
+        const hiDevT = HINDI.get(a.slug);
+        const hindiLink = hiDevT ? ` (<a href="/blog/${escText(a.slug)}/hindi">${escText(hiDevT.title)}</a>)` : '';
+        return `<li><a href="/blog/${escText(a.slug)}">${escText(a.title)}</a>${hindiLink}${hi}${teLink} — ${escText(a.specialization || '')}</li>`;
       }).join('') +
       `</ul></main>`;
   }
@@ -1164,6 +1166,19 @@ async function loadTelugu() {
   }
   return out;
 }
+// Hindi (हिंदी, Devanagari) article translations, keyed by slug (src/pages/blog/hindi/<slug>.js).
+// Used for the /blog/:slug/hindi pages, the hreflang set and the /blog list. (Hinglish stays at /hi.)
+let HINDI = new Map();
+async function loadHindiDev() {
+  const dir = join(CLIENT_DIR, 'src', 'pages', 'blog', 'hindi');
+  const out = new Map();
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.js'))) {
+    const mod = await import(pathToFileURL(join(dir, f)).href);
+    if (mod.default && Array.isArray(mod.default.content)) out.set(f.replace(/\.js$/, ''), mod.default);
+  }
+  return out;
+}
 // ---- Build the list of routes to prerender ----
 async function buildRoutes() {
   // Blog articles — single source of truth from blogData.js (plain data module).
@@ -1171,6 +1186,7 @@ async function buildRoutes() {
   // Hinglish titles for the Hindi article pages (plain data module).
   ({ titlesHi: TITLES_HI } = await import('../src/pages/blog/titlesHi.js'));
   TELUGU = await loadTelugu();
+  HINDI = await loadHindiDev();
   const specializationData = SPECIALIZATIONS;
 
   const routes = [];
@@ -1203,8 +1219,14 @@ async function buildRoutes() {
     // translations of each other, so it shows the right one per searcher.
     const te = TELUGU.get(a.slug);
     const urlTe = `${url}/te`;
-    const hreflang = hasHindi || te
-      ? [{ lang: 'en', href: url }, ...(hasHindi ? [{ lang: 'hi', href: urlHi }] : []), ...(te ? [{ lang: 'te', href: urlTe }] : []), { lang: 'x-default', href: url }]
+    const hiDev = HINDI.get(a.slug);
+    const urlHindi = `${url}/hindi`;
+    // When real Hindi (Devanagari) exists, it is the "hi" page and the Hinglish page is "hi-Latn"
+    // (Hindi in Roman letters), so the two do not claim the same language.
+    const hreflang = hasHindi || te || hiDev
+      ? [{ lang: 'en', href: url },
+        ...(hiDev ? [{ lang: 'hi', href: urlHindi }, ...(hasHindi ? [{ lang: 'hi-Latn', href: urlHi }] : [])] : (hasHindi ? [{ lang: 'hi', href: urlHi }] : [])),
+        ...(te ? [{ lang: 'te', href: urlTe }] : []), { lang: 'x-default', href: url }]
       : null;
 
     // Hinglish sibling page (/blog/:slug/hi) — its own indexable URL with the
@@ -1256,6 +1278,49 @@ async function buildRoutes() {
       });
     }
 
+    // Hindi (Devanagari) sibling page (/blog/:slug/hindi): real Hindi text in the HTML, for Hindi
+    // searches typed in Devanagari ("बच्चों में खांसी जुकाम").
+    if (hiDev) {
+      routes.push({
+        path: `/blog/${a.slug}/hindi`,
+        title: hiDev.title,
+        description: hiDev.description,
+        type: 'article',
+        ogImage: card,
+        htmlLang: 'hi',
+        hreflang,
+        bodyHtml:
+          `<article lang="hi"><h1>${inlineHtml(hiDev.title)}</h1><p>${inlineHtml(hiDev.description)}</p>\n` +
+          `${blocksToHtml(hiDev.content)}\n` +
+          `<p><a href="/blog/${a.slug}">Read in English</a>${hasHindi ? ` · <a href="/blog/${a.slug}/hi">Hinglish</a>` : ''} · <a href="/doctors">डॉक्टर खोजें</a></p></article>`,
+        jsonLd: [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            '@id': `${urlHindi}#article`,
+            headline: hiDev.title,
+            description: hiDev.description,
+            image: card,
+            datePublished: a.publishedDate,
+            dateModified: a.publishedDate,
+            inLanguage: 'hi',
+            articleSection: a.specialization,
+            author: { '@type': 'Organization', name: SITE_NAME, url: SITE },
+            publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: `${SITE}/og-image.png` } },
+            mainEntityOfPage: urlHindi,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+              { '@type': 'ListItem', position: 2, name: 'Health Blog', item: `${SITE}/blog` },
+              { '@type': 'ListItem', position: 3, name: hiDev.title, item: urlHindi },
+            ],
+          },
+        ],
+      });
+    }
     // Telugu sibling page (/blog/:slug/te): same idea as the Hinglish page.
     if (te) {
       routes.push({
@@ -1393,7 +1458,7 @@ async function buildRoutes() {
   const today = new Date().toISOString().slice(0, 10);
   const pubBySlug = new Map(articles.map((a) => [a.slug, a.publishedDate]));
   for (const r of routes) {
-    const m = r.path.match(/^\/blog\/([^/]+)(\/hi|\/te)?$/);
+    const m = r.path.match(/^\/blog\/([^/]+)(\/hi|\/hindi|\/te)?$/);
     if (m && pubBySlug.has(m[1])) {
       const d = String(pubBySlug.get(m[1]) || '').slice(0, 10);
       r.lastmod = /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= today ? d : today;

@@ -21,6 +21,7 @@ import { KITCHEN_SLUGS } from './kitchenArticles';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { getContinue, getSaved } from '../../utils/blogReading';
 import { teSlugs } from './teAvailable';
+import { hasHindiDev } from './hindiAvailable';
 // Fetch-ahead helpers, themselves loaded after the list has shown (the map of
 // all article files is ~12 KB; the list's first paint shouldn't wait for it).
 const bodies = () => import('./articleBodies');
@@ -115,6 +116,7 @@ function BlogList() {
   const [cont] = useState(() => getContinue());
   const [saved] = useState(() => getSaved());
   const [teTitles, setTeTitles] = useState(null);
+  const [hindiTitles, setHindiTitles] = useState(null);
   const sentinel = useRef(null);
 
   // Read counts (non-blocking; the page works without them).
@@ -135,9 +137,15 @@ function BlogList() {
     if (category !== 'te' || teTitles) return;
     import('./teTitles').then((m) => setTeTitles(m.teTitles)).catch(() => {});
   }, [category, teTitles]);
+  // Real Hindi (Devanagari) titles for the articles that have a Hindi version: one small
+  // generated file, loaded only when the app language is हिंदी.
+  useEffect(() => {
+    if (!hi || hindiTitles) return;
+    import('./hindiTitles').then((m) => setHindiTitles(m.hindiTitles)).catch(() => {});
+  }, [hi, hindiTitles]);
   const teTab = category === 'te';
-  const titleOf = (a) => (teTab && teTitles && teTitles[a.slug]) || (hi && titlesHi && titlesHi[a.slug]) || a.title;
-  const hrefOf = (slug) => (teTab ? `/blog/${slug}/te` : `/blog/${slug}${hi ? '/hi' : ''}`);
+  const titleOf = (a) => (teTab && teTitles && teTitles[a.slug]) || (hi && hindiTitles && hindiTitles[a.slug]) || (hi && titlesHi && titlesHi[a.slug]) || a.title;
+  const hrefOf = (slug) => (teTab ? `/blog/${slug}/te` : hi && hasHindiDev(slug) ? `/blog/${slug}/hindi` : `/blog/${slug}${hi ? '/hi' : ''}`);
   const catLabel = (c) => (c ? (hi ? c.hi : c.en) : '');
 
   const sorted = useMemo(() => [...articles].sort((a, b) => new Date(b.publishedDate) - new Date(a.publishedDate)), []);

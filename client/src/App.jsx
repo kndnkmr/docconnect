@@ -67,7 +67,7 @@ const BlogList = lazy(() => import('./pages/blog/BlogList'));
 // "buffering". Everything else keeps the short "Loading…".
 function PageFallback() {
   const { pathname } = useLocation();
-  if (/^\/blog\/[a-z0-9-]+(\/hi)?\/?$/.test(pathname)) {
+  if (/^\/blog\/[a-z0-9-]+(\/hi|\/hindi)?\/?$/.test(pathname)) {
     return (
       <div className="container mx-auto px-4 py-8" aria-busy="true" aria-live="polite">
         <span className="sr-only">Loading article…</span>
@@ -88,6 +88,8 @@ function PageFallback() {
 const BlogArticle = lazy(() => import('./pages/blog/BlogArticle'));
 // Telugu (తెలుగు) version of an article, /blog/:slug/te. Separate chunk so English and Hindi pages stay as they are.
 const BlogArticleTe = lazy(() => import('./pages/blog/BlogArticleTe'));
+// Hindi (हिंदी, Devanagari) version of an article, /blog/:slug/hindi. Hinglish stays at /hi.
+const BlogArticleHi = lazy(() => import('./pages/blog/BlogArticleHi'));
 
 // Pages most visitors never open on their first visit are also loaded on
 // demand, so the first download (Home / doctor list / doctor profile /
@@ -223,6 +225,7 @@ function App() {
               still works. /blog/:slug above is unchanged. */}
           <Route path="/blog/:slug/hi" element={<BlogArticle defaultLang="hi" />} />
           <Route path="/blog/:slug/te" element={<BlogArticleTe />} />
+          <Route path="/blog/:slug/hindi" element={<BlogArticleHi />} />
           {/* Pregnancy due-date calculator: English, Hindi, and the share-link
               landing (/tools/due-date-calculator/2027-03). React Router ranks the
               static "/hi" above the ":month" param, so they never clash. */}

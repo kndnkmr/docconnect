@@ -51,3 +51,4 @@ client/src/pages/blog/specialtyArticles.js
 # Copied from node_modules by scripts/copy-tesseract.mjs on every build/dev.
 client/public/tesseract/
 client/src/pages/blog/teTitles.js
+client/src/pages/blog/hindiTitles.js

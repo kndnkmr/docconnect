@@ -19,6 +19,7 @@ import SEO from '../../components/SEO';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from './blogMeta';
 import { hasTelugu, loadTelugu } from './teAvailable';
+import { hasHindiDev } from './hindiAvailable';
 
 const SITE = 'https://www.promedicoz.in';
 const ZOOM_KEY = 'pmz_blog_zoom';
@@ -197,7 +198,9 @@ export default function BlogArticleTe() {
       <SEO title={te.title} description={te.description} path={`/blog/${slug}/te`} type="article" />
       <Helmet htmlAttributes={{ lang: 'te' }}>
         <link rel="alternate" hrefLang="en" href={en} />
-        <link rel="alternate" hrefLang="hi" href={`${en}/hi`} />
+        {hasHindiDev(slug)
+          ? (<><link rel="alternate" hrefLang="hi" href={`${en}/hindi`} /><link rel="alternate" hrefLang="hi-Latn" href={`${en}/hi`} /></>)
+          : <link rel="alternate" hrefLang="hi" href={`${en}/hi`} />}
         <link rel="alternate" hrefLang="te" href={`${en}/te`} />
         <link rel="alternate" hrefLang="x-default" href={en} />
       </Helmet>

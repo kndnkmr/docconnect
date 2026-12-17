@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
-import { useParams, Link, useLocation } from 'react-router-dom';
+import { useParams, Link, useLocation, useNavigate } from 'react-router-dom';
 import { pageHasPrerenderedLd } from '../../utils/prerenderLd';
 import SEO from '../../components/SEO';
 import { Helmet } from 'react-helmet-async';
@@ -42,6 +42,7 @@ import { fallbackFor } from '../../utils/specialtyAvailability';
 import { hasArticle, loadArticleBody, readyArticle, prefetchArticle, articleFailed, whenArticleSettles } from './articleBodies';
 import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
+import { hasHindiDev } from './hindiAvailable';
 import { INTERNAL_LINKS } from './linkMap';
 import { trackEvent } from '../../components/Analytics';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
@@ -298,6 +299,14 @@ function BlogArticle({ defaultLang = 'en' }) {
   const isHindiPage = defaultLang === 'hi' && hasHindi;
   const activeContent = (lang === 'hi' && hasHindi) ? article.contentHi : article?.content;
   const hiUi = lang === 'hi' && hasHindi;
+  // Real Hindi (Devanagari) exists for some articles (/blog/:slug/hindi). A reader whose app
+  // language is हिंदी is sent there instead of the Hinglish text. The explicit /hi route is
+  // never redirected, so Hinglish stays reachable.
+  const navigate = useNavigate();
+  const hindiDev = hasHindiDev(slug);
+  useEffect(() => {
+    if (hindiDev && defaultLang !== 'hi' && lang === 'hi') navigate(`/blog/${slug}/hindi`, { replace: true });
+  }, [hindiDev, defaultLang, lang, slug, navigate]);
 
   // Rendered body, memoised so the reading tools below (progress, size,
   // listen) never re-run the auto-linker over the whole article.
@@ -868,12 +877,19 @@ function BlogArticle({ defaultLang = 'en' }) {
                 aria-pressed={lang === 'en'}
                 className={`px-3 py-1.5 text-sm font-medium transition-colors ${lang === 'en' ? 'bg-primary-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-50'}`}
               >English</button>
+              {hindiDev && (
+                <button
+                  type="button"
+                  onClick={() => { trackEvent('language_toggle', { article_slug: slug, to_language: 'hindi' }); navigate(`/blog/${slug}/hindi`); }}
+                  className="px-3 py-1.5 text-sm font-medium transition-colors border-l border-gray-300 bg-white text-gray-700 hover:bg-gray-50"
+                >हिंदी</button>
+              )}
               <button
                 type="button"
-                onClick={() => { setLang('hi'); trackEvent('language_toggle', { article_slug: slug, to_language: 'hinglish' }); }}
+                onClick={() => { trackEvent('language_toggle', { article_slug: slug, to_language: 'hinglish' }); if (hindiDev) navigate(`/blog/${slug}/hi`); else setLang('hi'); }}
                 aria-pressed={lang === 'hi'}
                 className={`px-3 py-1.5 text-sm font-medium transition-colors border-l border-gray-300 ${lang === 'hi' ? 'bg-primary-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-50'}`}
-              >हिंदी (Hinglish)</button>
+              >{hindiDev ? 'Hinglish' : 'हिंदी (Hinglish)'}</button>
             </div>
           </div>
         )}
