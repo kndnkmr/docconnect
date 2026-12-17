@@ -9,7 +9,7 @@
 // block styles change there, mirror them here.
 //
 // Hindi text lives in ./hindi/<slug>.js (see hindiAvailable.js).
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import toast from 'react-hot-toast';
@@ -18,11 +18,38 @@ import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from './blogMeta';
 import { useLang } from '../../context/LangContext';
 import { hasHindiDev, loadHindi } from './hindiAvailable';
+import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
 
 const SITE = 'https://www.promedicoz.in';
 const ZOOM_KEY = 'pmz_blog_zoom';
 const ZOOMS = [0.9, 1, 1.15, 1.3];
+
+// Plain sentences for "सुनें": strip **bold**, split at the Hindi danda / full
+// stops into chunks of ~200 characters (some phone voices stop on long text).
+function speechChunks(blocks) {
+  const out = [];
+  const add = (t) => {
+    const clean = String(t || '').replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
+    if (!clean) return;
+    let buf = '';
+    for (const s of clean.split(/(?<=[.!?।])\s+/)) {
+      if ((buf + ' ' + s).length > 200 && buf) { out.push(buf); buf = s; } else buf = buf ? `${buf} ${s}` : s;
+    }
+    if (buf) out.push(buf);
+  };
+  for (const b of blocks || []) {
+    if (b.type === 'table') continue;
+    add(b.title); add(b.text);
+    (b.items || []).forEach(add);
+  }
+  return out;
+}
+
+function formatCount(n) {
+  if (n >= 1000) return `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k`;
+  return String(n);
+}
 
 function inline(text) {
   if (!text) return null;
@@ -146,6 +173,76 @@ export default function BlogArticleHi() {
     return () => { off = true; };
   }, [slug, available]);
   useEffect(() => { window.scrollTo(0, 0); }, [slug]);
+
+  // ---- 🔊 सुनें: the phone reads the article aloud (free, uses the device's Hindi voice) ----
+  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
+  const [speech, setSpeech] = useState('idle'); // idle | playing | paused
+  const speakAt = useRef(0);
+  const speakToken = useRef(0);
+  const chunks = useMemo(() => speechChunks(hi ? hi.content : []), [hi]);
+  const stopSpeech = (reset = true) => {
+    speakToken.current += 1;
+    try { window.speechSynthesis.cancel(); } catch { /* ignore */ }
+    if (reset) { speakAt.current = 0; setSpeech('idle'); }
+  };
+  const playFrom = (start) => {
+    const synth = window.speechSynthesis;
+    const token = ++speakToken.current;
+    synth.cancel();
+    const voices = synth.getVoices();
+    const voice = voices.find((v) => /^hi[-_]IN/i.test(v.lang)) || voices.find((v) => /^hi/i.test(v.lang)) || null;
+    if (!voice && voices.length > 0) {
+      toast('इस फ़ोन में हिंदी आवाज़ नहीं मिली। फ़ोन की सेटिंग में Text-to-speech में हिंदी आवाज़ डाउनलोड करें।', { icon: '🔊', duration: 6000 });
+    }
+    const say = (i) => {
+      if (token !== speakToken.current) return;
+      if (i >= chunks.length) { speakAt.current = 0; setSpeech('idle'); return; }
+      speakAt.current = i;
+      const u = new window.SpeechSynthesisUtterance(chunks[i]);
+      u.lang = 'hi-IN';
+      if (voice) u.voice = voice;
+      u.rate = 0.95;
+      u.onend = () => say(i + 1);
+      u.onerror = () => { if (token === speakToken.current) setSpeech('idle'); };
+      synth.speak(u);
+    };
+    setSpeech('playing');
+    say(start);
+  };
+  const onListen = () => {
+    if (speech === 'playing') { stopSpeech(false); setSpeech('paused'); return; }
+    if (speech === 'idle') trackEvent('article_listen', { article_slug: slug, lang: 'hindi' });
+    playFrom(speech === 'paused' ? speakAt.current : 0);
+  };
+  useEffect(() => () => { if (canSpeak) stopSpeech(); }, [slug]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // ---- ❤ पसंद: same counter and same browser flag as the English/Hinglish page, so likes add up per article ----
+  const likedKey = `blog_liked_${slug}`;
+  const [liked, setLiked] = useState(() => {
+    try { return localStorage.getItem(likedKey) === '1'; } catch { return false; }
+  });
+  const [likeCount, setLikeCount] = useState(null);
+  useEffect(() => {
+    try { setLiked(localStorage.getItem(`blog_liked_${slug}`) === '1'); } catch { /* ignore */ }
+    let off = false;
+    blogViewAPI.get(slug).then(({ data }) => { if (!off && data && typeof data.likes === 'number') setLikeCount(data.likes); }).catch(() => {});
+    return () => { off = true; };
+  }, [slug]);
+  const toggleLike = async () => {
+    const next = !liked;
+    setLiked(next);
+    setLikeCount((c) => Math.max(0, (c ?? 0) + (next ? 1 : -1)));
+    try { localStorage.setItem(likedKey, next ? '1' : '0'); } catch { /* ignore */ }
+    try {
+      const { data } = await blogViewAPI.setLike(slug, next);
+      if (data && typeof data.likes === 'number') setLikeCount(data.likes);
+      if (next) trackEvent('like_article', { article_slug: slug, language: 'hi' });
+    } catch {
+      setLiked(!next);
+      setLikeCount((c) => Math.max(0, (c ?? 0) + (next ? -1 : 1)));
+      toast.error('आपकी पसंद सेव नहीं हो सकी। दोबारा कोशिश करें।');
+    }
+  };
   // Counts Hindi (Devanagari) reads so we can see whether this helps readers.
   useEffect(() => { if (hi) trackEvent('hindi_article_view', { article_slug: slug }); }, [hi, slug]);
   // No such article, or no Hindi version yet: go to the page that exists.
@@ -207,6 +304,24 @@ export default function BlogArticleHi() {
           <p className="text-lg text-gray-600 leading-relaxed">{hi.description}</p>
         </div>
         <div className="mb-4 flex flex-wrap items-center gap-2" role="toolbar" aria-label="पढ़ने के औज़ार">
+          {canSpeak && chunks.length > 0 && (
+            <>
+              <button
+                type="button"
+                onClick={onListen}
+                aria-pressed={speech === 'playing'}
+                className={`${toolBtn} ${speech === 'playing' ? 'bg-primary-600 border-primary-600 text-white' : 'bg-white border-primary-200 text-primary-700 hover:bg-primary-50'}`}
+              >
+                <span aria-hidden="true">{speech === 'playing' ? '⏸' : '🔊'}</span>
+                {speech === 'playing' ? 'रोकें' : speech === 'paused' ? 'आगे सुनें' : 'सुनें'}
+              </button>
+              {speech !== 'idle' && (
+                <button type="button" onClick={() => stopSpeech()} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`} aria-label="सुनना बंद करें">
+                  <span aria-hidden="true">⏹</span>बंद
+                </button>
+              )}
+            </>
+          )}
           <div className="inline-flex rounded-full border border-gray-300 bg-white overflow-hidden" role="group" aria-label="अक्षरों का आकार">
             <button type="button" onClick={() => changeZoom(-1)} disabled={zoom === ZOOMS[0]} className="h-9 px-3 text-sm font-semibold text-gray-700 hover:bg-gray-50 disabled:opacity-40" aria-label="अक्षर छोटे करें">A−</button>
             <button type="button" onClick={() => changeZoom(1)} disabled={zoom === ZOOMS[ZOOMS.length - 1]} className="h-9 px-3 text-base font-bold text-gray-700 hover:bg-gray-50 border-l border-gray-300 disabled:opacity-40" aria-label="अक्षर बड़े करें">A+</button>
@@ -237,6 +352,26 @@ export default function BlogArticleHi() {
           <a href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(`${hi.title} — ProMedicoz`)}&url=${encodeURIComponent(hiUrl)}`} onClick={() => track('twitter')} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-black text-white rounded-lg text-sm font-medium hover:bg-gray-800">𝕏 Twitter</a>
           <button type="button" onClick={nativeShare} className="px-4 py-2 bg-primary-600 text-white rounded-lg text-sm font-medium hover:bg-primary-700">📤 शेयर</button>
           <button type="button" onClick={copyLink} className="px-4 py-2 border border-gray-300 text-gray-700 rounded-lg text-sm font-medium hover:bg-gray-50">🔗 लिंक कॉपी</button>
+        </div>
+        <div className="mb-8 p-4 bg-gray-50 border border-gray-200 rounded-lg flex items-center gap-3">
+          <span className="text-sm font-medium text-gray-700">{liked ? 'आपको पसंद आया, धन्यवाद!' : 'यह लेख पसंद आया?'}</span>
+          <button
+            type="button"
+            onClick={toggleLike}
+            aria-pressed={liked}
+            aria-label={liked ? 'पसंद हटाएँ' : 'इस लेख को पसंद करें'}
+            className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-medium border transition-colors ${
+              liked
+                ? 'bg-red-50 border-red-200 text-red-600'
+                : 'bg-white border-gray-300 text-gray-700 hover:bg-red-50 hover:border-red-200 hover:text-red-600'
+            }`}
+          >
+            <span className={`text-lg leading-none ${liked ? '' : 'grayscale'}`}>{liked ? '❤' : '🤍'}</span>
+            <span>{liked ? 'पसंद किया' : 'पसंद करें'}</span>
+            {likeCount != null && likeCount > 0 && (
+              <span className={`ml-1 ${liked ? 'text-red-600' : 'text-gray-500'}`}>{formatCount(likeCount)}</span>
+            )}
+          </button>
         </div>
         <p className="text-xs text-gray-500 mb-10">यह सिर्फ़ सामान्य जानकारी है, डॉक्टर की सलाह की जगह नहीं। आपातकाल में 112 या 108 पर कॉल करें।</p>
       </div>
