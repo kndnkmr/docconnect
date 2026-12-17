@@ -548,4 +548,6 @@ export const titlesHi = {
   "how-fit-are-you-6-simple-home-checks-pulse-waist-height-ratio-bmi-talk-test-guide": "Aap Kitne Fit Hain? 6 Aasaan Ghar Ki Jaanchein: Nabz, Kamar Ka Naap, Kamar-Lambai Anupaat, BMI Aur Talk Test",
   "weekend-catch-up-sleep-social-jetlag-sleep-debt-regular-schedule-guide": "Kya Weekend Par Neend Poori Ho Sakti Hai? Sleep Debt, Social Jetlag Aur Niyamit Schedule",
   "premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide": "Teenagers Aur Yuvaon Mein Jaldi Safed Baal: Karan, Jaanch, Kya Madad Karta Hai Aur Kya Nahi",
+  "new-covid-variant-pj21-perijove-what-we-know-symptoms-risk-india-what-to-do-guide": "Naya COVID Variant PJ.2.1 (\"Perijove\"): Ab Tak Kya Pata Hai, Lakshan, Khatra Aur Bharat Mein Kya Karein",
+  "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide": "Teenagers Mein Akelapan: Sanket, Karan, Social Media, Mata-Pita Kaise Madad Karein Aur Madad Kab Lein",
 };

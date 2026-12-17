@@ -582,4 +582,12 @@ export const INTERNAL_LINKS = {
   'premature greying': 'premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide',
   'grey hair in teenagers': 'premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide',
   'white hair at young age': 'premature-grey-hair-teenagers-young-adults-causes-b12-thyroid-tests-what-helps-myths-guide',
+  'pj.2.1': 'new-covid-variant-pj21-perijove-what-we-know-symptoms-risk-india-what-to-do-guide',
+  'perijove': 'new-covid-variant-pj21-perijove-what-we-know-symptoms-risk-india-what-to-do-guide',
+  'new covid variant': 'new-covid-variant-pj21-perijove-what-we-know-symptoms-risk-india-what-to-do-guide',
+  'covid variant': 'new-covid-variant-pj21-perijove-what-we-know-symptoms-risk-india-what-to-do-guide',
+  'loneliness in teenagers': 'loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide',
+  'teenage loneliness': 'loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide',
+  'lonely teenager': 'loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide',
+  'teen loneliness': 'loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide',
 };

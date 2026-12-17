@@ -94921,5 +94921,1013 @@ export const articles = [
         "text": "Apne teenager ya khud ke jaldi safed baalon ki chinta? Dermatologist ya general physician se online consult karein."
       }
     ]
+  },
+  {
+    "slug": "new-covid-variant-pj21-perijove-what-we-know-symptoms-risk-india-what-to-do-guide",
+    "title": "New COVID Variant PJ.2.1 (\"Perijove\"): What We Know, Symptoms, Risk and What to Do in India",
+    "description": "PJ.2.1, nicknamed Perijove, is a new SARS-CoV-2 variant under WHO monitoring. What is known, symptoms, who needs extra care, India status, precautions and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-17",
+    "readTime": "7 min",
+    "image": "🦠",
+    "content": [
+      {
+        "type": "intro",
+        "text": "COVID-19 is in the news again. A new variant called PJ.2.1, nicknamed \"Perijove\", is being watched by the World Health Organization, and forwards on WhatsApp are already calling it a \"new wave\". The facts so far are calmer than the headlines. This guide explains what PJ.2.1 is, what is known and not known, the symptoms, who needs to take extra care, and what to do in India. Everything below is based on information available up to 16 December 2026, and it may change."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**PJ.2.1 (\"Perijove\") is a descendant of the Omicron JN.1 family. WHO named it a \"variant under monitoring\" on 19 November 2026, which is its lowest watch level. WHO rates the additional public health risk as low, but with low confidence because clinical data are limited.** **So far there is no evidence that it causes more severe illness or a different set of symptoms. In the news reports and statements we found, no confirmed case had been reported in India.** **What to do: wash hands, cover coughs, stay home when you are sick, avoid older and high-risk people while you have symptoms, and test if you have symptoms and are at risk.** **People over 60, pregnant women, and those with diabetes, heart, lung or kidney disease or weak immunity should call a doctor early. Go to hospital for breathlessness, oxygen below 94%, chest pain, confusion or bluish lips.**"
+      },
+      {
+        "type": "heading",
+        "text": "What We Know So Far (as of 16 December 2026)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**What it is:** a descendant of Omicron JN.1. \"Perijove\" is an informal nickname, not an official name",
+          "**Where it began:** it was first detected in Canada in May 2026, and its share has grown fastest in the Americas",
+          "**WHO status:** designated a **variant under monitoring** on 19 November 2026. This is a routine watch-list step, not an alarm",
+          "**Spread:** found in at least 24 countries by early December. In the US, its share of sequenced samples rose from about 4% to about 20% in two months. South Africa reported 21 cases by 14 December",
+          "**Severity:** WHO sees **no evidence of more severe disease** so far, and rates the added global risk as **low**, with low confidence because there is little clinical data",
+          "**Immunity:** laboratory studies suggest it binds human cells more strongly, but early data show **no major increase in escape from antibodies**. Antibodies from vaccines updated for the LP.8.1 strain neutralised it in early lab tests, though real-world vaccine effectiveness against PJ.2.1 is not yet known",
+          "**India:** in the news reports and statements available to us, **no confirmed PJ.2.1 case had been reported in India**. Check the Union Health Ministry for updates"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "What does \"variant under monitoring\" mean?",
+        "text": "WHO uses three levels. **Variant under monitoring (VUM)** is the lowest: scientists are keeping an eye on it. **Variant of interest (VOI)** needs more attention. **Variant of concern (VOC)** is the highest, used when a variant is clearly more transmissible, more severe or evades immunity. PJ.2.1 is only at the first level."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "paragraph",
+        "text": "No special symptom has been linked to PJ.2.1. It looks like earlier Omicron infections, which are often like a bad cold or flu."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Common",
+          "Less common"
+        ],
+        "rows": [
+          [
+            "Sore throat, runny or blocked nose, cough, sneezing",
+            "Loss of taste or smell"
+          ],
+          [
+            "Fever or chills, body ache, tiredness, headache",
+            "Loose motions, nausea or vomiting"
+          ],
+          [
+            "Mild illness at home for most healthy people",
+            "Breathlessness, which needs medical attention"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "You cannot tell COVID from flu, dengue or a cold by symptoms alone. A test is the only way to know. See our guide on cold, flu and COVID differences."
+      },
+      {
+        "type": "heading",
+        "text": "Who Needs Extra Care"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Why",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "People over 60",
+            "Higher chance of severe illness",
+            "Avoid close contact with anyone who is sick. Call a doctor early if you get symptoms"
+          ],
+          [
+            "Diabetes, heart, lung, kidney or liver disease; weak immunity; cancer treatment",
+            "Illness can get worse quickly",
+            "Keep medicines on time. Contact your doctor at the first signs. Ask about an antiviral medicine, which works best when started early"
+          ],
+          [
+            "Pregnant women",
+            "Higher risk of complications",
+            "Tell your gynaecologist early if you have symptoms"
+          ],
+          [
+            "Obesity, uncontrolled blood pressure or sugar",
+            "Higher chance of a hospital stay",
+            "Keep these under control and see a doctor early"
+          ],
+          [
+            "Young children and babies",
+            "Can get fever and breathing trouble",
+            "Seek a pediatrician early. A baby under 3 months with fever needs a doctor right away"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Do Now (Simple Precautions)"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Wash your hands** with soap and water, especially before meals.",
+          "**Cover your cough and sneeze** with your elbow or a tissue.",
+          "**Stay home if you have fever, cough or a sore throat,** and keep away from older people and those with long-term illnesses until you feel well.",
+          "**Open windows** in crowded rooms and offices when you can.",
+          "**Wear a good mask in crowded, closed places** if you are high-risk, or if you have symptoms and must go out.",
+          "**Test if you have symptoms,** especially if you are high-risk. A rapid antigen test can miss early infection, so repeat after 24 to 48 hours if you still feel unwell.",
+          "**Rest, drink fluids and eat light.** Use paracetamol for fever as directed on the pack. Antibiotics do not work against viruses and should not be used unless a doctor advises them.",
+          "**Check with your doctor about vaccination** if you are high-risk, since advice depends on your age, health and earlier doses."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Home Monitoring"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Temperature** twice a day",
+          "**Oxygen level (SpO2)** with a pulse oximeter if you have one. A reading of 95% or more is usual, and **below 94%** is a reason to call a doctor or go to hospital (see our pulse oximeter guide)",
+          "**Breathing:** watch for fast or difficult breathing, or being unable to speak a full sentence",
+          "**Drinking:** be sure the person can keep fluids down"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A new lockdown or a big new wave is coming in India.\"",
+            "There is no such announcement. WHO rates the added risk as low, and no case had been confirmed in India in the reports we found"
+          ],
+          [
+            "\"Perijove is deadlier than earlier variants.\"",
+            "So far there is no evidence of more severe disease"
+          ],
+          [
+            "\"Everyone must wear a mask everywhere again.\"",
+            "Masks help in crowded, closed spaces for high-risk people and for anyone with symptoms. Not everyone needs one all the time"
+          ],
+          [
+            "\"Kadha, giloy, garlic or turmeric milk will prevent or cure COVID.\"",
+            "No home remedy prevents or cures COVID. They may soothe a sore throat. See our guide on home remedies"
+          ],
+          [
+            "\"Antibiotics will treat it.\"",
+            "COVID is a virus. Antibiotics do not help unless there is a separate bacterial infection a doctor has found"
+          ],
+          [
+            "\"One negative test means I do not have COVID.\"",
+            "Early on, a rapid test can be negative. If you still have symptoms, repeat it after 24 to 48 hours"
+          ],
+          [
+            "\"The old vaccine is useless now.\"",
+            "Vaccines mainly protect against severe illness, especially in high-risk people. Early lab data on updated vaccines were encouraging, but variant-specific effectiveness is still being studied"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Mild, low-risk",
+            "Cold-like symptoms or mild fever, breathing normal, eating and drinking",
+            "Rest at home, stay away from vulnerable people, and watch for warning signs"
+          ],
+          [
+            "🟡 Consultation",
+            "You are over 60, pregnant or have a long-term illness and have symptoms, or fever lasts more than 3 days, or symptoms get worse after 5 days",
+            "Book a consultation today. Ask about testing and antiviral medicine"
+          ],
+          [
+            "🔴 Urgent",
+            "Breathlessness, oxygen below 94%, chest pain, confusion, bluish lips, unable to drink fluids, or a baby under 3 months with fever",
+            "Go to hospital now. Call 108 if the person is severely unwell"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Symptoms** and the day each began",
+          "**Temperature readings** and oxygen level, if you have a pulse oximeter",
+          "**Test results,** if any, and the date",
+          "**Long-term conditions** and the medicines you take",
+          "**Vaccination history** and any recent travel",
+          "**Contact** with anyone who tested positive"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician is a good first step for mild symptoms. The doctor can advise on testing, home care and when to go to hospital, and can help you decide about an early antiviral medicine if you are at risk. Warning signs always need a hospital visit. (See our guides on cold, flu and COVID, long COVID, the pulse oximeter, swine flu and the flu shot.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on WHO risk evaluation for PJ.2.1 (variant under monitoring, November 2026), PAHO and South Africa NICD and Department of Health updates, CDC surveillance reported in December 2026, and Indian news reports up to 16 December 2026. Outbreak information changes quickly, so check the Union Health Ministry and WHO for the latest. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Cold, fever or cough and not sure what it is? Consult a general physician online. For breathing trouble, go to hospital."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "COVID-19 phir khabron mein hai. PJ.2.1 naam ka ek naya variant, jise \"Perijove\" kaha ja raha hai, World Health Organization ki nigrani mein hai, aur WhatsApp forwards ise pehle se \"nayi lehar\" bata rahe hain. Ab tak ke tathya sureekhon se zyada shaant hain. Yeh guide batata hai ki PJ.2.1 kya hai, kya pata hai aur kya nahi, lakshan, kise zyada savdhaani rakhni chahiye, aur Bharat mein kya karein. Neeche ki sab jaankari 16 December 2026 tak uplabdh suchna par aadhaarit hai aur badal sakti hai."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**PJ.2.1 (\"Perijove\") Omicron JN.1 parivaar ka vanshaj hai. WHO ne ise 19 November 2026 ko \"variant under monitoring\" (nigrani mein variant) kaha, jo sabse nichla watch star hai. WHO atirikt saarvajanik swasthya khatre ko kam maanta hai, lekin kam bharose ke saath, kyonki clinical data seemit hai.** **Ab tak koi saboot nahi ki yeh zyada gambhir bimari ya alag lakshan karta hai. Humein jo news reports aur bayan mile unmein Bharat mein koi pushta case report nahi hua tha.** **Kya karein: haath dhoyein, khaansi dhakein, bimar hon to ghar rahein, lakshan hone par buzurgon aur jokhim wale logon se door rahein, aur lakshan hon aur jokhim ho to jaanch karayein.** **60 se upar ke log, garbhvati mahilayein, aur diabetes, dil, phephde ya kidney ki bimari ya kamzor rog-pratirodhak kshamata wale log jaldi doctor ko call karein. Saans phoolna, oxygen 94% se neeche, seene mein dard, uljhan ya neele hoth hon to aspataal jayein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Ab Tak Kya Pata Hai (16 December 2026 Tak)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Yeh kya hai:** Omicron JN.1 ka vanshaj. \"Perijove\" ek anaupcharik upnaam hai, aadhikarik naam nahi",
+          "**Kahan shuru hua:** pehli baar May 2026 mein Canada mein mila, aur iska hissa Americas mein sabse tezi se badha hai",
+          "**WHO ki sthiti:** 19 November 2026 ko **variant under monitoring** ghoshit kiya gaya. Yeh nigrani soochi ka niyamit kadam hai, khatre ki ghanti nahi",
+          "**Phailav:** December ki shuruaat tak kam se kam 24 deshon mein mila. US mein sequenced samples mein iska hissa do mahine mein lagbhag 4% se lagbhag 20% ho gaya. South Africa ne 14 December tak 21 case bataye",
+          "**Gambhirta:** WHO ko ab tak **zyada gambhir bimari ka koi saboot nahi** dikha, aur woh atirikt vaishvik khatre ko **kam** maanta hai, kam bharose ke saath kyonki clinical data kam hai",
+          "**Pratiraksha:** laboratory studies batati hain ki yeh manav cells se zyada majboot judta hai, lekin shuruaati data mein **antibodies se bachne mein koi bada izafa nahi** dikha. LP.8.1 strain ke liye updated vaccines se bane antibodies ne shuruaati lab test mein ise nishkriya kiya, lekin PJ.2.1 ke khilaaf asli duniya mein vaccine ki prabhavshilata abhi pata nahi",
+          "**Bharat:** humein uplabdh news reports aur bayanon mein **Bharat mein koi pushta PJ.2.1 case report nahi hua tha**. Taaza jaankari ke liye Union Health Ministry dekhein"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "\"Variant under monitoring\" ka matlab kya hai?",
+        "text": "WHO teen star use karta hai. **Variant under monitoring (VUM)** sabse nichla hai: vaigyanik us par nazar rakhte hain. **Variant of interest (VOI)** par zyada dhyaan chahiye. **Variant of concern (VOC)** sabse upar hai, jab koi variant saaf taur par zyada failne wala, zyada gambhir ya pratiraksha se bachne wala ho. PJ.2.1 abhi sirf pehle star par hai."
+      },
+      {
+        "type": "heading",
+        "text": "Lakshan"
+      },
+      {
+        "type": "paragraph",
+        "text": "PJ.2.1 se koi khaas lakshan nahi joda gaya hai. Yeh pehle ke Omicron sankramanon jaisa dikhta hai, jo aksar tez zukaam ya flu jaisa hota hai."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Aam",
+          "Kam aam"
+        ],
+        "rows": [
+          [
+            "Gale mein dard, naak behna ya band hona, khaansi, chheenk",
+            "Swaad ya soonghne ki kshamata jaana"
+          ],
+          [
+            "Bukhaar ya kaanpi, badan dard, thakaan, sar dard",
+            "Dast, ji michlana ya ulti"
+          ],
+          [
+            "Zyadatar swasth logon mein ghar par halki bimari",
+            "Saans phoolna, jis par chikitsa dhyaan zaroori hai"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Sirf lakshanon se aap COVID, flu, dengue ya zukaam mein farq nahi bata sakte. Sirf jaanch hi bata sakti hai. Hamara zukaam, flu aur COVID ke antar ka guide dekhein."
+      },
+      {
+        "type": "heading",
+        "text": "Kise Zyada Dhyaan Chahiye"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Samuh",
+          "Kyon",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "60 se upar ke log",
+            "Gambhir bimari ka zyada khatra",
+            "Kisi bhi bimar se kareebi sampark se bachein. Lakshan hon to jaldi doctor ko call karein"
+          ],
+          [
+            "Diabetes, dil, phephde, kidney ya liver ki bimari; kamzor pratirodhak kshamata; cancer ka ilaaj",
+            "Bimari tezi se bigad sakti hai",
+            "Dawaiyan samay par lein. Pehle sanket par doctor se sampark karein. Antiviral dawai ke baare mein poochein, jo jaldi shuru karne par sabse achha kaam karti hai"
+          ],
+          [
+            "Garbhvati mahilayein",
+            "Complications ka zyada khatra",
+            "Lakshan hon to apne gynaecologist ko jaldi batayein"
+          ],
+          [
+            "Motapa, anikantrit blood pressure ya sugar",
+            "Aspataal mein bharti hone ka zyada khatra",
+            "Inhein kaabu mein rakhein aur jaldi doctor se milein"
+          ],
+          [
+            "Chhote bachche aur shishu",
+            "Bukhaar aur saans ki dikkat ho sakti hai",
+            "Pediatrician se jaldi sampark karein. 3 mahine se chhote shishu ko bukhaar ho to turant doctor ko dikhayein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Abhi Kya Karein (Saral Savdhaaniyan)"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Saabun aur paani se haath dhoyein,** khaaskar khaane se pehle.",
+          "**Khaansi aur chheenk ko kohni ya tissue se dhakein.**",
+          "**Bukhaar, khaansi ya gale mein dard ho to ghar rahein,** aur theek hone tak buzurgon aur lambi bimari wale logon se door rahein.",
+          "**Bheed wale kamron aur office mein jahan ho sake khidkiyan kholein.**",
+          "**Bheed wali, band jagahon mein achha mask pehnein** agar aap jokhim mein hain, ya lakshan hon aur bahar jaana hi pade.",
+          "**Lakshan hon to jaanch karayein,** khaaskar jokhim mein hon to. Rapid antigen test shuruaati sankraman chhod sakta hai, isliye abhi bhi theek na lage to 24 se 48 ghante baad dobara karein.",
+          "**Aaram karein, tarl piyein aur halka khayein.** Bukhaar ke liye pack par likhe anusaar paracetamol lein. Antibiotics virus par kaam nahi karti aur doctor ki salah ke bina nahi leni chahiye.",
+          "**Agar aap jokhim mein hain to vaccination ke baare mein doctor se poochein,** kyonki salah aapki umar, sehat aur pehli khuraakon par nirbhar karti hai."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghar Par Nigrani"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Taapmaan** din mein do baar",
+          "**Oxygen level (SpO2)** agar pulse oximeter ho to. **95% ya zyada** aam hai, aur **94% se neeche** doctor ko call karne ya aspataal jaane ka karan hai (hamara pulse oximeter guide dekhein)",
+          "**Saans:** tez ya mushkil saans, ya poora vaakya na bol paana dekhein",
+          "**Peena:** dekhein ki vyakti tarl ruka kar rakh paa raha hai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Bharat mein nayi tala-bandi ya badi nayi lehar aa rahi hai.\"",
+            "Aisi koi ghoshna nahi hai. WHO atirikt khatre ko kam maanta hai, aur humein mili reports mein Bharat mein koi case pushta nahi tha"
+          ],
+          [
+            "\"Perijove pehle ke variants se zyada jaanleva hai.\"",
+            "Ab tak zyada gambhir bimari ka koi saboot nahi"
+          ],
+          [
+            "\"Ab sabko har jagah phir mask pehnna hoga.\"",
+            "Mask bheed wali, band jagahon mein jokhim wale logon aur lakshan wale kisi bhi vyakti ke liye madad karta hai. Sabko hamesha zaroori nahi"
+          ],
+          [
+            "\"Kadha, giloy, lahsun ya haldi wala doodh COVID rok ya theek kar sakte hain.\"",
+            "Koi gharelu nuskha COVID ko rokta ya theek nahi karta. Gale ko aaram de sakte hain. Hamara gharelu upchaar ka guide dekhein"
+          ],
+          [
+            "\"Antibiotics se ilaaj ho jaayega.\"",
+            "COVID virus se hota hai. Antibiotics tab tak madad nahi karti jab tak doctor koi alag bacterial sankraman na dhoondhe"
+          ],
+          [
+            "\"Ek negative test ka matlab mujhe COVID nahi.\"",
+            "Shuru mein rapid test negative aa sakta hai. Lakshan bane rahein to 24 se 48 ghante baad dobara karein"
+          ],
+          [
+            "\"Purana vaccine ab bekaar hai.\"",
+            "Vaccine mukhya roop se gambhir bimari se bachati hai, khaaskar jokhim wale logon mein. Updated vaccines par shuruaati lab data utsahjanak the, lekin variant-vishesh prabhavshilata par abhi study chal rahi hai"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Kab Milein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aapki sthiti",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Halka, kam jokhim",
+            "Zukaam jaise lakshan ya halka bukhaar, saans normal, khaa-pee rahe hain",
+            "Ghar par aaram karein, kamzor logon se door rahein, aur chetavani sanket dekhte rahein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "Aap 60 se upar, garbhvati ya lambi bimari wale hain aur lakshan hain, ya bukhaar 3 din se zyada rahe, ya 5 din ke baad lakshan badhein",
+            "Aaj hi consultation book karein. Jaanch aur antiviral dawai ke baare mein poochein"
+          ],
+          [
+            "🔴 Emergency",
+            "Saans phoolna, oxygen 94% se neeche, seene mein dard, uljhan, neele hoth, tarl na pee paana, ya 3 mahine se chhote shishu ko bukhaar",
+            "Abhi aspataal jayein. Vyakti bahut bimar ho to 108 par call karein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Lakshan** aur har ek kis din shuru hua",
+          "**Taapmaan ki reading** aur oxygen level, agar pulse oximeter hai",
+          "**Jaanch ke nateeje,** agar hon, aur tareekh",
+          "**Lambi bimariyan** aur aap jo dawaiyan lete hain",
+          "**Vaccination ka itihaas** aur haal ki koi yatra",
+          "**Kisi positive aaye vyakti se sampark**"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "General physician se chhoti **online consultation** halke lakshanon ke liye achha pehla kadam hai. Doctor jaanch, ghar par dekhbhaal aur aspataal kab jaana hai batayenge, aur agar aap jokhim mein hain to jaldi antiviral dawai ke baare mein tay karne mein madad karenge. Chetavani sanket hone par hamesha pehle aspataal jayein. (Hamare zukaam, flu aur COVID, long COVID, pulse oximeter, swine flu aur flu shot ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh PJ.2.1 par WHO risk evaluation (variant under monitoring, November 2026), PAHO aur South Africa ke NICD aur Department of Health ke updates, December 2026 mein report ki gayi CDC nigrani, aur 16 December 2026 tak ki Bharatiya news reports par aadhaarit general jaankari hai. Outbreak ki jaankari tezi se badalti hai, isliye taaza jaankari ke liye Union Health Ministry aur WHO dekhein. Yeh doctor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Zukaam, bukhaar ya khaansi hai aur pata nahi kya hai? General physician se online consult karein. Saans ki dikkat ho to aspataal jayein."
+      }
+    ]
+  },
+  {
+    "slug": "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide",
+    "title": "Loneliness in Teenagers: Signs, Causes, Social Media, How Parents Can Help and When to Get Help",
+    "description": "Why teenagers feel lonely, signs parents miss, the role of school changes, bullying and social media, what helps at home, advice for teens, and when to call Tele-MANAS 14416 or Childline 1098.",
+    "specialization": "Psychiatrist",
+    "publishedDate": "2026-12-17",
+    "readTime": "8 min",
+    "image": "💬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A teenager who was chatty at dinner now eats in silence, stays in the room, and says \"I am fine\" or \"nobody understands\". Parents often think it is just moodiness or too much phone use. But loneliness is one of the most common and least talked about struggles of the teenage years. It is not a weakness, and it is not the same as being shy or alone. This guide explains why teenagers feel lonely, the signs to look for, how parents and teenagers can help, and when to get professional support."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Loneliness is the painful feeling that your connections are fewer or weaker than you want. A teenager can feel lonely with many friends, in a crowded school or while scrolling social media. WHO reports that about 17 to 21 in every 100 young people aged 13 to 29 feel lonely, with the highest rates in teenagers.** **Common signs: pulling away from family and friends, irritability, changes in sleep or appetite, falling marks, headaches or stomach aches, avoiding school, and spending long hours alone online.** **What helps: listen without rushing to fix it, build one or two real friendships, join a regular activity, keep family routines, agree on healthy phone habits together, and involve the school counsellor.** **Get help if the sadness lasts more than 2 weeks, or if your teenager talks about self-harm or not wanting to live. Call Tele-MANAS 14416 (free, 24x7) or Childline 1098. In an emergency call 112 or 108.**"
+      },
+      {
+        "type": "heading",
+        "text": "Being Alone Is Not the Same as Being Lonely"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Being alone",
+          "Feeling lonely"
+        ],
+        "rows": [
+          [
+            "What it is",
+            "Spending time by yourself",
+            "Feeling disconnected, even around people"
+          ],
+          [
+            "How it feels",
+            "Often calm, chosen and refreshing",
+            "Painful, empty, left out"
+          ],
+          [
+            "Is it a problem?",
+            "Not by itself. Teenagers need some privacy and quiet time",
+            "It can be, especially if it lasts and affects sleep, mood or school"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Teenagers Feel Lonely"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Reason",
+          "What happens",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Changes: new school, hostel, a move to a new city, or coaching centre life",
+            "Old friends are lost and new ones take time",
+            "Keep in touch with old friends, and help them join one group or activity early"
+          ],
+          [
+            "Friendship shifts and exclusion",
+            "Groups change in teenage years. Being left out of a chat group or an outing hurts deeply",
+            "Talk about it, remind them that friendships change, and help them look for others with similar interests"
+          ],
+          [
+            "Bullying and cyberbullying",
+            "Teasing, name-calling, being mocked online, or humiliating messages make a teenager withdraw",
+            "Take it seriously, save evidence, report it to the school, and use Childline 1098 if needed"
+          ],
+          [
+            "Shyness or social anxiety",
+            "Fear of being judged makes it hard to start talking or join in",
+            "Small, repeated steps. A doctor or counsellor can help if anxiety is strong"
+          ],
+          [
+            "Pressure of studies and exams",
+            "Little time for friends, sport or rest",
+            "Protect some time each week for friends and fun"
+          ],
+          [
+            "Trouble at home",
+            "Arguments, separation, illness or a death in the family",
+            "Honest, calm talks. A counsellor can help the whole family"
+          ],
+          [
+            "Feeling different",
+            "Different interests, learning or attention differences, body image worries, or questions about identity",
+            "Acceptance at home. Help them find people who share their interests"
+          ],
+          [
+            "Phones and social media",
+            "Heavy use is linked in studies with more loneliness and low mood, but it is not clear which causes which. Some teenagers use it to find friends. Evidence does not show social media is harmful for every teenager",
+            "Aim for quality connection: talking to real friends, rather than long hours of scrolling alone"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs Parents Can Look For"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Emotional",
+          "Behaviour",
+          "Physical"
+        ],
+        "rows": [
+          [
+            "Sadness, irritability, anger, or \"I do not care\"",
+            "Pulling away from family and friends, skipping outings and school",
+            "Headaches, stomach aches, tiredness without a cause"
+          ],
+          [
+            "Saying \"nobody likes me\" or \"I do not belong\"",
+            "Spending long hours alone in the room or online",
+            "Changes in sleep (too little or too much)"
+          ],
+          [
+            "Low confidence or crying easily",
+            "Giving up hobbies, a drop in marks",
+            "Changes in appetite or weight"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Some teenagers hide it well. A cheerful, busy teenager can still feel lonely. Trust a change from their usual self, even if you cannot name it."
+      },
+      {
+        "type": "heading",
+        "text": "How Parents Can Help"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Start gently and in a relaxed setting.** Many teenagers talk more while walking, driving, cooking or doing something together than in a face-to-face \"serious talk\".",
+          "**Listen first.** Say \"I have noticed you seem quieter, I am here if you want to talk\". Avoid \"just go and make friends\" or \"you are overthinking\".",
+          "**Acknowledge the feeling.** \"That sounds really hard\" helps more than a quick solution.",
+          "**Take small steps together.** One friend, one activity, one invite. A sports club, music, art, a class, volunteering or a hobby group gives a regular place to meet the same people.",
+          "**Keep family routines.** Shared meals, a weekly outing and 15 to 20 minutes of one-to-one time keep the connection going even when they seem to pull away.",
+          "**Work out phone rules together,** not as a punishment. Phone-free meals and bedtime are a good start. Taking the phone away without a talk can make a lonely teenager feel more cut off.",
+          "**Talk to the school.** A class teacher or counsellor can notice what happens in school, help with a bullying problem and help your teenager join in.",
+          "**Protect sleep, food and exercise,** since tiredness makes everything feel worse.",
+          "**Look after your own connections.** Teenagers copy what they see."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Are a Teenager Reading This"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**You are not alone in feeling this.** About 1 in 5 teenagers reports loneliness, and it does not mean something is wrong with you",
+          "**Start very small.** Say hello to one person, sit with someone new at lunch, or message an old friend",
+          "**Try one activity regularly:** a team, class or club where you see the same people every week",
+          "**Talk to an adult you trust:** a parent, relative, teacher or school counsellor",
+          "**Be careful with comparing.** Social media shows other people's best moments, not their whole lives",
+          "**If you feel very low or have thoughts of harming yourself,** call Tele-MANAS 14416 (free, confidential, 24x7). You can also call Childline 1098. You do not need to be in a crisis to call"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"If my teenager is always online, they cannot be lonely.\"",
+            "Teenagers can be online all day and still feel deeply lonely"
+          ],
+          [
+            "\"It is just a phase, it will pass.\"",
+            "It often eases, but long-lasting loneliness can affect mood, sleep and school. Do not ignore it"
+          ],
+          [
+            "\"Social media is the only cause.\"",
+            "There are many causes, including changes, bullying, anxiety and family stress. Social media is one factor for some, not all"
+          ],
+          [
+            "\"Taking the phone away will fix it.\"",
+            "On its own it may make things worse. Talking and agreeing on limits works better"
+          ],
+          [
+            "\"Only shy children get lonely.\"",
+            "Outgoing teenagers can feel lonely too"
+          ],
+          [
+            "\"Asking about it will make it worse.\"",
+            "Asking with care usually helps. It shows you are there"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What you notice",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually manageable",
+            "Occasional lonely patches, but they still enjoy some things, sleep and attend school",
+            "Use the steps above and keep talking"
+          ],
+          [
+            "🟡 Consultation",
+            "Low mood or withdrawal for more than 2 weeks, school refusal, falling marks, changes in sleep or appetite, bullying, or unexplained aches",
+            "Book a consultation with a pediatrician, psychiatrist or counsellor. Tell the school counsellor"
+          ],
+          [
+            "🔴 Urgent",
+            "Talk of self-harm, not wanting to live, hurting themselves, giving things away, or saying goodbye",
+            "Stay with them, stay calm and talk openly. Call Tele-MANAS 14416 or 108/112 now. See our guide on suicidal thoughts and helplines"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Before You Consult, Note These"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**When the change began** and what was happening around then",
+          "**Changes in mood, sleep, appetite, marks and friends**",
+          "**Any bullying,** teasing or online problems you know of",
+          "**Phone and screen habits,** and who they talk to",
+          "**Family stresses,** moves, illness or loss",
+          "**Medicines** or health problems"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can be a comfortable first step for a teenager who finds it hard to go to a clinic. A pediatrician or psychiatrist can listen, check for low mood or anxiety, and suggest counselling or other support. Parents can join part of the session. Any sign of self-harm needs urgent help, not a wait. (See our guides on teenage health, loneliness in adults, exam stress, digital addiction and suicidal thoughts.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (WHO Commission on Social Connection 2025, American Academy of Pediatrics on social media and adolescent mental health, Government of India Tele-MANAS and Childline helplines). It does not replace an assessment by a doctor or counsellor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about your teenager's mood or friendships? Consult a pediatrician or psychiatrist online. For immediate distress, call Tele-MANAS 14416."
+      }
+    ],
+    "contentHi": [
+      {
+        "type": "intro",
+        "text": "Jo teenager pehle dinner par khoob baatein karta tha ab chup-chaap khaata hai, kamre mein rehta hai, aur kehta hai \"main theek hoon\" ya \"koi mujhe samajhta nahi\". Mata-pita aksar sochte hain ki yeh bas mizaaj ya zyada phone ka asar hai. Lekin akelapan kishor umar ki sabse aam aur sabse kam charcha wali takleefon mein se ek hai. Yeh kamzori nahi hai, aur sharmeela ya akela hone se alag hai. Yeh guide batata hai ki teenagers akela kyon mehsoos karte hain, kaun se sanket dekhein, mata-pita aur teenagers madad kaise kar sakte hain, aur peshevar madad kab leni chahiye."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Akelapan woh dardnaak ehsaas hai ki aapke rishte aapki chahat se kam ya kamzor hain. Ek teenager bahut dosto ke saath, bhari hui school mein ya social media scroll karte hue bhi akela mehsoos kar sakta hai. WHO batata hai ki 13 se 29 saal ke har 100 yuvaon mein lagbhag 17 se 21 akela mehsoos karte hain, aur teenagers mein sabse zyada.** **Aam sanket: parivaar aur doston se door hona, chidchidapan, neend ya bhookh mein badlaav, number girna, sar dard ya pet dard, school se bachna, aur ghanton akele online rehna.** **Kya madad karta hai: bina jaldi theek kiye sunna, ek-do asli dostiyan banana, niyamit gatividhi mein judna, parivaar ki routine rakhna, phone ki achhi aadatein milkar tay karna, aur school counsellor ko shamil karna.** **Udaasi 2 hafte se zyada rahe, ya teenager khud ko nuksaan pahunchane ya jeene ki iccha na hone ki baat kare to madad lein. Tele-MANAS 14416 (muft, 24x7) ya Childline 1098 par call karein. Emergency mein 112 ya 108 par call karein.**"
+      },
+      {
+        "type": "heading",
+        "text": "Akela Hona Aur Akelapan Mehsoos Karna Ek Jaisa Nahi"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Akela hona",
+          "Akelapan mehsoos karna"
+        ],
+        "rows": [
+          [
+            "Yeh kya hai",
+            "Apna samay khud ke saath bitana",
+            "Logon ke beech bhi alag-thalag mehsoos karna"
+          ],
+          [
+            "Kaisa lagta hai",
+            "Aksar shaant, chuna hua aur taazgi dene wala",
+            "Dardnaak, khaali, chhoota hua"
+          ],
+          [
+            "Kya yeh samasya hai?",
+            "Apne aap mein nahi. Teenagers ko thodi privacy aur shaant samay chahiye",
+            "Ho sakti hai, khaaskar agar lambi chale aur neend, mood ya school ko prabhavit kare"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Teenagers Akela Kyon Mehsoos Karte Hain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Karan",
+          "Kya hota hai",
+          "Kya madad karta hai"
+        ],
+        "rows": [
+          [
+            "Badlaav: naya school, hostel, naye shehar mein jaana, ya coaching centre ki zindagi",
+            "Purane dost chhoot jaate hain aur naye banane mein samay lagta hai",
+            "Purane doston se sampark rakhein, aur jaldi ek group ya gatividhi mein judne mein madad karein"
+          ],
+          [
+            "Dostiyon mein badlaav aur bahishkaar",
+            "Kishor umar mein group badalte hain. Chat group ya outing se bahar rakhe jaane se gehra dard hota hai",
+            "Baat karein, yaad dilayein ki dostiyan badalti hain, aur milte-julte shauk wale doosre logon ko khojne mein madad karein"
+          ],
+          [
+            "Bullying aur cyberbullying",
+            "Chhedna, naam se bulana, online mazaak udaana ya apmaanjanak message teenager ko door kar dete hain",
+            "Ise gambhirta se lein, saboot rakhein, school ko report karein, aur zaroorat par Childline 1098 use karein"
+          ],
+          [
+            "Sharmeelapan ya social anxiety",
+            "Judge hone ka darr baat shuru karne ya shamil hone ko mushkil banata hai",
+            "Chhote, baar-baar kadam. Anxiety tez ho to doctor ya counsellor madad kar sakte hain"
+          ],
+          [
+            "Padhai aur exam ka dabaav",
+            "Doston, khel ya aaram ke liye kam samay",
+            "Har hafte doston aur mazaa ke liye kuch samay bachayein"
+          ],
+          [
+            "Ghar mein pareshani",
+            "Jhagde, alag hona, bimari ya parivaar mein mrityu",
+            "Imaandaar, shaant baatein. Counsellor poore parivaar ki madad kar sakte hain"
+          ],
+          [
+            "Alag mehsoos karna",
+            "Alag shauk, seekhne ya dhyaan ke antar, sharir ki chhavi ki chinta, ya pehchaan ke sawaal",
+            "Ghar par swikaar. Apne jaise shauk wale logon ko khojne mein madad karein"
+          ],
+          [
+            "Phone aur social media",
+            "Studies mein zyada istemaal ko zyada akelepan aur udaasi se joda gaya hai, lekin saaf nahi ki kaun kiska karan hai. Kuch teenagers dost dhoondhne ke liye use karte hain. Saboot nahi ki social media har teenager ke liye nuksaandeh hai",
+            "Gunvatta wale jodaav par dhyaan dein: ghanton akele scroll karne ke bajaye asli doston se baat karna"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Mata-Pita Kin Sanketon Par Nazar Rakhein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Bhavnatmak",
+          "Vyavhaar",
+          "Sharirik"
+        ],
+        "rows": [
+          [
+            "Udaasi, chidchidapan, gussa, ya \"mujhe farq nahi padta\"",
+            "Parivaar aur doston se door hona, outing aur school chhodna",
+            "Sar dard, pet dard, bina karan thakaan"
+          ],
+          [
+            "\"Koi mujhe pasand nahi karta\" ya \"main kahin ka nahi\" kehna",
+            "Ghanton akele kamre mein ya online rehna",
+            "Neend mein badlaav (bahut kam ya bahut zyada)"
+          ],
+          [
+            "Kam aatmavishwas ya aasani se rona",
+            "Shauk chhodna, number girna",
+            "Bhookh ya wajan mein badlaav"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Kuch teenagers ise achhe se chhupate hain. Ek khush, vyast teenager bhi akela ho sakta hai. Unke aam swabhav se badlaav par bharosa karein, chahe aap use naam na de sakein."
+      },
+      {
+        "type": "heading",
+        "text": "Mata-Pita Kaise Madad Kar Sakte Hain"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Narmi se aur aaramdayak mahaul mein shuru karein.** Kai teenagers aamne-saamne \"gambhir baat\" se zyada tehelte, gaadi chalate, khaana banate ya saath kuch karte hue baat karte hain.",
+          "**Pehle sunein.** Kahein \"maine dekha ki tum chup ho, agar baat karna chaho to main yahan hoon\". \"Bas jaake dost bana lo\" ya \"tum zyada soch rahe ho\" se bachein.",
+          "**Bhavna ko maanein.** \"Yeh sach mein mushkil lagta hai\" jaldi ka hal batane se zyada madad karta hai.",
+          "**Saath mein chhote kadam uthayein.** Ek dost, ek gatividhi, ek nimantran. Khel club, sangeet, kala, class, sewa ya shauk group wahi log milne ki niyamit jagah dete hain.",
+          "**Parivaar ki routine rakhein.** Saath khaana, hafte ki outing aur 15 se 20 minute ka ek-ek samay, door jaate dikhne par bhi jodaav banaye rakhta hai.",
+          "**Phone ke niyam milkar tay karein,** saza ke roop mein nahi. Phone-free khaana aur sone ka samay achhi shuruaat hai. Baat kiye bina phone le lena akele teenager ko aur kata hua mehsoos kara sakta hai.",
+          "**School se baat karein.** Class teacher ya counsellor school mein kya hota hai dekh sakte hain, bullying mein madad kar sakte hain aur aapke teenager ko judne mein madad kar sakte hain.",
+          "**Neend, khaana aur exercise ka dhyaan rakhein,** kyonki thakaan sab kuch aur bura mehsoos karati hai.",
+          "**Apne rishton ka bhi dhyaan rakhein.** Teenagers wahi karte hain jo dekhte hain."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Agar Aap Teenager Hain Aur Yeh Padh Rahe Hain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aap akele nahi hain.** Lagbhag 5 mein se 1 teenager akelapan batata hai, aur iska matlab yeh nahi ki aapmein kuch galat hai",
+          "**Bahut chhote se shuru karein.** Kisi ek ko hello kahein, lunch par kisi naye ke saath baithein, ya kisi purane dost ko message karein",
+          "**Ek gatividhi niyamit try karein:** team, class ya club jahan aap har hafte wahi log dekhein",
+          "**Kisi bharose ke bade se baat karein:** mata-pita, rishtedaar, teacher ya school counsellor",
+          "**Tulna se savdhaan rahein.** Social media doosron ke sabse achhe pal dikhata hai, poori zindagi nahi",
+          "**Bahut udaas hon ya khud ko nuksaan pahunchane ke vichar aayein to** Tele-MANAS 14416 (muft, gopniya, 24x7) par call karein. Aap Childline 1098 par bhi call kar sakte hain. Call karne ke liye crisis mein hona zaroori nahi"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Agar mera teenager hamesha online hai to woh akela nahi ho sakta.\"",
+            "Teenagers din bhar online rehkar bhi gehra akelapan mehsoos kar sakte hain"
+          ],
+          [
+            "\"Yeh bas ek daur hai, nikal jaayega.\"",
+            "Aksar kam hota hai, lekin lamba akelapan mood, neend aur school ko prabhavit kar sakta hai. Ise anadekha na karein"
+          ],
+          [
+            "\"Sirf social media hi karan hai.\"",
+            "Kai karan hain, jaise badlaav, bullying, anxiety aur parivaar ka tanav. Social media kuch ke liye ek karak hai, sabke liye nahi"
+          ],
+          [
+            "\"Phone chheen lene se theek ho jaayega.\"",
+            "Akele se yeh halat bigaad sakta hai. Baat karna aur seema par sahmati behtar kaam karti hai"
+          ],
+          [
+            "\"Sirf sharmeele bachche akele hote hain.\"",
+            "Hansmukh teenagers bhi akela mehsoos kar sakte hain"
+          ],
+          [
+            "\"Isse poochne par halat bigad jaayegi.\"",
+            "Dhyaan se poochna aam taur par madad karta hai. Yeh dikhata hai ki aap wahan hain"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Madad Kab Lein"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Aap kya dekhte hain",
+          "Kya karein"
+        ],
+        "rows": [
+          [
+            "🟢 Aam taur par sambhal sakte hain",
+            "Kabhi-kabhi akelepan ke daur, lekin woh phir bhi kuch cheezon mein ruchi lete hain, sote hain aur school jaate hain",
+            "Upar ke kadam apnayein aur baat karte rahein"
+          ],
+          [
+            "🟡 Consultation lein",
+            "2 hafte se zyada udaasi ya door rehna, school jaane se mana, number girna, neend ya bhookh mein badlaav, bullying, ya bina karan dard",
+            "Pediatrician, psychiatrist ya counsellor se consultation book karein. School counsellor ko batayein"
+          ],
+          [
+            "🔴 Emergency",
+            "Khud ko nuksaan, jeene ki iccha na hone ki baat, khud ko chot pahunchana, cheezein baantna, ya alvida kehna",
+            "Unke saath rahein, shaant rahein aur khulkar baat karein. Abhi Tele-MANAS 14416 ya 108/112 par call karein. Hamara suicidal thoughts aur helplines ka guide dekhein"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Doctor Se Milne Se Pehle Yeh Note Karein"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Badlaav kab shuru hua** aur tab aas-paas kya ho raha tha",
+          "**Mood, neend, bhookh, number aur doston mein badlaav**",
+          "**Koi bhi bullying,** chhedna ya online samasya jo aapko pata ho",
+          "**Phone aur screen ki aadatein,** aur woh kis se baat karte hain",
+          "**Parivaar ke tanav,** shehar badalna, bimari ya kisi ko khona",
+          "**Dawaiyan** ya swasthya samasyayein"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Jis teenager ko clinic jaana mushkil lagta hai uske liye chhoti **online consultation** ek aaramdayak pehla kadam ho sakti hai. Pediatrician ya psychiatrist sun sakte hain, udaasi ya anxiety jaanch sakte hain, aur counselling ya doosri madad suggest kar sakte hain. Mata-pita session ke kuch hisse mein shamil ho sakte hain. Khud ko nuksaan ke kisi bhi sanket ko intezaar nahi, turant madad chahiye. (Hamare teenage health, vayaskon mein akelapan, exam stress, digital addiction aur suicidal thoughts ke guides dekhein.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "Sources par ek note",
+        "text": "Yeh trusted public health guidance (WHO Commission on Social Connection 2025, social media aur kishor mansik swasthya par American Academy of Pediatrics, Bharat sarkar ki Tele-MANAS aur Childline helplines) par aadhaarit general jaankari hai. Yeh doctor ya counsellor ke aakalan ki jagah nahi le sakti."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Ghar baithe doctor se baat karein",
+        "text": "Apne teenager ke mood ya dostiyon ki chinta hai? Pediatrician ya psychiatrist se online consult karein. Turant pareshani mein Tele-MANAS 14416 par call karein."
+      }
+    ]
   }
 ];
