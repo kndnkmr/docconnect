@@ -2,7 +2,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { articles } from '../src/pages/blog/blogData.js';
-import { titlesHi } from '../src/pages/blog/titlesHi.js';
+import { existsSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { join } from 'node:path';
+const HINDI_DIR = new URL('../src/pages/blog/hindi/', import.meta.url).pathname;
+const loadHindi = async (slug) => (existsSync(join(HINDI_DIR, `${slug}.js`)) ? (await import(pathToFileURL(join(HINDI_DIR, `${slug}.js`)).href)).default : null);
 import { INTERNAL_LINKS as linkMap } from '../src/pages/blog/linkMap.js';
 
 const TYPES = new Set(['intro', 'heading', 'paragraph', 'list', 'callout', 'table', 'steps']);
@@ -16,19 +20,21 @@ test('slugs are unique and URL-safe', () => {
   }
 });
 
-test('every article has its fields, English + Hinglish body and a Hinglish title', () => {
+test('every article has its fields, English body and a Hindi (Devanagari) translation', async () => {
   for (const a of articles) {
     for (const f of ['title', 'description', 'specialization', 'publishedDate', 'readTime', 'image']) assert.ok(a[f], `${a.slug} missing ${f}`);
     assert.match(a.publishedDate, /^\d{4}-\d{2}-\d{2}$/, a.slug);
     assert.ok(a.content.length > 3, `${a.slug} content`);
-    assert.ok(Array.isArray(a.contentHi) && a.contentHi.length > 3, `${a.slug} contentHi`);
-    assert.ok(titlesHi[a.slug], `${a.slug} has no Hinglish title`);
+    const hi = await loadHindi(a.slug);
+    assert.ok(hi && Array.isArray(hi.content) && hi.content.length > 3, `${a.slug} has no Hindi translation (blog/hindi/${a.slug}.js)`);
+    assert.ok(hi.title && /[\u0900-\u097F]/.test(hi.title), `${a.slug} Hindi title`);
   }
 });
 
-test('blocks are known types and tables line up', () => {
+test('blocks are known types and tables line up', async () => {
   for (const a of articles) {
-    for (const b of [...a.content, ...a.contentHi]) {
+    const hi = await loadHindi(a.slug);
+    for (const b of [...a.content, ...((hi && hi.content) || [])]) {
       assert.ok(TYPES.has(b.type), `${a.slug} unknown block ${b.type}`);
       if (b.type === 'table') for (const r of b.rows) assert.equal(r.length, b.headers.length, `${a.slug} table row`);
       if (b.type === 'list' || b.type === 'steps') assert.ok(b.items.length > 0, `${a.slug} empty ${b.type}`);

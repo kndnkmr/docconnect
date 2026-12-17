@@ -8,6 +8,10 @@
 // other under "More from the kitchen". Order here doesn't matter; the tab
 // shows newest first.
 export const KITCHEN_SLUGS = [
+  'which-tea-is-best-for-health-chai-green-black-herbal-tea-india-guide',
+  'tea-or-coffee-on-empty-stomach-after-meals-acidity-iron-absorption-guide',
+  'drinking-water-with-meals-before-or-after-eating-digestion-myths-guide',
+  'curd-dahi-at-night-cold-cough-mucus-myth-acidity-who-should-avoid-guide',
   'cooking-without-losing-vitamins-boil-steam-pressure-cook-guide',
   'frying-tadka-oven-temperature-how-hot-how-long-safe-guide',
   'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',

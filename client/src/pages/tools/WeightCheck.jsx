@@ -21,7 +21,7 @@ import LangToggle from '../../components/LangToggle';
 import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
-import { titlesHi } from '../blog/titlesHi';
+import { hindiTitles as titlesHi } from '../blog/hindiTitles';
 import {
   TOOL_PATH, COPY, RELATED_ARTICLES, CHILD_ARTICLE, UNDERWEIGHT_ARTICLE, BAR, calculate,
   MIN_AGE, MAX_AGE, MIN_HEIGHT, MAX_HEIGHT, MIN_WEIGHT, MAX_WEIGHT, MIN_WAIST, MAX_WAIST,

@@ -125,11 +125,11 @@ function BlogList() {
     blogViewAPI.getAll().then(({ data }) => { if (!cancelled && data && data.counts) setViews(data.counts); }).catch(() => {});
     return () => { cancelled = true; };
   }, []);
-  // Hinglish titles only when needed (Hindi mode, or someone searches) — a
+  // Hindi (Devanagari) titles only when needed (Hindi mode, or someone searches) — a
   // separate small file so English readers never download it.
   useEffect(() => {
     if (titlesHi || (!hi && !query)) return;
-    import('./titlesHi').then((m) => setTitlesHi(m.titlesHi)).catch(() => {});
+    import('./hindiTitles').then((m) => setTitlesHi(m.hindiTitles)).catch(() => {});
   }, [hi, query, titlesHi]);
 
   // Telugu titles (one small generated file) only when the తెలుగు tab is opened.
@@ -145,7 +145,7 @@ function BlogList() {
   }, [hi, hindiTitles]);
   const teTab = category === 'te';
   const titleOf = (a) => (teTab && teTitles && teTitles[a.slug]) || (hi && hindiTitles && hindiTitles[a.slug]) || (hi && titlesHi && titlesHi[a.slug]) || a.title;
-  const hrefOf = (slug) => (teTab ? `/blog/${slug}/te` : hi && hasHindiDev(slug) ? `/blog/${slug}/hindi` : `/blog/${slug}${hi ? '/hi' : ''}`);
+  const hrefOf = (slug) => (teTab ? `/blog/${slug}/te` : hi && hasHindiDev(slug) ? `/blog/${slug}/hindi` : `/blog/${slug}`);
   const catLabel = (c) => (c ? (hi ? c.hi : c.en) : '');
 
   const sorted = useMemo(() => [...articles].sort((a, b) => new Date(b.publishedDate) - new Date(a.publishedDate)), []);
@@ -271,7 +271,7 @@ function BlogList() {
         </div>
 
         {isDefault && cont && (
-          <Link to={`/blog/${cont.slug}${cont.hi ? '/hi' : ''}`} {...early(cont.slug)} className="mt-1 mb-4 flex items-center gap-3 rounded-2xl border border-primary-200 bg-primary-50 p-3 hover:bg-primary-100">
+          <Link to={`/blog/${cont.slug}${cont.hi ? '/hindi' : ''}`} {...early(cont.slug)} className="mt-1 mb-4 flex items-center gap-3 rounded-2xl border border-primary-200 bg-primary-50 p-3 hover:bg-primary-100">
             <span className="text-2xl" aria-hidden="true">{cont.image}</span>
             <span className="min-w-0 flex-1">
               <span className="block text-xs font-bold text-primary-800">{t.continue} · {t.readPct(cont.pct)}</span>

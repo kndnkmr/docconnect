@@ -848,7 +848,7 @@ function DoctorProfile({ clinicMode = false }) {
               <ul className="space-y-1.5">
                 {relatedArticles.map((a) => (
                   <li key={a.slug}>
-                    <Link to={lang === 'hi' && a.titleHi ? `/blog/${a.slug}/hi` : `/blog/${a.slug}`} className="text-sm text-primary-700 hover:underline">
+                    <Link to={lang === 'hi' && a.titleHi ? `/blog/${a.slug}/hindi` : `/blog/${a.slug}`} className="text-sm text-primary-700 hover:underline">
                       {lang === 'hi' && a.titleHi ? a.titleHi : a.title} →
                     </Link>
                   </li>

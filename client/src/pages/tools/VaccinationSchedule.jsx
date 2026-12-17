@@ -21,7 +21,7 @@ import LangToggle from '../../components/LangToggle';
 import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
-import { titlesHi } from '../blog/titlesHi';
+import { hindiTitles as titlesHi } from '../blog/hindiTitles';
 import {
   TOOL_PATH, MAX_AGE_YEARS, COPY, RELATED_ARTICLES, PRIVATE_EXTRAS,
   calculate, visitStatuses, buildIcs, addMonths, formatDate, todayUTC, toISO,

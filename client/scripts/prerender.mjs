@@ -425,7 +425,7 @@ async function buildDueDateRoutes(articles) {
     const c = COPY[lang];
     const related = RELATED_ARTICLES.map((s) => bySlug.get(s)).filter(Boolean);
     const relLinks = related.map((a) => lang === 'hi'
-      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      ? linkItem(`/blog/${a.slug}/hindi`, TITLES_HI[a.slug] || a.title)
       : linkItem(`/blog/${a.slug}`, a.title)).join('');
     return {
       body:
@@ -513,7 +513,7 @@ async function buildOvulationRoutes(articles) {
   const page = (lang) => {
     const c = COPY[lang];
     const relLinks = RELATED_ARTICLES.map((s) => bySlug.get(s)).filter(Boolean).map((a) => lang === 'hi'
-      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      ? linkItem(`/blog/${a.slug}/hindi`, TITLES_HI[a.slug] || a.title)
       : linkItem(`/blog/${a.slug}`, a.title)).join('');
     const tools = lang === 'hi'
       ? linkItem('/tools/due-date-calculator/hi', 'Meri due date kab hai?') + linkItem('/specialization/gynaecologist', 'Gynaecologist dhoondhein')
@@ -581,7 +581,7 @@ async function buildWeightCheckRoutes(articles) {
   const page = (lang) => {
     const c = COPY[lang];
     const relLinks = RELATED_ARTICLES.map((s) => bySlug.get(s)).filter(Boolean).map((a) => lang === 'hi'
-      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      ? linkItem(`/blog/${a.slug}/hindi`, TITLES_HI[a.slug] || a.title)
       : linkItem(`/blog/${a.slug}`, a.title)).join('');
     const tools = lang === 'hi'
       ? linkItem('/specialization/general-physician', 'General Physician dhoondhein')
@@ -648,7 +648,7 @@ async function buildProteinWaterRoutes(articles) {
   const page = (lang) => {
     const c = COPY[lang];
     const relLinks = RELATED_ARTICLES.map((s) => bySlug.get(s)).filter(Boolean).map((a) => lang === 'hi'
-      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      ? linkItem(`/blog/${a.slug}/hindi`, TITLES_HI[a.slug] || a.title)
       : linkItem(`/blog/${a.slug}`, a.title)).join('');
     const tools = lang === 'hi'
       ? linkItem('/specialization/general-physician', 'General Physician dhoondhein')
@@ -716,7 +716,7 @@ async function buildVaccineAndHubRoutes(articles) {
   const page = (lang) => {
     const c = COPY[lang];
     const relLinks = RELATED_ARTICLES.map((s) => bySlug.get(s)).filter(Boolean).map((a) => lang === 'hi'
-      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      ? linkItem(`/blog/${a.slug}/hindi`, TITLES_HI[a.slug] || a.title)
       : linkItem(`/blog/${a.slug}`, a.title)).join('');
     const rows = SCHEDULE.map((s) => `<tr><th scope="row">${escText(s.label[lang])}</th><td>${s.vaccines
       .map((v) => `${escText(v.name)} (${escText(v.note[lang])})`).join(', ')}</td></tr>`).join('');
@@ -797,7 +797,7 @@ async function buildKundliRoutes(articles) {
       return `<tr><th scope="row">${escText(cond.label[lang])}</th><td>${escText(fam.join('; ') || '-')}</td></tr>`;
     }).join('');
     const relLinks = RELATED_ARTICLES.map((sl) => bySlug.get(sl)).filter(Boolean).map((a) => lang === 'hi'
-      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      ? linkItem(`/blog/${a.slug}/hindi`, TITLES_HI[a.slug] || a.title)
       : linkItem(`/blog/${a.slug}`, a.title)).join('');
     return {
       body:
@@ -875,7 +875,7 @@ async function buildReportRoutes(articles) {
   const page = (lang) => {
     const c = COPY[lang];
     const relLinks = RELATED_ARTICLES.map((s) => bySlug.get(s)).filter(Boolean).map((a) => lang === 'hi'
-      ? linkItem(`/blog/${a.slug}/hi`, TITLES_HI[a.slug] || a.title)
+      ? linkItem(`/blog/${a.slug}/hindi`, TITLES_HI[a.slug] || a.title)
       : linkItem(`/blog/${a.slug}`, a.title)).join('');
     const tests = TESTS.map((tst) => `<h3>${escText(tst.label[lang])}</h3><table><tbody>${tst.params.map((id) =>
       `<tr><th scope="row">${escText(PARAMS[id].name[lang])}</th><td>${escText(EXPLAIN[id][lang].what)}</td><td>${escText(normalText(id))}</td></tr>`).join('')}</tbody></table>`).join('');
@@ -999,7 +999,7 @@ async function attachListingBodies(routes, articles, specializationData) {
       `<main><h1>Health Blog</h1><p>Expert articles to help you make informed health decisions.</p><ul>` +
       latest.map((a) => {
         const hi = Array.isArray(a.contentHi) && a.contentHi.length
-          ? ` (<a href="/blog/${escText(a.slug)}/hi">${escText(TITLES_HI[a.slug] || 'Hindi mein')}</a>)` : '';
+          ? ` (<a href="/blog/${escText(a.slug)}/hindi">${escText(TITLES_HI[a.slug] || 'Hindi mein')}</a>)` : '';
         const teT = TELUGU.get(a.slug);
         const teLink = teT ? ` (<a href="/blog/${escText(a.slug)}/te">${escText(teT.title)}</a>)` : '';
         const hiDevT = HINDI.get(a.slug);
@@ -1167,7 +1167,7 @@ async function loadTelugu() {
   return out;
 }
 // Hindi (हिंदी, Devanagari) article translations, keyed by slug (src/pages/blog/hindi/<slug>.js).
-// Used for the /blog/:slug/hindi pages, the hreflang set and the /blog list. (Hinglish stays at /hi.)
+// Used for the /blog/:slug/hindi pages, the hreflang set and the /blog list. (The old Hinglish /hi URLs now redirect here.)
 let HINDI = new Map();
 async function loadHindiDev() {
   const dir = join(CLIENT_DIR, 'src', 'pages', 'blog', 'hindi');
@@ -1183,8 +1183,8 @@ async function loadHindiDev() {
 async function buildRoutes() {
   // Blog articles — single source of truth from blogData.js (plain data module).
   const { articles } = await import('../src/pages/blog/blogData.js');
-  // Hinglish titles for the Hindi article pages (plain data module).
-  ({ titlesHi: TITLES_HI } = await import('../src/pages/blog/titlesHi.js'));
+  // Hindi (Devanagari) titles (generated by gen-hindi-titles.mjs).
+  ({ hindiTitles: TITLES_HI } = await import('../src/pages/blog/hindiTitles.js'));
   TELUGU = await loadTelugu();
   HINDI = await loadHindiDev();
   const specializationData = SPECIALIZATIONS;
@@ -1334,7 +1334,7 @@ async function buildRoutes() {
         bodyHtml:
           `<article lang="te"><h1>${inlineHtml(te.title)}</h1><p>${inlineHtml(te.description)}</p>\n` +
           `${blocksToHtml(te.content)}\n` +
-          `<p><a href="/blog/${a.slug}">Read in English</a> · <a href="/blog/${a.slug}/hi">Hinglish</a> · <a href="/doctors">డాక్టర్‌ను కనుగొనండి</a></p></article>`,
+          `<p><a href="/blog/${a.slug}">Read in English</a> · <a href="/blog/${a.slug}/hindi">हिंदी</a> · <a href="/doctors">డాక్టర్‌ను కనుగొనండి</a></p></article>`,
         jsonLd: [
           {
             '@context': 'https://schema.org',
@@ -1698,7 +1698,7 @@ async function writeLlmsTxt(routes) {
     ...routes.filter((r) => /^\/blog\/[^/]+$/.test(r.path)).sort((a, b) => String(b.lastmod).localeCompare(String(a.lastmod))).slice(0, 40).map(line),
     '',
     '## Optional',
-    `- [Sitemap](${SITE}/sitemap.xml): Every page, including Hindi (Hinglish) article versions at /blog/<slug>/hi`,
+    `- [Sitemap](${SITE}/sitemap.xml): Every page, including Hindi article versions at /blog/<slug>/hindi`,
     `- [Medical disclaimer](${SITE}/medical-disclaimer)`,
     '',
   ].join('\n');

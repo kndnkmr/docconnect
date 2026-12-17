@@ -22,7 +22,7 @@ import LangToggle from '../../components/LangToggle';
 import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
-import { titlesHi } from '../blog/titlesHi';
+import { hindiTitles as titlesHi } from '../blog/hindiTitles';
 import { dueDatePath } from './toolLinks';
 import {
   TOOL_PATH, MIN_CYCLE, MAX_CYCLE, MIN_PERIOD, MAX_PERIOD, MAX_LMP_DAYS, COPY, RELATED_ARTICLES,

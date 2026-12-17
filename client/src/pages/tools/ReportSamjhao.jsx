@@ -21,7 +21,7 @@ import LangToggle from '../../components/LangToggle';
 import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
-import { titlesHi } from '../blog/titlesHi';
+import { hindiTitles as titlesHi } from '../blog/hindiTitles';
 import {
   TOOL_PATH, PARAMS, TESTS, PARAM_ORDER, COPY, EXPLAIN, TEST_ARTICLES, RELATED_ARTICLES,
   interpret, levelLabel, reasonText, urgentText, formatValue, normalizeTyped,
@@ -427,7 +427,7 @@ function ReportSamjhao({ defaultLang }) {
               {related.map((a) => (
                 <li key={a.slug}>
                   <Link
-                    to={lang === 'hi' ? `/blog/${a.slug}/hi` : `/blog/${a.slug}`}
+                    to={lang === 'hi' ? `/blog/${a.slug}/hindi` : `/blog/${a.slug}`}
                     className="flex items-center gap-3 bg-white rounded-xl border border-gray-100 p-3 hover:border-indigo-200 hover:shadow-sm transition"
                   >
                     <span className="text-2xl" aria-hidden="true">{a.image}</span>

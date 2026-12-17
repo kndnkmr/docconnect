@@ -20,7 +20,7 @@ import LangToggle from '../../components/LangToggle';
 import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
-import { titlesHi } from '../blog/titlesHi';
+import { hindiTitles as titlesHi } from '../blog/hindiTitles';
 import {
   TOOL_PATH, COPY, RELATED_ARTICLES, FOODS, calculate, MIN_WEIGHT, MAX_WEIGHT,
 } from './proteinWater';
@@ -84,7 +84,7 @@ function ProteinWaterCheck({ defaultLang }) {
     window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
   };
 
-  const articleLink = (slug) => (lang === 'hi' ? `/blog/${slug}/hi` : `/blog/${slug}`);
+  const articleLink = (slug) => (lang === 'hi' ? `/blog/${slug}/hindi` : `/blog/${slug}`);
   const related = useMemo(() => RELATED_ARTICLES
     .map((slug) => articleMeta.find((a) => a.slug === slug))
     .filter(Boolean), []);

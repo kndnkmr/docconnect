@@ -88,8 +88,12 @@ function PageFallback() {
 const BlogArticle = lazy(() => import('./pages/blog/BlogArticle'));
 // Telugu (తెలుగు) version of an article, /blog/:slug/te. Separate chunk so English and Hindi pages stay as they are.
 const BlogArticleTe = lazy(() => import('./pages/blog/BlogArticleTe'));
-// Hindi (हिंदी, Devanagari) version of an article, /blog/:slug/hindi. Hinglish stays at /hi.
+// Hindi (हिंदी, Devanagari) version of an article, /blog/:slug/hindi. The old Hinglish /hi URL redirects here.
 const BlogArticleHi = lazy(() => import('./pages/blog/BlogArticleHi'));
+function HinglishRedirect() {
+  const { pathname } = useLocation();
+  return <Navigate to={pathname.replace(/\/hi\/?$/, '/hindi')} replace />;
+}
 
 // Pages most visitors never open on their first visit are also loaded on
 // demand, so the first download (Home / doctor list / doctor profile /
@@ -223,7 +227,7 @@ function App() {
           {/* Hinglish version of an article as its own indexable page (for Hindi
               searches). Same component, opened in Hindi; the in-page toggle
               still works. /blog/:slug above is unchanged. */}
-          <Route path="/blog/:slug/hi" element={<BlogArticle defaultLang="hi" />} />
+          <Route path="/blog/:slug/hi" element={<HinglishRedirect />} />
           <Route path="/blog/:slug/te" element={<BlogArticleTe />} />
           <Route path="/blog/:slug/hindi" element={<BlogArticleHi />} />
           {/* Pregnancy due-date calculator: English, Hindi, and the share-link

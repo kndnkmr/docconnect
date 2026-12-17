@@ -23,7 +23,7 @@ import LangToggle from '../../components/LangToggle';
 import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
-import { titlesHi } from '../blog/titlesHi';
+import { hindiTitles as titlesHi } from '../blog/hindiTitles';
 import {
   TOOL_PATH, MIN_AGE, MAX_AGE, RELATIVES, CONDITIONS, COPY, RELATED_ARTICLES,
   buildKundli, encodeFamily, decodeFamily, familyIsEmpty,
@@ -323,7 +323,7 @@ function SehatKundli({ defaultLang }) {
             <ul className="mt-3 grid gap-2">
               {related.map((a) => (
                 <li key={a.slug}>
-                  <Link to={lang === 'hi' ? `/blog/${a.slug}/hi` : `/blog/${a.slug}`}
+                  <Link to={lang === 'hi' ? `/blog/${a.slug}/hindi` : `/blog/${a.slug}`}
                     className="flex items-center gap-3 bg-white rounded-xl border border-gray-100 p-3 hover:border-rose-200 hover:shadow-sm transition">
                     <span className="text-2xl" aria-hidden="true">{a.image}</span>
                     <span className="text-sm font-medium text-gray-800">{lang === 'hi' ? (titlesHi[a.slug] || a.title) : a.title}</span>

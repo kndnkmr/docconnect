@@ -19,7 +19,6 @@ import SEO from '../../components/SEO';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from './blogMeta';
 import { hasTelugu, loadTelugu } from './teAvailable';
-import { hasHindiDev } from './hindiAvailable';
 
 const SITE = 'https://www.promedicoz.in';
 const ZOOM_KEY = 'pmz_blog_zoom';
@@ -198,9 +197,7 @@ export default function BlogArticleTe() {
       <SEO title={te.title} description={te.description} path={`/blog/${slug}/te`} type="article" />
       <Helmet htmlAttributes={{ lang: 'te' }}>
         <link rel="alternate" hrefLang="en" href={en} />
-        {hasHindiDev(slug)
-          ? (<><link rel="alternate" hrefLang="hi" href={`${en}/hindi`} /><link rel="alternate" hrefLang="hi-Latn" href={`${en}/hi`} /></>)
-          : <link rel="alternate" hrefLang="hi" href={`${en}/hi`} />}
+        <link rel="alternate" hrefLang="hi" href={`${en}/hindi`} />
         <link rel="alternate" hrefLang="te" href={`${en}/te`} />
         <link rel="alternate" hrefLang="x-default" href={en} />
       </Helmet>
@@ -220,7 +217,7 @@ export default function BlogArticleTe() {
             <button type="button" onClick={() => changeZoom(1)} disabled={zoom === ZOOMS[ZOOMS.length - 1]} className="h-9 px-3 text-base font-bold text-gray-700 hover:bg-gray-50 border-l border-gray-300 disabled:opacity-40" aria-label="అక్షరాలు పెద్దవి చేయండి">A+</button>
           </div>
           <Link to={`/blog/${slug}`} lang="en" className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>English</Link>
-          <Link to={`/blog/${slug}/hi`} lang="hi" className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>हिंदी</Link>
+          <Link to={`/blog/${slug}/hindi`} lang="hi" className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>हिंदी</Link>
           <button type="button" onClick={nativeShare} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}>📤 షేర్</button>
         </div>
         <p className="mb-6 text-xs text-gray-500">ఇది ఇంగ్లీష్ వ్యాసానికి తెలుగు అనువాదం. ఏదైనా తేడా ఉంటే ఇంగ్లీష్ వ్యాసమే ప్రామాణికం.</p>

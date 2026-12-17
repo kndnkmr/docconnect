@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/blog/:slug/hi",
+      "destination": "/blog/:slug/hindi",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!blog/).*)",

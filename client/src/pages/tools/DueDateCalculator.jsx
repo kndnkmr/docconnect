@@ -25,7 +25,7 @@ import LangToggle from '../../components/LangToggle';
 import ShareToolButton from '../../components/ShareToolButton';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from '../blog/blogMeta';
-import { titlesHi } from '../blog/titlesHi';
+import { hindiTitles as titlesHi } from '../blog/hindiTitles';
 import { vaccinePath } from './toolLinks';
 import {
   TOOL_PATH, MIN_CYCLE, MAX_CYCLE, COPY, RELATED_ARTICLES,

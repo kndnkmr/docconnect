@@ -289,7 +289,6 @@ export default function BlogArticleHi() {
       <Helmet htmlAttributes={{ lang: 'hi' }}>
         <link rel="alternate" hrefLang="en" href={en} />
         <link rel="alternate" hrefLang="hi" href={`${en}/hindi`} />
-        <link rel="alternate" hrefLang="hi-Latn" href={`${en}/hi`} />
         {hasTelugu(slug) && <link rel="alternate" hrefLang="te" href={`${en}/te`} />}
         <link rel="alternate" hrefLang="x-default" href={en} />
       </Helmet>
@@ -328,7 +327,6 @@ export default function BlogArticleHi() {
           </div>
           {/* The header switch is on हिंदी, so go back to English by switching it too; otherwise the English page would send the reader straight back here. */}
           <Link to={`/blog/${slug}`} lang="en" onClick={() => app.setLang('en')} className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>English</Link>
-          <Link to={`/blog/${slug}/hi`} className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>Hinglish</Link>
           <button type="button" onClick={nativeShare} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}>📤 शेयर</button>
         </div>
         <p className="mb-6 text-xs text-gray-500">यह अंग्रेज़ी लेख का हिंदी अनुवाद है। कुछ चिकित्सा शब्द (जैसे ORS, BP) अंग्रेज़ी में ही रखे गए हैं। कोई अंतर हो तो अंग्रेज़ी लेख ही मान्य है।</p>

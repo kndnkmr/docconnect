@@ -283,7 +283,8 @@ function BlogArticle({ defaultLang = 'en' }) {
   // chose हिंदी once gets the Hinglish version of every article. The /hi route
   // always opens in Hinglish. Articles without contentHi stay English.
   const app = useLang();
-  const hasHindi = Array.isArray(article?.contentHi) && article.contentHi.length > 0;
+  // Hinglish (Roman Hindi) has been retired: real Hindi lives at /blog/:slug/hindi.
+  const hasHindi = false;
   const [lang, setLangLocal] = useState(defaultLang === 'hi' ? 'hi' : app.lang);
   const appLangRef = useRef(app.lang);
   useEffect(() => { setLangLocal(defaultLang === 'hi' ? 'hi' : appLangRef.current); }, [slug, defaultLang]);
@@ -305,7 +306,7 @@ function BlogArticle({ defaultLang = 'en' }) {
   const navigate = useNavigate();
   const hindiDev = hasHindiDev(slug);
   useEffect(() => {
-    if (hindiDev && defaultLang !== 'hi' && lang === 'hi') navigate(`/blog/${slug}/hindi`, { replace: true });
+    if (hindiDev && lang === 'hi') navigate(`/blog/${slug}/hindi`, { replace: true });
   }, [hindiDev, defaultLang, lang, slug, navigate]);
 
   // Rendered body, memoised so the reading tools below (progress, size,
@@ -857,7 +858,7 @@ function BlogArticle({ defaultLang = 'en' }) {
         {/* Language toggle — only shown for articles that have a Hinglish
             version. Lets readers who find English hard switch to Hinglish
             (Hindi in Roman letters). Defaults to English. */}
-        {hasHindi && (
+        {hindiDev && (
           <div className="mb-6 rounded-lg border border-primary-200 bg-primary-50 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2">
               <span aria-hidden="true" className="text-lg">🇮🇳</span>
@@ -884,12 +885,6 @@ function BlogArticle({ defaultLang = 'en' }) {
                   className="px-3 py-1.5 text-sm font-medium transition-colors border-l border-gray-300 bg-white text-gray-700 hover:bg-gray-50"
                 >हिंदी</button>
               )}
-              <button
-                type="button"
-                onClick={() => { trackEvent('language_toggle', { article_slug: slug, to_language: 'hinglish' }); if (hindiDev) navigate(`/blog/${slug}/hi`); else setLang('hi'); }}
-                aria-pressed={lang === 'hi'}
-                className={`px-3 py-1.5 text-sm font-medium transition-colors border-l border-gray-300 ${lang === 'hi' ? 'bg-primary-600 text-white' : 'bg-white text-gray-700 hover:bg-gray-50'}`}
-              >{hindiDev ? 'Hinglish' : 'हिंदी (Hinglish)'}</button>
             </div>
           </div>
         )}
@@ -1027,7 +1022,7 @@ function BlogArticle({ defaultLang = 'en' }) {
           <h3 className="text-lg font-semibold text-gray-800 mb-4">{article.kitchen ? (hiUi ? '🍳 Rasoi se aur' : '🍳 More from the kitchen') : (hiUi ? 'Aur padhein' : 'More to read')}</h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {relatedArticles.map(a => (
-              <Link key={a.slug} to={hiUi && a.titleHi ? `/blog/${a.slug}/hi` : `/blog/${a.slug}`} onPointerDown={() => prefetchArticle(a.slug)} onMouseEnter={() => prefetchArticle(a.slug)} className="p-4 bg-white border border-gray-100 rounded-lg hover:shadow-md transition-shadow">
+              <Link key={a.slug} to={`/blog/${a.slug}`} onPointerDown={() => prefetchArticle(a.slug)} onMouseEnter={() => prefetchArticle(a.slug)} className="p-4 bg-white border border-gray-100 rounded-lg hover:shadow-md transition-shadow">
                 <span className="text-2xl">{a.image}</span>
                 <span className="block text-xs text-primary-600 font-medium mt-2">{a.specialization}</span>
                 <h4 className="font-medium text-gray-800 mt-1 text-sm line-clamp-2">{hiUi && a.titleHi ? a.titleHi : a.title}</h4>
