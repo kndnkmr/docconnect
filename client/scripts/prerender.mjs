@@ -30,7 +30,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 import { citySearchTitle, cityHeading, citySummary, cityGuide, cityFaqs, hoursSummary, nearbyCitySlugs, modesText } from "../src/utils/cityPage.js";
 import { formatDoctorName as appDoctorName } from "../src/utils/formatName.js";
-import { seoTitle, seoDescription } from "../src/utils/seoText.js";
+import { seoTitle, seoDescription, shortenTitle } from "../src/utils/seoText.js";
 import { doctorExtras } from "../src/utils/doctorPageExtras.js";
 import { specialtyArticles as SPECIALTY_ARTICLES } from "../src/pages/blog/specialtyArticles.js";
 import { specializationData as SPEC_PAGE_DATA } from "../src/pages/specializationData.js";
@@ -342,6 +342,8 @@ async function fetchCityRoutes(specSlugs, specializationData) {
     if (!d) continue;
     const data = await getJson(`${API_BASE}/doctors/cities?specialization=${encodeURIComponent(d.title)}`);
     const cities = (data && data.cities) || [];
+    // Only link to nearby cities that get their own prerendered page (no dead links in the HTML).
+    const builtCitySlugs = new Set(cities.map((c) => cityToSlug(c.city || '')).filter(Boolean));
     for (const c of cities) {
       const citySlug = cityToSlug(c.city || '');
       if (!citySlug) continue;
@@ -354,6 +356,7 @@ async function fetchCityRoutes(specSlugs, specializationData) {
       // both spellings, summary, doctor details, nearby cities, guide, FAQs.
       const nearby = [];
       for (const ns of nearbyCitySlugs(citySlug)) {
+        if (!builtCitySlugs.has(ns)) continue;
         const nl = await getJson(`${API_BASE}/doctors?specialization=${encodeURIComponent(d.title)}&city=${encodeURIComponent(slugToCityName(ns))}&limit=6`);
         const nd = ((nl && nl.doctors) || []).filter((x) => x && x.slug && x.name && cityToSlug(x.city || '') === ns);
         if (nd.length) nearby.push({ citySlug: ns, cityName: slugToCityName(ns), doctors: nd });
@@ -1179,6 +1182,16 @@ async function loadHindiDev() {
   }
   return out;
 }
+// "और पढ़ें": links to up to 3 other Hindi articles in the same specialty (newest first), so
+// crawlers (and readers) can move on from one Hindi article to the next.
+function hindiRelatedHtml(a, articles) {
+  const rel = articles
+    .filter((x) => x.slug !== a.slug && x.specialization === a.specialization && HINDI.get(x.slug))
+    .sort((x, y) => new Date(y.publishedDate) - new Date(x.publishedDate))
+    .slice(0, 3);
+  if (!rel.length) return '';
+  return `<h2>और पढ़ें</h2><ul>${rel.map((x) => `<li><a href="/blog/${escText(x.slug)}/hindi">${escText(HINDI.get(x.slug).title)}</a></li>`).join('')}</ul>\n`;
+}
 // ---- Build the list of routes to prerender ----
 async function buildRoutes() {
   // Blog articles — single source of truth from blogData.js (plain data module).
@@ -1284,6 +1297,7 @@ async function buildRoutes() {
       routes.push({
         path: `/blog/${a.slug}/hindi`,
         title: hiDev.title,
+        searchTitle: shortenTitle(hiDev.title),
         description: hiDev.description,
         type: 'article',
         ogImage: card,
@@ -1292,6 +1306,7 @@ async function buildRoutes() {
         bodyHtml:
           `<article lang="hi"><h1>${inlineHtml(hiDev.title)}</h1><p>${inlineHtml(hiDev.description)}</p>\n` +
           `${blocksToHtml(hiDev.content)}\n` +
+          hindiRelatedHtml(a, articles) +
           `<p><a href="/blog/${a.slug}">Read in English</a>${hasHindi ? ` · <a href="/blog/${a.slug}/hi">Hinglish</a>` : ''} · <a href="/doctors">डॉक्टर खोजें</a></p></article>`,
         jsonLd: [
           {
@@ -1486,7 +1501,7 @@ function applyMeta(template, route) {
   // Search title + description follow the shared rules (src/utils/seoText.js,
   // same as SEO.jsx): brand only if it fits, description trimmed at a word.
   // Share previews keep the full branded title and full description.
-  const title = seoTitle(route.title);
+  const title = seoTitle(route.searchTitle || route.title);
   const desc = route.description || '';
   const url = `${SITE}${route.path}`;
   const eTitle = esc(title);
@@ -1593,6 +1608,12 @@ function applyMeta(template, route) {
     replaceOnce('<html lang="en">', `<html lang="${esc(route.htmlLang)}">`, 'html-lang');
   }
 
+  // Articles: allow large image previews in Google Discover / search, and say which
+  // language and region the page is for (Open Graph).
+  if (route.type === 'article') {
+    const loc = route.htmlLang === 'hi' ? 'hi_IN' : route.htmlLang === 'te' ? 'te_IN' : 'en_IN';
+    html = html.replace('</head>', `    <meta name="robots" content="index, follow, max-image-preview:large" />\n    <meta property="og:locale" content="${loc}" />\n  </head>`);
+  }
   // Start downloading this page's code + data together with the main app
   // (see addArticlePreloads). crossorigin matches Vite's module script tag,
   // so the browser reuses the download instead of fetching twice.

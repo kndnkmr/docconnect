@@ -24,3 +24,14 @@ test('descriptions: short ones untouched, long ones end cleanly at a word', () =
   assert.ok(!/\s…$|[,;—-]…$/.test(d), 'no dangling space or comma before …');
   assert.equal(seoDescription(''), '');
 });
+
+// shortenTitle: long "headline: subtitle" titles are cut to the headline for the search title only.
+import { shortenTitle } from '../src/utils/seoText.js';
+test('shortenTitle keeps short titles and cuts long ones at ":" or "?"', () => {
+  assert.equal(shortenTitle('Short title'), 'Short title');
+  assert.equal(shortenTitle('कौन सी चाय सेहत के लिए सबसे अच्छी है? चाय, ग्रीन टी, ब्लैक टी और हर्बल चाय की तुलना'), 'कौन सी चाय सेहत के लिए सबसे अच्छी है?');
+  const knee = shortenTitle('घुटने का दर्द: क्या वजह है और अपने घुटनों की रक्षा कैसे करें और क्या बचें हमेशा');
+  assert.ok(knee.startsWith('घुटने का दर्द: क्या वजह है') && knee.length <= 58, knee);
+  const noBreak = 'यह एक बहुत लंबा शीर्षक है जिसमें कोई विराम चिह्न नहीं है और यह साठ अक्षरों से ज़्यादा है ही';
+  assert.equal(shortenTitle(noBreak), noBreak);
+});

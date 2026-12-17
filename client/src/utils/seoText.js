@@ -28,3 +28,21 @@ export function seoDescription(text) {
   const atWord = cut.slice(0, Math.max(cut.lastIndexOf(' '), DESC_MAX - 30));
   return `${atWord.replace(/[\s,;:—–-]+$/, '')}…`;
 }
+// Long "headline: subtitle" titles (most Hindi articles) are cut by Google at
+// about 60 characters. For the SEARCH title only, keep the part before the
+// first ":" or "?" when the full title is too long and that part is a real
+// headline. The full title stays on the page and in share previews.
+export function shortenTitle(title) {
+  const t = String(title || '').replace(/\s+/g, ' ').trim();
+  if (t.length <= TITLE_FITS) return t;
+  const sepAt = [t.indexOf(':'), t.indexOf('?')].filter((k) => k >= 0).sort((a, b) => a - b)[0];
+  const headEnd = sepAt === undefined ? -1 : (t[sepAt] === '?' ? sepAt + 1 : sepAt);
+  // A real headline (22+ characters) before the first ":" or "?" stands on its own.
+  if (headEnd >= 22 && headEnd < TITLE_FITS) return t.slice(0, headEnd).trim();
+  // Otherwise keep as much as fits, ending at the last comma or " और " (never mid-word).
+  const win = t.slice(0, TITLE_FITS - 2);
+  const cut = Math.max(win.lastIndexOf(','), win.lastIndexOf(' और '), win.lastIndexOf(' and '));
+  if (cut >= 22) return win.slice(0, cut).trim();
+  if (headEnd >= 10 && headEnd < TITLE_FITS) return t.slice(0, headEnd).trim();
+  return t;
+}

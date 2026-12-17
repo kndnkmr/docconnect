@@ -14,12 +14,16 @@ import { useParams, Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import toast from 'react-hot-toast';
 import SEO from '../../components/SEO';
+import { shortenTitle } from '../../utils/seoText';
 import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from './blogMeta';
 import { useLang } from '../../context/LangContext';
 import { hasHindiDev, loadHindi } from './hindiAvailable';
 import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
+import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
+// Each article's generated body file also carries its 3 related articles (with Devanagari titles).
+const bodyFiles = import.meta.glob('./articles/*.js');
 
 const SITE = 'https://www.promedicoz.in';
 const ZOOM_KEY = 'pmz_blog_zoom';
@@ -243,6 +247,15 @@ export default function BlogArticleHi() {
       toast.error('आपकी पसंद सेव नहीं हो सकी। दोबारा कोशिश करें।');
     }
   };
+  // "और पढ़ें": related articles, so a reader is not left at a dead end after one article.
+  const [related, setRelated] = useState([]);
+  useEffect(() => {
+    let cancelled = false;
+    setRelated([]);
+    const load = bodyFiles[`./articles/${slug}.js`];
+    if (load) load().then((m) => { if (!cancelled && Array.isArray(m.default?.related)) setRelated(m.default.related); }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [slug]);
   // Counts Hindi (Devanagari) reads so we can see whether this helps readers.
   useEffect(() => { if (hi) trackEvent('hindi_article_view', { article_slug: slug }); }, [hi, slug]);
   // No such article, or no Hindi version yet: go to the page that exists.
@@ -285,7 +298,7 @@ export default function BlogArticleHi() {
   };
   return (
     <div lang="hi" className="container mx-auto px-4 py-8">
-      <SEO title={hi.title} description={hi.description} path={`/blog/${slug}/hindi`} type="article" />
+      <SEO title={hi.title} searchTitle={shortenTitle(hi.title)} description={hi.description} path={`/blog/${slug}/hindi`} type="article" />
       <Helmet htmlAttributes={{ lang: 'hi' }}>
         <link rel="alternate" hrefLang="en" href={en} />
         <link rel="alternate" hrefLang="hi" href={`${en}/hindi`} />
@@ -371,6 +384,24 @@ export default function BlogArticleHi() {
             )}
           </button>
         </div>
+        <WhatsAppChannelCard lang="hi" variant="article" />
+        {related.length > 0 && (
+          <div className="mt-10 mb-8">
+            <h3 className="text-lg font-semibold text-gray-800 mb-4">और पढ़ें</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              {related.map((a) => (
+                <Link key={a.slug} to={`/blog/${a.slug}/hindi`} className="p-4 bg-white border border-gray-100 rounded-lg hover:shadow-md transition-shadow block">
+                  <span className="text-2xl">{a.image}</span>
+                  <h4 className="font-medium text-gray-800 mt-1 text-sm line-clamp-3">{a.titleHi || a.title}</h4>
+                  <span className="text-primary-600 text-xs mt-2 inline-block">पढ़ें →</span>
+                </Link>
+              ))}
+            </div>
+            <div className="mt-5 text-center">
+              <Link to="/blog" className="text-primary-600 hover:underline text-sm font-medium">सभी स्वास्थ्य लेख देखें →</Link>
+            </div>
+          </div>
+        )}
         <p className="text-xs text-gray-500 mb-10">यह सिर्फ़ सामान्य जानकारी है, डॉक्टर की सलाह की जगह नहीं। आपातकाल में 112 या 108 पर कॉल करें।</p>
       </div>
     </div>
