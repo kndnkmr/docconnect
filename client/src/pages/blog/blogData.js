@@ -52449,5 +52449,193 @@ export const articles = [
         "text": "Worried about your child’s height? Consult a paediatrician online."
       }
     ]
+  },
+  {
+    "slug": "itching-in-private-parts-groin-men-women-causes-jock-itch-yeast-scabies-what-to-do-guide",
+    "title": "Itching in the Private Parts or Groin (Men and Women): Common Causes and What to Do",
+    "description": "Itching in the groin or private parts? Common causes in men and women (fungus, yeast, sweat rash, scabies, lice, STIs, soaps), safe care and when to see a doctor.",
+    "specialization": "Dermatologist",
+    "publishedDate": "2026-12-28",
+    "readTime": "7 min",
+    "image": "🩲",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Itching in the groin or private parts is very common, especially in Indian summers and the monsoon, and many people feel too embarrassed to ask a doctor. So they try a cream from the chemist, often one that makes things worse. The itch can come from a fungal infection, a yeast infection, sweat and rubbing, scabies, lice, an allergy to soap, or sometimes an infection passed through sex. Each one needs a different treatment. This guide helps you work out the likely cause, what you can safely do at home, and when to see a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**The most common causes are a fungal infection of the groin (jock itch or daad), a yeast infection (thrush), and sweat rash from heat and rubbing.** **Keep the area clean and fully dry, wear loose cotton underwear, and change it daily and after sweating.** **Do not use mixed \"3-in-1\" or \"4-in-1\" creams that contain a steroid. They hide a fungal infection and make it spread and keep coming back.** **See a doctor if you have sores, blisters, warts, unusual discharge, pain while passing urine, if it does not improve in 2 weeks, keeps coming back, or if you are pregnant or have diabetes.**"
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "What it looks and feels like",
+          "Who gets it"
+        ],
+        "rows": [
+          [
+            "Fungal infection (jock itch, daad)",
+            "Red or dark, ring-shaped patch on the inner thighs and groin with a raised, scaly edge that spreads outwards. Very itchy",
+            "Mostly men, people who sweat a lot, wear tight clothes, or have athlete’s foot"
+          ],
+          [
+            "Yeast infection (thrush, candida)",
+            "Women: itching and burning in the vagina with thick white \"curd-like\" discharge. Men: red, sore rash on the tip of the penis. Red skin in folds with small spots around it",
+            "People with diabetes, after antibiotics, in pregnancy, and with tight or damp clothes"
+          ],
+          [
+            "Sweat rash (intertrigo)",
+            "Red, moist, sore skin where skin rubs on skin, worse in heat",
+            "People who are overweight, sweat a lot, or walk a lot in heat"
+          ],
+          [
+            "Scabies",
+            "Very itchy small bumps, worse at night, on the genitals, between fingers, wrists and waist. Family members itch too",
+            "Anyone. Spreads through close contact and shared bedding"
+          ],
+          [
+            "Pubic lice",
+            "Itching in the pubic hair. Tiny lice or eggs may be seen on the hair",
+            "Spreads through close body contact or sex"
+          ],
+          [
+            "Allergy or irritation (contact dermatitis)",
+            "Red, itchy or burning skin after a new soap, intimate wash, detergent, hair removal cream, shaving or condoms",
+            "Anyone"
+          ],
+          [
+            "Infections passed through sex (STIs)",
+            "Painful blisters or sores, warts, frothy or smelly discharge, burning urine",
+            "Sexually active people, especially with a new or more than one partner"
+          ],
+          [
+            "Threadworms (in children)",
+            "Itching around the bottom and sometimes the vagina in girls, worse at night",
+            "Young children"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Other skin conditions such as eczema and psoriasis can also affect the groin. **White, thin, itchy patches** on the genitals, mostly in women, can be a condition called lichen sclerosus that needs a doctor. (See our guides on ringworm, scabies, white discharge and sexually transmitted infections.)"
+      },
+      {
+        "type": "heading",
+        "text": "The Steroid Cream Problem"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many creams sold for itching in India mix an antifungal, an antibiotic and a **steroid** (look for clobetasol, betamethasone, beclomethasone or mometasone on the label). The steroid reduces the itch for a few days, so it feels like it works. But it **weakens the skin’s defence, lets the fungus spread** over a larger area, and makes it come back again and again. In the groin, where the skin is thin, steroids can also cause thinning and stretch marks. Use a cream with **only an antifungal** for fungal infection, and use steroid creams only if a doctor prescribes them (see our guide on steroid cream)."
+      },
+      {
+        "type": "heading",
+        "text": "What You Can Do at Home"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keep it dry.** After bathing, dry the groin fully with a clean towel, or use a fan for a minute. Damp skin lets fungus and yeast grow",
+          "**Loose cotton underwear.** Change it every day and after sweating or exercise. Avoid tight jeans and synthetic underwear in hot weather",
+          "**Wash underwear and towels in hot water** if possible, and dry them in the sun. Do not share towels",
+          "**Plain water or a mild soap** is enough. Avoid scented soaps, intimate washes, antiseptic liquids and douching, which can irritate the skin and upset the natural balance",
+          "**Treat your feet too.** Athlete’s foot can spread the fungus to the groin. Put on socks before underwear so the fungus does not pass from feet to groin",
+          "**For a typical fungal patch:** a plain antifungal cream (such as clotrimazole or terbinafine) twice a day, covering a little beyond the edge. Continue for **1 to 2 weeks after the skin looks clear**",
+          "**Do not scratch.** Scratching can break the skin and cause a bacterial infection",
+          "**Diabetes:** if you keep getting yeast infections, get your sugar checked. Good sugar control prevents repeated infections"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Pregnancy and children",
+        "text": "**Pregnant women** should see a doctor before using any medicine for itching or discharge, because some tablets are not safe in pregnancy. **Children** with itching in the private parts should be seen by a doctor. Common causes are threadworms, soap irritation and poor drying, but the doctor will also check for other problems."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Itching there always means a sexual disease.\"",
+            "Most groin itching is due to fungus, yeast, sweat or irritation. STIs are one possible cause, usually with sores, discharge or burning urine"
+          ],
+          [
+            "\"Any skin cream from the chemist will work.\"",
+            "Mixed creams with steroids can make fungal infections worse. Use a plain antifungal, or ask a doctor"
+          ],
+          [
+            "\"Stop the cream as soon as the itch stops.\"",
+            "The fungus is still there. Continue for 1 to 2 weeks after the skin looks clear, or it comes back"
+          ],
+          [
+            "\"Washing with Dettol or antiseptic will clear it.\"",
+            "Strong antiseptics irritate the skin and can make itching worse. Plain water and keeping dry are better"
+          ],
+          [
+            "\"Only dirty people get it.\"",
+            "Heat, sweat, tight clothes, diabetes and antibiotics are common causes. It can happen to anyone"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A typical itchy ring-shaped patch in the groin, or sweat rash, getting better within 1 to 2 weeks of home care",
+            "Keep dry, loose cotton underwear, plain antifungal cream if fungal"
+          ],
+          [
+            "🟡 Consultation",
+            "Not better after 2 weeks, keeps coming back, spreading, itching with discharge (first time or different from usual), you have diabetes or are pregnant, itching at night with family members itching too, or a child with itching",
+            "Book a consultation with a dermatologist or gynaecologist. A photo of the rash helps"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Painful blisters, sores or ulcers, warts, a lump, bleeding, pain or burning while passing urine, fever, or white thin patches on the genitals",
+            "See a doctor within a day or two"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** with a dermatologist can look at a photo, tell you the likely cause, and suggest the right cream or tests, without the embarrassment of a clinic visit. (See our guides on ringworm, scabies, white discharge, high blood sugar and threadworms.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (NHS, American Academy of Dermatology, Indian Association of Dermatologists guidance on steroid cream misuse, WHO STI guidelines). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Itching in the private parts that will not go away? Consult a dermatologist privately online."
+      }
+    ]
   }
 ];

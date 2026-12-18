@@ -10,7 +10,7 @@
 //
 // Hindi text lives in ./hindi/<slug>.js (see hindiAvailable.js).
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useParams, Link, Navigate } from 'react-router-dom';
+import { useParams, Link, Navigate, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import toast from 'react-hot-toast';
 import SEO from '../../components/SEO';
@@ -229,12 +229,35 @@ export default function BlogArticleHi() {
     try { return localStorage.getItem(likedKey) === '1'; } catch { return false; }
   });
   const [likeCount, setLikeCount] = useState(null);
+  // 👁 Reads: same counter and same 4-hour-per-browser throttle key as the English page,
+  // so Hindi readers are counted too, and switching EN ↔ हिंदी does not count twice.
+  const [views, setViews] = useState(null);
   useEffect(() => {
     try { setLiked(localStorage.getItem(`blog_liked_${slug}`) === '1'); } catch { /* ignore */ }
     let off = false;
-    blogViewAPI.get(slug).then(({ data }) => { if (!off && data && typeof data.likes === 'number') setLikeCount(data.likes); }).catch(() => {});
+    const throttleKey = `blog_viewed_${slug}`;
+    let count = true;
+    try { const last = Number(localStorage.getItem(throttleKey) || 0); count = !last || Date.now() - last > 4 * 60 * 60 * 1000; } catch { /* ignore */ }
+    (count ? blogViewAPI.increment(slug) : blogViewAPI.get(slug)).then(({ data }) => {
+      if (count) { try { localStorage.setItem(throttleKey, String(Date.now())); } catch { /* ignore */ } }
+      if (off || !data) return;
+      if (typeof data.count === 'number') setViews(data.count);
+      if (typeof data.likes === 'number') setLikeCount(data.likes);
+    }).catch(() => {});
     return () => { off = true; };
   }, [slug]);
+  // Top-bar English / हिंदी switch: this page is Hindi, so the switch shows हिंदी here,
+  // and tapping English opens the English article.
+  const navigate = useNavigate();
+  const prevLang = useRef(null);
+  useEffect(() => {
+    if (app.lang !== 'hi') app.setLang('hi');
+  }, [slug]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    // Only a switch from हिंदी to English (a tap) leaves the page, not the first render.
+    if (prevLang.current === 'hi' && app.lang === 'en') navigate(`/blog/${slug}`);
+    prevLang.current = app.lang;
+  }, [app.lang]); // eslint-disable-line react-hooks/exhaustive-deps
   const toggleLike = async () => {
     const next = !liked;
     setLiked(next);
@@ -311,9 +334,21 @@ export default function BlogArticleHi() {
       <div className="max-w-3xl mx-auto">
         <Link to="/blog" className="text-primary-600 hover:underline text-sm mb-6 inline-block">← सभी लेख</Link>
         <div className="mb-8">
-          <div className="flex items-center gap-2 mb-3">
+          <div className="flex flex-wrap items-center gap-2 mb-3">
             <span className="px-2 py-0.5 bg-primary-50 text-primary-700 rounded text-xs font-medium">{meta.specialization}</span>
             {readTime && <span className="text-xs text-gray-400">{readTime}</span>}
+            {meta.publishedDate && (
+              <>
+                <span className="text-xs text-gray-400">•</span>
+                <span className="text-xs text-gray-400">{new Date(meta.publishedDate).toLocaleDateString('hi-IN', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+              </>
+            )}
+            {views != null && (
+              <>
+                <span className="text-xs text-gray-400">•</span>
+                <span className="text-xs text-gray-400">👁 {formatCount(views)} बार पढ़ा गया</span>
+              </>
+            )}
           </div>
           <h1 className="text-3xl font-bold text-gray-800 mb-4 break-words leading-snug">{hi.title}</h1>
           <p className="text-lg text-gray-600 leading-relaxed">{hi.description}</p>

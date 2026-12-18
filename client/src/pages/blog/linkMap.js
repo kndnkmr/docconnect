@@ -613,4 +613,9 @@ export const INTERNAL_LINKS = {
   'increase height': 'how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide',
   'height increase': 'how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide',
   'growth plates': 'how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide',
+  'ringworm': 'ringworm-daad-keeps-coming-back-treatment-guide',
+  'scabies': 'scabies-khujli-intense-itch-treatment-guide',
+  'jock itch': 'itching-in-private-parts-groin-men-women-causes-jock-itch-yeast-scabies-what-to-do-guide',
+  'groin itching': 'itching-in-private-parts-groin-men-women-causes-jock-itch-yeast-scabies-what-to-do-guide',
+  'itching in the private parts': 'itching-in-private-parts-groin-men-women-causes-jock-itch-yeast-scabies-what-to-do-guide',
 };
