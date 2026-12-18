@@ -229,13 +229,14 @@ export default function BlogArticleHi() {
     try { return localStorage.getItem(likedKey) === '1'; } catch { return false; }
   });
   const [likeCount, setLikeCount] = useState(null);
-  // 👁 Reads: same counter and same 4-hour-per-browser throttle key as the English page,
-  // so Hindi readers are counted too, and switching EN ↔ हिंदी does not count twice.
+  // 👁 Reads: one shared counter per article (English + Hindi add up to the same number).
+  // Hindi has its own 4-hour-per-browser throttle key, so a person who reads in English and
+  // then switches to हिंदी counts as 2 reads (owner's choice); a refresh still counts once.
   const [views, setViews] = useState(null);
   useEffect(() => {
     try { setLiked(localStorage.getItem(`blog_liked_${slug}`) === '1'); } catch { /* ignore */ }
     let off = false;
-    const throttleKey = `blog_viewed_${slug}`;
+    const throttleKey = `blog_viewed_${slug}_hi`;
     let count = true;
     try { const last = Number(localStorage.getItem(throttleKey) || 0); count = !last || Date.now() - last > 4 * 60 * 60 * 1000; } catch { /* ignore */ }
     (count ? blogViewAPI.increment(slug) : blogViewAPI.get(slug)).then(({ data }) => {
