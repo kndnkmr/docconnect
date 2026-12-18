@@ -51507,5 +51507,214 @@ export const articles = [
         "text": "Gas, bloating or acidity after dairy? Consult a general physician online."
       }
     ]
+  },
+  {
+    "slug": "eating-from-someone-elses-plate-jootha-mouth-ulcers-swelling-what-spreads-myths-guide",
+    "title": "Mouth Ulcers or Swelling After Eating From Someone Else's Plate? What Really Spreads and What Is a Myth",
+    "description": "Can eating jootha give you mouth ulcers or a swollen mouth? What really spreads through shared plates and glasses, what is a myth, and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-22",
+    "readTime": "7 min",
+    "image": "👄",
+    "content": [
+      {
+        "type": "intro",
+        "text": "In many Indian homes, eating from someone else’s plate or drinking from their glass (jootha) is common, especially in families. Then a mouth ulcer appears, or the lips swell, and someone says it happened because you ate jootha. Is that true? Sometimes yes, often no. Some infections really do spread through saliva on shared plates, spoons and glasses. But the most common mouth ulcers are not catching at all, and a swollen mouth after eating is usually a reaction to the food itself. This guide explains what really spreads, what is a myth, and when to see a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ordinary mouth ulcers (small, painful white or yellow sores inside the mouth) are not contagious. You cannot catch them from someone’s plate.** **Some infections do spread through saliva on shared plates, spoons, glasses and bottles: cold sores (blisters on the lips), hand, foot and mouth disease in young children, oral thrush in babies, and colds and flu.** **Lips or tongue swelling up within minutes of eating is usually an allergic reaction to the food, not jootha. Swelling with breathing trouble is an emergency: call 112 or 108.** **Do not share plates, glasses or spoons with someone who has a lip blister, a cold or a fever, and never kiss a newborn or share a spoon with a baby if you have a cold sore.**"
+      },
+      {
+        "type": "heading",
+        "text": "Mouth Ulcers: Usually Not From Jootha"
+      },
+      {
+        "type": "paragraph",
+        "text": "The common mouth ulcer (aphthous ulcer or canker sore) is a small round sore inside the cheek, lip or tongue, white or yellow with a red edge. It is **not caused by a germ that passes from person to person**, so it does not spread through shared food. Common triggers are biting the cheek, a sharp tooth or brace, very hot or spicy food, stress, poor sleep, and low vitamin B12, iron or folic acid. Most heal by themselves in 1 to 2 weeks. (See our guide on mouth ulcers.)"
+      },
+      {
+        "type": "paragraph",
+        "text": "So if you get an ulcer after eating from a shared plate, the plate is usually not the cause. Hot, spicy or sharp food can scrape the mouth, though, whoever’s plate it came from."
+      },
+      {
+        "type": "heading",
+        "text": "What Really Can Spread Through Shared Plates and Glasses"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "How it shows",
+          "How it spreads"
+        ],
+        "rows": [
+          [
+            "Cold sores (herpes simplex virus)",
+            "Tingling, then small painful blisters on or around the lips that crust over in 1 to 2 weeks",
+            "Saliva and the blister fluid: kissing, sharing glasses, spoons, lip balm or a towel while a sore is present"
+          ],
+          [
+            "Hand, foot and mouth disease",
+            "Mostly children under 5: fever, painful sores in the mouth, and spots or blisters on the hands, feet and nappy area",
+            "Saliva, coughs, the fluid in blisters and stool. Spreads fast in playschools and families"
+          ],
+          [
+            "Oral thrush (a yeast infection)",
+            "White patches in the mouth that do not wipe off easily, common in babies",
+            "Bottles, pacifiers and feeding. Also common after antibiotics, with inhaler use, or with diabetes"
+          ],
+          [
+            "Colds, flu and sore throats",
+            "Runny nose, cough, fever, sore throat",
+            "Saliva and droplets, including shared glasses and spoons"
+          ],
+          [
+            "Stomach infections and hepatitis A",
+            "Vomiting, loose motions, or jaundice",
+            "Food handled with unwashed hands, or food that has gone bad. Not by saliva alone"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Newborns and cold sores",
+        "text": "The cold sore virus can be **dangerous for a newborn baby**. If you have a cold sore, do not kiss a baby, do not share a spoon with them, and do not taste their food or pre-chew it for them. Wash your hands before holding the baby. A baby with blisters around the mouth, fever or poor feeding needs a doctor the same day."
+      },
+      {
+        "type": "heading",
+        "text": "Swollen Lips or Mouth After Eating: Usually the Food, Not the Plate"
+      },
+      {
+        "type": "paragraph",
+        "text": "If your lips, tongue or face swell up within minutes to a couple of hours of eating, the most common cause is an **allergic reaction to the food** (for example nuts, peanuts, shellfish, eggs, milk or some fruits). It does not matter whose plate it was. Other causes are a burn from very hot food or tea, a bite or injury to the lip, and some medicines (such as some BP tablets) that can cause swelling. (See our guides on food allergy and on severe allergic reactions.)"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "What you notice",
+          "Likely cause",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Lips or mouth swell with itching, hives or a rash, soon after eating",
+            "Food allergy",
+            "Stop eating it. See a doctor the same day, and note what you ate"
+          ],
+          [
+            "Swelling with breathing trouble, wheeze, throat tightness, dizziness or vomiting",
+            "Severe allergic reaction (anaphylaxis)",
+            "Emergency: call 112 or 108. Use an adrenaline pen if you have one"
+          ],
+          [
+            "A painful red or blistered spot after a hot drink or food",
+            "A small burn",
+            "Cool water, soft food. See a doctor if it is large or not healing"
+          ],
+          [
+            "Swelling of the lip or face without an itchy rash, sometimes on BP medicine",
+            "Angioedema (a type of deep swelling)",
+            "See a doctor promptly. Go to hospital if the tongue or throat swells"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Simple Habits That Make Sharing Safer"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do not share plates, glasses or spoons** with someone who has a lip blister, a cold, a sore throat or a fever",
+          "**Use a separate spoon** to serve, and a separate glass for each person when you can",
+          "**Babies:** do not share spoons, taste their food from their spoon, or pre-chew food for them. Saliva can pass on germs, including the germs that cause tooth decay",
+          "**Wash hands** before eating and before feeding a child",
+          "**Wash shared glasses and bottles** with soap and water",
+          "**Eating together is fine.** Sharing food in a family is a good habit. Just avoid sharing when someone is sick"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Eating jootha gives you mouth ulcers.\"",
+            "Ordinary mouth ulcers are not contagious. Cold sores on the lips are a different thing and can spread"
+          ],
+          [
+            "\"Mouth ulcers come from heat in the stomach (garmi).\"",
+            "Common triggers are injury, spicy food, stress and low B12 or iron. Stomach heat is not a medical cause"
+          ],
+          [
+            "\"Swelling after a meal means someone put something in your food.\"",
+            "Usually it is an allergy to an ingredient or a burn. Note what you ate and see a doctor"
+          ],
+          [
+            "\"Washing the plate with water is enough.\"",
+            "Soap and water clean much better than water alone"
+          ],
+          [
+            "\"A cold sore is the same as a mouth ulcer.\"",
+            "Cold sores are blisters on the lips caused by a virus. Mouth ulcers are inside the mouth and do not spread"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A single small mouth ulcer that is healing within 2 weeks",
+            "Soft food, avoid spicy and very hot food, keep the mouth clean"
+          ],
+          [
+            "🟡 Consultation",
+            "Ulcers that keep coming back, a sore lasting more than 2 to 3 weeks, cold sores that are frequent, a child with mouth sores who is not drinking well, or swelling after a food",
+            "Book a consultation. A sore that does not heal in 3 weeks must be checked, especially if you use tobacco or gutka"
+          ],
+          [
+            "🔴 Urgent",
+            "Lips, tongue or throat swelling with trouble breathing or swallowing, a newborn with mouth blisters or fever, or a child who is not passing urine",
+            "Go to hospital now. Call 112 or 108"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can look at a photo of the sore or swelling, tell you whether it may spread, and say if you need to be seen in person. (See our guides on mouth ulcers, cold sores, hand, foot and mouth disease, food allergy and oral cancer warning signs.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted public health guidance (NHS, WHO, American Academy of Pediatrics). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Mouth sore or swelling that worries you? Consult a general physician online."
+      }
+    ]
   }
 ];
