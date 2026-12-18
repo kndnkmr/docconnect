@@ -2634,8 +2634,8 @@ export const articles = [
   },
   {
     slug: 'dandruff-flaky-itchy-scalp-guide',
-    title: 'Dandruff That Won\'t Quit: Why Your Scalp Flakes and How to Fix It',
-    description: 'White flakes on your shoulders, an itchy scalp that never settles? Dandruff is common, harmless, and manageable. Learn what causes it and what genuinely works.',
+    title: "Dandruff and Flaky Scalp: Causes, Remedies That Work and When to See a Doctor",
+    description: "Flaky, itchy scalp? What causes dandruff and dry scalp, the shampoos and remedies that really work, and when flakes need a dermatologist.",
     specialization: 'Dermatologist',
     publishedDate: '2026-08-06',
     readTime: '6 min',
@@ -5000,7 +5000,7 @@ export const articles = [
   },
   {
     slug: 'toothache-cavities-causes-relief-when-dentist-guide',
-    title: 'Toothache and Cavities: Why Teeth Hurt and How to Get Relief',
+    title: "Toothache (Tooth Pain): Causes, Quick Relief and When to See a Dentist",
     description: 'A throbbing tooth, pain with hot/cold or sweets, or a visible hole? Toothache usually means a cavity or another problem that needs a dentist. Learn the causes, safe relief, and why not to delay.',
     specialization: 'Dentist',
     publishedDate: '2026-08-06',
@@ -9432,8 +9432,8 @@ export const articles = [
   },
   {
     slug: 'why-hands-feet-always-cold-causes-guide',
-    title: 'Why Are My Hands and Feet Always Cold?',
-    description: 'Some people just have cold hands and feet — but sometimes it signals something worth checking. A practical guide to why extremities get cold, simple ways to warm up, and the signs to watch for.',
+    title: "Cold Hands and Feet: Causes, Treatment and When to See a Doctor",
+    description: "Why are your hands and feet always cold? Common causes (anaemia, low thyroid, poor circulation), simple ways to warm up, treatment, and warning signs to check.",
     specialization: 'General Physician',
     publishedDate: '2026-08-06',
     readTime: '6 min',
@@ -9529,8 +9529,8 @@ export const articles = [
   },
   {
     slug: 'why-you-bruise-easily-causes-when-to-worry-guide',
-    title: 'Why Do I Bruise So Easily? Causes and When to Worry',
-    description: 'Finding bruises you don\'t remember getting? Easy bruising is usually harmless, but occasionally it\'s a clue worth checking. A clear guide to why bruises happen, common reasons, and the warning signs.',
+    title: "Bruising Easily or Unexplained Bruises? Causes and When to See a Doctor",
+    description: "Why do you bruise so easily? Common harmless reasons, medicines and conditions that cause unexplained bruising, and the warning signs that need a doctor.",
     specialization: 'General Physician',
     publishedDate: '2026-08-06',
     readTime: '6 min',
@@ -9719,8 +9719,8 @@ export const articles = [
   },
   {
     slug: 'hiccups-why-they-happen-how-to-stop-guide',
-    title: 'Hiccups: Why They Happen and How to Stop Them',
-    description: 'Everyone gets hiccups — those sudden, involuntary "hic" sounds that can be funny or annoying. A light but useful guide to why hiccups happen, tricks to stop them, and when persistent hiccups need a doctor.',
+    title: "Hiccups (Hichki): Causes, How to Stop Them and When to Worry",
+    description: "Why do hiccups (hichki) happen? Common causes, simple tricks to stop them, and when hiccups that last more than 2 days need a doctor.",
     specialization: 'General Physician',
     publishedDate: '2026-08-06',
     readTime: '5 min',
@@ -11421,8 +11421,8 @@ export const articles = [
   },
   {
     slug: 'psoriasis-scaly-skin-patches-causes-care-guide',
-    title: 'Psoriasis: Understanding Those Scaly, Red Skin Patches',
-    description: 'Psoriasis is a common long-term skin condition causing thick, scaly, red patches — often misunderstood and mistaken for other rashes. A clear guide to what it is, that it isn\'t contagious, triggers, and how it\'s managed.',
+    title: "Psoriasis: Scaly Red Skin Patches, Causes, Triggers and Treatment",
+    description: "Thick, scaly, red skin patches? How to recognise psoriasis, why it is not contagious, common triggers, treatment options, and when to see a dermatologist.",
     specialization: 'Dermatologist',
     publishedDate: '2026-08-06',
     readTime: '6 min',
@@ -12756,8 +12756,8 @@ export const articles = [
   },
   {
     slug: 'kyphosis-rounded-upper-back-hunchback-guide',
-    title: 'Kyphosis: Understanding a Rounded or Hunched Upper Back',
-    description: 'Kyphosis is an excessive forward rounding of the upper back — from posture habits in the young to bone changes in older age. A clear guide to the types, causes, and how it\'s managed.',
+    title: "Kyphosis (Hunched or Rounded Back): Causes, Treatment and When to Worry",
+    description: "Rounded shoulders, a hunched or curved upper back? What kyphosis is, posture vs bone causes, how it is treated, and when a rounded back needs a doctor.",
     specialization: 'Orthopedic',
     publishedDate: '2026-08-06',
     readTime: '6 min',
@@ -12977,8 +12977,8 @@ export const articles = [
   },
   {
     slug: 'gastritis-stomach-inflammation-causes-relief-guide',
-    title: 'Gastritis: When Your Stomach Lining Is Inflamed',
-    description: 'Burning stomach pain, nausea, and bloating after meals could be gastritis — inflammation of the stomach lining. A clear guide to the causes, relief, and when stomach symptoms need a doctor.',
+    title: "Gastritis (Stomach Lining Inflammation): Symptoms, Causes and Relief",
+    description: "Burning stomach pain, nausea or bloating after meals? What gastritis (inflammation of the stomach lining) is, common causes, relief, and when to see a doctor.",
     specialization: 'Gastroenterologist',
     publishedDate: '2026-08-06',
     readTime: '6 min',
@@ -18271,7 +18271,7 @@ export const articles = [
   },
   {
     "slug": "brain-fog-forgetfulness-poor-concentration-causes-guide",
-    "title": "Brain Fog and Forgetfulness: Why You Can't Focus, and What Helps",
+    "title": "Brain Fog: Causes, Treatment and What Helps (Forgetfulness, Poor Focus)",
     "description": "Forgetful, can't focus, head feels \"foggy\"? The common fixable causes (sleep, stress, B12, thyroid), simple tests, and signs that need a neurologist.",
     "specialization": "Neurologist",
     "publishedDate": "2026-11-01",
@@ -19580,7 +19580,7 @@ export const articles = [
   },
   {
     "slug": "c-section-recovery-at-home-care-guide",
-    "title": "C-Section Recovery at Home: Wound Care, Pain, Walking and Warning Signs",
+    "title": "C-Section Recovery Time: Week-by-Week Healing, Wound Care and Warning Signs",
     "description": "Recovering after a caesarean? A week-by-week guide to wound care, pain relief, walking, lifting, food, feeding the baby, and the warning signs that need a doctor.",
     "specialization": "Gynaecologist",
     "publishedDate": "2026-11-21",

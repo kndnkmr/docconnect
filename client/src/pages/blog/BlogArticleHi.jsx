@@ -276,11 +276,20 @@ export default function BlogArticleHi() {
   };
   // "और पढ़ें": related articles, so a reader is not left at a dead end after one article.
   const [related, setRelated] = useState([]);
+  // Roman-script Hindi title (e.g. "Hichki Kyon Aati Hai?"), shown small under the Hindi heading so
+  // readers and Google can match searches typed in English letters. Same body file as `related`.
+  const [titleRoman, setTitleRoman] = useState('');
   useEffect(() => {
     let cancelled = false;
-    setRelated([]);
+    setRelated([]); setTitleRoman('');
     const load = bodyFiles[`./articles/${slug}.js`];
-    if (load) load().then((m) => { if (!cancelled && Array.isArray(m.default?.related)) setRelated(m.default.related); }).catch(() => {});
+    if (load) {
+      load().then((m) => {
+        if (cancelled) return;
+        if (Array.isArray(m.default?.related)) setRelated(m.default.related);
+        if (typeof m.default?.titleRoman === 'string') setTitleRoman(m.default.titleRoman);
+      }).catch(() => {});
+    }
     return () => { cancelled = true; };
   }, [slug]);
   // Counts Hindi (Devanagari) reads so we can see whether this helps readers.
@@ -351,7 +360,8 @@ export default function BlogArticleHi() {
               </>
             )}
           </div>
-          <h1 className="text-3xl font-bold text-gray-800 mb-4 break-words leading-snug">{hi.title}</h1>
+          <h1 className={`text-3xl font-bold text-gray-800 break-words leading-snug ${titleRoman ? 'mb-2' : 'mb-4'}`}>{hi.title}</h1>
+          {titleRoman && <p lang="hi-Latn" className="mb-4 text-sm text-gray-500 break-words">{titleRoman}</p>}
           <p className="text-lg text-gray-600 leading-relaxed">{hi.description}</p>
         </div>
         <div className="mb-4 flex flex-wrap items-center gap-2" role="toolbar" aria-label="पढ़ने के औज़ार">

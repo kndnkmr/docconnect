@@ -87,6 +87,13 @@ async function main() {
   if (noHiTitle.length) {
     console.warn(`[gen-blog-meta] ${noHiTitle.length} article(s) have no Hindi title (add blog/hindi/<slug>.js): ${noHiTitle.join(', ')}`);
   }
+  // Roman-script Hindi titles (titlesHi.js), shown as a small line under the Hindi heading so the
+  // Hindi page also matches searches typed in English letters ("hichki kyon aati hai").
+  const { titlesHi: titlesRoman } = await import(`file://${join(BLOG_DIR, 'titlesHi.js')}`);
+  const noRoman = articles.filter((a) => !titlesRoman[a.slug]).map((a) => a.slug);
+  if (noRoman.length) {
+    console.warn(`[gen-blog-meta] ${noRoman.length} article(s) have no Roman-Hindi title (add to blog/titlesHi.js): ${noRoman.join(', ')}`);
+  }
   // Related articles are worked out HERE (same specialty first, newest first,
   // then other newest) so the article page doesn't have to download the
   // metadata of all articles just to show 3 links. Each body file carries its
@@ -110,7 +117,7 @@ async function main() {
       ]).slice(0, 3).map(light);
     const meta = {};
     for (const f of META_FIELDS) meta[f] = a[f];
-    const bodyOnly = { ...meta, content: a.content || [], titleHi: titlesHi[a.slug] || '', related, ...(isKitchen ? { kitchen: true } : {}) };
+    const bodyOnly = { ...meta, content: a.content || [], titleHi: titlesHi[a.slug] || '', titleRoman: titlesRoman[a.slug] || '', related, ...(isKitchen ? { kitchen: true } : {}) };
     await writeFile(
       join(ARTICLES_DIR, `${a.slug}.js`),
       `// AUTO-GENERATED from blogData.js by scripts/gen-blog-meta.mjs — do not edit.\nexport default ${JSON.stringify(bodyOnly)};\n`,
