@@ -162,8 +162,8 @@ function SpecializationPage() {
           {doc.profilePhoto ? <img src={getUploadUrl(doc.profilePhoto, { width: 120 })} alt={formatDoctorName(doc.name)} className="w-14 h-14 rounded-full object-cover" /> : '🧑‍⚕️'}
         </div>
         <div className="min-w-0">
-          <h3 className="font-bold text-gray-800 truncate">{formatDoctorName(doc.name)}</h3>
-          {doc.specialization && <p className="text-sm text-gray-700 truncate">{doc.specialization.trim()}</p>}
+          <h3 className="font-bold text-gray-800 break-words leading-snug">{formatDoctorName(doc.name)}</h3>
+          {doc.specialization && <p className="text-sm text-gray-700 break-words leading-snug">{doc.specialization.trim()}</p>}
           <p className="text-xs text-gray-500">
             {[doc.qualification && doc.qualification.trim(), `${doc.experience || 0} ${ui.yrsExp}`, doc.city && doc.city.trim()].filter(Boolean).join(' · ')}
           </p>
@@ -484,8 +484,8 @@ function SpecializationPage() {
               {nearby.flatMap((n) => n.doctors.map((d) => (
                 <Link key={d._id} to={d.slug ? `/dr/${d.slug}` : `/doctors/${d._id}`} className="flex items-center justify-between gap-3 bg-white rounded-xl border border-gray-200 px-4 py-3 hover:border-primary-300 transition-colors">
                   <span className="min-w-0">
-                    <span className="block font-semibold text-gray-800 truncate">{formatDoctorName(d.name)} · {n.cityName}</span>
-                    <span className="block text-xs text-gray-600 truncate">
+                    <span className="block font-semibold text-gray-800 break-words leading-snug">{formatDoctorName(d.name)} · {n.cityName}</span>
+                    <span className="block text-xs text-gray-600 break-words leading-snug">
                       {[d.specialization && d.specialization.trim(), d.consultationFee > 0 && `Rs. ${d.consultationFee}`, modesText(d.consultationModes || [], lang)].filter(Boolean).join(' · ')}
                     </span>
                   </span>

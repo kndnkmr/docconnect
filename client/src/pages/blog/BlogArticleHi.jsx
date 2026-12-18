@@ -429,7 +429,7 @@ export default function BlogArticleHi() {
               {related.map((a) => (
                 <Link key={a.slug} to={`/blog/${a.slug}/hindi`} className="p-4 bg-white border border-gray-100 rounded-lg hover:shadow-md transition-shadow block">
                   <span className="text-2xl">{a.image}</span>
-                  <h4 className="font-medium text-gray-800 mt-1 text-sm line-clamp-3">{a.titleHi || a.title}</h4>
+                  <h4 className="font-medium text-gray-800 mt-1 text-sm leading-snug">{a.titleHi || a.title}</h4>
                   <span className="text-primary-600 text-xs mt-2 inline-block">पढ़ें →</span>
                 </Link>
               ))}

@@ -39,6 +39,7 @@ function speechChunks(blocks) {
 }
 import useSpecialtyCounts from '../../utils/useSpecialtyCounts';
 import { fallbackFor } from '../../utils/specialtyAvailability';
+import ArticleDoctorBox from '../../components/ArticleDoctorBox';
 import { hasArticle, loadArticleBody, readyArticle, prefetchArticle, articleFailed, whenArticleSettles } from './articleBodies';
 import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
@@ -728,7 +729,7 @@ function BlogArticle({ defaultLang = 'en' }) {
                 </button>
               )}
               {sections.length >= 3 && sections.map((s) => (
-                <button key={s.id} type="button" onClick={() => jumpTo(s.id, 'section')} className="snap-start flex-shrink-0 max-w-[16rem] truncate h-9 px-3 rounded-full bg-gray-50 border border-gray-200 text-gray-700 text-sm hover:bg-primary-50 hover:border-primary-200">
+                <button key={s.id} type="button" onClick={() => jumpTo(s.id, 'section')} className="snap-start flex-shrink-0 whitespace-nowrap h-9 px-3 rounded-full bg-gray-50 border border-gray-200 text-gray-700 text-sm hover:bg-primary-50 hover:border-primary-200">
                   {s.text}
                 </button>
               ))}
@@ -920,26 +921,11 @@ function BlogArticle({ defaultLang = 'en' }) {
           {renderedBody}
         </div>
 
-        {/* CTA — bilingual (follows the language toggle) and tracked, so we can
-            measure which articles actually drive readers to find a doctor. */}
-        <div ref={endCtaRef} className="mt-10 p-6 bg-primary-50 border border-primary-200 rounded-xl text-center">
-          <h3 className="text-lg font-semibold text-gray-800 mb-2">
-            {lang === 'hi' && hasHindi
-              ? `${ctaSpec} consultation chahiye?`
-              : `Need a ${ctaSpec} consultation?`}
-          </h3>
-          <p className="text-gray-600 text-sm mb-4">
-            {lang === 'hi' && hasHindi
-              ? `ProMedicoz par ek verified ${ctaSpec.toLowerCase()} se appointment book karein. Video, phone, ya in-person.`
-              : `Book an appointment with a verified ${ctaSpec.toLowerCase()} on ProMedicoz. Video, phone, or in-person.`}
-          </p>
-          <Link
-            to={doctorsLink}
-            onClick={() => trackEvent('find_doctor_click', { article_slug: slug, specialization: ctaSpec, cta_position: 'bottom' })}
-            className="btn btn-primary"
-          >
-            {lang === 'hi' && hasHindi ? `${ctaSpec} Doctors Dhoondhein` : `Find ${ctaSpec} Doctors`}
-          </Link>
+        {/* End-of-article doctor box: up to 3 real doctors, same as the Hindi page (owner asked
+            for the same experience in both languages). Tracked as cta_position 'english_doctor_box'.
+            The wrapper keeps endCtaRef so the sticky bar still hides when it is on screen. */}
+        <div ref={endCtaRef}>
+          <ArticleDoctorBox slug={slug} specialization={article.specialization} lang="en" />
         </div>
 
         <WhatsAppChannelCard lang={lang === 'hi' && hasHindi ? 'hinglish' : 'en'} variant="article" />
@@ -1025,7 +1011,7 @@ function BlogArticle({ defaultLang = 'en' }) {
               <Link key={a.slug} to={`/blog/${a.slug}`} onPointerDown={() => prefetchArticle(a.slug)} onMouseEnter={() => prefetchArticle(a.slug)} className="p-4 bg-white border border-gray-100 rounded-lg hover:shadow-md transition-shadow">
                 <span className="text-2xl">{a.image}</span>
                 <span className="block text-xs text-primary-600 font-medium mt-2">{a.specialization}</span>
-                <h4 className="font-medium text-gray-800 mt-1 text-sm line-clamp-2">{hiUi && a.titleHi ? a.titleHi : a.title}</h4>
+                <h4 className="font-medium text-gray-800 mt-1 text-sm leading-snug">{hiUi && a.titleHi ? a.titleHi : a.title}</h4>
                 <span className="text-primary-600 text-xs mt-2 inline-block">{hiUi ? 'Padhein →' : 'Read →'}</span>
               </Link>
             ))}
@@ -1048,7 +1034,7 @@ function BlogArticle({ defaultLang = 'en' }) {
           <span className="text-xl" aria-hidden="true">🩺</span>
           <span className="flex-1 min-w-0 leading-tight">
             <span className="block text-[11px] text-gray-500">{hiUi ? 'Online baat karein' : 'Talk to a'}</span>
-            <span className="block text-sm font-semibold text-gray-800 truncate">{ctaSpec}</span>
+            <span className="block text-sm font-semibold text-gray-800 leading-tight break-words">{ctaSpec}</span>
           </span>
           <Link
             to={doctorsLink}

@@ -864,7 +864,7 @@ function Home() {
                       {formatDoctorName(doc.name)}
                       {doc.isAdminVerified && <VerifiedBadge size={14} />}
                     </h3>
-                    <p className="text-primary-600 text-xs font-medium mt-0.5 truncate">{doc.specialization}</p>
+                    <p className="text-primary-600 text-xs font-medium mt-0.5 leading-snug line-clamp-2 break-words" title={doc.specialization}>{doc.specialization}</p>
                     {doc.rating && doc.rating.count > 0 && (
                       <p className="text-xs mt-1 text-gray-600">⭐ {doc.rating.average} <span className="text-gray-400">({doc.rating.count})</span></p>
                     )}

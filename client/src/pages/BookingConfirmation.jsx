@@ -245,8 +245,8 @@ function BookingConfirmation() {
           <div className="flex items-center gap-3 p-5 border-b border-dashed border-gray-200">
             <div className="w-12 h-12 rounded-full bg-primary-100 flex items-center justify-center text-xl flex-shrink-0" aria-hidden="true">🧑‍⚕️</div>
             <div className="min-w-0 flex-1">
-              <p className="font-bold text-gray-800 truncate">{dr}</p>
-              {view.specialization && <p className="text-primary-700 text-sm truncate">{String(view.specialization).trim()}</p>}
+              <p className="font-bold text-gray-800 break-words leading-snug">{dr}</p>
+              {view.specialization && <p className="text-primary-700 text-sm break-words leading-snug">{String(view.specialization).trim()}</p>}
             </div>
             {view.fee > 0 && (
               <div className="flex-shrink-0 text-center bg-green-50 border border-green-100 rounded-xl px-3 py-1.5">

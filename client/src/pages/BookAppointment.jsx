@@ -566,8 +566,8 @@ function BookAppointment() {
             )}
           </div>
           <div className="min-w-0 flex-1">
-            <p className="text-lg font-bold truncate">{formatDoctorName(doctor?.name)}</p>
-            <p className="text-sm text-primary-100 truncate">
+            <p className="text-lg font-bold break-words leading-snug">{formatDoctorName(doctor?.name)}</p>
+            <p className="text-sm text-primary-100 break-words leading-snug">
               {[doctor?.specialization?.trim() || 'General Physician', doctor?.qualification?.trim(), doctor?.experience > 0 ? t.yrs(doctor.experience) : ''].filter(Boolean).join(' · ')}
             </p>
             <p className="text-xs text-green-200 mt-1 font-medium">✓ {t.docTrust}</p>
@@ -840,7 +840,7 @@ function BookAppointment() {
           {/* Tablet/desktop: summary + Book inline (phones use the sticky bar). */}
           <div className="hidden md:flex items-center justify-between gap-4 bg-white rounded-2xl border border-gray-200 p-4">
             <div className="min-w-0">
-              <p className="text-sm font-bold text-gray-900 truncate">{summary}</p>
+              <p className="text-sm font-bold text-gray-900 break-words leading-snug">{summary}</p>
               {doctor?.consultationFee > 0 && <p className="text-sm"><span className="font-extrabold text-green-700">Rs. {doctor.consultationFee}</span> <span className="text-gray-600">· {t.payAfter}</span></p>}
             </div>
             <button type="submit" onClick={onBookTap} disabled={isSubmitting} aria-disabled={!!missing} className={`btn btn-primary px-8 ${missing ? 'opacity-70' : ''}`}>
@@ -861,7 +861,7 @@ function BookAppointment() {
         style={{ bottom: 'calc(4rem + env(safe-area-inset-bottom))' }}
       >
         <div className="flex-1 min-w-0">
-          <p className="text-sm font-bold text-gray-900 truncate">{summary}</p>
+          <p className="text-sm font-bold text-gray-900 break-words leading-snug">{summary}</p>
           {doctor?.consultationFee > 0 && (
             <p className="text-xs"><span className="text-base font-extrabold text-green-700">Rs. {doctor.consultationFee}</span> <span className="text-gray-600">{t.payAfter}</span></p>
           )}
