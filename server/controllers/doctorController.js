@@ -33,6 +33,9 @@ const DOCTOR_PRIVATE_FIELDS = [
   'suspendedReason', 'suspendedAt', 'deletedAt', 'consentAcceptedAt',
   'familyMembers', 'bloodGroup', 'allergies', 'currentMedications', 'medicalHistory',
   'emergencyContactName', 'emergencyContactPhone', 'insuranceProvider', 'insurancePolicyNumber',
+  // Login phone number: private. Public pages never show it (they use whatsappNumber if the doctor
+  // chose to share one); patients with a booking get it through the appointment, not this API.
+  'phone',
 ].map((f) => `-${f}`).join(' ');
 
 // ============================================
