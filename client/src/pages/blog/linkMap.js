@@ -602,4 +602,10 @@ export const INTERNAL_LINKS = {
   'normal bp': 'normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide',
   'bp by age': 'normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide',
   'normal blood pressure': 'normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide',
+  'nightfall': 'nightfall-swapndosh-masturbation-myths-weakness-facts-when-to-see-doctor-guide',
+  'wet dreams': 'nightfall-swapndosh-masturbation-myths-weakness-facts-when-to-see-doctor-guide',
+  'masturbation': 'nightfall-swapndosh-masturbation-myths-weakness-facts-when-to-see-doctor-guide',
+  'dhat syndrome': 'nightfall-swapndosh-masturbation-myths-weakness-facts-when-to-see-doctor-guide',
+  'erectile dysfunction': 'erectile-dysfunction-mens-health-guide',
+  'sexually transmitted infections': 'sti-symptoms-safe-sex-awareness-guide',
 };

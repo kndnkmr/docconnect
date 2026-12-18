@@ -52459,5 +52459,165 @@ export const articles = [
         "text": "Not sure if your BP is normal for your age? Consult a doctor online."
       }
     ]
+  },
+  {
+    "slug": "nightfall-swapndosh-masturbation-myths-weakness-facts-when-to-see-doctor-guide",
+    "title": "Nightfall (Swapndosh) and Masturbation: Do They Cause Weakness? Facts, Myths and When to See a Doctor",
+    "description": "Is nightfall (swapndosh) or masturbation harmful? Do they cause weakness, hair fall or infertility? Medical facts, common myths, and when to see a doctor.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-26",
+    "readTime": "7 min",
+    "image": "🌙",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many young men in India worry about nightfall (swapndosh, or wet dreams) and masturbation (hastmaithun). They hear from friends, the internet or roadside advertisements that losing semen causes weakness, hair fall, weak eyesight, a smaller penis or infertility. This fear causes a lot of stress, and many people spend money on costly tonics from \"gupt rog\" clinics. This guide gives the medical facts in simple words, explains which worries are myths, and when it is worth seeing a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Nightfall is normal. It is the body’s natural way of releasing semen, most common in teenage boys and young men. It is not a disease and needs no treatment.** **Masturbation is common in both men and women and does not harm the body. It does not cause weakness, hair fall, weak eyesight, infertility, erection problems or a smaller penis.** **Semen is made by the body all the time. Losing it does not drain your strength.** **See a doctor if you have pain, blood in the semen, discharge from the penis, burning urine, a lump in the testicle, or if worry about this is affecting your sleep, studies or mood. Avoid unlicensed \"sex clinics\" and tonics.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is Nightfall?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nightfall (nocturnal emission, wet dream, or swapndosh) means semen comes out during sleep, often with a dream. It usually starts at puberty, between about 12 and 16 years of age. **It is a normal sign that the body is growing up.** How often it happens varies a lot: some boys have it several times a week, some a few times a year, and some never notice it. All of these are normal."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nightfall often becomes less frequent with age, or when a person masturbates or has sex. It is not a sign of a weak body, bad character or a disease. Women can also have orgasms during sleep, and this is normal too."
+      },
+      {
+        "type": "heading",
+        "text": "Is Masturbation Harmful?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Masturbation means touching your own genitals for sexual pleasure. Medical bodies around the world agree that it is **a normal part of sexuality for men and women** and does not damage the body. Whether you do it or not is a personal choice, and some people choose not to for religious or personal reasons. Both are fine."
+      },
+      {
+        "type": "paragraph",
+        "text": "It becomes a problem only if it is **compulsive** (you cannot stop even when you want to), takes up so much time that it affects your studies, work or relationships, or makes you feel very guilty or anxious. Rough handling can also cause temporary soreness. These problems are about the habit or the worry, not about losing semen."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"One drop of semen is made from many drops of blood, so losing it causes weakness.\"",
+            "Semen is made by the testes and glands from normal body fluids, all the time. Losing it does not reduce blood or strength"
+          ],
+          [
+            "\"Nightfall is a disease (swapndosh) that needs treatment.\"",
+            "Nightfall is a normal body process. It does not need medicine"
+          ],
+          [
+            "\"Masturbation causes hair fall, pimples or weak eyesight.\"",
+            "No study shows this. Hair fall, pimples and eyesight depend on genes, hormones, age and other causes"
+          ],
+          [
+            "\"Masturbation makes the penis smaller or bent.\"",
+            "It does not change the size or shape of the penis"
+          ],
+          [
+            "\"It causes infertility or low sperm count.\"",
+            "It does not. Sperm are made continuously. For a semen test, doctors only ask you to avoid ejaculating for 2 to 5 days before"
+          ],
+          [
+            "\"It causes erection problems in marriage.\"",
+            "It does not damage erections. Anxiety, stress and some habits can affect performance, and these can be treated"
+          ],
+          [
+            "\"Semen coming with urine or stool (dhat) means the body is losing strength.\"",
+            "A small amount of semen can come out while passing urine or straining. This is usually harmless. If you have burning or discharge, see a doctor to check for an infection"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Beware of \"gupt rog\" clinics and tonics",
+        "text": "Wall posters, newspaper ads and some online sellers promise to \"cure\" nightfall or \"weakness\" with expensive powders, oils and capsules. **There is nothing to cure.** Some of these products have been found to contain hidden steroids or erection medicines, which can be dangerous, especially with heart problems. If you have a real concern, see a registered doctor (MBBS, or a urologist or psychiatrist)."
+      },
+      {
+        "type": "heading",
+        "text": "Why the Worry Itself Can Make You Feel Unwell"
+      },
+      {
+        "type": "paragraph",
+        "text": "In South Asia, the strong belief that losing semen is harmful is so common that doctors have a name for the worry it causes: **dhat syndrome**. People with this worry may feel tired, weak, unable to focus, or have poor sleep and low mood. These symptoms are real, but they come from **anxiety and stress**, not from semen loss. Understanding the facts often helps a lot, and a doctor can treat the anxiety or low mood if it continues."
+      },
+      {
+        "type": "heading",
+        "text": "Healthy Habits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do not feel guilty about nightfall.** Wash and change your underwear, and carry on",
+          "**Sleep, exercise and food matter more** for energy and strength than anything to do with semen",
+          "**Keep it private and hygienic.** Wash hands, and be gentle to avoid soreness",
+          "**Watch your screen time.** A lot of pornography can give unrealistic ideas about sex and bodies, and some people find it hard to control. If it bothers you, talk to someone",
+          "**Talk to a trusted person or a doctor** instead of relying on friends, forums or advertisements",
+          "**Parents:** stay calm if your son asks about nightfall or stained sheets. Tell him it is normal. Shame and fear cause more harm than the thing itself"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Nightfall at any frequency, or masturbation, with no pain and no other symptoms",
+            "Nothing to treat. Healthy sleep, food and exercise"
+          ],
+          [
+            "🟡 Consultation",
+            "Worry, guilt or weakness that affects your sleep, studies or mood, a habit you cannot control, ongoing erection or early ejaculation problems, or pain after ejaculation",
+            "Book a consultation with a general physician. You may be referred to a psychiatrist, psychologist or urologist"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Blood in the semen, discharge from the penis, burning urine, sores on the genitals, a lump or swelling in the testicle, or sudden severe pain in the testicle",
+            "See a doctor within a day or two. Sudden severe testicle pain is an emergency: go to hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** with a doctor lets you ask these questions without embarrassment. (See our guides on premature ejaculation, erectile dysfunction, sexually transmitted infections and sperm count.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (NHS, WHO, American Academy of Pediatrics, and Indian psychiatry research on dhat syndrome). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about nightfall or weakness? Ask a doctor privately online."
+      }
+    ]
   }
 ];
