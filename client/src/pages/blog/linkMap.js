@@ -608,4 +608,9 @@ export const INTERNAL_LINKS = {
   'dhat syndrome': 'nightfall-swapndosh-masturbation-myths-weakness-facts-when-to-see-doctor-guide',
   'erectile dysfunction': 'erectile-dysfunction-mens-health-guide',
   'sexually transmitted infections': 'sti-symptoms-safe-sex-awareness-guide',
+  'child growth': 'child-growth-height-concerns-parents-guide',
+  'height chart': 'baby-weight-height-chart-by-month-guide',
+  'increase height': 'how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide',
+  'height increase': 'how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide',
+  'growth plates': 'how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide',
 };

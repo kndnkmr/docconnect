@@ -52238,5 +52238,216 @@ export const articles = [
         "text": "Worried about nightfall or weakness? Ask a doctor privately online."
       }
     ]
+  },
+  {
+    "slug": "how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide",
+    "title": "How to Increase Height: What Really Works, Can You Grow After 18, and Height Myths",
+    "description": "Can you increase height after 18? When growth stops, what really helps children and teens grow, why height pills and hanging do not work, and when to see a doctor.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-12-27",
+    "readTime": "7 min",
+    "image": "📏",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"How to increase height\" is one of the most searched health questions among Indian teenagers and young adults. Advertisements promise extra inches from pills, powders, hanging, stretching or special yoga. The truth is simpler: height depends mostly on your genes, and you grow only until the growth plates in your bones close. Before that, good food, sleep and activity help you reach your full height. After that, no pill or exercise can make your bones longer. This guide explains when growth stops, what really works, what does not, and when a child’s height needs a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Height is about 60 to 80 percent decided by genes. The rest depends on food, sleep, health and activity during childhood and the teenage years.** **Most girls stop growing by about 14 to 16 years, and most boys by about 16 to 18. After the growth plates close, height cannot be increased naturally.** **Height pills, powders, hanging, stretching and \"height yoga\" do not make bones longer. Good posture can make you stand up to 1 to 2 cm taller.** **See a doctor if a child is much shorter than other children or family members, grows less than 4 to 5 cm a year before puberty, or has very early or very late puberty.**"
+      },
+      {
+        "type": "heading",
+        "text": "When Do We Stop Growing?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Long bones in the legs and spine grow from soft areas near their ends called **growth plates**. During puberty, a growth spurt happens, and after it the growth plates slowly turn into hard bone and close. Once they close, the bones cannot grow longer."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Girls",
+          "Boys"
+        ],
+        "rows": [
+          [
+            "Growth spurt",
+            "About 10 to 14 years, fastest around 11 to 12",
+            "About 12 to 16 years, fastest around 13 to 14"
+          ],
+          [
+            "Growth after the first period or voice change",
+            "Usually 5 to 7 cm more in the 1 to 2 years after the first period",
+            "Growth continues for about 2 to 3 years after the voice starts breaking"
+          ],
+          [
+            "Most growth finished by",
+            "About 14 to 16 years",
+            "About 16 to 18 years. A few boys grow a little till 19 to 21"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An X-ray of the hand and wrist (bone age) can show whether the growth plates are still open. A doctor orders this only when there is a real concern, not as a routine test."
+      },
+      {
+        "type": "heading",
+        "text": "How Tall Will My Child Be?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A rough guide is the **mid-parental height**. Add the father’s and mother’s heights in cm. For a boy, add 13 and divide by 2. For a girl, subtract 13 and divide by 2. Most children end up within about 8 to 9 cm of this number. For example, if the father is 170 cm and the mother 155 cm, a son is likely to be about 169 cm and a daughter about 156 cm, give or take 8 to 9 cm."
+      },
+      {
+        "type": "heading",
+        "text": "What Really Helps Children and Teens Reach Their Full Height"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "What",
+          "What to do",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Enough food and protein",
+            "Three meals and two snacks a day. Dal, chana, rajma, paneer, curd, milk, eggs, fish, chicken, soya, nuts",
+            "Bones and muscles need enough calories and protein to grow. Underfeeding and dieting in teens can reduce final height"
+          ],
+          [
+            "Calcium and vitamin D",
+            "Two to three servings of milk, curd, paneer or ragi a day. Morning or afternoon sun on arms and face for 15 to 20 minutes a few days a week",
+            "Needed for strong bones. Low vitamin D is common in India"
+          ],
+          [
+            "Iron and zinc",
+            "Green leafy vegetables, dal, jaggery, eggs, meat, nuts and seeds. Treat anaemia if found",
+            "Low iron and zinc are linked to poor growth"
+          ],
+          [
+            "Sleep",
+            "Children 6 to 12 years: 9 to 12 hours. Teens: 8 to 10 hours. No screens in the hour before bed",
+            "Growth hormone is released mostly during deep sleep"
+          ],
+          [
+            "Daily activity",
+            "At least 60 minutes a day of play, running, cycling, swimming, skipping or sport",
+            "Keeps bones and muscles strong and supports healthy weight and sleep"
+          ],
+          [
+            "Treat illness",
+            "Deworm as advised, treat frequent loose motions, and get long-term problems checked",
+            "Worms, coeliac disease, low thyroid, asthma and kidney problems can slow growth"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Stand tall",
+        "text": "Slouching over phones and books can take 1 to 2 cm off how tall you look. Strengthening the back and core (planks, swimming, yoga for posture) and sitting and standing straight help you look your full height. This does not lengthen bones, but it is a real difference you can see."
+      },
+      {
+        "type": "heading",
+        "text": "What Does Not Work"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Height-increase pills, powders and \"growth\" tonics.** No supplement makes bones longer in a healthy child. Some contain hidden steroids that can close the growth plates early and actually reduce height",
+          "**Hanging, stretching and \"height yoga\" after growth stops.** The spine stretches a little and you may measure about 1 cm taller for a few hours, but it settles back. Everyone is about 1 cm shorter in the evening than in the morning anyway",
+          "**Growth hormone injections for a healthy child.** These are prescribed only by a specialist for real growth hormone deficiency or a few specific conditions. In children who are short but healthy, they add only a few cm at most, cost a lot and need daily injections for years",
+          "**Leg-lengthening surgery for cosmetic reasons.** It means breaking the bones and months of painful recovery, with risks of infection, nerve damage and walking problems. Doctors do not advise it just to be taller"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"You can increase height after 18 with exercise.\"",
+            "Once the growth plates close, height cannot be increased by exercise. Posture can make you look 1 to 2 cm taller"
+          ],
+          [
+            "\"Skipping, basketball or swimming make you taller.\"",
+            "Children who play these sports are often tall to begin with. Sport is healthy but does not add extra height beyond your genes"
+          ],
+          [
+            "\"Gym and weight training stop height growth.\"",
+            "Supervised strength training with correct technique is safe for teenagers and does not stunt growth"
+          ],
+          [
+            "\"Drinking more milk will make me very tall.\"",
+            "Milk helps if your diet lacks calcium and protein, but extra milk beyond your needs does not add height"
+          ],
+          [
+            "\"Masturbation or nightfall reduces height.\"",
+            "Neither has any effect on height (see our guide on nightfall)"
+          ],
+          [
+            "\"Coffee or tea stunts growth.\"",
+            "There is no good evidence of this, though too much caffeine can affect sleep"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A child who is short like the parents, growing steadily every year, and healthy",
+            "Good food, sleep and activity. Measure height every 6 to 12 months"
+          ],
+          [
+            "🟡 Consultation",
+            "A child much shorter than classmates and family, growing less than 4 to 5 cm a year before puberty, falling behind on the growth chart, puberty signs before 8 in girls or 9 in boys, or no puberty signs by 13 in girls or 14 in boys",
+            "Book a consultation with a paediatrician. You may need blood tests, a bone age X-ray or a child hormone specialist"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Poor growth with weight loss, long-lasting loose motions, tiredness, headaches with vomiting or vision problems, or a child who has stopped growing completely",
+            "See a doctor within a few days"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a paediatrician can look at your child’s height record and the parents’ heights, and tell you whether the growth is normal or needs tests. Bring all past height measurements if you have them. (See our guides on child growth, baby weight and height chart, childhood obesity and vitamin D.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO growth standards, Indian Academy of Pediatrics growth charts, NHS, American Academy of Pediatrics). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about your child’s height? Consult a paediatrician online."
+      }
+    ]
   }
 ];
