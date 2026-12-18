@@ -52207,5 +52207,257 @@ export const articles = [
         "text": "Fatty liver in your report? Get it explained by a doctor online."
       }
     ]
+  },
+  {
+    "slug": "normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide",
+    "title": "Normal Blood Pressure by Age: Chart for Children, Adults and Older People (and the 100 + Age Myth)",
+    "description": "What is normal BP for your age? A simple chart for children, adults, over-60s and pregnancy, when BP is high or low, the 100 + age myth, and when to see a doctor.",
+    "specialization": "Cardiologist",
+    "publishedDate": "2026-12-25",
+    "readTime": "7 min",
+    "image": "🩺",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"What should my BP be at my age?\" is one of the most common health questions in India. Many people believe that normal BP goes up with age, or that the top number should be 100 plus your age. That is not true for adults. This guide gives a simple chart of normal BP for children, adults and older people, explains what counts as high or low, and when to see a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**For every adult aged 18 or over, normal BP is below 120/80, whatever the age. It is the same for men and women.** **BP of 140/90 or more on repeated checks is high BP. Between 120/80 and 140/90 is borderline and needs lifestyle changes.** **BP often rises with age, but that is common, not normal. Older people still need treatment for high BP, with targets set by the doctor.** **Children have lower BP than adults, and doctors judge it by age and height. A reading of 180/120 or more with chest pain, breathlessness, severe headache or weakness is an emergency: call 112 or 108.**"
+      },
+      {
+        "type": "heading",
+        "text": "Normal BP for Adults (18 Years and Over)"
+      },
+      {
+        "type": "paragraph",
+        "text": "BP is written as two numbers, for example 120/80. The top number (systolic) is the pressure when the heart beats, and the bottom number (diastolic) is the pressure when it rests. (See our guide on blood pressure readings.) For adults, the same chart applies at every age:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Reading (clinic)",
+          "What it means",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Below 90/60",
+            "Low BP",
+            "Fine if you feel well. See a doctor if you feel dizzy, faint or very tired"
+          ],
+          [
+            "90/60 to 119/79",
+            "Normal",
+            "Check at least once a year"
+          ],
+          [
+            "120/80 to 139/89",
+            "Borderline (raised)",
+            "Less salt, more exercise, weight control. Recheck in 3 to 6 months"
+          ],
+          [
+            "140/90 or more, on repeated checks",
+            "High BP (hypertension)",
+            "See a doctor. You may need tablets as well as lifestyle changes"
+          ],
+          [
+            "180/120 or more",
+            "Very high",
+            "Rest 5 minutes and recheck. With symptoms, go to hospital now. Without symptoms, see a doctor the same day"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If either number is in a higher row, the higher row counts. For example, 130/92 counts as high. At home, readings are usually a little lower, so **135/85 or more at home** is treated as high. Some guidelines, such as the American ones, call 130/80 and above high BP. Your doctor will tell you which target is right for you."
+      },
+      {
+        "type": "heading",
+        "text": "Average BP by Age vs Normal BP"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many charts online show BP rising from the 20s to the 70s. These charts show the **average** reading in people of each age, not the **healthy** reading. BP rises with age because arteries get stiffer, and because weight, salt, diabetes and kidney problems build up over the years. A higher BP at 60 is common, but it still raises the risk of stroke, heart attack and kidney damage."
+      },
+      {
+        "type": "heading",
+        "text": "Older People (60 Years and Over)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Normal is still below 120/80.** High BP is still 140/90 or more",
+          "**Treatment targets are set by the doctor.** For many people over 65 the target is below 140/90, and below 130/80 if they feel well on it. For people over 80 or who are frail, the doctor may accept a slightly higher target",
+          "**Watch for dizziness on standing.** Older people on BP tablets can feel dizzy when they get up quickly. Tell the doctor, but do not stop the tablets on your own (see our guide on low blood pressure)",
+          "**The top number matters most** in older people. A high top number with a normal or low bottom number (isolated systolic hypertension) is common and still needs treatment"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Normal BP in Children and Teenagers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Children have lower BP than adults, and it rises as they grow. Doctors judge a child’s BP using charts based on **age, sex and height**, so the ranges below are only a rough guide. From the age of 13, adult cut-offs are used."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Age",
+          "Usual top number (systolic)",
+          "Usual bottom number (diastolic)"
+        ],
+        "rows": [
+          [
+            "Newborn (first month)",
+            "67 to 84",
+            "35 to 53"
+          ],
+          [
+            "Infant (1 to 12 months)",
+            "72 to 104",
+            "37 to 56"
+          ],
+          [
+            "1 to 2 years",
+            "86 to 106",
+            "42 to 63"
+          ],
+          [
+            "3 to 5 years",
+            "89 to 112",
+            "46 to 72"
+          ],
+          [
+            "6 to 9 years",
+            "97 to 115",
+            "57 to 76"
+          ],
+          [
+            "10 to 12 years",
+            "102 to 120",
+            "61 to 80"
+          ],
+          [
+            "13 years and over",
+            "Below 120",
+            "Below 80"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Children should have their BP checked at least once a year from the age of 3, and earlier if they were born premature or have kidney or heart problems. High BP in children is often linked to being overweight, and sometimes to a kidney problem, so a raised reading needs a doctor’s check (see our guide on childhood obesity)."
+      },
+      {
+        "type": "heading",
+        "text": "BP in Pregnancy"
+      },
+      {
+        "type": "paragraph",
+        "text": "In pregnancy, **140/90 or more is high BP**. After 20 weeks, high BP with headache, blurred vision, swelling of the face or hands, or pain under the ribs can be a sign of pre-eclampsia and needs a doctor the same day (see our guide on pre-eclampsia)."
+      },
+      {
+        "type": "heading",
+        "text": "Simple Ways to Keep BP Normal"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Less salt:** under 5 grams a day, about one level teaspoon in total, including salt in pickles, papad, namkeen, chutney powders and packaged food",
+          "**Move every day:** at least 30 minutes of brisk walking on most days",
+          "**Keep a healthy weight**, and watch the waist. Even 4 to 5 kg of weight loss lowers BP",
+          "**More vegetables, fruit, dal and curd**, and less fried and packaged food. If you have kidney disease, ask your doctor before eating a lot of high-potassium foods",
+          "**Limit alcohol, and stop smoking, gutka and tobacco**",
+          "**Sleep 7 to 8 hours** and find ways to manage stress",
+          "**If you are on BP tablets, take them every day**, even when your BP is normal (see our guide on BP tablets)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Normal top number is 100 plus your age.\"",
+            "No. For adults, normal is below 120/80 at every age. By this rule a 60-year-old would think 160 is normal, which is high BP"
+          ],
+          [
+            "\"BP naturally goes up with age, so it is fine.\"",
+            "BP often rises with age, but high BP at any age raises the risk of stroke and heart attack and needs treatment"
+          ],
+          [
+            "\"Normal BP is different for women.\"",
+            "The same chart applies to men and women"
+          ],
+          [
+            "\"I have no headache, so my BP is fine.\"",
+            "High BP usually causes no symptoms. The only way to know is to measure it"
+          ],
+          [
+            "\"My BP is normal now, so I can stop the tablets.\"",
+            "BP is normal because of the tablets. Stopping them suddenly can make it shoot up. Talk to your doctor first"
+          ],
+          [
+            "\"Only the top number matters.\"",
+            "Both matter. In younger adults, a high bottom number is common and also needs attention"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Readings below 120/80 and you feel well",
+            "Check once a year"
+          ],
+          [
+            "🟡 Consultation",
+            "Readings of 140/90 or more on two or more days, readings between 120/80 and 140/90 with diabetes or kidney disease, a child or teenager with a high reading, or dizziness on BP tablets",
+            "Book a consultation. Bring a list of home readings from one week if you can"
+          ],
+          [
+            "🔴 Urgent",
+            "180/120 or more with chest pain, breathlessness, severe headache, confusion, blurred vision, or weakness or numbness on one side, or high BP in pregnancy with headache or blurred vision",
+            "Go to hospital now. Call 112 or 108"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a doctor can go through your home readings, tell you whether your BP is normal for you, and decide whether you need tests or tablets. (See our guides on high BP, BP tablets and garlic.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO, the Indian Hypertension Guidelines, European Society of Cardiology 2024, American Academy of Pediatrics 2017 and Pediatric Advanced Life Support normal ranges). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure if your BP is normal for your age? Consult a doctor online."
+      }
+    ]
   }
 ];

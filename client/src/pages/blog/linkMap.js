@@ -43,7 +43,6 @@ export const INTERNAL_LINKS = {
   'high blood sugar': 'silent-signs-high-blood-sugar',
   'diabetes diet': 'diabetes-diet-what-to-eat-avoid-guide',
   'hba1c': 'diabetes-tests-hba1c-fasting-sugar-explained-guide',
-  'fatty liver': 'fatty-liver-silent-rising-problem-guide',
   'belly fat': 'belly-fat-metabolic-health-india',
   'thyroid': 'thyroid-explained-hypo-hyper-guide',
 
@@ -598,4 +597,9 @@ export const INTERNAL_LINKS = {
   'masld': 'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide',
   'nafld': 'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide',
   'fibroscan': 'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide',
+  'low blood pressure': 'low-blood-pressure-dizzy-on-standing-guide',
+  'childhood obesity': 'childhood-obesity-healthy-weight-kids-guide',
+  'normal bp': 'normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide',
+  'bp by age': 'normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide',
+  'normal blood pressure': 'normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide',
 };
