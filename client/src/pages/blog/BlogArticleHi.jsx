@@ -23,6 +23,7 @@ import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { ShortCard, SubscribeCard } from '../../components/YouTubeCards';
+import ArticleDoctorBox from '../../components/ArticleDoctorBox';
 import { SHORTS } from './shortsMap';
 // Each article's generated body file also carries its 3 related articles (with Devanagari titles).
 const bodyFiles = import.meta.glob('./articles/*.js');
@@ -349,11 +350,7 @@ export default function BlogArticleHi() {
           {hi.content.map((b, i) => block(b, i))}
         </div>
         <ShortCard slug={slug} video={SHORTS[slug]} />
-        <div className="mt-10 mb-6 rounded-2xl border border-primary-200 bg-primary-50 p-5 text-center">
-          <p className="text-lg font-bold text-gray-800 mb-1">डॉक्टर से बात करना चाहते हैं?</p>
-          <p className="text-gray-600 mb-4 text-sm">ProMedicoz पर सत्यापित डॉक्टरों से वीडियो, फ़ोन या क्लिनिक कंसल्टेशन बुक करें।</p>
-          <Link to="/doctors" className="btn btn-primary">डॉक्टर खोजें</Link>
-        </div>
+        <ArticleDoctorBox slug={slug} specialization={meta.specialization} />
         <div className="mt-8 p-5 bg-primary-50 border border-primary-100 rounded-xl">
           <p className="text-base font-semibold text-gray-800">यह लेख काम का लगा? ❤</p>
           <p className="mt-1 text-sm text-gray-600">अच्छी स्वास्थ्य जानकारी आगे पहुँचनी चाहिए। अगर इससे आपको मदद मिली, तो इसे अपने परिवार और दोस्तों के साथ शेयर करें। हो सकता है आज उन्हें इसी की ज़रूरत हो।</p>
