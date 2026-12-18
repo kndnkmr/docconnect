@@ -590,4 +590,8 @@ export const INTERNAL_LINKS = {
   'teenage loneliness': 'loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide',
   'lonely teenager': 'loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide',
   'teen loneliness': 'loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide',
+  'breast fat': 'how-to-reduce-breast-fat-women-men-chest-fat-gynecomastia-exercise-diet-myths-guide',
+  'chest fat': 'how-to-reduce-breast-fat-women-men-chest-fat-gynecomastia-exercise-diet-myths-guide',
+  'gynecomastia': 'how-to-reduce-breast-fat-women-men-chest-fat-gynecomastia-exercise-diet-myths-guide',
+  'man boobs': 'how-to-reduce-breast-fat-women-men-chest-fat-gynecomastia-exercise-diet-myths-guide',
 };
