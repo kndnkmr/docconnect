@@ -51937,5 +51937,275 @@ export const articles = [
         "text": "Worried about breast size, chest fat or a lump? Consult a general physician online."
       }
     ]
+  },
+  {
+    "slug": "fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide",
+    "title": "Fatty Liver Grade 1, 2 or 3 in Your Ultrasound: What It Means, Diet and How to Reverse It",
+    "description": "Fatty liver grade 1, 2 or 3 in your ultrasound report? What it means, is it serious, which tests to do next, an Indian diet plan and how to reverse it.",
+    "specialization": "Gastroenterologist",
+    "publishedDate": "2026-12-24",
+    "readTime": "8 min",
+    "image": "🫀",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Fatty liver grade 1\" is one of the most common lines in an ultrasound report in India. Many people find it by chance, during a scan for stomach pain, a health check-up or pregnancy. About 1 in 3 adults in India has some fat in the liver, including many who do not drink alcohol and some who are not overweight. The good news is that fatty liver can usually be reversed. This guide explains what the grades mean, when it is serious, which tests to do next, and what really helps."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Fatty liver means extra fat is stored in the liver. Grade 1, 2 and 3 on ultrasound tell you how much fat, not how much damage.** **What matters most is whether the liver has scarring (fibrosis). Ask your doctor about a FIB-4 score from blood tests, and a FibroScan if needed.** **Losing 5 to 10 percent of your body weight, daily exercise, and cutting sugar, sweet drinks and alcohol can reduce liver fat and even reverse early damage.** **No liver detox drink, juice, tonic or supplement cures fatty liver, and some herbal products can harm the liver.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Do Grade 1, 2 and 3 Mean?"
+      },
+      {
+        "type": "paragraph",
+        "text": "On ultrasound, fat makes the liver look brighter than normal. The radiologist grades it by how bright it is and how clearly the blood vessels and the diaphragm can be seen."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Grade",
+          "What the scan shows",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Grade 1 (mild)",
+            "Liver slightly brighter. Vessels and diaphragm are seen clearly",
+            "Some extra fat. A warning sign, and the easiest stage to reverse"
+          ],
+          [
+            "Grade 2 (moderate)",
+            "Liver brighter. Walls of the vessels look blurred",
+            "More fat. Needs lifestyle change and a check for scarring"
+          ],
+          [
+            "Grade 3 (severe)",
+            "Liver very bright. The back of the liver and the diaphragm are hard to see",
+            "A lot of fat. Needs a doctor’s review and a check for scarring"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "**The grade does not show scarring.** A person with grade 1 can have scarring, and a person with grade 3 may have none. Ultrasound is also not very good at picking up small amounts of fat, so a normal scan does not fully rule it out."
+      },
+      {
+        "type": "heading",
+        "text": "Why It Happens"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Extra weight, especially belly fat.** Indians tend to store fat around the waist and in the liver even at a lower weight (see our guide on belly fat)",
+          "**Diabetes or prediabetes**, and insulin resistance",
+          "**High triglycerides or cholesterol**, and high BP",
+          "**Alcohol.** Even moderate drinking adds to liver fat and damage",
+          "**Diet high in sugar and refined flour:** sweets, cold drinks, packaged juices, biscuits, white bread, and large portions of rice",
+          "**Little physical activity** and long hours of sitting",
+          "**Other causes:** PCOS, low thyroid, sleep apnoea, some medicines (such as steroids), and very fast weight loss"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Doctors now often call the common type **MASLD** (metabolic dysfunction-associated steatotic liver disease). It is the same thing that used to be called NAFLD, or non-alcoholic fatty liver disease."
+      },
+      {
+        "type": "heading",
+        "text": "Is Fatty Liver Serious?"
+      },
+      {
+        "type": "paragraph",
+        "text": "For most people with only fat in the liver, the main risk is not the liver itself but the **heart**. Fatty liver often comes with diabetes, high cholesterol and high BP, and heart disease is the most common serious problem in these people. In some people, the fat causes inflammation, which over years can lead to scarring, **cirrhosis** and rarely liver cancer. Diabetes, obesity, age over 50 and alcohol raise this risk."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fatty liver usually causes **no symptoms**. Some people feel tired or have a dull heaviness on the right side under the ribs. Symptoms usually appear only when the damage is advanced."
+      },
+      {
+        "type": "heading",
+        "text": "Tests to Ask Your Doctor About"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Why it is done"
+        ],
+        "rows": [
+          [
+            "Liver function test (SGPT, SGOT)",
+            "Shows liver irritation. A normal result does not rule out fatty liver or scarring"
+          ],
+          [
+            "Fasting sugar and HbA1c",
+            "Checks for diabetes or prediabetes, the most important link"
+          ],
+          [
+            "Lipid profile",
+            "Checks cholesterol and triglycerides"
+          ],
+          [
+            "Platelet count (in a CBC)",
+            "Needed for the FIB-4 score. A low count can be a sign of scarring"
+          ],
+          [
+            "FIB-4 score",
+            "A simple calculation from age, SGOT, SGPT and platelets. A low score means scarring is unlikely"
+          ],
+          [
+            "FibroScan (liver stiffness scan)",
+            "If FIB-4 is not low, this painless scan measures liver stiffness (scarring) and fat"
+          ],
+          [
+            "Hepatitis B and C, thyroid",
+            "Sometimes done to rule out other causes"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Reverse Fatty Liver"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step",
+          "Target",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "Lose weight slowly",
+            "5 percent of body weight reduces liver fat. 7 to 10 percent can reduce inflammation and early scarring",
+            "The single most effective treatment. For an 80 kg person, 5 percent is 4 kg"
+          ],
+          [
+            "Exercise",
+            "At least 150 minutes a week of brisk walking or similar, plus strength exercise 2 days a week",
+            "Lowers liver fat even if your weight does not change much"
+          ],
+          [
+            "Cut sugar and sweet drinks",
+            "No cold drinks or packaged juices. Fewer sweets and less sugar in tea",
+            "Sugar, especially in drinks, is turned into fat in the liver"
+          ],
+          [
+            "Avoid alcohol",
+            "Best to stop completely, especially with grade 2 or 3 or any scarring",
+            "Alcohol and fatty liver together damage the liver faster"
+          ],
+          [
+            "Control sugar, BP and cholesterol",
+            "Take prescribed medicines regularly",
+            "Protects the liver and the heart"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "An Indian plate for a fatty liver",
+        "text": "**Half the plate vegetables or salad, a quarter dal, chana, rajma, paneer, eggs, fish or chicken, and a quarter roti, brown rice or millets.** Eat whole fruit instead of juice, a small handful of nuts, and curd or buttermilk. Cook with less oil and cut down on fried snacks like samosa, pakora and namkeen. Biscuits, white bread and maida snacks are best kept occasional."
+      },
+      {
+        "type": "heading",
+        "text": "Medicines and Supplements"
+      },
+      {
+        "type": "paragraph",
+        "text": "There is no single tablet that removes liver fat on its own. For people with inflammation or scarring, a liver specialist may prescribe certain medicines, and some diabetes and weight-loss medicines also reduce liver fat. These are a doctor’s decision. **Do not start vitamin E, \"liver tonics\" or herbal supplements on your own.** Some herbal products, including giloy and ashwagandha, have been linked to liver injury in some people (see our guides on giloy and ashwagandha)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Coffee, without much sugar, has been linked to less liver scarring in studies. It may help, but it is not a treatment."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Only people who drink get fatty liver.\"",
+            "Most fatty liver in India is not due to alcohol. It is linked to weight, belly fat, diabetes and diet"
+          ],
+          [
+            "\"Thin people cannot have fatty liver.\"",
+            "Many Indians with normal weight have fatty liver, especially with belly fat or diabetes"
+          ],
+          [
+            "\"Grade 1 is nothing, ignore it.\"",
+            "Grade 1 is an early warning. It is the best time to act because it reverses most easily"
+          ],
+          [
+            "\"Grade 3 means cirrhosis.\"",
+            "Grade shows fat, not scarring. Scarring needs FIB-4 or a FibroScan to judge"
+          ],
+          [
+            "\"Liver detox juices and cleanses remove fat.\"",
+            "The liver does not need a detox drink. Weight loss, exercise and less sugar are what work"
+          ],
+          [
+            "\"Normal SGPT means my liver is fine.\"",
+            "Fatty liver and even scarring can be present with a normal SGPT"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Grade 1 fatty liver, normal sugar and liver tests, and a low FIB-4 score",
+            "Lifestyle changes and a check-up once a year"
+          ],
+          [
+            "🟡 Consultation",
+            "Grade 2 or 3, raised SGPT or SGOT, diabetes, a FIB-4 that is not low, or you are not sure what your report means",
+            "Book a consultation. You may need a FibroScan or a liver specialist"
+          ],
+          [
+            "🔴 Urgent",
+            "Yellow eyes or skin, vomiting blood, black stools, a swelling belly or legs, or confusion and excessive sleepiness",
+            "Go to hospital now. Call 112 or 108"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a doctor can go through your ultrasound and blood reports, calculate your FIB-4 score, and tell you whether you need more tests. (See our guides on liver function test, HbA1c, lipid profile and diabetes diet.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (Indian National Association for the Study of the Liver, American Association for the Study of Liver Diseases, European liver society EASL, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Fatty liver in your report? Get it explained by a doctor online."
+      }
+    ]
   }
 ];

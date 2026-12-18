@@ -594,4 +594,8 @@ export const INTERNAL_LINKS = {
   'chest fat': 'how-to-reduce-breast-fat-women-men-chest-fat-gynecomastia-exercise-diet-myths-guide',
   'gynecomastia': 'how-to-reduce-breast-fat-women-men-chest-fat-gynecomastia-exercise-diet-myths-guide',
   'man boobs': 'how-to-reduce-breast-fat-women-men-chest-fat-gynecomastia-exercise-diet-myths-guide',
+  'fatty liver': 'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide',
+  'masld': 'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide',
+  'nafld': 'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide',
+  'fibroscan': 'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide',
 };
