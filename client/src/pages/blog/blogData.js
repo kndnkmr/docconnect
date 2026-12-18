@@ -1554,37 +1554,6 @@ export const articles = [
     ],
   },
   {
-    slug: 'fatty-liver-silent-rising-problem-guide',
-    title: 'Fatty Liver: The Silent Problem Quietly Affecting Millions of Indians',
-    description: 'Fatty liver often has no symptoms, is rising fast in India, and even affects slim people. The good news: caught early, it is often reversible. Here\'s what to know.',
-    specialization: 'Gastroenterologist',
-    publishedDate: '2026-07-29',
-    readTime: '7 min',
-    image: '🫄',
-    content: [
-      { type: 'intro', text: 'You go for a routine health check or an ultrasound for something unrelated, and the report casually mentions "fatty liver." No symptoms, no pain — so it is tempting to shrug and forget it. Please do not. Fatty liver is quietly becoming one of the most common health conditions in India, it often gives no warning at all, and here is the genuinely hopeful part: caught early, it is frequently reversible. Let us walk through it properly.' },
-      { type: 'heading', text: 'What Fatty Liver Actually Is' },
-      { type: 'paragraph', text: 'Your liver is a hard-working organ that handles digestion, filtering, and energy storage. "Fatty liver" simply means fat has begun to build up inside its cells — more than there should be. A little is harmless, but as it accumulates it can inflame and, over years, gradually scar the liver. The most common type today is not caused by alcohol at all, which surprises a lot of people.' },
-      { type: 'heading', text: 'Why It\'s Rising So Fast — Even in Slim People' },
-      { type: 'paragraph', text: 'Our modern lives are almost designed to create it: more sugar and refined carbs, more fried and ultra-processed food, more sitting, and less movement. And here is the part that catches people off guard — you do not have to be visibly overweight to have it. Thanks to the way many Indians store fat around the organs, even slim-looking people can carry a fatty liver. So "but I am not fat" is not a reason to dismiss it.' },
-      { type: 'callout', variant: 'warning', title: 'The tricky part: it is usually silent', text: 'Early fatty liver typically causes **no symptoms at all** — some notice vague tiredness or mild discomfort on the upper-right tummy, but most feel completely fine. That is why it is usually found by accident on a scan, and why it is so easily ignored.' },
-      { type: 'heading', text: 'Why It Is Worth Taking Seriously' },
-      { type: 'paragraph', text: 'Left to build over years, fatty liver can progress to inflammation and scarring. It also travels in company — closely linked with **diabetes, high cholesterol, high BP, and heart disease**. It is often an early flag that your overall metabolic health needs attention. Not cause for panic — a reason to act while it is still easily reversible.' },
-      { type: 'callout', variant: 'success', title: 'The good news: often reversible', text: 'Unlike many conditions, early fatty liver frequently improves — sometimes clears entirely — with everyday changes. There is **no pill** that melts liver fat; the liver responds to how you live.' },
-      { type: 'list', items: [
-        'Cut back sharply on **sugar, sweetened drinks, and refined carbs** (the biggest drivers)',
-        'Reduce fried and ultra-processed foods',
-        'Move most days — even brisk walking helps',
-        'Aim for gradual, sustained weight loss if you carry extra',
-        'Keep alcohol minimal or avoid it',
-        'Get diabetes, cholesterol, and BP checked and managed'
-      ]},
-      { type: 'paragraph', text: 'Slow and steady wins — crash diets are not the answer, **consistency is**.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'If a report has mentioned fatty liver, or you have diabetes, obesity, or high cholesterol, it is worth a proper conversation rather than a shrug. A doctor can check how your liver is doing with simple tests, look at the whole metabolic picture, and build a realistic plan with you. This is one of those conditions where acting early genuinely changes the outcome — and an online consultation is an easy, judgement-free way to understand your report and take the first step.' },
-    ],
-  },
-  {
     slug: 'hair-fall-causes-what-really-works-guide',
     title: 'Hair Fall: Why It Happens and What Actually Works (No Magic Oils)',
     description: 'Finding hair on your pillow, comb, and shower drain? Hair fall is common and usually treatable. Learn the real causes, what genuinely helps, and when to see a doctor.',
@@ -6141,49 +6110,6 @@ export const articles = [
     ],
   },
   {
-    slug: 'vaginal-discharge-yeast-infection-when-to-worry-guide',
-    title: 'Vaginal Discharge and Yeast Infections: What Is Normal and What Is Not',
-    description: 'Unsure what vaginal discharge is normal, or dealing with itching and thick white discharge? A calm, judgement-free guide to normal discharge, common infections, and when to see a doctor.',
-    specialization: 'Gynaecologist',
-    publishedDate: '2026-08-06',
-    readTime: '7 min',
-    image: '🌸',
-    content: [
-      { type: 'intro', text: 'Vaginal discharge is something many women worry about but rarely feel able to ask about — is this normal? is something wrong? The reassuring truth is that some discharge is completely normal and healthy, and the most common infections that change it are easily treated. This is a calm, judgement-free, plain-language guide to what normal discharge looks like, the common infections that alter it, and when to see a doctor.' },
-      { type: 'heading', text: 'Normal Discharge Is Healthy' },
-      { type: 'paragraph', text: 'The vagina is self-cleaning, and producing some discharge is part of how it stays healthy — it clears away old cells and helps keep the natural balance. Normal discharge is usually **clear or milky white**, without a strong smell, and it changes through the menstrual cycle (for example, becoming more stretchy and clear around ovulation, and varying with pregnancy or contraception). So discharge in itself is not a problem — it is *changes* in it, or added symptoms, that matter.' },
-      { type: 'callout', variant: 'info', text: 'Because normal discharge varies through the cycle, getting to know your own usual pattern helps you notice when something genuinely changes.' },
-      { type: 'heading', text: 'Signs a Change May Mean an Infection' },
-      { type: 'table', headers: ['What you notice', 'Might suggest'], rows: [
-        ['Thick, white, "cottage-cheese" discharge with itching', 'A yeast (thrush) infection — very common'],
-        ['Thin, greyish discharge with a fishy odour', 'Bacterial vaginosis (a balance upset)'],
-        ['Frothy, yellow-green discharge, sometimes with irritation', 'A different infection — see a doctor'],
-        ['Discharge with pelvic pain, fever, or after a new partner', 'Needs medical assessment'],
-      ]},
-      { type: 'callout', variant: 'info', text: 'This is a general guide, not a way to self-diagnose — different infections need different treatments, which is exactly why a doctor confirms the cause rather than everyone reaching for the same remedy.' },
-      { type: 'heading', text: 'A Word on Yeast Infections (Thrush)' },
-      { type: 'paragraph', text: 'Yeast infections are extremely common and usually cause **itching, irritation, and a thick white discharge**. They are not a sign of poor hygiene, and they are easily treated once confirmed. They can be triggered by things like antibiotics, pregnancy, diabetes, or hormonal changes. If it is your first episode, or you are unsure, it is best to have it confirmed by a doctor rather than assume.' },
-      { type: 'heading', text: 'Gentle, Helpful Habits' },
-      { type: 'list', items: [
-        '**Do not** use douches, harsh soaps, or scented washes inside — they upset the natural balance and often make things worse',
-        'Clean the outside gently with **water or a mild, unscented wash**',
-        'Wear **breathable cotton** underwear; avoid staying in damp/sweaty clothing',
-        'Wipe **front to back**',
-        'If you have diabetes, keeping sugar controlled helps reduce yeast infections',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'See a doctor if you have', items: [
-        'Discharge with a **strong or fishy smell**, unusual colour (green/grey/yellow), or blood (not a period)',
-        '**Itching, burning, soreness**, or pain passing urine or during intimacy',
-        'Discharge with **pelvic/tummy pain or fever**',
-        'Symptoms that **keep coming back**, or a first-ever episode you are unsure about',
-        'Any discharge change during **pregnancy**',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'Normal discharge needs nothing but knowing your own pattern. But see a **gynaecologist** if there is a change in colour, smell, or amount, itching or soreness, pelvic pain or fever, or recurring symptoms — a doctor can identify the cause and give the right treatment, which differs by infection. This is a common, entirely routine thing for doctors, so there is no need for embarrassment — and it is exactly the kind of private topic a **online consultation** makes much easier to raise.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on standard gynaecology information and trusted public health sources. It does not replace an examination by a doctor, who can assess your specific situation.' },
-    ],
-  },
-  {
     slug: 'mouth-ulcers-canker-sores-relief-guide',
     title: 'Mouth Ulcers: Why They Hurt So Much and How to Get Relief',
     description: 'A small but painful sore inside the mouth that makes eating and talking uncomfortable? Mouth ulcers are common and usually harmless. Learn what causes them, what helps, and when to see a doctor.',
@@ -6939,53 +6865,6 @@ export const articles = [
       { type: 'heading', text: 'When to See a Doctor' },
       { type: 'paragraph', text: 'See a **pediatrician** if you are concerned about your child\'s weight or growth, if the weight gain has been rapid, or if your child has symptoms like excessive thirst/tiredness (worth checking sugar) or is struggling emotionally about it. A doctor can check the child\'s growth pattern, rule out any underlying cause, and give family-friendly, age-appropriate guidance — genuinely more helpful than internet diets. This kind of guidance and follow-up suits an **online consultation** well. Helping a child build healthy habits, with love and without shame, is one of the best gifts you can give their future.' },
       { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on standard pediatric/nutrition information and trusted public health sources. It does not replace personalised advice from a pediatrician, who can assess your child\'s growth and health.' },
-    ],
-  },
-  {
-    slug: 'dog-animal-bite-rabies-prevention-first-aid-guide',
-    title: 'Dog or Animal Bite: The First Aid That Prevents Rabies',
-    description: 'Bitten or scratched by a dog, cat, or monkey? Rabies is almost always fatal once it starts — but nearly 100% preventable if you act fast. The life-saving first aid and why vaccination cannot wait.',
-    specialization: 'General Physician',
-    publishedDate: '2026-08-06',
-    readTime: '7 min',
-    image: '🐕',
-    content: [
-      { type: 'intro', text: 'A dog bite or scratch — or a bite from a cat, monkey, or other animal — is common in India, and it carries a risk most people underestimate: rabies. Here is the stark, important truth: rabies is almost always **fatal once symptoms begin**, yet it is almost **completely preventable** if you act quickly and correctly. Knowing exactly what to do in the minutes and hours after a bite can save a life. Please read this and share it.' },
-      { type: 'callout', variant: 'warning', title: 'Act fast — do not "wait and watch"', text: 'Every dog/animal bite or scratch that breaks the skin (or a lick on broken skin) should be treated as a possible rabies exposure. Wash the wound immediately (below) and get to a doctor/hospital for **anti-rabies vaccination without delay**. Do not wait to see if the animal is "okay" or if symptoms appear — by the time rabies symptoms start, it is too late to treat.' },
-      { type: 'heading', text: 'Step 1: Wash the Wound Immediately (the Most Important Step)' },
-      { type: 'paragraph', text: 'This first step is genuinely life-saving and can be done right where you are:' },
-      { type: 'steps', items: [
-        'Wash the wound **thoroughly with soap and running water for 10–15 minutes**, right away — this physically removes and reduces the virus and is the single most effective first-aid step (WHO). If no soap, flush with plenty of water.',
-        'After washing, apply an **antiseptic** (like povidone-iodine or alcohol) if available.',
-        'Do **not** cover it tightly, stitch it, or apply irritants (see below).',
-        'Go to a doctor or hospital **immediately** for assessment and the anti-rabies vaccine.',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Do NOT do these', items: [
-        'Do **not** apply chilli, turmeric, lime, oil, herbs, or other home/folk remedies to the wound',
-        'Do **not** rub, cauterise, or make cuts on the wound',
-        'Do **not** immediately stitch or tightly bandage the wound (a doctor decides)',
-        'Do **not** skip the vaccine because the animal "looked healthy" or was a pet',
-      ]},
-      { type: 'heading', text: 'Step 2: Get Vaccinated — This Is What Prevents Rabies' },
-      { type: 'paragraph', text: 'After washing, the essential treatment is **post-exposure vaccination** — a course of anti-rabies vaccine, and for deeper or higher-risk wounds, also rabies immunoglobulin (an extra protective injection) given at the wound. Started promptly, this is highly effective at preventing rabies. This is why a bite is a "go to the doctor today," not "keep an eye on it" situation. A doctor will assess the wound, decide exactly what you need, and also consider tetanus protection.' },
-      { type: 'heading', text: 'Which Animals Carry the Risk' },
-      { type: 'list', items: [
-        '**Dogs** are the biggest source of human rabies in India, but the virus also comes from **cats, monkeys, and other mammals**',
-        'Even a **pet** dog/cat can transmit it if not properly vaccinated',
-        'A **scratch** that breaks the skin, or a **lick on broken skin or the eyes/mouth**, can also transmit it — not just a deep bite',
-        'A **bat** bite/scratch is high-risk even if it seems minor',
-      ]},
-      { type: 'callout', variant: 'info', text: 'If the biting animal can be safely observed, that may inform care — but never delay washing and getting to a doctor while waiting to see what the animal does.' },
-      { type: 'heading', text: 'Reducing the Risk' },
-      { type: 'list', items: [
-        'Vaccinate **pet dogs and cats** against rabies and keep it up to date',
-        'Teach **children** not to approach or tease stray or unknown animals',
-        'Do not disturb animals while they are **eating, sleeping, or with their young**',
-        'Report and stay away from any animal behaving strangely or aggressively',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'See a doctor **the same day** for any animal bite or scratch that breaks the skin — after washing the wound thoroughly first. This is urgent because anti-rabies vaccination must be started promptly to be effective. Go sooner still for deep wounds, bites to the face/hands/head, heavy bleeding, or a bite from a wild animal or bat. Rabies is one of the few diseases that is essentially 100% fatal but also almost 100% preventable — and the deciding factor is simply acting quickly. When it comes to a bite, always err on the side of getting the vaccine.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (WHO, India\'s National Rabies Control Programme, CDC). It does not replace urgent medical care, which every animal bite needs.' },
     ],
   },
   {
@@ -8875,55 +8754,6 @@ export const articles = [
       ]},
       { type: 'paragraph', text: 'A **gynecologist** can offer pre-pregnancy advice, guide healthy timing, and — if needed — look into any difficulties for both partners. Do not wait in silence if you are worried; early guidance often makes things easier, and difficulty conceiving is common and frequently very treatable. An **online consultation** is a comfortable, private way to ask questions, get pre-pregnancy advice, and find out whether and when further checks are worthwhile. (See our guides on PCOS, early pregnancy signs, and pregnancy nutrition.)' },
       { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health and reproductive-health guidance (WHO, NHS). It does not replace personalised advice from a gynecologist for your situation.' },
-    ],
-  },
-  {
-    slug: 'er-vs-clinic-vs-doctor-where-to-go-guide',
-    title: 'Emergency, Clinic, or Home Care? Knowing Where to Go',
-    description: 'Not sure whether a symptom is an emergency or something that can wait for a normal appointment? A clear guide to deciding where to go — and saving time, money, and worry.',
-    specialization: 'General Physician',
-    publishedDate: '2026-08-06',
-    readTime: '6 min',
-    image: '🏥',
-    content: [
-      { type: 'intro', text: 'When someone falls ill or gets hurt, one of the first — and most stressful — questions is: "Is this an emergency, or can it wait?" Rush to a hospital for something minor and you waste hours and money; wait too long on something serious and you risk real harm. Knowing roughly where to go for what takes a lot of that panic away. This is a clear, plain-language guide to matching the problem to the right level of care. When in genuine doubt about something serious, always err toward getting help.' },
-      { type: 'heading', text: 'Go to Emergency (Call for Help Now)' },
-      { type: 'callout', variant: 'warning', title: 'Emergency / call an ambulance for', items: [
-        '**Chest pain or pressure**, especially with breathlessness or sweating',
-        'Signs of **stroke** (face drooping, arm weakness, slurred speech)',
-        'Severe **difficulty breathing** or choking',
-        '**Severe bleeding**, a major injury, or a serious burn',
-        '**Unconsciousness, a seizure**, or sudden severe confusion',
-        'Severe **allergic reaction** (swelling, trouble breathing)',
-        'Any symptom that feels **life-threatening**, or a very sick baby/child',
-      ]},
-      { type: 'paragraph', text: 'For these, do not wait for an appointment and do not drive yourself if you are the patient — get emergency help immediately.' },
-      { type: 'heading', text: 'See a Doctor Soon (Same/Next Day)' },
-      { type: 'list', items: [
-        'A **high fever** that is not settling, or one in a young child',
-        '**Persistent vomiting or diarrhoea**, or signs of dehydration',
-        'A **worsening infection**, spreading redness, or a wound that looks infected',
-        '**Moderate pain** that is not controlled, or symptoms that concern you',
-        'Anything **getting steadily worse** rather than better',
-      ]},
-      { type: 'heading', text: 'Can Usually Wait for a Routine Visit' },
-      { type: 'list', items: [
-        'A mild **cold, cough, or sore throat** in an otherwise well adult',
-        'Long-standing, stable **niggles** you want reviewed',
-        'A **repeat prescription** or medication review',
-        'Routine **check-ups, results, and preventive care**',
-        'General **health questions and advice**',
-      ]},
-      { type: 'callout', variant: 'tip', title: 'Online consultation fits the middle ground perfectly', text: 'A huge number of health concerns are not emergencies but you would still like advice today — "is this rash serious?", "should this fever worry me?", "do I need to be seen?". An **online consultation** is ideal here: quick access to a doctor who can advise, treat, or tell you if you need to go in person — saving an unnecessary trip, or catching something that needs face-to-face care.' },
-      { type: 'heading', text: 'A Simple Rule of Thumb' },
-      { type: 'table', headers: ['If it is...', 'Where to go'], rows: [
-        ['Life-threatening / severe / sudden', 'Emergency — now'],
-        ['Worrying, worsening, or a sick child — but not life-threatening', 'Doctor same/next day (online consult can triage)'],
-        ['Mild, stable, or routine', 'Routine appointment or online consult'],
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'For **emergency** signs, seek help immediately — that is never the moment to wait. For everything else, a **general physician** — in person or by **online consultation** — can assess your symptoms and tell you how urgently you need care, which itself removes a lot of worry. And the golden rule stands: if something feels seriously wrong, trust that instinct and get help rather than talking yourself out of it. Knowing where to go means faster care when it matters and less panic when it does not. (See our guide on symptoms you should never ignore.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health guidance. It does not replace medical judgement — when in doubt about something serious, always seek help, and treat life-threatening symptoms as an emergency.' },
     ],
   },
   {
@@ -18004,6 +17834,19 @@ export const articles = [
         ]
       },
       {
+  "type": "heading",
+  "text": "Period-Inducing Tablets: A Warning"
+},
+{
+  "type": "list",
+  "items": [
+    "**Do not take \"periods ki goli\"** or hormone tablets to force a period before pregnancy is excluded. They can harm a pregnancy and are not a cure for the cause",
+    "**Never buy abortion pills from a chemist or online without a doctor.** Taking them with the wrong dates or an ectopic pregnancy can cause severe bleeding and be life-threatening",
+    "**Medical termination of pregnancy is legal in India** through registered doctors and centres, within the legal limits. Ask a gynaecologist in private",
+    "**Emergency contraceptive pills** can delay the next period by a few days. A period more than a week late after taking one needs a pregnancy test"
+  ]
+},
+{
         "type": "heading",
         "text": "Myth vs Fact"
       },
@@ -33707,230 +33550,6 @@ export const articles = [
         "variant": "tip",
         "title": "Talk to a gynaecologist from home",
         "text": "Discharge that looks or smells different? Consult a gynaecologist online from home, in private."
-      }
-    ],
-  },
-  {
-    "slug": "late-or-missed-period-negative-pregnancy-test-causes-what-to-do-guide",
-    "title": "Late or Missed Period but a Negative Pregnancy Test: Causes and What to Do",
-    "description": "Period late but pregnancy test negative? Common causes, when to retest, why period-inducing tablets are unsafe, and when to see a doctor.",
-    "specialization": "Gynaecologist",
-    "publishedDate": "2026-12-09",
-    "readTime": "8 min",
-    "image": "📅",
-    "content": [
-      {
-        "type": "intro",
-        "text": "A late period causes worry, whether you are hoping for a pregnancy or hoping you are not pregnant. A **negative test does not always settle it**, and a **late period is not always pregnancy**. This guide explains **what counts as late**, **why a test can be negative**, **the common causes of a late period**, **why period-inducing tablets are unsafe**, and **when to see a gynaecologist**."
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "⚡ Quick answer",
-        "text": "Most cycles last **21 to 35 days**, and a few days of variation is normal. A period is usually called **late once it is more than a week past the expected date**. A home test can be **negative if taken too early or with dilute urine**, so **retest with first-morning urine after 3 to 7 days**. If the test stays negative, common causes are **stress, weight change, hard exercise, PCOS, thyroid problems, breastfeeding, perimenopause, and some medicines**. **Do not take tablets to bring on a period** before pregnancy is ruled out, and never buy abortion pills without a doctor. **Missing 3 periods in a row** needs a check-up. **Severe one-sided belly pain, bleeding, shoulder-tip pain or fainting with a missed period** needs medical help now, because it may be an ectopic pregnancy."
-      },
-      {
-        "type": "heading",
-        "text": "Why a Pregnancy Test Can Be Negative"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Reason",
-          "What it means",
-          "What to do"
-        ],
-        "rows": [
-          [
-            "Tested too early",
-            "The pregnancy hormone (hCG) may not yet be high enough",
-            "Retest after 3 to 7 days, or a week after the missed date"
-          ],
-          [
-            "Dilute urine",
-            "Too much water makes the hormone weak in the sample",
-            "Use first-morning urine"
-          ],
-          [
-            "Ovulation came late",
-            "Pregnancy may be less advanced than you think",
-            "Retest later. Cycles can shift"
-          ],
-          [
-            "Faulty or expired kit",
-            "Test did not work",
-            "Check the date and follow the steps, or repeat with another brand"
-          ],
-          [
-            "Not pregnant",
-            "The delay has another cause",
-            "See the list of causes below"
-          ],
-          [
-            "Blood test (beta hCG)",
-            "Detects pregnancy earlier and more accurately",
-            "Ask your doctor if the doubt remains"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Common Causes of a Late Period"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Cause",
-          "Clues",
-          "Next step"
-        ],
-        "rows": [
-          [
-            "Stress, travel, poor sleep",
-            "A recent big change or worry",
-            "Often settles once routine returns"
-          ],
-          [
-            "Weight loss or gain, crash diets, hard exercise",
-            "Large change in weight or training",
-            "Gradual changes in diet and training"
-          ],
-          [
-            "PCOS",
-            "Irregular cycles for months, acne, extra hair, weight gain",
-            "See a gynaecologist for tests and plan"
-          ],
-          [
-            "Thyroid problems",
-            "Tiredness, weight change, hair fall, feeling cold or hot",
-            "Thyroid blood test"
-          ],
-          [
-            "Breastfeeding",
-            "Baby under 6 to 12 months",
-            "Periods can stay away. Pregnancy is still possible"
-          ],
-          [
-            "Nearing menopause",
-            "Age 40 or more, hot flushes, cycles changing",
-            "Discuss with your doctor"
-          ],
-          [
-            "Medicines",
-            "Emergency pills, hormonal pills, some mental health medicines",
-            "Tell your doctor"
-          ],
-          [
-            "High prolactin or other hormones",
-            "Milk-like discharge from breasts, headaches",
-            "Blood test and doctor review"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "What to Do Now"
-      },
-      {
-        "type": "steps",
-        "items": [
-          "**Count the days** from the first day of your last period and note your usual cycle length",
-          "**Take a test** with first-morning urine if you are 5 or more days late, or earlier if you are sure",
-          "**If negative and still no period,** retest after 3 to 7 days",
-          "**Look after yourself:** sleep, regular meals, gentle exercise, and manage stress",
-          "**See a doctor** if you are more than 2 weeks late with repeated negative tests, or in the situations listed below"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Period-Inducing Tablets: A Warning"
-      },
-      {
-        "type": "list",
-        "items": [
-          "**Do not take \"periods ki goli\"** or hormone tablets to force a period before pregnancy is excluded. They can harm a pregnancy and are not a cure for the cause",
-          "**Never buy abortion pills from a chemist or online without a doctor.** Taking them with the wrong dates or an ectopic pregnancy can cause severe bleeding and be life-threatening",
-          "**Medical termination of pregnancy is legal in India** through registered doctors and centres, within the legal limits. Ask a gynaecologist in private",
-          "**Emergency contraceptive pills** can delay the next period by a few days. A period more than a week late after taking one needs a pregnancy test"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Myth vs Fact"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Myth",
-          "Fact"
-        ],
-        "rows": [
-          [
-            "\"If the test is negative, I cannot be pregnant.\"",
-            "An early test can be wrong. Retest after a few days"
-          ],
-          [
-            "\"A late period always means pregnancy.\"",
-            "Stress, PCOS, thyroid and many other things can delay it"
-          ],
-          [
-            "\"Papaya, ajwain or jaggery will bring on the period.\"",
-            "There is no proof. They can delay the right care, and some are unsafe in pregnancy"
-          ],
-          [
-            "\"Breastfeeding means I cannot get pregnant.\"",
-            "It lowers the chance but does not guarantee protection"
-          ],
-          [
-            "\"An irregular cycle is normal for a lifetime.\"",
-            "Occasional changes are normal. Months of irregular cycles need a check"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "When to See a Doctor"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "",
-          "Your situation",
-          "What to do"
-        ],
-        "rows": [
-          [
-            "🟢 Mostly fine",
-            "One late period after stress or travel, a negative test, no other symptoms",
-            "Retest after a few days, rest, and watch the next cycle"
-          ],
-          [
-            "🟡 Book a consultation",
-            "More than 2 weeks late with negative tests, 3 missed periods, cycles shorter than 21 or longer than 35 days, acne and excess hair, milk-like discharge, weight changes, or trying for a baby",
-            "See a gynaecologist for tests"
-          ],
-          [
-            "🔴 Urgent",
-            "Pain on one side of the belly, bleeding with a positive test or missed period, shoulder-tip pain, fainting, or very heavy bleeding",
-            "Get medical help now"
-          ]
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "A short **online consultation** with a gynaecologist can look at your cycle history, advise whether a blood test or ultrasound is needed, and answer your questions in private. (See our guides on irregular periods, PCOS, pregnancy tests, implantation bleeding, and the ovulation calculator tool.)"
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "A note on sources",
-        "text": "General education based on trusted public health guidance (ACOG guidance on menstrual cycles and amenorrhoea, NHS guidance on late periods and pregnancy tests, Indian Medical Termination of Pregnancy Act). It does not replace an assessment by a doctor."
-      },
-      {
-        "type": "callout",
-        "variant": "tip",
-        "title": "Talk to a gynaecologist from home",
-        "text": "Late period and not sure why? Consult a gynaecologist online from home, in private."
       }
     ],
   },

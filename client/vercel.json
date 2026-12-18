@@ -1,6 +1,81 @@
 {
   "redirects": [
     {
+      "source": "/blog/late-or-missed-period-negative-pregnancy-test-causes-what-to-do-guide",
+      "destination": "/blog/period-late-not-pregnant-reasons-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/late-or-missed-period-negative-pregnancy-test-causes-what-to-do-guide/hindi",
+      "destination": "/blog/period-late-not-pregnant-reasons-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/late-or-missed-period-negative-pregnancy-test-causes-what-to-do-guide/hi",
+      "destination": "/blog/period-late-not-pregnant-reasons-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-animal-bite-rabies-prevention-first-aid-guide",
+      "destination": "/blog/dog-bite-first-aid-rabies-vaccine-schedule-india-what-to-do-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-animal-bite-rabies-prevention-first-aid-guide/hindi",
+      "destination": "/blog/dog-bite-first-aid-rabies-vaccine-schedule-india-what-to-do-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dog-animal-bite-rabies-prevention-first-aid-guide/hi",
+      "destination": "/blog/dog-bite-first-aid-rabies-vaccine-schedule-india-what-to-do-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/er-vs-clinic-vs-doctor-where-to-go-guide",
+      "destination": "/blog/clinic-vs-hospital-emergency-when-to-go-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/er-vs-clinic-vs-doctor-where-to-go-guide/hindi",
+      "destination": "/blog/clinic-vs-hospital-emergency-when-to-go-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/er-vs-clinic-vs-doctor-where-to-go-guide/hi",
+      "destination": "/blog/clinic-vs-hospital-emergency-when-to-go-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vaginal-discharge-yeast-infection-when-to-worry-guide",
+      "destination": "/blog/white-discharge-leucorrhoea-normal-or-infection-when-to-see-doctor-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vaginal-discharge-yeast-infection-when-to-worry-guide/hindi",
+      "destination": "/blog/white-discharge-leucorrhoea-normal-or-infection-when-to-see-doctor-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vaginal-discharge-yeast-infection-when-to-worry-guide/hi",
+      "destination": "/blog/white-discharge-leucorrhoea-normal-or-infection-when-to-see-doctor-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fatty-liver-silent-rising-problem-guide",
+      "destination": "/blog/fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fatty-liver-silent-rising-problem-guide/hindi",
+      "destination": "/blog/fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide/hindi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/fatty-liver-silent-rising-problem-guide/hi",
+      "destination": "/blog/fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide/hindi",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug/hi",
       "destination": "/blog/:slug/hindi",
       "permanent": true
