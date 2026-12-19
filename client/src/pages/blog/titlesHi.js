@@ -557,5 +557,8 @@ export const titlesHi = {
   "nightfall-swapndosh-masturbation-myths-weakness-facts-when-to-see-doctor-guide": "Swapndosh (Nightfall) Aur Hastmaithun: Kya Inse Kamzori Aati Hai? Sach, Myth Aur Doctor Kab Dikhayein",
   "how-to-increase-height-what-really-works-can-you-grow-after-18-growth-plates-myths-guide": "Height Kaise Badhayein: Kya Sach Mein Kaam Karta Hai, Kya 18 Ke Baad Lambai Badh Sakti Hai",
   "itching-in-private-parts-groin-men-women-causes-jock-itch-yeast-scabies-what-to-do-guide": "Private Part Ya Jangh Mein Khujli (Purush Aur Mahilayein): Aam Karan Aur Kya Karein",
+  "fruits-at-night-evening-banana-guava-grapes-best-time-to-eat-fruit-myths-guide": "Raat Ko Fal Khana Chahiye Ya Nahi? Raat Ko Kela, Amrood, Angoor Aur Fal Khane Ka Sahi Samay",
+  "garam-thandi-taaseer-hot-cold-foods-mango-pimples-eggs-summer-papaya-myths-guide": "Garam Aur Thandi Taaseer: Kya Aam Se Daane Hote Hain? Garmi Mein Ande, Papita Aur Dusre Myth",
+  "rice-at-night-weight-gain-rice-vs-roti-diabetes-reheated-rice-myths-guide": "Kya Raat Ko Chawal Khane Se Mota Hote Hain? Chawal Ya Roti, Sugar Aur Bache Chawal",
   "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide": "Teenagers Mein Akelapan: Sanket, Karan, Social Media, Mata-Pita Kaise Madad Karein Aur Madad Kab Lein",
 };

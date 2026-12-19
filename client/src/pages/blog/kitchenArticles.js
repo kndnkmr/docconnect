@@ -29,4 +29,7 @@ export const KITCHEN_SLUGS = [
   'healthy-snacking-what-to-eat-between-meals-guide',
   'eating-out-restaurant-food-healthy-choices-guide',
   'caffeine-coffee-tea-how-much-is-safe-guide',
+  'fruits-at-night-evening-banana-guava-grapes-best-time-to-eat-fruit-myths-guide',
+  'garam-thandi-taaseer-hot-cold-foods-mango-pimples-eggs-summer-papaya-myths-guide',
+  'rice-at-night-weight-gain-rice-vs-roti-diabetes-reheated-rice-myths-guide',
 ];

@@ -52637,5 +52637,572 @@ export const articles = [
         "text": "Itching in the private parts that will not go away? Consult a dermatologist privately online."
       }
     ]
+  },
+  {
+    "slug": "fruits-at-night-evening-banana-guava-grapes-best-time-to-eat-fruit-myths-guide",
+    "title": "Is Eating Fruit at Night Bad? Banana, Guava, Grapes and the Best Time to Eat Fruit (Myths vs Facts)",
+    "description": "Should fruit be eaten only in the morning? Banana or guava at night, fruit after meals, water after watermelon, fruit with milk: what is myth and what is true.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-29",
+    "readTime": "7 min",
+    "image": "🍇",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Do not eat banana at night, you will catch a cold.\" \"Guava in the evening causes cough.\" \"Eat fruit only in the morning on an empty stomach.\" \"Never drink water after watermelon.\" Almost every Indian family has heard these. Fruit is one of the healthiest foods we can eat, and these rules often stop people, especially children and older people, from eating enough of it. This guide explains what the evidence says about the time of day, fruit after meals, fruit with milk, and the few situations where timing really does matter."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**For most people, there is no wrong time to eat fruit. Morning, afternoon, evening or night are all fine.** **Banana, guava, grapes or orange at night do not cause a cold or cough. Colds are caused by viruses.** **Fruit after a meal does not \"rot\" in the stomach. Stomach acid digests it like any other food.** **Timing matters only in a few cases: acidity or reflux at night (avoid citrus close to bedtime), diabetes (eat fruit as a portion, not juice), and kidney disease (some fruits are high in potassium). The real risk is cut fruit kept open or sold on the street.**"
+      },
+      {
+        "type": "heading",
+        "text": "Does the Time of Day Matter?"
+      },
+      {
+        "type": "paragraph",
+        "text": "No good study shows that fruit is healthier in the morning or harmful at night. What matters is **how much fruit you eat in a day** (about 2 portions of fruit, as part of 5 portions of fruit and vegetables), and **what it replaces**. A bowl of fruit in the evening is far better than biscuits, namkeen or sweets at the same time. (See our guide on fruit juice.)"
+      },
+      {
+        "type": "paragraph",
+        "text": "The only general tip about timing is the same for all food: **leave 2 to 3 hours between your last food and bedtime**, so the stomach is not full when you lie down."
+      },
+      {
+        "type": "heading",
+        "text": "Common Fruits: What Is True and What Is Not"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Fruit",
+          "What people say",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "Banana",
+            "\"Causes cold, cough and mucus if eaten at night.\"",
+            "No evidence. Colds come from viruses. Banana is easy to digest and fine at night. People with kidney disease may need to limit it (high potassium)"
+          ],
+          [
+            "Guava",
+            "\"Gives cold and cough in the evening.\"",
+            "No evidence. Guava is rich in vitamin C and fibre. A whole large guava with seeds can cause gas in some people at any time of day"
+          ],
+          [
+            "Grapes",
+            "\"Too much sugar at night.\"",
+            "Sugar is the same at any time. A small bowl is fine. People with diabetes should count the portion"
+          ],
+          [
+            "Orange, mosambi, lemon, pineapple",
+            "\"Cause acidity.\"",
+            "Partly true for people with reflux. Citrus can bring on heartburn, especially close to bedtime or on an empty stomach. Others can eat it any time"
+          ],
+          [
+            "Watermelon",
+            "\"Drinking water after it causes cholera or stomach upset.\"",
+            "Water after watermelon does not cause cholera. Cholera and stomach infections come from contaminated water or cut fruit kept open. Some people feel bloated after a lot of watermelon"
+          ],
+          [
+            "Mango",
+            "\"Too heating, eat only in the morning.\"",
+            "Time does not matter. Mango is high in natural sugar, so keep to one portion, especially with diabetes"
+          ],
+          [
+            "Apple, pear",
+            "\"Best on an empty stomach.\"",
+            "Fine at any time. In people with IBS, apple and pear can cause gas and bloating"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Fruit After Meals: Does It Rot in the Stomach?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A common idea is that fruit eaten after a meal stays on top of the food and \"ferments\" or \"rots\". This is **not how digestion works**. Stomach acid is strong, food is mixed together, and fruit sugar is digested along with everything else. Eating fruit as a dessert is a better choice than sweets. If you feel bloated after a large meal plus fruit, the cause is usually the total amount of food, not the fruit."
+      },
+      {
+        "type": "heading",
+        "text": "Fruit With Milk: Banana Shake, Fruit Custard"
+      },
+      {
+        "type": "paragraph",
+        "text": "In Ayurveda, fruit with milk is considered a poor combination (viruddh ahaar), and many families avoid it. Modern studies have **not found harm** from foods like banana with milk or fruit custard in healthy people. If you feel heavy or bloated after these, avoid them, which is a good reason in itself. People who have trouble digesting milk (lactose intolerance) may get gas or loose motions from any milk drink, with or without fruit."
+      },
+      {
+        "type": "heading",
+        "text": "When Timing and Choice Really Matter"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Acidity or reflux:** avoid citrus fruits, pineapple and tomato close to bedtime. Eat your last fruit at least 2 to 3 hours before lying down (see our guide on acidity)",
+          "**Diabetes:** eat whole fruit as one small portion at a time, ideally as a snack between meals or with nuts or curd. Avoid fruit juice and large bowls of mango, grapes or chikoo (see our guide on diabetes diet)",
+          "**Kidney disease:** banana, orange, mosambi, coconut water and dried fruits are high in potassium. Ask your doctor which fruits and how much (see our guide on chronic kidney disease)",
+          "**IBS or frequent bloating:** apple, pear, mango, watermelon and large amounts of fruit at once can cause gas. Smaller portions spread through the day help (see our guides on bloating and IBS)",
+          "**Babies under 1 year:** offer mashed or soft fruit, not juice. Do not give honey before 1 year"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "The real fruit risk: cut fruit kept open",
+        "text": "Cut fruit sold on the street, or cut fruit left out at home for hours, can carry germs that cause **loose motions, typhoid and hepatitis A**, especially in summer and the monsoon. Wash fruit under running water before cutting, cut it just before eating, and refrigerate leftovers in a covered box."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Fruit should be eaten only in the morning.\"",
+            "There is no wrong time. Evening fruit is a healthy snack"
+          ],
+          [
+            "\"Banana at night causes cold and cough.\"",
+            "Colds are caused by viruses, not by banana"
+          ],
+          [
+            "\"Fruit after meals rots in the stomach.\"",
+            "Stomach acid digests fruit along with the rest of the meal"
+          ],
+          [
+            "\"Water after watermelon causes cholera.\"",
+            "Cholera comes from contaminated water or food, not from drinking water after watermelon"
+          ],
+          [
+            "\"Fruit at night makes you fat.\"",
+            "Weight depends on total calories in the day, not the time. Fruit is a better night snack than sweets"
+          ],
+          [
+            "\"Fruit is bad for people with diabetes.\"",
+            "Whole fruit in small portions is fine for most. Juice is the problem"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You eat fruit at any time and feel well",
+            "Keep eating 2 portions a day, washed and freshly cut"
+          ],
+          [
+            "🟡 Consultation",
+            "Heartburn at night most days, bloating or gas after most meals, high sugar readings after fruit, or kidney disease and unsure which fruits are safe",
+            "Book a consultation. A doctor can find the cause and tell you which fruits suit you"
+          ],
+          [
+            "🔴 Urgent",
+            "Many loose motions with signs of dehydration (very little urine, dizziness), blood in stool, or high fever after eating outside food",
+            "See a doctor today. Give ORS while you wait"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a general physician can help if you have acidity, diabetes or kidney problems and are unsure which fruits and how much are right for you. (See our guides on fruit juice, diabetes diet, acidity and curd at night.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO healthy diet advice, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, NHS). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure which fruits suit your health? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "garam-thandi-taaseer-hot-cold-foods-mango-pimples-eggs-summer-papaya-myths-guide",
+    "title": "Garam and Thandi Taaseer: Do Foods Heat or Cool the Body? Mango, Eggs, Papaya and Other Myths",
+    "description": "Does mango cause pimples? Are eggs bad in summer? Is papaya unsafe in pregnancy? What \"garam\" and \"thandi\" foods really do, the myths, and the few real risks.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-30",
+    "readTime": "7 min",
+    "image": "🥭",
+    "content": [
+      {
+        "type": "intro",
+        "text": "In most Indian homes, foods are called \"garam\" (heating) or \"thandi\" (cooling). Mango, eggs, papaya, dry fruits and jaggery are called garam, so people avoid them in summer. Curd, cucumber and buttermilk are called thandi, so people avoid them in winter. This idea of taaseer comes from traditional medicine and is part of our food culture. But does any food really raise or lower body heat? This guide explains what science shows, which beliefs are myths, and the few real risks hidden behind them."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Your body keeps its temperature at about 37°C whatever you eat. No normal food makes the body \"hot\" or \"cold\" from inside.** **Mango does not cause pimples or boils by itself. Summer heat, sweat and blocked skin pores do. Mango sap near the mouth can cause a rash in some people.** **Eggs are safe in summer. The risk is eggs that are not stored cool or not cooked well.** **Ripe papaya in normal amounts is generally considered safe in pregnancy, but raw or half-ripe papaya should be avoided.** **In summer, the things that really keep you safe are water, shade and clean food, not avoiding \"garam\" foods.**"
+      },
+      {
+        "type": "heading",
+        "text": "Do Foods Really Heat or Cool the Body?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The body controls its temperature very closely, through sweating, blood flow to the skin and breathing. Food does have small effects: **spicy food** (chilli) makes you sweat and feel hot for a short while, **alcohol** makes the skin feel warm while the body actually loses heat, **hot tea** warms the mouth, and digesting a big meal slightly raises the body’s energy use for a few hours. None of these change your body temperature in a way that causes illness."
+      },
+      {
+        "type": "paragraph",
+        "text": "Many \"garam\" symptoms people notice in summer, such as boils, prickly heat, mouth ulcers, nosebleeds or tiredness, are caused by **heat, sweat, dehydration and germs**, not by a particular food. (See our guides on prickly heat and heat stroke.)"
+      },
+      {
+        "type": "heading",
+        "text": "Common Beliefs, One by One"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "What people say",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "Mango",
+            "\"Causes pimples, boils (phode-phunsi) and heat.\"",
+            "No strong evidence that mango causes boils. Summer boils come from sweat and germs on the skin. A diet high in sugar may worsen acne a little in some people, so keep to 1 to 2 mangoes a day. Mango sap on the lips and around the mouth can cause an itchy rash. Wash the fruit and cut it rather than biting from the skin"
+          ],
+          [
+            "Eggs",
+            "\"Too heating for summer.\"",
+            "Eggs are safe in every season. In summer, store them cool and cook them fully until the yolk is firm, because eggs kept warm can carry germs that cause food poisoning"
+          ],
+          [
+            "Papaya",
+            "\"Heating, causes miscarriage.\"",
+            "Ripe papaya in normal amounts is generally considered safe in pregnancy and helps with constipation. Raw or half-ripe papaya contains latex, which may cause contractions of the womb. Avoid raw papaya, papaya seeds and papaya supplements in pregnancy"
+          ],
+          [
+            "Dry fruits (badam, kaju, akhrot)",
+            "\"Too heating in summer.\"",
+            "A small handful a day is fine in any season. They are high in calories, so large amounts add weight"
+          ],
+          [
+            "Jaggery (gud)",
+            "\"Warms the body in winter, healthier than sugar.\"",
+            "Jaggery is mostly sugar. It does not warm the body. Use it in the same small amounts as sugar, and count it in diabetes"
+          ],
+          [
+            "Curd, buttermilk",
+            "\"Too cooling in winter, causes cold.\"",
+            "Curd and buttermilk are fine in winter. Colds come from viruses (see our guide on curd at night)"
+          ],
+          [
+            "Cold water, ice",
+            "\"Cold water causes sore throat and cold.\"",
+            "Cold water does not cause a cold. But ice or water from an unsafe source can carry typhoid and hepatitis A. The danger is unclean ice, not cold water"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Actually Keeps You Well in Summer"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Drink enough water** through the day. Pale yellow urine means you are drinking enough. Add ORS, nimbu paani with a pinch of salt, or buttermilk if you sweat a lot",
+          "**Eat fresh, home-cooked food.** Food left out for hours in summer spoils quickly",
+          "**Avoid ice and cut fruit from street stalls** unless you are sure the water is safe",
+          "**Wear loose cotton clothes and bathe daily** to prevent prickly heat and boils",
+          "**Stay out of the sun from 12 to 4 pm** when you can, especially children and older people",
+          "**Limit alcohol**, which dehydrates the body"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Pregnancy and food fears",
+        "text": "Pregnant women are often given long lists of \"garam\" foods to avoid, and some end up eating too little. **Eat a varied diet with dal, vegetables, fruit, milk products and eggs or meat if you eat them.** The foods that really need care in pregnancy are raw papaya, raw or undercooked eggs and meat, unpasteurised milk, and too much caffeine. Ask your gynaecologist if you are unsure (see our guide on pregnancy diet)."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Garam foods raise body temperature and cause fever.\"",
+            "Fever comes from infection or illness, not from mango, eggs or dry fruits"
+          ],
+          [
+            "\"Mango causes boils.\"",
+            "Summer boils come from sweat and skin germs. Mango sap can cause a rash around the mouth"
+          ],
+          [
+            "\"Eggs should be stopped in summer.\"",
+            "Eggs are safe all year if stored cool and fully cooked"
+          ],
+          [
+            "\"Papaya in any form is dangerous in pregnancy.\"",
+            "Ripe papaya in normal amounts is generally considered safe. Avoid raw or half-ripe papaya"
+          ],
+          [
+            "\"Jaggery is good for diabetes because it is natural.\"",
+            "Jaggery raises blood sugar like sugar does"
+          ],
+          [
+            "\"Cold water causes a cold.\"",
+            "Colds come from viruses. Unclean ice can cause stomach infections"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You eat a normal mixed diet in every season and feel well",
+            "No need to avoid foods because they are called garam or thandi"
+          ],
+          [
+            "🟡 Consultation",
+            "Boils or pimples that keep coming back, a rash after eating a particular food, pregnancy and unsure what to eat, or diabetes with high readings",
+            "Book a consultation with a general physician, dermatologist or gynaecologist"
+          ],
+          [
+            "🔴 Urgent",
+            "High body temperature with confusion, no sweating, fainting or fits in hot weather, or lips and throat swelling after a food",
+            "This can be heat stroke or a severe allergy. Call 112 or 108 now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you understand whether a symptom is related to food, heat or something else. (See our guides on heat stroke, prickly heat, acne, pregnancy diet and curd at night.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (NHS, WHO food safety guidance, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, American College of Obstetricians and Gynecologists). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Confused about which foods suit you in summer or pregnancy? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "rice-at-night-weight-gain-rice-vs-roti-diabetes-reheated-rice-myths-guide",
+    "title": "Does Eating Rice at Night Cause Weight Gain? Rice vs Roti, Diabetes and Leftover Rice Safety",
+    "description": "Does rice at night make you fat? Rice vs roti, white vs brown rice, rice and diabetes, draining the starch, and how to store leftover rice safely. Myths vs facts.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-31",
+    "readTime": "7 min",
+    "image": "🍚",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Stop eating rice at night if you want to lose weight.\" \"Rice causes belly fat.\" \"Roti is always healthier than rice.\" Rice is the main food for crores of Indians, especially in the south, east and north-east, and many people feel guilty eating it. This guide explains whether rice at night really causes weight gain, how rice compares with roti, what people with diabetes should know, and one real risk many families do not know about: leftover rice that is not stored properly."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Rice at night does not cause weight gain by itself. Weight depends on how much you eat in the whole day, not the time.** **A cup of cooked rice and two phulkas have roughly similar calories. Portion size, ghee, oil and what you eat with it matter more than rice or roti.** **In diabetes, rice is allowed in a small portion with plenty of dal, vegetables and curd. Brown rice or parboiled (sela) rice raises sugar a little more slowly.** **Cooked rice left at room temperature for hours can cause food poisoning. Cool it quickly, keep it in the fridge, and reheat it only once.**"
+      },
+      {
+        "type": "heading",
+        "text": "Does Rice at Night Make You Fat?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your body does not store food as fat just because you eat it at night. Studies that compare the same food eaten at different times show that **total calories over the day** decide weight gain or loss. Rice becomes a problem when the portion is large, when it is eaten with fried food or a lot of ghee, or when dinner is very late and heavy. A late, heavy dinner can also cause acidity and poor sleep (see our guide on dinner and sleep)."
+      },
+      {
+        "type": "heading",
+        "text": "Rice vs Roti"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Cooked white rice (1 cup, about 150 g)",
+          "Phulka roti (2 medium, no ghee)"
+        ],
+        "rows": [
+          [
+            "Calories",
+            "About 190 to 200",
+            "About 150 to 180"
+          ],
+          [
+            "Fibre",
+            "Low",
+            "Higher, especially whole wheat atta"
+          ],
+          [
+            "Effect on blood sugar",
+            "Raises it faster",
+            "Raises it a little more slowly"
+          ],
+          [
+            "Feeling full",
+            "Less filling for the same calories",
+            "A little more filling"
+          ],
+          [
+            "Easy to digest",
+            "Very easy, good when unwell",
+            "Easy for most people"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "So roti has a small advantage, but the difference is smaller than people think. **Two parathas with ghee have more calories than a cup of rice.** A plate of rice with dal, sabzi and curd is a healthier meal than rotis with only potato sabzi and pickle. What you eat with the rice and how much matters most."
+      },
+      {
+        "type": "heading",
+        "text": "Which Rice Is Better?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Brown rice:** more fibre and minerals, raises blood sugar more slowly. Takes longer to cook",
+          "**Parboiled (sela, ukda) rice:** common in the south and east. Keeps more vitamins and raises sugar a little more slowly than polished white rice",
+          "**White polished rice:** fine in a sensible portion with dal and vegetables",
+          "**Cooled and reheated rice:** cooling cooked rice forms some resistant starch, which raises blood sugar slightly less. This is a small effect, and the rice must be stored safely (see below)",
+          "**Draining the starch (maad):** cooking rice in extra water and draining it removes a little starch, but also some vitamins. The effect on weight is small"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Rice and Diabetes"
+      },
+      {
+        "type": "paragraph",
+        "text": "People with diabetes do not need to give up rice. Use the **plate method**: half the plate vegetables or salad, a quarter dal, chana, paneer, egg, fish or chicken, and a quarter rice. Eat the vegetables and dal first and the rice last, which slows the rise in sugar. Mixing rice with dal (as in khichdi), or choosing brown or parboiled rice, also helps. Check your sugar 2 hours after the meal to see how your body responds (see our guide on diabetes diet)."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Leftover rice can cause food poisoning",
+        "text": "Rice can carry a germ (Bacillus cereus) whose spores survive cooking. If cooked rice is left at room temperature for hours, the germ grows and makes a toxin that **reheating does not destroy**. It causes vomiting or loose motions within a few hours. **Cool leftover rice within about 1 hour, keep it covered in the fridge, use it within 1 day, and reheat it only once until steaming hot.** Do not leave a pot of rice on the stove overnight."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Rice at night causes weight gain.\"",
+            "Total calories in the day decide weight. A small portion of rice at night is fine"
+          ],
+          [
+            "\"Rice causes belly fat.\"",
+            "Large portions of any food, sugar, fried food and inactivity cause belly fat. Rice in a normal portion does not"
+          ],
+          [
+            "\"Roti is always healthier than rice.\"",
+            "Roti has a little more fibre, but parathas with ghee can be worse than a cup of rice"
+          ],
+          [
+            "\"People with diabetes must stop rice completely.\"",
+            "A small portion with dal and vegetables is fine for most. Watch the portion"
+          ],
+          [
+            "\"Rice at night causes cold and cough.\"",
+            "Colds come from viruses, not from rice"
+          ],
+          [
+            "\"Reheating kills all germs in leftover rice.\"",
+            "Reheating does not destroy the toxin in rice left out for hours. Store it in the fridge quickly"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You eat rice in normal portions and your weight and sugar are stable",
+            "Keep the portion sensible and add dal, vegetables and curd"
+          ],
+          [
+            "🟡 Consultation",
+            "Weight going up despite trying, high sugar readings after meals, or you want a diet plan for diabetes or weight loss",
+            "Book a consultation with a general physician. Bring your sugar readings if you have them"
+          ],
+          [
+            "🔴 Urgent",
+            "Repeated vomiting or loose motions with dizziness or very little urine after eating",
+            "See a doctor today and give ORS. Go to hospital if the person cannot keep fluids down"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you plan meals with rice that suit your weight and sugar. (See our guides on diabetes diet, belly fat, food poisoning and dinner and sleep.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024 and Indian Food Composition Tables, WHO, NHS food safety guidance). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want a meal plan with rice that suits your sugar or weight? Ask a doctor online."
+      }
+    ]
   }
 ];
