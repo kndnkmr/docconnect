@@ -1560,49 +1560,176 @@ export const articles = [
     readTime: '7 min',
     image: '🚽',
     content: [
-      { type: 'intro', text: 'Let us be honest about something almost nobody says out loud: piles are incredibly common, and yet people would rather Google frantically at midnight than say the word to another human being. If that is you right now — a little worried, a little embarrassed, hoping it just goes away — please relax. Doctors see this every single day. It is about as routine as a sore throat, it is usually very treatable, and there is genuinely nothing to be ashamed of. Here is everything you actually want to know, explained plainly.' },
-      { type: 'heading', text: 'What Piles Actually Are' },
-      { type: 'paragraph', text: 'Piles — the medical word is haemorrhoids — are simply swollen veins around the back passage, much like the varicose veins some people get in their legs. We all have these veins; they only become a "problem" when pressure makes them swell.' },
-      { type: 'table', headers: ['Type', 'Where', 'What you notice'], rows: [
-        ['Internal piles', 'Sit higher up', 'Often painless — bleeding may be the only clue'],
-        ['External piles', 'Lower down', 'Can be felt as a tender lump'],
-      ]},
-      { type: 'callout', variant: 'success', text: 'They range from a barely-there nuisance to genuinely uncomfortable — but **even the painful ones usually settle** with the right care.' },
-      { type: 'heading', text: 'Why They Happen (It Is Usually About Pressure)' },
-      { type: 'paragraph', text: 'Almost everything that causes piles comes down to one thing: repeated pressure on those veins. Once you see that pattern, the causes make total sense:' },
-      { type: 'list', items: [
-        '**Constipation and straining** on the toilet — the single biggest culprit',
-        'A **low-fibre diet** and not drinking enough water, which makes stools hard',
-        '**Sitting for long stretches**, especially on the toilet with your phone',
-        '**Pregnancy**, from the extra weight and pressure',
-        'Carrying extra body weight',
-        'Regular heavy lifting',
-      ]},
-      { type: 'callout', variant: 'info', text: 'The reassuring flip side: because the causes are so everyday, the **fixes are usually everyday too**.' },
-      { type: 'heading', text: 'Signs to Notice' },
-      { type: 'list', items: [
-        '**Bright red blood** — on the tissue, in the bowl, or streaking the stool',
-        'Itching or irritation around the area',
-        'Discomfort or aching, especially after sitting a while',
-        'A soft **lump** you can feel near the back passage',
-      ]},
-      { type: 'callout', variant: 'info', text: 'The bleeding is often what frightens people most. Hold that thought — it matters, and we come back to it below.' },
-      { type: 'heading', text: 'Simple Relief That Really Works' },
-      { type: 'paragraph', text: 'For most mild cases, a handful of gentle changes bring real relief — often within days — and stop piles coming back:' },
-      { type: 'list', items: [
-        'Load up on **fibre** — vegetables, fruit, dals, whole grains — to keep stools soft and easy',
-        'Drink plenty of **water** throughout the day',
-        'Do **not strain**, and do not linger on the toilet (yes, that means leaving the phone outside)',
-        '**Go when you feel the urge** rather than holding it in',
-        'Stay **active** — movement keeps everything moving',
-        'A warm **sitz bath** (sitting in a few inches of warm water) can soothe soreness beautifully',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'None of this is glamorous, but it is quietly effective — and it treats the **cause** rather than just masking it.' },
-      { type: 'heading', text: 'The One Thing You Must Not Do' },
-      { type: 'paragraph', text: 'Please do not simply decide the bleeding is "just piles" and leave it at that. This is the most important line in this whole article. Rectal bleeding usually is something harmless — but not always, and the only way to be sure is to have it looked at. A doctor can confirm in minutes that it is nothing serious, and that peace of mind alone is worth the short, private conversation. Self-reassurance is not the same as an actual answer.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'Book a consultation if there is any bleeding, if the pain or lump is not settling, or if home measures have not helped within a week or two — and sooner if bleeding is heavy, or you have a change in bowel habits or unexplained weight loss. Remember, doctors handle this constantly and there is zero judgement involved. If saying it face to face feels awkward, an online consultation is a completely private, comfortable way to get real answers and finally stop worrying.' },
+  {
+    "type": "intro",
+    "text": "Let us be honest about something almost nobody says out loud: piles are incredibly common, and yet people would rather Google frantically at midnight than say the word to another human being. If that is you right now — a little worried, a little embarrassed, hoping it just goes away — please relax. Doctors see this every single day. It is about as routine as a sore throat, it is usually very treatable, and there is genuinely nothing to be ashamed of. Here is everything you actually want to know, explained plainly."
+  },
+  {
+    "type": "heading",
+    "text": "What Piles Actually Are"
+  },
+  {
+    "type": "paragraph",
+    "text": "Piles — the medical word is haemorrhoids — are simply swollen veins around the back passage, much like the varicose veins some people get in their legs. We all have these veins; they only become a \"problem\" when pressure makes them swell."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Type",
+      "Where",
+      "What you notice"
     ],
+    "rows": [
+      [
+        "Internal piles",
+        "Sit higher up",
+        "Often painless — bleeding may be the only clue"
+      ],
+      [
+        "External piles",
+        "Lower down",
+        "Can be felt as a tender lump"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "success",
+    "text": "They range from a barely-there nuisance to genuinely uncomfortable — but **even the painful ones usually settle** with the right care."
+  },
+  {
+    "type": "heading",
+    "text": "Why They Happen (It Is Usually About Pressure)"
+  },
+  {
+    "type": "paragraph",
+    "text": "Almost everything that causes piles comes down to one thing: repeated pressure on those veins. Once you see that pattern, the causes make total sense:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Constipation and straining** on the toilet — the single biggest culprit",
+      "A **low-fibre diet** and not drinking enough water, which makes stools hard",
+      "**Sitting for long stretches**, especially on the toilet with your phone",
+      "**Pregnancy**, from the extra weight and pressure",
+      "Carrying extra body weight",
+      "Regular heavy lifting"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "The reassuring flip side: because the causes are so everyday, the **fixes are usually everyday too**."
+  },
+  {
+    "type": "heading",
+    "text": "Signs to Notice"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Bright red blood** — on the tissue, in the bowl, or streaking the stool",
+      "Itching or irritation around the area",
+      "Discomfort or aching, especially after sitting a while",
+      "A soft **lump** you can feel near the back passage"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "The bleeding is often what frightens people most. Hold that thought — it matters, and we come back to it below."
+  },
+  {
+    "type": "heading",
+    "text": "Simple Relief That Really Works"
+  },
+  {
+    "type": "paragraph",
+    "text": "For most mild cases, a handful of gentle changes bring real relief — often within days — and stop piles coming back:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Load up on **fibre** — vegetables, fruit, dals, whole grains — to keep stools soft and easy",
+      "Drink plenty of **water** throughout the day",
+      "Do **not strain**, and do not linger on the toilet (yes, that means leaving the phone outside)",
+      "**Go when you feel the urge** rather than holding it in",
+      "Stay **active** — movement keeps everything moving",
+      "A warm **sitz bath** (sitting in a few inches of warm water) can soothe soreness beautifully"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "None of this is glamorous, but it is quietly effective — and it treats the **cause** rather than just masking it."
+  },
+  {
+    "type": "heading",
+    "text": "The One Thing You Must Not Do"
+  },
+  {
+    "type": "paragraph",
+    "text": "Please do not simply decide the bleeding is \"just piles\" and leave it at that. This is the most important line in this whole article. Rectal bleeding usually is something harmless — but not always, and the only way to be sure is to have it looked at. A doctor can confirm in minutes that it is nothing serious, and that peace of mind alone is worth the short, private conversation. Self-reassurance is not the same as an actual answer."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Any bleeding from the back passage is just piles.\"",
+        "Usually it is harmless, but not always. Get any bleeding checked"
+      ],
+      [
+        "\"Piles are caused by spicy food or heat.\"",
+        "The main cause is pressure: constipation, straining, sitting long on the toilet, pregnancy and extra weight"
+      ],
+      [
+        "\"Piles always need an operation.\"",
+        "Most mild piles settle with fibre, water, not straining and warm sitz baths"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "Book a consultation if there is any bleeding, if the pain or lump is not settling, or if home measures have not helped within a week or two — and sooner if bleeding is heavy, or you have a change in bowel habits or unexplained weight loss. Remember, doctors handle this constantly and there is zero judgement involved. If saying it face to face feels awkward, an online consultation is a completely private, comfortable way to get real answers and finally stop worrying."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Mild itching or discomfort with no bleeding, improving with fibre, water and not straining",
+        "Keep up the simple changes and warm sitz baths"
+      ],
+      [
+        "🟡 See a doctor",
+        "Any bleeding, a lump or pain that is not settling, or no help from home care in 1 to 2 weeks",
+        "Book a consultation. It can be done privately online"
+      ],
+      [
+        "🔴 See a doctor soon",
+        "Heavy bleeding, a change in bowel habits, or unexplained weight loss",
+        "See a doctor promptly"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'quit-smoking-what-happens-to-body',
@@ -1940,44 +2067,146 @@ export const articles = [
     readTime: '7 min',
     image: '🚻',
     content: [
-      { type: 'intro', text: 'It is one of those things nobody brings up at the dinner table, yet almost everyone deals with at some point: constipation. The bloating, the straining, the vague heaviness of not having "gone" in days. It is uncomfortable and surprisingly draining on your mood — and the good news is that for most people it is very fixable with a few honest changes. Let us talk about it plainly, no embarrassment required.' },
-      { type: 'heading', text: 'What Actually Counts as Constipation?' },
-      { type: 'paragraph', text: 'First, a reassurance: there is no rule that says you must go once a day. "Normal" ranges from three times a day to three times a week — bodies differ. Constipation is less about a magic number and more about how it feels: hard, dry stools, straining, a sense of not fully emptying, or going noticeably less often than is usual for you.' },
-      { type: 'heading', text: 'Why It Happens (Usually Something Simple)' },
-      { type: 'paragraph', text: 'Most everyday constipation traces back to a handful of ordinary causes:' },
-      { type: 'list', items: [
-        '**Not enough fibre** — the classic modern-diet problem',
-        '**Not drinking enough water**, so stools turn hard and dry',
-        'Sitting too much and **not moving** your body',
-        '**Ignoring the urge** to go (holding it in makes things worse)',
-        'Travel and changes in routine',
-        'Stress',
-        'Certain medicines and iron or calcium supplements',
-      ]},
-      { type: 'callout', variant: 'info', text: 'See the pattern? Most of these are about **lifestyle** — which is exactly why simple changes work so well.' },
-      { type: 'heading', text: 'What Genuinely Gets Things Moving' },
-      { type: 'list', items: [
-        'Build up **fibre gradually** — vegetables, fruit (papaya and pears are gentle helpers), whole grains, and dals',
-        'Drink **more water** through the day, especially as you add fibre',
-        '**Move your body** — even a daily walk nudges the gut along',
-        'Do not ignore the urge; **answer nature\'s call** when it comes',
-        'Give yourself **unhurried, relaxed** toilet time (and leave the phone outside)',
-        'A **warm drink** in the morning helps many people get going',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'Add fibre **slowly** — piling it on overnight can cause gas and bloating.' },
-      { type: 'heading', text: 'Go Easy on Laxatives' },
-      { type: 'paragraph', text: 'The odd laxative for short-term relief is usually fine, but leaning on strong laxatives day after day can backfire — the bowel can grow reliant on them and become lazier over time. If you feel you need something regularly just to go, that is a signal to see a doctor and find the underlying reason, not to keep increasing the dose.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'Most constipation settles with the steps above, but see a doctor if it is new and persistent, especially past a certain age, or if it comes with any of these red flags:' },
-      { type: 'callout', variant: 'warning', title: 'Red flags — get these checked', items: [
-        'Blood in the stool, or black stools',
-        'Unexplained weight loss',
-        'Ongoing tummy pain',
-        'A clear, lasting change in your usual bowel habits',
-        'Constipation alternating with diarrhoea',
-      ]},
-      { type: 'paragraph', text: 'These deserve proper evaluation. A **gastroenterologist** can find the cause, and an **online consultation** is a private, easy first step to sort it out and stop guessing.' },
+  {
+    "type": "intro",
+    "text": "It is one of those things nobody brings up at the dinner table, yet almost everyone deals with at some point: constipation. The bloating, the straining, the vague heaviness of not having \"gone\" in days. It is uncomfortable and surprisingly draining on your mood — and the good news is that for most people it is very fixable with a few honest changes. Let us talk about it plainly, no embarrassment required."
+  },
+  {
+    "type": "heading",
+    "text": "What Actually Counts as Constipation?"
+  },
+  {
+    "type": "paragraph",
+    "text": "First, a reassurance: there is no rule that says you must go once a day. \"Normal\" ranges from three times a day to three times a week — bodies differ. Constipation is less about a magic number and more about how it feels: hard, dry stools, straining, a sense of not fully emptying, or going noticeably less often than is usual for you."
+  },
+  {
+    "type": "heading",
+    "text": "Why It Happens (Usually Something Simple)"
+  },
+  {
+    "type": "paragraph",
+    "text": "Most everyday constipation traces back to a handful of ordinary causes:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Not enough fibre** — the classic modern-diet problem",
+      "**Not drinking enough water**, so stools turn hard and dry",
+      "Sitting too much and **not moving** your body",
+      "**Ignoring the urge** to go (holding it in makes things worse)",
+      "Travel and changes in routine",
+      "Stress",
+      "Certain medicines and iron or calcium supplements"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "See the pattern? Most of these are about **lifestyle** — which is exactly why simple changes work so well."
+  },
+  {
+    "type": "heading",
+    "text": "What Genuinely Gets Things Moving"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Build up **fibre gradually** — vegetables, fruit (papaya and pears are gentle helpers), whole grains, and dals",
+      "Drink **more water** through the day, especially as you add fibre",
+      "**Move your body** — even a daily walk nudges the gut along",
+      "Do not ignore the urge; **answer nature's call** when it comes",
+      "Give yourself **unhurried, relaxed** toilet time (and leave the phone outside)",
+      "A **warm drink** in the morning helps many people get going"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "Add fibre **slowly** — piling it on overnight can cause gas and bloating."
+  },
+  {
+    "type": "heading",
+    "text": "Go Easy on Laxatives"
+  },
+  {
+    "type": "paragraph",
+    "text": "The odd laxative for short-term relief is usually fine, but leaning on strong laxatives day after day can backfire — the bowel can grow reliant on them and become lazier over time. If you feel you need something regularly just to go, that is a signal to see a doctor and find the underlying reason, not to keep increasing the dose."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"You must pass stool every day.\"",
+        "Normal ranges from three times a day to three times a week"
+      ],
+      [
+        "\"A daily laxative is harmless.\"",
+        "Leaning on strong laxatives every day can make the bowel rely on them"
+      ],
+      [
+        "\"Add lots of fibre all at once.\"",
+        "Add fibre slowly, with more water, or it can cause gas and bloating"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "Most constipation settles with the steps above, but see a doctor if it is new and persistent, especially past a certain age, or if it comes with any of these red flags:"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Red flags — get these checked",
+    "items": [
+      "Blood in the stool, or black stools",
+      "Unexplained weight loss",
+      "Ongoing tummy pain",
+      "A clear, lasting change in your usual bowel habits",
+      "Constipation alternating with diarrhoea"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "These deserve proper evaluation. A **gastroenterologist** can find the cause, and an **online consultation** is a private, easy first step to sort it out and stop guessing."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Occasional constipation that improves with fibre, water, movement and not ignoring the urge",
+        "Keep up the simple steps"
+      ],
+      [
+        "🟡 See a doctor",
+        "Constipation that is new and persistent, or you feel you need laxatives regularly",
+        "Book a consultation"
+      ],
+      [
+        "🔴 Get it checked",
+        "Blood in the stool or black stools, unexplained weight loss, ongoing tummy pain, a lasting change in bowel habits, or constipation alternating with diarrhoea",
+        "See a doctor promptly"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'skin-allergies-hives-itchy-rash-guide',
@@ -4031,35 +4260,132 @@ export const articles = [
     readTime: '7 min',
     image: '🕯️',
     content: [
-      { type: 'intro', text: 'Some pressure is a normal part of life, and short bursts of stress can even sharpen us. But there is a different, heavier state — where the pressure never lets up, the exhaustion sits in your bones, and even rest does not seem to recharge you. Chronic stress and burnout are real, they affect body and mind, and they are far too often dismissed as "just being busy." Recognising them early is a genuine act of self-care. Here is how.' },
-      { type: 'heading', text: 'Stress vs Burnout' },
-      { type: 'paragraph', text: 'Stress tends to feel like *too much* — overloaded, over-reactive, urgent. Burnout is more like *empty* — worn out, detached, and running on fumes after prolonged stress with too little recovery. One is often the long-term result of the other left unaddressed. Knowing which one you are in helps, because the way out is partly about refilling what has been drained, not just doing more.' },
-      { type: 'heading', text: 'Warning Signs to Notice' },
-      { type: 'list', items: [
-        'Persistent **exhaustion** that rest does not fix',
-        'Feeling **cynical, detached**, or numb about work or life',
-        'Trouble **concentrating**, or a sense of reduced ability',
-        'Irritability, low mood, or anxiety',
-        '**Physical signs** — headaches, disturbed sleep, stomach upset, frequent illness',
-        'Withdrawing from people, or leaning on alcohol/other habits to cope',
-      ]},
-      { type: 'callout', variant: 'info', text: 'Chronic stress is not "just in your head" — it genuinely affects the body, raising the risk of high blood pressure, poor sleep, and more. Taking it seriously is medical common sense, not weakness.' },
-      { type: 'heading', text: 'What Genuinely Helps' },
-      { type: 'list', items: [
-        'Protect **sleep** — it is the foundation everything else rests on',
-        'Build in **real breaks and recovery**, not just collapsing at day\'s end',
-        '**Move your body** — even a daily walk lowers stress hormones',
-        'Set **boundaries** — learning to say no is a skill, not selfishness',
-        'Stay **connected** to people who support you',
-        'Try slow breathing, or simple mindfulness — small daily practices add up',
-        'Ease off over-reliance on caffeine and alcohol, which worsen the cycle',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'You cannot pour from an empty cup. Recovery is not a reward you earn after finishing everything — it is what makes finishing anything possible.' },
-      { type: 'heading', text: 'When to Seek Support' },
-      { type: 'callout', variant: 'warning', title: 'Please reach out if', text: 'Stress or low mood is affecting your daily life, sleep, relationships, or health for weeks, or you feel you cannot cope. And most importantly — if you ever have thoughts of harming yourself or that life is not worth living, treat it as **urgent**: talk to a doctor now, or in India call the **Tele-MANAS** helpline at **14416**. You deserve support this moment.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'If burnout or chronic stress is persisting despite your best efforts, or is affecting your mood, sleep, or health, talking to a professional genuinely helps — this is common, treatable, and nothing to be ashamed of. A psychiatrist or counsellor can help you understand what is driving it and build a real plan to recover. Mental-health care is one area where **online consultation** shines: you can talk from the privacy and comfort of home, with no waiting room and no stigma. Reaching out early is the strong, sensible move.' },
+  {
+    "type": "intro",
+    "text": "Some pressure is a normal part of life, and short bursts of stress can even sharpen us. But there is a different, heavier state — where the pressure never lets up, the exhaustion sits in your bones, and even rest does not seem to recharge you. Chronic stress and burnout are real, they affect body and mind, and they are far too often dismissed as \"just being busy.\" Recognising them early is a genuine act of self-care. Here is how."
+  },
+  {
+    "type": "heading",
+    "text": "Stress vs Burnout"
+  },
+  {
+    "type": "paragraph",
+    "text": "Stress tends to feel like *too much* — overloaded, over-reactive, urgent. Burnout is more like *empty* — worn out, detached, and running on fumes after prolonged stress with too little recovery. One is often the long-term result of the other left unaddressed. Knowing which one you are in helps, because the way out is partly about refilling what has been drained, not just doing more."
+  },
+  {
+    "type": "heading",
+    "text": "Warning Signs to Notice"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Persistent **exhaustion** that rest does not fix",
+      "Feeling **cynical, detached**, or numb about work or life",
+      "Trouble **concentrating**, or a sense of reduced ability",
+      "Irritability, low mood, or anxiety",
+      "**Physical signs** — headaches, disturbed sleep, stomach upset, frequent illness",
+      "Withdrawing from people, or leaning on alcohol/other habits to cope"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "Chronic stress is not \"just in your head\" — it genuinely affects the body, raising the risk of high blood pressure, poor sleep, and more. Taking it seriously is medical common sense, not weakness."
+  },
+  {
+    "type": "heading",
+    "text": "What Genuinely Helps"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Protect **sleep** — it is the foundation everything else rests on",
+      "Build in **real breaks and recovery**, not just collapsing at day's end",
+      "**Move your body** — even a daily walk lowers stress hormones",
+      "Set **boundaries** — learning to say no is a skill, not selfishness",
+      "Stay **connected** to people who support you",
+      "Try slow breathing, or simple mindfulness — small daily practices add up",
+      "Ease off over-reliance on caffeine and alcohol, which worsen the cycle"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "You cannot pour from an empty cup. Recovery is not a reward you earn after finishing everything — it is what makes finishing anything possible."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Stress is all in your head.\"",
+        "Chronic stress affects the body too, raising the risk of high BP, poor sleep and frequent illness"
+      ],
+      [
+        "\"Rest is a reward you earn after finishing everything.\"",
+        "Recovery is what makes finishing anything possible. Build in real breaks"
+      ],
+      [
+        "\"Saying no is selfish.\"",
+        "Setting boundaries is a skill, and it protects your health"
+      ],
+      [
+        "\"Extra tea, coffee or a drink helps you cope.\"",
+        "Leaning on caffeine and alcohol worsens the stress cycle"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to Seek Support"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Please reach out if",
+    "text": "Stress or low mood is affecting your daily life, sleep, relationships, or health for weeks, or you feel you cannot cope. And most importantly — if you ever have thoughts of harming yourself or that life is not worth living, treat it as **urgent**: talk to a doctor now, or in India call the **Tele-MANAS** helpline at **14416**. You deserve support this moment."
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "If burnout or chronic stress is persisting despite your best efforts, or is affecting your mood, sleep, or health, talking to a professional genuinely helps — this is common, treatable, and nothing to be ashamed of. A psychiatrist or counsellor can help you understand what is driving it and build a real plan to recover. Mental-health care is one area where **online consultation** shines: you can talk from the privacy and comfort of home, with no waiting room and no stigma. Reaching out early is the strong, sensible move."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "A stressful phase that eases with sleep, breaks, movement and support",
+        "Protect sleep, take real breaks, move daily, set boundaries"
+      ],
+      [
+        "🟡 Talk to a professional",
+        "Stress, low mood or exhaustion affecting daily life, sleep, relationships or health for weeks, or you feel you cannot cope",
+        "Book a consultation with a psychiatrist. It can be done privately online"
+      ],
+      [
+        "🔴 Urgent",
+        "Thoughts of harming yourself or that life is not worth living",
+        "Talk to a doctor now, or call Tele-MANAS 14416"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'newborn-baby-common-concerns-guide',
@@ -4341,45 +4667,165 @@ export const articles = [
     readTime: '7 min',
     image: '🩸',
     content: [
-      { type: 'intro', text: 'Many women quietly accept heavy periods as just "how mine are" — planning their lives around the heaviest days, doubling up on protection, and feeling wiped out every month. But periods that are genuinely heavy are common, usually have a findable cause, and are very often treatable. You do not have to simply endure them. Here is an honest, practical guide to what counts as heavy, why it happens, and when it is worth seeing a doctor.' },
-      { type: 'heading', text: 'What Counts as a "Heavy" Period' },
-      { type: 'paragraph', text: 'It is hard to measure blood loss exactly, so the practical signs matter more than any number. Your period may be heavier than it should be if the following sound familiar:' },
-      { type: 'list', items: [
-        'Soaking through a pad or tampon **every hour** for several hours in a row',
-        'Needing to **double up** (e.g. a pad and a tampon) or change protection at night',
-        'Passing **large clots** (bigger than a coin)',
-        'Periods lasting **more than about a week**',
-        'Bleeding that limits your daily life — work, exercise, going out',
-        'Feeling **tired, breathless, or pale** (signs of anaemia from blood loss)',
-      ]},
-      { type: 'callout', variant: 'info', text: 'If your period regularly disrupts your life or leaves you exhausted, that alone is reason enough to get it checked — "heavy" is about impact on you, not hitting some official threshold.' },
-      { type: 'heading', text: 'Common Causes' },
-      { type: 'table', headers: ['Cause', 'Note'], rows: [
-        ['Hormonal imbalance', 'Common, especially in teens and around menopause'],
-        ['Fibroids or polyps', 'Growths in the uterus — a frequent cause of heavy bleeding'],
-        ['Thyroid or other conditions', 'An under-active thyroid, for example, can affect periods'],
-        ['Certain contraceptives', 'Some can increase bleeding, especially early on'],
-        ['Clotting or other medical issues', 'Less common, but a doctor will consider them'],
-      ]},
-      { type: 'heading', text: 'The Anaemia Connection' },
-      { type: 'callout', variant: 'warning', title: 'Heavy periods often cause iron-deficiency anaemia', text: 'Losing a lot of blood month after month can quietly drain your iron, leaving you **tired, breathless, dizzy, or pale**. This is common and easily missed. A simple blood test checks for it, and it is very treatable — so mention any of these to your doctor.' },
-      { type: 'heading', text: 'What Can Help' },
-      { type: 'list', items: [
-        'Keep a simple **period diary** (how many days, how often you change protection, clots) — genuinely useful for your doctor',
-        'Eat **iron-rich foods** (leafy greens, dals, jaggery) to support your iron stores',
-        'Do not just "power through" exhaustion — get your **haemoglobin checked**',
-        'There are effective **medical treatments** for heavy periods — from managing the hormones to treating an underlying fibroid — that a doctor can tailor to you',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'The goal is not to mask heavy periods but to find and treat the cause. Many women are amazed at how much better they feel once bleeding — and the anaemia behind the tiredness — is properly addressed.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a gynaecologist promptly if', items: [
-        'Bleeding is so heavy you soak through protection hourly',
-        'You bleed **between periods** or after intimacy',
-        'You have any bleeding **after menopause** (always needs checking)',
-        'You feel increasingly tired, breathless, or unwell',
-      ]},
-      { type: 'paragraph', text: 'Short of those, see a gynaecologist if heavy periods are affecting your life or leaving you drained — this is a very common reason women see a doctor, and there is a lot that can be done. A doctor can check for a cause, test for anaemia, and offer treatment options. Much of this suits an **online consultation** — a comfortable, private way to talk it through and stop planning your month around your period.' },
+  {
+    "type": "intro",
+    "text": "Many women quietly accept heavy periods as just \"how mine are\" — planning their lives around the heaviest days, doubling up on protection, and feeling wiped out every month. But periods that are genuinely heavy are common, usually have a findable cause, and are very often treatable. You do not have to simply endure them. Here is an honest, practical guide to what counts as heavy, why it happens, and when it is worth seeing a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "What Counts as a \"Heavy\" Period"
+  },
+  {
+    "type": "paragraph",
+    "text": "It is hard to measure blood loss exactly, so the practical signs matter more than any number. Your period may be heavier than it should be if the following sound familiar:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Soaking through a pad or tampon **every hour** for several hours in a row",
+      "Needing to **double up** (e.g. a pad and a tampon) or change protection at night",
+      "Passing **large clots** (bigger than a coin)",
+      "Periods lasting **more than about a week**",
+      "Bleeding that limits your daily life — work, exercise, going out",
+      "Feeling **tired, breathless, or pale** (signs of anaemia from blood loss)"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "If your period regularly disrupts your life or leaves you exhausted, that alone is reason enough to get it checked — \"heavy\" is about impact on you, not hitting some official threshold."
+  },
+  {
+    "type": "heading",
+    "text": "Common Causes"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Cause",
+      "Note"
     ],
+    "rows": [
+      [
+        "Hormonal imbalance",
+        "Common, especially in teens and around menopause"
+      ],
+      [
+        "Fibroids or polyps",
+        "Growths in the uterus — a frequent cause of heavy bleeding"
+      ],
+      [
+        "Thyroid or other conditions",
+        "An under-active thyroid, for example, can affect periods"
+      ],
+      [
+        "Certain contraceptives",
+        "Some can increase bleeding, especially early on"
+      ],
+      [
+        "Clotting or other medical issues",
+        "Less common, but a doctor will consider them"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "The Anaemia Connection"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Heavy periods often cause iron-deficiency anaemia",
+    "text": "Losing a lot of blood month after month can quietly drain your iron, leaving you **tired, breathless, dizzy, or pale**. This is common and easily missed. A simple blood test checks for it, and it is very treatable — so mention any of these to your doctor."
+  },
+  {
+    "type": "heading",
+    "text": "What Can Help"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Keep a simple **period diary** (how many days, how often you change protection, clots) — genuinely useful for your doctor",
+      "Eat **iron-rich foods** (leafy greens, dals, jaggery) to support your iron stores",
+      "Do not just \"power through\" exhaustion — get your **haemoglobin checked**",
+      "There are effective **medical treatments** for heavy periods — from managing the hormones to treating an underlying fibroid — that a doctor can tailor to you"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "The goal is not to mask heavy periods but to find and treat the cause. Many women are amazed at how much better they feel once bleeding — and the anaemia behind the tiredness — is properly addressed."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Heavy periods are normal; just power through.\"",
+        "If periods disrupt your life or leave you exhausted, that alone is a reason to get checked"
+      ],
+      [
+        "\"Tiredness with heavy periods is just weakness.\"",
+        "It is often iron-deficiency anaemia from blood loss. A simple blood test checks it"
+      ],
+      [
+        "\"Nothing can be done except bearing it.\"",
+        "Effective treatments exist, from hormone treatment to treating a fibroid"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a gynaecologist promptly if",
+    "items": [
+      "Bleeding is so heavy you soak through protection hourly",
+      "You bleed **between periods** or after intimacy",
+      "You have any bleeding **after menopause** (always needs checking)",
+      "You feel increasingly tired, breathless, or unwell"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Short of those, see a gynaecologist if heavy periods are affecting your life or leaving you drained — this is a very common reason women see a doctor, and there is a lot that can be done. A doctor can check for a cause, test for anaemia, and offer treatment options. Much of this suits an **online consultation** — a comfortable, private way to talk it through and stop planning your month around your period."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Periods that feel heavy on a day or two but do not limit daily life or leave you drained",
+        "Keep a period diary and eat iron-rich foods"
+      ],
+      [
+        "🟡 See a gynaecologist",
+        "Heavy periods affecting your life, periods longer than about a week, large clots, or feeling tired or pale",
+        "Book a consultation. Get your haemoglobin checked"
+      ],
+      [
+        "🔴 See a gynaecologist promptly",
+        "Soaking through protection every hour, bleeding between periods or after intimacy, any bleeding after menopause, or feeling increasingly breathless or unwell",
+        "See a gynaecologist promptly"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'heart-palpitations-racing-heart-guide',
@@ -4434,38 +4880,150 @@ export const articles = [
     readTime: '7 min',
     image: '🌺',
     content: [
-      { type: 'intro', text: 'For many women, period pain is a monthly reality — but there is a big difference between mild, manageable cramps and pain that sends you to bed, makes you miss work or school, and dominates a few days every month. The first is common; the second is worth taking seriously. This is a warm, practical guide to why periods hurt, what genuinely eases the pain, and the signs that mean your cramps deserve a doctor\'s attention rather than just another painkiller.' },
-      { type: 'heading', text: 'Why Periods Hurt' },
-      { type: 'paragraph', text: 'During a period, the uterus contracts to shed its lining, driven by natural chemicals called prostaglandins. Those contractions — and the chemicals themselves — are what cause the cramping, aching, and sometimes the back pain and nausea that come with it. A certain amount of this is completely normal. The question is one of degree: pain that is manageable and predictable is usually ordinary; pain that is severe, worsening, or new deserves a closer look.' },
-      { type: 'heading', text: 'Normal Cramps vs Pain Worth Checking' },
-      { type: 'table', headers: ['Usually ordinary', 'Worth seeing a doctor'], rows: [
-        ['Mild-to-moderate cramps, first day or two', 'Severe pain that disrupts work/school/sleep'],
-        ['Eased by heat, rest, or usual painkillers', 'Pain not helped by usual measures'],
-        ['Same pattern you have always had', 'Pain that is new, or getting worse over time'],
-        ['Just during the period', 'Pain at other times, or during intimacy'],
-      ]},
-      { type: 'callout', variant: 'info', text: 'Period pain that is severe, steadily worsening, or newly different from your usual pattern can sometimes point to conditions like **endometriosis** or **fibroids** — which is exactly why it is worth checking rather than just enduring.' },
-      { type: 'heading', text: 'What Genuinely Helps' },
-      { type: 'list', items: [
-        '**Heat** — a hot water bottle or warm compress on the lower tummy is simple and genuinely effective',
-        'Gentle **movement** — light walking or stretching can ease cramps (even when resting feels tempting)',
-        'Stay **hydrated** and eat regular, balanced meals',
-        'Rest when you need to, and manage stress, which can worsen the experience of pain',
-        'Over-the-counter pain relief can help — but if you need it heavily every month, that is a signal to see a doctor rather than keep increasing it',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'Keeping a simple record of when the pain comes, how bad it is, and what helps gives your doctor a clear picture — and helps you notice if things are changing over time.' },
-      { type: 'heading', text: 'You Do Not Have to Just Live With It' },
-      { type: 'paragraph', text: 'One of the most common — and unfair — myths is that severe period pain is just something women must accept. It is not. Effective treatments exist, from managing the pain itself to treating an underlying cause like endometriosis or fibroids. If your periods are controlling your life a few days each month, that is a real, valid reason to seek help.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a gynaecologist if', items: [
-        'Period pain is **severe** enough to disrupt your daily life',
-        'The pain is **new**, or has been steadily getting worse',
-        'Usual painkillers and heat **do not** control it',
-        'You have pain during intimacy, or pelvic pain **between** periods',
-        'Periods are also very heavy, or your cycle has changed a lot',
-      ]},
-      { type: 'paragraph', text: 'Short of those, if period pain is simply wearing you down, a gynaecologist can look for a cause and offer real options — you do not have to figure it out alone or accept it as your lot. Much of this conversation suits an **online consultation** well: a private, comfortable way to describe what you experience each month and find a plan that actually helps.' },
+  {
+    "type": "intro",
+    "text": "For many women, period pain is a monthly reality — but there is a big difference between mild, manageable cramps and pain that sends you to bed, makes you miss work or school, and dominates a few days every month. The first is common; the second is worth taking seriously. This is a warm, practical guide to why periods hurt, what genuinely eases the pain, and the signs that mean your cramps deserve a doctor's attention rather than just another painkiller."
+  },
+  {
+    "type": "heading",
+    "text": "Why Periods Hurt"
+  },
+  {
+    "type": "paragraph",
+    "text": "During a period, the uterus contracts to shed its lining, driven by natural chemicals called prostaglandins. Those contractions — and the chemicals themselves — are what cause the cramping, aching, and sometimes the back pain and nausea that come with it. A certain amount of this is completely normal. The question is one of degree: pain that is manageable and predictable is usually ordinary; pain that is severe, worsening, or new deserves a closer look."
+  },
+  {
+    "type": "heading",
+    "text": "Normal Cramps vs Pain Worth Checking"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Usually ordinary",
+      "Worth seeing a doctor"
     ],
+    "rows": [
+      [
+        "Mild-to-moderate cramps, first day or two",
+        "Severe pain that disrupts work/school/sleep"
+      ],
+      [
+        "Eased by heat, rest, or usual painkillers",
+        "Pain not helped by usual measures"
+      ],
+      [
+        "Same pattern you have always had",
+        "Pain that is new, or getting worse over time"
+      ],
+      [
+        "Just during the period",
+        "Pain at other times, or during intimacy"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "Period pain that is severe, steadily worsening, or newly different from your usual pattern can sometimes point to conditions like **endometriosis** or **fibroids** — which is exactly why it is worth checking rather than just enduring."
+  },
+  {
+    "type": "heading",
+    "text": "What Genuinely Helps"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Heat** — a hot water bottle or warm compress on the lower tummy is simple and genuinely effective",
+      "Gentle **movement** — light walking or stretching can ease cramps (even when resting feels tempting)",
+      "Stay **hydrated** and eat regular, balanced meals",
+      "Rest when you need to, and manage stress, which can worsen the experience of pain",
+      "Over-the-counter pain relief can help — but if you need it heavily every month, that is a signal to see a doctor rather than keep increasing it"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "Keeping a simple record of when the pain comes, how bad it is, and what helps gives your doctor a clear picture — and helps you notice if things are changing over time."
+  },
+  {
+    "type": "heading",
+    "text": "You Do Not Have to Just Live With It"
+  },
+  {
+    "type": "paragraph",
+    "text": "One of the most common — and unfair — myths is that severe period pain is just something women must accept. It is not. Effective treatments exist, from managing the pain itself to treating an underlying cause like endometriosis or fibroids. If your periods are controlling your life a few days each month, that is a real, valid reason to seek help."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Severe period pain is something every woman must accept.\"",
+        "It is not. Effective treatments exist, including for causes like endometriosis"
+      ],
+      [
+        "\"Rest in bed is best for cramps.\"",
+        "Heat and gentle movement like light walking often ease cramps"
+      ],
+      [
+        "\"Just take more painkillers each month.\"",
+        "Needing painkillers heavily every month is a signal to see a doctor"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a gynaecologist if",
+    "items": [
+      "Period pain is **severe** enough to disrupt your daily life",
+      "The pain is **new**, or has been steadily getting worse",
+      "Usual painkillers and heat **do not** control it",
+      "You have pain during intimacy, or pelvic pain **between** periods",
+      "Periods are also very heavy, or your cycle has changed a lot"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Short of those, if period pain is simply wearing you down, a gynaecologist can look for a cause and offer real options — you do not have to figure it out alone or accept it as your lot. Much of this conversation suits an **online consultation** well: a private, comfortable way to describe what you experience each month and find a plan that actually helps."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Mild to moderate cramps on the first day or two, eased by heat, rest or usual painkillers, same pattern as always",
+        "Heat, gentle movement, fluids and regular meals"
+      ],
+      [
+        "🟡 See a gynaecologist",
+        "Pain that disrupts work, school or sleep, is not controlled by usual measures, is new or getting worse, or comes with very heavy periods",
+        "Book a consultation"
+      ],
+      [
+        "🟡 See a gynaecologist",
+        "Pain during intimacy, or pelvic pain between periods",
+        "Book a consultation. It can point to endometriosis or fibroids"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'bronchitis-chest-cold-cough-phlegm-guide',
@@ -5793,44 +6351,145 @@ export const articles = [
     readTime: '7 min',
     image: '🦷',
     content: [
-      { type: 'intro', text: 'Few pains are as distracting and miserable as a toothache — it can ruin sleep, meals, and concentration in a way its small size hardly seems to justify. Most toothache comes down to a cavity (tooth decay) or a related problem, and here is the key message: unlike many aches, dental pain rarely just "goes away" for good on its own, because the underlying cause needs fixing. Here is a clear guide to why teeth hurt, what safely eases the pain meanwhile, and why seeing a dentist early saves you a lot of trouble.' },
-      { type: 'heading', text: 'Why Teeth Hurt' },
-      { type: 'paragraph', text: 'Your tooth has a hard outer layer (enamel), and inside, a sensitive core with the nerve. A **cavity** forms when bacteria and sugar produce acid that eats through the enamel, creating a hole. As decay gets deeper and closer to the nerve, the tooth becomes sensitive and then painful. Other causes include a cracked tooth, a lost filling, gum problems, or an infection (abscess) — but decay is the most common. The pain is essentially the nerve being reached when it should be protected.' },
-      { type: 'heading', text: 'Common Signs' },
-      { type: 'list', items: [
-        '**Throbbing or sharp pain** in a tooth, on and off or constant',
-        'Pain with **hot, cold, or sweet** things',
-        'Pain when **biting or chewing**',
-        'A **visible hole, dark spot, or chip** in the tooth',
-        'Swelling of the gum or face, or a bad taste (possible infection)',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'See a dentist urgently — or a doctor — if you have', items: [
-        '**Facial swelling**, especially spreading, with fever',
-        'Difficulty **swallowing or breathing** (an emergency)',
-        'Severe pain not controlled by simple measures',
-        'A tooth knocked out or broken by injury',
-      ]},
-      { type: 'paragraph', text: 'A spreading facial swelling from a dental infection can become serious and needs prompt care.' },
-      { type: 'heading', text: 'Safe Relief Until You Reach a Dentist' },
-      { type: 'list', items: [
-        'Rinse gently with **warm salt water**',
-        'Simple **over-the-counter pain relief** as directed (check with a pharmacist if unsure)',
-        'A **cold compress** on the outside of the cheek can ease swelling and pain',
-        'Avoid **very hot, cold, or sugary** foods that set it off',
-        'Keep the area **clean** with gentle brushing',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Please do not', text: 'Do **not** place an aspirin tablet directly against the gum/tooth (it can burn the tissue), and do not ignore a toothache hoping it passes — the cause (usually decay or infection) needs treating, and it typically gets worse and more expensive to fix the longer you wait.' },
-      { type: 'heading', text: 'Preventing Cavities' },
-      { type: 'list', items: [
-        '**Brush twice a day** with fluoride toothpaste, and clean between teeth daily',
-        'Cut back on **frequent sugary snacks and drinks** — it is the frequency, not just the amount, that harms teeth',
-        'Do not brush **immediately** after acidic food/drink — wait a while',
-        'See a dentist for **regular check-ups** — small cavities caught early are quick and cheap to fix',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor (Dentist)' },
-      { type: 'paragraph', text: 'See a dentist for any toothache that lasts more than a day or two, keeps coming back, or comes with a visible hole, sensitivity, or swelling — the sooner it is treated, the simpler the fix (a small filling versus a root canal later). Get **urgent** care for facial swelling with fever, or any difficulty swallowing or breathing. A dentist can find the exact cause and treat it at the source. An **online consultation** (with a photo) is a good first step to describe the problem and decide how quickly you need to be seen in person.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on standard dental information and trusted public health sources. It does not replace an examination by a dentist, who can assess your specific tooth.' },
+  {
+    "type": "intro",
+    "text": "Few pains are as distracting and miserable as a toothache — it can ruin sleep, meals, and concentration in a way its small size hardly seems to justify. Most toothache comes down to a cavity (tooth decay) or a related problem, and here is the key message: unlike many aches, dental pain rarely just \"goes away\" for good on its own, because the underlying cause needs fixing. Here is a clear guide to why teeth hurt, what safely eases the pain meanwhile, and why seeing a dentist early saves you a lot of trouble."
+  },
+  {
+    "type": "heading",
+    "text": "Why Teeth Hurt"
+  },
+  {
+    "type": "paragraph",
+    "text": "Your tooth has a hard outer layer (enamel), and inside, a sensitive core with the nerve. A **cavity** forms when bacteria and sugar produce acid that eats through the enamel, creating a hole. As decay gets deeper and closer to the nerve, the tooth becomes sensitive and then painful. Other causes include a cracked tooth, a lost filling, gum problems, or an infection (abscess) — but decay is the most common. The pain is essentially the nerve being reached when it should be protected."
+  },
+  {
+    "type": "heading",
+    "text": "Common Signs"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Throbbing or sharp pain** in a tooth, on and off or constant",
+      "Pain with **hot, cold, or sweet** things",
+      "Pain when **biting or chewing**",
+      "A **visible hole, dark spot, or chip** in the tooth",
+      "Swelling of the gum or face, or a bad taste (possible infection)"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a dentist urgently — or a doctor — if you have",
+    "items": [
+      "**Facial swelling**, especially spreading, with fever",
+      "Difficulty **swallowing or breathing** (an emergency)",
+      "Severe pain not controlled by simple measures",
+      "A tooth knocked out or broken by injury"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "A spreading facial swelling from a dental infection can become serious and needs prompt care."
+  },
+  {
+    "type": "heading",
+    "text": "Safe Relief Until You Reach a Dentist"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Rinse gently with **warm salt water**",
+      "Simple **over-the-counter pain relief** as directed (check with a pharmacist if unsure)",
+      "A **cold compress** on the outside of the cheek can ease swelling and pain",
+      "Avoid **very hot, cold, or sugary** foods that set it off",
+      "Keep the area **clean** with gentle brushing"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Please do not",
+    "text": "Do **not** place an aspirin tablet directly against the gum/tooth (it can burn the tissue), and do not ignore a toothache hoping it passes — the cause (usually decay or infection) needs treating, and it typically gets worse and more expensive to fix the longer you wait."
+  },
+  {
+    "type": "heading",
+    "text": "Preventing Cavities"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Brush twice a day** with fluoride toothpaste, and clean between teeth daily",
+      "Cut back on **frequent sugary snacks and drinks** — it is the frequency, not just the amount, that harms teeth",
+      "Do not brush **immediately** after acidic food/drink — wait a while",
+      "See a dentist for **regular check-ups** — small cavities caught early are quick and cheap to fix"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Put an aspirin tablet on the tooth.\"",
+        "Aspirin against the gum can burn the tissue. Use pain relief by mouth as directed"
+      ],
+      [
+        "\"A toothache will pass if you wait.\"",
+        "The cause, usually decay or infection, needs treating and usually gets worse"
+      ],
+      [
+        "\"Only the amount of sugar matters.\"",
+        "How often you eat sugary snacks and drinks harms teeth more"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor (Dentist)"
+  },
+  {
+    "type": "paragraph",
+    "text": "See a dentist for any toothache that lasts more than a day or two, keeps coming back, or comes with a visible hole, sensitivity, or swelling — the sooner it is treated, the simpler the fix (a small filling versus a root canal later). Get **urgent** care for facial swelling with fever, or any difficulty swallowing or breathing. A dentist can find the exact cause and treat it at the source. An **online consultation** (with a photo) is a good first step to describe the problem and decide how quickly you need to be seen in person."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Short-term relief",
+        "Mild sensitivity to cold or sweet that settles quickly",
+        "Salt-water rinse, gentle brushing, and a dental check-up soon"
+      ],
+      [
+        "🟡 See a dentist",
+        "A toothache lasting more than a day or two, coming back, or with a visible hole, sensitivity or gum swelling",
+        "Book a dentist visit. Early treatment is simpler"
+      ],
+      [
+        "🔴 Urgent",
+        "Facial swelling, especially spreading or with fever, severe pain not controlled, a tooth broken or knocked out, or difficulty swallowing or breathing",
+        "See a dentist or doctor urgently. Trouble breathing is an emergency: call 112 or 108"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on standard dental information and trusted public health sources. It does not replace an examination by a dentist, who can assess your specific tooth."
+  }
+],
   },
   {
     slug: 'ear-infection-earache-children-adults-guide',
@@ -7136,41 +7795,142 @@ export const articles = [
     readTime: '6 min',
     image: '👄',
     content: [
-      { type: 'intro', text: 'A mouth ulcer is tiny, yet it can make eating, drinking, and even talking genuinely miserable — a small round sore on the inside of the cheek, lip, or tongue that stings every time it is touched. Mouth ulcers are extremely common and almost always harmless, usually healing on their own within a week or two. Here is a clear, plain-language guide to why they happen, what genuinely soothes them, and the less common signs worth getting checked.' },
-      { type: 'heading', text: 'What Mouth Ulcers Are' },
-      { type: 'paragraph', text: 'A common mouth ulcer (an aphthous ulcer, or "canker sore") is a small, shallow, painful break in the soft lining of the mouth — typically round or oval, white or yellowish in the centre with a red border. They are **not contagious** (unlike cold sores, which appear on the lips and are caused by a virus). Most are triggered by everyday things and clear up on their own.' },
-      { type: 'heading', text: 'Common Triggers' },
-      { type: 'list', items: [
-        'A minor **injury** — biting your cheek, a hard toothbrush, sharp food, or a rough tooth/braces',
-        '**Stress** or being run-down',
-        'Certain **foods** (spicy, acidic) in some people',
-        'Hormonal changes, or during a period',
-        'Sometimes **nutritional deficiencies** (like iron, B12, or folate)',
-      ]},
-      { type: 'callout', variant: 'info', text: 'If you get mouth ulcers very often, it is worth mentioning to a doctor — occasionally frequent ulcers point to a deficiency or an underlying condition worth checking.' },
-      { type: 'heading', text: 'What Helps Them Heal' },
-      { type: 'list', items: [
-        'Rinse with **warm salt water** to soothe and keep it clean',
-        'Avoid **spicy, acidic, salty, or very hard** foods that sting it',
-        'Use a **soft toothbrush** and brush gently around the area',
-        'Over-the-counter soothing gels or mouth rinses can ease pain (ask a pharmacist)',
-        'Manage **stress** and stay well-nourished and hydrated',
-        'Most heal on their own within **1–2 weeks**',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'Resist poking or touching the ulcer with your tongue — leaving it alone helps it settle. If a sharp tooth or ill-fitting denture/braces keep injuring the same spot, get that fixed to stop ulcers recurring there.' },
-      { type: 'heading', text: 'When a Mouth Ulcer Needs a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a dentist or doctor if an ulcer', items: [
-        'Lasts **more than about 3 weeks** without healing',
-        'Is **unusually large, very painful**, or keeps coming back frequently',
-        'Comes with a **fever or feeling generally unwell**',
-        'Appears with a **rash, or ulcers elsewhere** on the body',
-        'Is a persistent, painless patch or sore — especially in someone who **smokes or drinks alcohol** heavily',
-      ]},
-      { type: 'paragraph', text: 'A single mouth ulcer that will not heal within about three weeks should always be checked, as persistent, non-healing mouth sores occasionally need proper evaluation.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'Most mouth ulcers heal by themselves with simple soothing care. But see a **dentist** or doctor if an ulcer lasts more than three weeks, keeps recurring, is very painful or large, or comes with other symptoms — a check can find and fix the cause (a sharp tooth, a deficiency, or something needing treatment). For guidance on a painful or recurring ulcer, an **online consultation** (with a photo) is an easy first step to decide whether you need to be seen in person.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on standard dental/medical information and trusted public health sources. It does not replace an examination by a dentist or doctor, who can assess your specific situation.' },
+  {
+    "type": "intro",
+    "text": "A mouth ulcer is tiny, yet it can make eating, drinking, and even talking genuinely miserable — a small round sore on the inside of the cheek, lip, or tongue that stings every time it is touched. Mouth ulcers are extremely common and almost always harmless, usually healing on their own within a week or two. Here is a clear, plain-language guide to why they happen, what genuinely soothes them, and the less common signs worth getting checked."
+  },
+  {
+    "type": "heading",
+    "text": "What Mouth Ulcers Are"
+  },
+  {
+    "type": "paragraph",
+    "text": "A common mouth ulcer (an aphthous ulcer, or \"canker sore\") is a small, shallow, painful break in the soft lining of the mouth — typically round or oval, white or yellowish in the centre with a red border. They are **not contagious** (unlike cold sores, which appear on the lips and are caused by a virus). Most are triggered by everyday things and clear up on their own."
+  },
+  {
+    "type": "heading",
+    "text": "Common Triggers"
+  },
+  {
+    "type": "list",
+    "items": [
+      "A minor **injury** — biting your cheek, a hard toothbrush, sharp food, or a rough tooth/braces",
+      "**Stress** or being run-down",
+      "Certain **foods** (spicy, acidic) in some people",
+      "Hormonal changes, or during a period",
+      "Sometimes **nutritional deficiencies** (like iron, B12, or folate)"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "If you get mouth ulcers very often, it is worth mentioning to a doctor — occasionally frequent ulcers point to a deficiency or an underlying condition worth checking."
+  },
+  {
+    "type": "heading",
+    "text": "What Helps Them Heal"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Rinse with **warm salt water** to soothe and keep it clean",
+      "Avoid **spicy, acidic, salty, or very hard** foods that sting it",
+      "Use a **soft toothbrush** and brush gently around the area",
+      "Over-the-counter soothing gels or mouth rinses can ease pain (ask a pharmacist)",
+      "Manage **stress** and stay well-nourished and hydrated",
+      "Most heal on their own within **1–2 weeks**"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "Resist poking or touching the ulcer with your tongue — leaving it alone helps it settle. If a sharp tooth or ill-fitting denture/braces keep injuring the same spot, get that fixed to stop ulcers recurring there."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Mouth ulcers come from heat in the stomach.\"",
+        "Common triggers are a bite or sharp tooth, stress, some foods, hormones, and sometimes low iron, B12 or folate"
+      ],
+      [
+        "\"Mouth ulcers are contagious.\"",
+        "Common mouth ulcers are not contagious"
+      ],
+      [
+        "\"Keep touching it to check if it is healing.\"",
+        "Leave it alone. Poking it with the tongue keeps it irritated"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When a Mouth Ulcer Needs a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a dentist or doctor if an ulcer",
+    "items": [
+      "Lasts **more than about 3 weeks** without healing",
+      "Is **unusually large, very painful**, or keeps coming back frequently",
+      "Comes with a **fever or feeling generally unwell**",
+      "Appears with a **rash, or ulcers elsewhere** on the body",
+      "Is a persistent, painless patch or sore — especially in someone who **smokes or drinks alcohol** heavily"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "A single mouth ulcer that will not heal within about three weeks should always be checked, as persistent, non-healing mouth sores occasionally need proper evaluation."
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "Most mouth ulcers heal by themselves with simple soothing care. But see a **dentist** or doctor if an ulcer lasts more than three weeks, keeps recurring, is very painful or large, or comes with other symptoms — a check can find and fix the cause (a sharp tooth, a deficiency, or something needing treatment). For guidance on a painful or recurring ulcer, an **online consultation** (with a photo) is an easy first step to decide whether you need to be seen in person."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "A single small ulcer that is healing within 1 to 2 weeks",
+        "Salt-water rinse, soft toothbrush, avoid spicy, acidic and hard food"
+      ],
+      [
+        "🟡 See a dentist or doctor",
+        "Ulcers that keep coming back, are unusually large or very painful, or come with fever, a rash or ulcers elsewhere",
+        "Book a consultation. A blood test may find a deficiency"
+      ],
+      [
+        "🔴 Must be checked",
+        "An ulcer that has not healed in 3 weeks, or a painless patch or sore that stays, especially if you smoke or drink heavily",
+        "See a dentist or doctor promptly"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on standard dental/medical information and trusted public health sources. It does not replace an examination by a dentist or doctor, who can assess your specific situation."
+  }
+],
   },
   {
     slug: 'diarrhoea-vomiting-in-children-ors-care-guide',
@@ -7894,46 +8654,158 @@ export const articles = [
     readTime: '6 min',
     image: '🔥',
     content: [
-      { type: 'intro', text: 'Kitchen burns and scalds are among the most common household injuries — a splash of hot oil, a hand on a hot pan, spilled tea, a child grabbing something hot. In the moment, people often reach for exactly the wrong "remedies" (toothpaste, butter, ice), which can make the injury worse. The correct first aid is simple and genuinely helps healing and pain. Here is what to do, the myths to avoid, and when a burn needs a doctor.' },
-      { type: 'heading', text: 'First Aid for a Burn (Do This)' },
-      { type: 'steps', items: [
-        '**Cool it under running water** — hold the burn under cool (not ice-cold) running water for about **20 minutes**. This is the most important step and works even up to a short while after the burn.',
-        '**Remove** rings, watches, and tight clothing from the area before it swells (unless stuck to the burn).',
-        'After cooling, **cover loosely** with a clean, non-fluffy cloth or cling film (do not wrap tightly).',
-        'Take simple **pain relief** if needed.',
-        'Keep the person warm overall (cool the burn, not the whole body, especially in children).',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Do NOT — these common "remedies" cause harm', items: [
-        'Do **not** apply **toothpaste, butter, ghee, oil, turmeric, or ice** to a burn',
-        'Do **not** burst **blisters**',
-        'Do **not** peel off clothing that is **stuck** to the burn',
-        'Do **not** use fluffy cotton wool or adhesive dressings directly on it',
-      ]},
-      { type: 'paragraph', text: 'Cool running water is the proven first aid — the folk remedies trap heat, cause infection, or have to be painfully cleaned off later.' },
-      { type: 'heading', text: 'How Bad Is the Burn?' },
-      { type: 'table', headers: ['Depth', 'Looks like', 'General approach'], rows: [
-        ['Superficial', 'Red, painful, no blisters (like mild sunburn)', 'Usually heals with first aid at home'],
-        ['Partial thickness', 'Blisters, very painful, moist', 'Cool it; often needs a doctor'],
-        ['Deep/severe', 'White/charred/leathery, may be numb', 'Emergency — needs hospital care'],
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Get urgent/emergency care if the burn', items: [
-        'Is **larger than the person\'s palm**, or deep (white, charred, or leathery)',
-        'Is on the **face, hands, feet, genitals, or over a joint**',
-        'Is a burn to a **baby, young child, or elderly** person',
-        'Is from **chemicals or electricity**, or the person breathed in **smoke/hot air**',
-        'Goes **all the way around** a limb, or the person is very unwell',
-      ]},
-      { type: 'heading', text: 'Caring for a Small Burn as It Heals' },
-      { type: 'list', items: [
-        'Keep it **clean and covered** with a clean, non-stick dressing; change gently',
-        'Do not pop **blisters** (they protect the skin underneath)',
-        'Watch for signs of **infection** — increasing pain, redness, swelling, pus, or fever',
-        'A doctor can advise on dressing and whether it needs review',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'Small, superficial burns usually heal well with cool water and simple care. But get medical care for anything larger than a palm, deep burns, burns to the face/hands/feet/genitals/joints, chemical or electrical burns, any burn in a baby or elderly person, or signs of infection — and treat severe burns or smoke inhalation as an **emergency**. For a minor burn you are unsure about, an **online consultation** (with a photo) can help you decide whether home care is enough or you should be seen. The one thing to remember in the moment: **cool water, not toothpaste**.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (NHS, WHO, burn-care guidance). It does not replace medical care, which serious burns require.' },
+  {
+    "type": "intro",
+    "text": "Kitchen burns and scalds are among the most common household injuries — a splash of hot oil, a hand on a hot pan, spilled tea, a child grabbing something hot. In the moment, people often reach for exactly the wrong \"remedies\" (toothpaste, butter, ice), which can make the injury worse. The correct first aid is simple and genuinely helps healing and pain. Here is what to do, the myths to avoid, and when a burn needs a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "First Aid for a Burn (Do This)"
+  },
+  {
+    "type": "steps",
+    "items": [
+      "**Cool it under running water** — hold the burn under cool (not ice-cold) running water for about **20 minutes**. This is the most important step and works even up to a short while after the burn.",
+      "**Remove** rings, watches, and tight clothing from the area before it swells (unless stuck to the burn).",
+      "After cooling, **cover loosely** with a clean, non-fluffy cloth or cling film (do not wrap tightly).",
+      "Take simple **pain relief** if needed.",
+      "Keep the person warm overall (cool the burn, not the whole body, especially in children)."
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Do NOT — these common \"remedies\" cause harm",
+    "items": [
+      "Do **not** apply **toothpaste, butter, ghee, oil, turmeric, or ice** to a burn",
+      "Do **not** burst **blisters**",
+      "Do **not** peel off clothing that is **stuck** to the burn",
+      "Do **not** use fluffy cotton wool or adhesive dressings directly on it"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Cool running water is the proven first aid — the folk remedies trap heat, cause infection, or have to be painfully cleaned off later."
+  },
+  {
+    "type": "heading",
+    "text": "How Bad Is the Burn?"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Depth",
+      "Looks like",
+      "General approach"
     ],
+    "rows": [
+      [
+        "Superficial",
+        "Red, painful, no blisters (like mild sunburn)",
+        "Usually heals with first aid at home"
+      ],
+      [
+        "Partial thickness",
+        "Blisters, very painful, moist",
+        "Cool it; often needs a doctor"
+      ],
+      [
+        "Deep/severe",
+        "White/charred/leathery, may be numb",
+        "Emergency — needs hospital care"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Get urgent/emergency care if the burn",
+    "items": [
+      "Is **larger than the person's palm**, or deep (white, charred, or leathery)",
+      "Is on the **face, hands, feet, genitals, or over a joint**",
+      "Is a burn to a **baby, young child, or elderly** person",
+      "Is from **chemicals or electricity**, or the person breathed in **smoke/hot air**",
+      "Goes **all the way around** a limb, or the person is very unwell"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Caring for a Small Burn as It Heals"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Keep it **clean and covered** with a clean, non-stick dressing; change gently",
+      "Do not pop **blisters** (they protect the skin underneath)",
+      "Watch for signs of **infection** — increasing pain, redness, swelling, pus, or fever",
+      "A doctor can advise on dressing and whether it needs review"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Put toothpaste, ghee, oil or turmeric on a burn.\"",
+        "These trap heat and cause infection. Cool the burn under running water for about 20 minutes"
+      ],
+      [
+        "\"Ice is best for a burn.\"",
+        "Use cool, not ice-cold, running water. Ice damages the skin"
+      ],
+      [
+        "\"Burst the blister so it heals faster.\"",
+        "Do not burst blisters. They protect the skin underneath"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "Small, superficial burns usually heal well with cool water and simple care. But get medical care for anything larger than a palm, deep burns, burns to the face/hands/feet/genitals/joints, chemical or electrical burns, any burn in a baby or elderly person, or signs of infection — and treat severe burns or smoke inhalation as an **emergency**. For a minor burn you are unsure about, an **online consultation** (with a photo) can help you decide whether home care is enough or you should be seen. The one thing to remember in the moment: **cool water, not toothpaste**."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "A small red, painful burn with no blisters, like mild sunburn",
+        "Cool water for 20 minutes, cover loosely, simple pain relief"
+      ],
+      [
+        "🟡 See a doctor",
+        "Blisters, a burn that is very painful, or signs of infection: more pain, redness, swelling, pus or fever",
+        "See a doctor for dressing advice"
+      ],
+      [
+        "🔴 Emergency",
+        "Larger than the palm, deep (white, charred, leathery), on the face, hands, feet, genitals or a joint, in a baby, child or elderly person, from chemicals or electricity, or breathing in smoke",
+        "Get emergency care now. Call 112 or 108"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health sources (NHS, WHO, burn-care guidance). It does not replace medical care, which serious burns require."
+  }
+],
   },
   {
     slug: 'food-allergy-vs-intolerance-difference-guide',
@@ -14693,36 +15565,128 @@ export const articles = [
     readTime: '5 min',
     image: '😰',
     content: [
-      { type: 'intro', text: 'You wake up — or are drifting off — and suddenly realise you **can\'t move or speak** for a few seconds to a couple of minutes. It can come with a sense of pressure on the chest, a feeling of a presence in the room, or real fear. This is **sleep paralysis**, and while it is genuinely frightening to experience, the reassuring truth is that it is **harmless** and surprisingly common. Understanding it takes away a lot of the fear. This is a clear, plain-language guide.' },
-      { type: 'heading', text: 'What Is Sleep Paralysis?' },
-      { type: 'paragraph', text: 'During dreaming sleep (REM), your body is naturally **temporarily "switched off" from moving** — a normal safety mechanism so you don\'t act out your dreams. In sleep paralysis, your mind wakes up **before** that muscle switch turns back on, so for a short moment you\'re conscious but can\'t move. It passes on its own within seconds to a couple of minutes. Some people also have brief dream-like **hallucinations** (sounds, a sensed presence), which is why it can feel so eerie — but it is not dangerous.' },
-      { type: 'heading', text: 'Why It Happens / Common Triggers' },
-      { type: 'list', items: [
-        '**Sleep deprivation** and poor or irregular sleep — the biggest triggers',
-        '**Stress and anxiety**',
-        'An **irregular sleep schedule** (shift work, jet lag)',
-        'Sometimes sleeping **on the back**',
-        'It\'s common in otherwise healthy people, especially teens and young adults',
-      ]},
-      { type: 'callout', variant: 'tip', title: 'It\'s harmless — and it passes', text: 'The most helpful thing to know in the moment: sleep paralysis is **temporary and harmless**, and it will pass within moments on its own. It cannot hurt you. Simply knowing that — and trying to relax, breathe, and wiggle a finger or toe — helps you stay calm until it lifts. The fear is the worst part, and understanding removes much of it.' },
-      { type: 'heading', text: 'How to Reduce It' },
-      { type: 'list', items: [
-        'Get **enough, regular sleep** — the single most effective step (see our sleep guides)',
-        'Keep a **consistent sleep schedule**',
-        'Manage **stress and anxiety**',
-        'Wind down before bed and limit screens/caffeine late (see our bedtime-routine guide)',
-        'Some find sleeping **on their side** helps',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a doctor if', items: [
-        'It happens **frequently** and disrupts your sleep or causes real distress',
-        'It comes with **excessive daytime sleepiness** or suddenly falling asleep (could suggest another sleep disorder)',
-        'It\'s tied to significant **anxiety, low mood, or trauma** you\'d like help with',
-        'You\'re losing sleep from **fear** of it happening',
-      ]},
-      { type: 'paragraph', text: 'Occasional sleep paralysis needs nothing more than better, more regular sleep and the reassurance that it\'s harmless. But see a **doctor** if it\'s frequent, distressing, or comes with excessive daytime sleepiness (which can point to another treatable sleep issue), or if anxiety around it is affecting you. An **online consultation** is a convenient way to talk it through and get reassurance or a plan. Understanding sleep paralysis is often the biggest relief of all. (See our guides on better sleep, a healthy bedtime routine, and anxiety.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health and sleep sources (NHS, NIH). It does not replace an assessment by a doctor if sleep paralysis is frequent or distressing.' },
+  {
+    "type": "intro",
+    "text": "You wake up — or are drifting off — and suddenly realise you **can't move or speak** for a few seconds to a couple of minutes. It can come with a sense of pressure on the chest, a feeling of a presence in the room, or real fear. This is **sleep paralysis**, and while it is genuinely frightening to experience, the reassuring truth is that it is **harmless** and surprisingly common. Understanding it takes away a lot of the fear. This is a clear, plain-language guide."
+  },
+  {
+    "type": "heading",
+    "text": "What Is Sleep Paralysis?"
+  },
+  {
+    "type": "paragraph",
+    "text": "During dreaming sleep (REM), your body is naturally **temporarily \"switched off\" from moving** — a normal safety mechanism so you don't act out your dreams. In sleep paralysis, your mind wakes up **before** that muscle switch turns back on, so for a short moment you're conscious but can't move. It passes on its own within seconds to a couple of minutes. Some people also have brief dream-like **hallucinations** (sounds, a sensed presence), which is why it can feel so eerie — but it is not dangerous."
+  },
+  {
+    "type": "heading",
+    "text": "Why It Happens / Common Triggers"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Sleep deprivation** and poor or irregular sleep — the biggest triggers",
+      "**Stress and anxiety**",
+      "An **irregular sleep schedule** (shift work, jet lag)",
+      "Sometimes sleeping **on the back**",
+      "It's common in otherwise healthy people, especially teens and young adults"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "It's harmless — and it passes",
+    "text": "The most helpful thing to know in the moment: sleep paralysis is **temporary and harmless**, and it will pass within moments on its own. It cannot hurt you. Simply knowing that — and trying to relax, breathe, and wiggle a finger or toe — helps you stay calm until it lifts. The fear is the worst part, and understanding removes much of it."
+  },
+  {
+    "type": "heading",
+    "text": "How to Reduce It"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Get **enough, regular sleep** — the single most effective step (see our sleep guides)",
+      "Keep a **consistent sleep schedule**",
+      "Manage **stress and anxiety**",
+      "Wind down before bed and limit screens/caffeine late (see our bedtime-routine guide)",
+      "Some find sleeping **on their side** helps"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Sleep paralysis is a ghost or something sitting on your chest.\"",
+        "It is the mind waking up before the body’s normal dream-sleep switch turns off. It is harmless"
+      ],
+      [
+        "\"It can hurt you or stop your breathing.\"",
+        "It is temporary and passes within moments on its own"
+      ],
+      [
+        "\"Only people with a mental illness get it.\"",
+        "It is common in healthy people, especially teens and young adults"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a doctor if",
+    "items": [
+      "It happens **frequently** and disrupts your sleep or causes real distress",
+      "It comes with **excessive daytime sleepiness** or suddenly falling asleep (could suggest another sleep disorder)",
+      "It's tied to significant **anxiety, low mood, or trauma** you'd like help with",
+      "You're losing sleep from **fear** of it happening"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Occasional sleep paralysis needs nothing more than better, more regular sleep and the reassurance that it's harmless. But see a **doctor** if it's frequent, distressing, or comes with excessive daytime sleepiness (which can point to another treatable sleep issue), or if anxiety around it is affecting you. An **online consultation** is a convenient way to talk it through and get reassurance or a plan. Understanding sleep paralysis is often the biggest relief of all. (See our guides on better sleep, a healthy bedtime routine, and anxiety.)"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "An occasional episode, especially after poor or irregular sleep",
+        "Regular, enough sleep; wind down before bed; try sleeping on your side"
+      ],
+      [
+        "🟡 See a doctor",
+        "It happens often, causes real distress, or you lose sleep from fear of it",
+        "Book a consultation"
+      ],
+      [
+        "🟡 See a doctor",
+        "It comes with excessive daytime sleepiness or suddenly falling asleep, or with anxiety, low mood or trauma",
+        "Book a consultation. It may point to another sleep disorder"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health and sleep sources (NHS, NIH). It does not replace an assessment by a doctor if sleep paralysis is frequent or distressing."
+  }
+],
   },
   {
     slug: 'child-growth-height-concerns-parents-guide',
@@ -16286,46 +17250,177 @@ export const articles = [
     readTime: '7 min',
     image: '😣',
     content: [
-      { type: 'intro', text: 'A sore throat — scratchy, raw, painful to swallow — is one of the most common complaints there is, and almost everyone gets a few a year. The reassuring truth is that the large majority are caused by viruses and settle on their own within a few days with simple care. But a sore throat can occasionally be bacterial (like strep) or a sign of something that needs attention, so it helps to know what genuinely gives relief, why antibiotics usually are not the answer, and the warning signs that mean see a doctor. This is a clear, plain-language guide. (Sources: NHS, CDC, Mayo Clinic — rephrased.)' },
-      { type: 'heading', text: 'What Causes a Sore Throat' },
-      { type: 'paragraph', text: 'Most sore throats are caused by **viral infections** — the same viruses behind colds and flu — which is why one often comes with a runny nose, cough, or mild fever. Less commonly, a sore throat is **bacterial** (the best-known being "strep throat"). Other causes include **dry air, smoking or pollution, acid reflux, allergies, shouting/straining the voice**, or irritation. Knowing that most are viral matters for one big reason: viral sore throats do **not** respond to antibiotics, so taking them does not help and can cause harm.' },
-      { type: 'heading', text: 'Viral vs Bacterial — the Rough Clues' },
-      { type: 'table', headers: ['', 'More likely viral', 'More likely bacterial (e.g. strep)'], rows: [
-        ['Other symptoms', 'Cough, runny nose, hoarse voice', 'Often NO cough; sudden sore throat'],
-        ['Fever', 'Often mild or none', 'Can be higher'],
-        ['Throat/tonsils', 'Red, sore', 'Very red, sometimes with white patches/pus'],
-        ['What helps', 'Rest, fluids, time — no antibiotics', 'May need antibiotics (a doctor decides, often after a test)'],
-      ]},
-      { type: 'callout', variant: 'info', text: 'These are only rough clues — you cannot reliably tell viral from bacterial by yourself. A doctor can assess and, if needed, test for strep. The point is simply that most sore throats are viral and self-limiting, so antibiotics are usually not needed.' },
-      { type: 'heading', text: 'Genuine Home Relief' },
-      { type: 'list', items: [
-        '**Rest** and drink plenty of **warm fluids** — water, soups, warm water with honey and lemon (honey for over-ones only, never for babies under 1)',
-        '**Salt-water gargle** (warm) can soothe a sore throat for older children and adults',
-        '**Lozenges or throat sprays** can ease the pain (follow age guidance)',
-        'Simple **pain/fever relief** like paracetamol, as directed, helps the soreness',
-        'Keep the air from being too dry; avoid **smoke and irritants**; rest your voice if it is strained',
-        'Soft, easy-to-swallow foods and cool/warm drinks — whatever feels comfortable',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Please do not rush to antibiotics', text: 'Most sore throats are viral, and antibiotics do nothing against viruses — taking them "just in case" will not speed recovery, can cause side effects, and fuels antibiotic resistance (a serious, growing problem). Whether an antibiotic is genuinely needed is a doctor\'s decision, based on examining you and sometimes a test — not the default for every sore throat. (See our guide on using antibiotics wisely.)' },
-      { type: 'heading', text: 'Why Strep Throat Is Worth Diagnosing' },
-      { type: 'paragraph', text: 'While most sore throats are harmless, a bacterial "strep" throat is worth identifying and treating properly when a doctor diagnoses it — partly for comfort and recovery, and importantly because an untreated strep throat can, in some people, lead to complications. In children especially, this is why a significant sore throat should be checked rather than ignored. (See our guide on how an untreated sore throat can affect the heart — rheumatic heart disease.)' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'Seek urgent/emergency care if there is', items: [
-        '**Difficulty breathing**, or difficulty swallowing saliva / drooling',
-        'A **muffled or "hot potato" voice**, severe one-sided throat pain, or trouble opening the mouth',
-        'A high fever with being very unwell, or a widespread rash',
-        'Swelling of the neck/throat, or noisy breathing (stridor) — treat as an emergency',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'See a doctor (not an emergency) if', items: [
-        'The sore throat **lasts more than about a week** or keeps coming back',
-        'There is a **high fever, pus/white patches on the tonsils, or no cough** (possible strep)',
-        'Swallowing is painful enough to affect eating/drinking, or there are swollen tender neck glands',
-        'You have a weak immune system, or a hoarse voice lasting more than ~3 weeks',
-      ]},
-      { type: 'heading', text: 'The Bottom Line' },
-      { type: 'paragraph', text: 'Most sore throats are viral and get better with rest, fluids, and simple relief — no antibiotics needed. But see a **doctor or ENT specialist** if it is severe, lasts beyond a week, keeps returning, comes with a high fever or pus on the tonsils, or if you are worried — and treat difficulty breathing or swallowing as an **emergency**. An **online consultation** is a convenient first step to describe your symptoms and decide whether you need to be seen or tested in person, and to avoid taking antibiotics you do not need. A sore throat is usually a passing nuisance — but knowing the warning signs means you will catch the few that need more. (See our guides on tonsillitis, the common cold, a lump-in-throat feeling, using antibiotics wisely, and rheumatic heart disease.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (NHS, CDC, Mayo Clinic). It does not replace an examination by a doctor, who can assess a sore throat and decide if testing or antibiotics are needed. Content was rephrased for compliance with licensing restrictions.' },
+  {
+    "type": "intro",
+    "text": "A sore throat — scratchy, raw, painful to swallow — is one of the most common complaints there is, and almost everyone gets a few a year. The reassuring truth is that the large majority are caused by viruses and settle on their own within a few days with simple care. But a sore throat can occasionally be bacterial (like strep) or a sign of something that needs attention, so it helps to know what genuinely gives relief, why antibiotics usually are not the answer, and the warning signs that mean see a doctor. This is a clear, plain-language guide. (Sources: NHS, CDC, Mayo Clinic — rephrased.)"
+  },
+  {
+    "type": "heading",
+    "text": "What Causes a Sore Throat"
+  },
+  {
+    "type": "paragraph",
+    "text": "Most sore throats are caused by **viral infections** — the same viruses behind colds and flu — which is why one often comes with a runny nose, cough, or mild fever. Less commonly, a sore throat is **bacterial** (the best-known being \"strep throat\"). Other causes include **dry air, smoking or pollution, acid reflux, allergies, shouting/straining the voice**, or irritation. Knowing that most are viral matters for one big reason: viral sore throats do **not** respond to antibiotics, so taking them does not help and can cause harm."
+  },
+  {
+    "type": "heading",
+    "text": "Viral vs Bacterial — the Rough Clues"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "More likely viral",
+      "More likely bacterial (e.g. strep)"
     ],
+    "rows": [
+      [
+        "Other symptoms",
+        "Cough, runny nose, hoarse voice",
+        "Often NO cough; sudden sore throat"
+      ],
+      [
+        "Fever",
+        "Often mild or none",
+        "Can be higher"
+      ],
+      [
+        "Throat/tonsils",
+        "Red, sore",
+        "Very red, sometimes with white patches/pus"
+      ],
+      [
+        "What helps",
+        "Rest, fluids, time — no antibiotics",
+        "May need antibiotics (a doctor decides, often after a test)"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "These are only rough clues — you cannot reliably tell viral from bacterial by yourself. A doctor can assess and, if needed, test for strep. The point is simply that most sore throats are viral and self-limiting, so antibiotics are usually not needed."
+  },
+  {
+    "type": "heading",
+    "text": "Genuine Home Relief"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Rest** and drink plenty of **warm fluids** — water, soups, warm water with honey and lemon (honey for over-ones only, never for babies under 1)",
+      "**Salt-water gargle** (warm) can soothe a sore throat for older children and adults",
+      "**Lozenges or throat sprays** can ease the pain (follow age guidance)",
+      "Simple **pain/fever relief** like paracetamol, as directed, helps the soreness",
+      "Keep the air from being too dry; avoid **smoke and irritants**; rest your voice if it is strained",
+      "Soft, easy-to-swallow foods and cool/warm drinks — whatever feels comfortable"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Please do not rush to antibiotics",
+    "text": "Most sore throats are viral, and antibiotics do nothing against viruses — taking them \"just in case\" will not speed recovery, can cause side effects, and fuels antibiotic resistance (a serious, growing problem). Whether an antibiotic is genuinely needed is a doctor's decision, based on examining you and sometimes a test — not the default for every sore throat. (See our guide on using antibiotics wisely.)"
+  },
+  {
+    "type": "heading",
+    "text": "Why Strep Throat Is Worth Diagnosing"
+  },
+  {
+    "type": "paragraph",
+    "text": "While most sore throats are harmless, a bacterial \"strep\" throat is worth identifying and treating properly when a doctor diagnoses it — partly for comfort and recovery, and importantly because an untreated strep throat can, in some people, lead to complications. In children especially, this is why a significant sore throat should be checked rather than ignored. (See our guide on how an untreated sore throat can affect the heart — rheumatic heart disease.)"
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Every sore throat needs antibiotics.\"",
+        "Most sore throats are viral, and antibiotics do nothing against viruses"
+      ],
+      [
+        "\"You can tell strep throat by looking.\"",
+        "Only a doctor can assess it, often with a test"
+      ],
+      [
+        "\"Honey is fine for babies with a sore throat.\"",
+        "Honey is for over-ones only, never for babies under 1"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Seek urgent/emergency care if there is",
+    "items": [
+      "**Difficulty breathing**, or difficulty swallowing saliva / drooling",
+      "A **muffled or \"hot potato\" voice**, severe one-sided throat pain, or trouble opening the mouth",
+      "A high fever with being very unwell, or a widespread rash",
+      "Swelling of the neck/throat, or noisy breathing (stridor) — treat as an emergency"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a doctor (not an emergency) if",
+    "items": [
+      "The sore throat **lasts more than about a week** or keeps coming back",
+      "There is a **high fever, pus/white patches on the tonsils, or no cough** (possible strep)",
+      "Swallowing is painful enough to affect eating/drinking, or there are swollen tender neck glands",
+      "You have a weak immune system, or a hoarse voice lasting more than ~3 weeks"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "The Bottom Line"
+  },
+  {
+    "type": "paragraph",
+    "text": "Most sore throats are viral and get better with rest, fluids, and simple relief — no antibiotics needed. But see a **doctor or ENT specialist** if it is severe, lasts beyond a week, keeps returning, comes with a high fever or pus on the tonsils, or if you are worried — and treat difficulty breathing or swallowing as an **emergency**. An **online consultation** is a convenient first step to describe your symptoms and decide whether you need to be seen or tested in person, and to avoid taking antibiotics you do not need. A sore throat is usually a passing nuisance — but knowing the warning signs means you will catch the few that need more. (See our guides on tonsillitis, the common cold, a lump-in-throat feeling, using antibiotics wisely, and rheumatic heart disease.)"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "A sore throat with a cough or runny nose and a mild fever, getting better with rest and fluids",
+        "Warm fluids, salt-water gargle, simple pain relief"
+      ],
+      [
+        "🟡 See a doctor",
+        "Lasts more than about a week or keeps coming back, high fever, pus or white patches with no cough, painful swallowing affecting eating, swollen neck glands, or a hoarse voice for more than 3 weeks",
+        "Book a consultation. It may be strep"
+      ],
+      [
+        "🔴 Emergency",
+        "Difficulty breathing or swallowing saliva, drooling, a muffled voice, severe one-sided pain, trouble opening the mouth, neck swelling or noisy breathing",
+        "Get emergency care now. Call 112 or 108"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health sources (NHS, CDC, Mayo Clinic). It does not replace an examination by a doctor, who can assess a sore throat and decide if testing or antibiotics are needed. Content was rephrased for compliance with licensing restrictions."
+  }
+],
   },
   {
     slug: 'heel-pain-plantar-fasciitis-causes-relief-guide',
