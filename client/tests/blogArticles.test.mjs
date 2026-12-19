@@ -20,6 +20,18 @@ test('slugs are unique and URL-safe', () => {
   }
 });
 
+// Owner's rule (Dec 2026): every NEW article must have a "Myth vs Fact" table (headers Myth | Fact)
+// and a 🟢🟡🔴 "When to see a doctor" table, so it gets the coloured cards and the shareable
+// promedicoz.in myth cards (components/ArticleVisuals.jsx). Older articles are left as they are.
+const RULE_FROM = '2026-12-17';
+test(`articles published from ${RULE_FROM} have a Myth vs Fact table and a 🟢🟡🔴 doctor table`, () => {
+  const tri = (a) => a.content.some((b) => b.type === 'table' && (b.rows || []).length >= 2 && b.rows.every((r) => r.length >= 3 && /^(🟢|🟡|🔴)/.test(String(r[0]).trim())));
+  const myth = (a) => a.content.some((b) => b.type === 'table' && (b.headers || []).length === 2 && /^myth$/i.test(String(b.headers[0]).trim()) && (b.rows || []).length >= 2);
+  for (const a of articles.filter((x) => x.publishedDate >= RULE_FROM)) {
+    assert.ok(myth(a), `${a.slug}: add a "Myth vs Fact" table with headers ['Myth', 'Fact']`);
+    assert.ok(tri(a), `${a.slug}: add a "When to See a Doctor" table whose rows start with 🟢, 🟡 or 🔴`);
+  }
+});
 test('no article is dated in the future (readers would see a date that has not come yet)', () => {
   // Tomorrow in India, so an article written late at night is never flagged by time zones.
   const limit = new Date(Date.now() + (5.5 + 24) * 3600 * 1000).toISOString().slice(0, 10);

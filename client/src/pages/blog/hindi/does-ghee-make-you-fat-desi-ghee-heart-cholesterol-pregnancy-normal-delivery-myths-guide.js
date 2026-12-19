@@ -86,8 +86,8 @@ export default {
     {
       "type": "table",
       "headers": [
-        "मान्यता",
-        "सच क्या है"
+        "मिथक",
+        "सच"
       ],
       "rows": [
         [

@@ -668,4 +668,8 @@ export const INTERNAL_LINKS = {
   'anxiety': 'anxiety-panic-attacks-understanding-guide',
   'worms in children': 'worms-in-children-deworming-signs-prevention-guide',
   'newborn concerns': 'newborn-baby-common-concerns-guide',
+  'thalassemia': 'thalassemia-what-it-is-prevention-guide',
+  'sickle cell disease': 'sickle-cell-disease-awareness-india-guide',
+  'cousin marriage': 'cousin-marriage-same-family-marriage-risks-to-children-genetic-problems-testing-before-pregnancy-guide',
+  'understanding bp numbers': 'understanding-blood-pressure-readings-numbers-guide',
 };

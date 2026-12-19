@@ -56006,169 +56006,169 @@ export const articles = [
     "readTime": "7 min",
     "image": "🧈",
     "content": [
-      {
-        "type": "intro",
-        "text": "Ghee is part of almost every Indian kitchen, from the tadka in dal to the spoon on a hot roti. Some people say desi ghee is pure and good for the heart, joints and brain. Others say it causes weight gain and heart attacks. Pregnant women are often told to eat extra ghee in the last month for an easy delivery. This guide explains what ghee really contains, how much is fine, who should be careful, and which beliefs are myths."
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "⚡ Quick answer",
-        "text": "**Ghee does not make you fat by itself, but it is pure fat: one teaspoon has about 45 calories. Extra ghee adds weight like any extra calories.** **1 to 2 teaspoons of ghee a day is fine for most healthy adults, as part of a total of about 5 to 6 teaspoons of all oil, ghee and butter together.** **Ghee is high in saturated fat. People with high cholesterol, heart disease or diabetes should keep it small.** **Eating extra ghee in the 9th month does not make delivery easier. It only adds weight.** **Vanaspati (dalda) is worse than ghee because of trans fat.**"
-      },
-      {
-        "type": "heading",
-        "text": "What Is in Ghee?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ghee is butter with the water and milk solids removed. It is almost **100 percent fat**, and about 60 percent of that is **saturated fat**. It has small amounts of vitamin A. It does not contain protein, fibre or calcium. One teaspoon (5 g) has about 45 calories, and one tablespoon about 135 calories."
-      },
-      {
-        "type": "paragraph",
-        "text": "Saturated fat can raise LDL (\"bad\") cholesterol in many people. This is why heart guidelines advise keeping saturated fat low, not because ghee is a poison. In small amounts, as part of a diet with plenty of vegetables, dal and whole grains, ghee is not harmful for most people."
-      },
-      {
-        "type": "heading",
-        "text": "How Much Ghee Is Fine?"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Who",
-          "Suggested amount",
-          "Note"
-        ],
-        "rows": [
-          [
-            "Healthy adult",
-            "1 to 2 teaspoons a day",
-            "Count it within about 25 to 30 g (5 to 6 teaspoons) of all fats a day, including cooking oil"
-          ],
-          [
-            "High cholesterol, heart disease, diabetes, overweight",
-            "About 1 teaspoon a day or less",
-            "Use oils like mustard or groundnut for most cooking"
-          ],
-          [
-            "Children with normal weight",
-            "A little in food, as the family eats",
-            "Not needed in large amounts"
-          ],
-          [
-            "Underweight children or adults",
-            "A doctor may suggest a little extra",
-            "Ghee is an easy way to add calories, along with protein foods"
-          ],
-          [
-            "Pregnancy",
-            "Same as a healthy adult",
-            "Extra ghee in the last month only adds weight"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Ghee vs Oil vs Vanaspati"
-      },
-      {
-        "type": "list",
-        "items": [
-          "**Ghee:** high in saturated fat. Fine in small amounts. Has a high smoke point, so it suits tadka and roasting",
-          "**Mustard, groundnut, rice bran, til oils:** more unsaturated fat. Better for most daily cooking. Using two oils in rotation is a good habit (see our guide on cooking oil)",
-          "**Vanaspati (dalda) and many bakery fats:** made by hardening vegetable oil, and can contain **trans fat**, which is the worst fat for the heart. Avoid where you can",
-          "**Reused oil or ghee:** repeatedly heating the same fat for frying forms harmful compounds. Do not reuse frying oil again and again"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Common Beliefs About Ghee"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Belief",
-          "What is true"
-        ],
-        "rows": [
-          [
-            "\"Desi ghee is good for the heart.\"",
-            "No good evidence. Its saturated fat can raise cholesterol. Small amounts are fine; large amounts are not heart-healthy"
-          ],
-          [
-            "\"Ghee lubricates the joints.\"",
-            "Eating ghee does not reach or oil the joints. Joint pain needs weight control, exercise and a doctor’s advice"
-          ],
-          [
-            "\"Ghee in the 9th month helps normal delivery.\"",
-            "There is no evidence. Delivery depends on the baby’s position, the pelvis, labour and medical care. Extra ghee adds weight and can raise sugar"
-          ],
-          [
-            "\"Ghee cures constipation.\"",
-            "A little fat may ease stools slightly, but water, fibre (vegetables, fruit, dal) and walking help far more"
-          ],
-          [
-            "\"Ghee coffee or ghee on an empty stomach burns fat.\"",
-            "No. It adds calories. There is no proven fat-burning effect"
-          ],
-          [
-            "\"Ghee makes children intelligent and strong.\"",
-            "Children need varied food, protein, iron and sleep. Ghee alone does not boost brains or strength"
-          ]
-        ]
-      },
-      {
-        "type": "callout",
-        "variant": "tip",
-        "title": "Simple ways to enjoy ghee sensibly",
-        "text": "Measure with a teaspoon instead of pouring from the jar. Use ghee for flavour at the end (on dal or a roti), not for deep frying. Cook the rest of the meal in oil. Check the label or buy from a trusted source, since ghee can be adulterated (see our guide on food adulteration)."
-      },
-      {
-        "type": "heading",
-        "text": "When to See a Doctor"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "",
-          "Your situation",
-          "What to do"
-        ],
-        "rows": [
-          [
-            "🟢 Usually fine",
-            "Healthy weight, normal cholesterol, 1 to 2 teaspoons of ghee a day",
-            "Carry on, and keep total oil and ghee to 5 to 6 teaspoons a day"
-          ],
-          [
-            "🟡 Consultation",
-            "High cholesterol, diabetes, heart disease, weight going up, or pregnant and confused about what to eat",
-            "Book a consultation. Bring your lipid profile and sugar reports if you have them"
-          ],
-          [
-            "🔴 Urgent",
-            "Chest pain or pressure, breathlessness, or pain spreading to the arm or jaw",
-            "This can be a heart attack. Call 112 or 108 now"
-          ]
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "A short **online consultation** can look at your cholesterol and sugar reports and tell you how much ghee and oil suits you. (See our guides on cooking oil, lipid profile, belly fat and pregnancy diet.)"
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "A note on sources",
-        "text": "General education based on trusted guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI, WHO guidance on saturated and trans fat, American College of Obstetricians and Gynecologists). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
-      },
-      {
-        "type": "callout",
-        "variant": "tip",
-        "title": "Talk to a doctor from home",
-        "text": "Not sure how much ghee suits your cholesterol or weight? Ask a doctor online."
-      }
+  {
+    "type": "intro",
+    "text": "Ghee is part of almost every Indian kitchen, from the tadka in dal to the spoon on a hot roti. Some people say desi ghee is pure and good for the heart, joints and brain. Others say it causes weight gain and heart attacks. Pregnant women are often told to eat extra ghee in the last month for an easy delivery. This guide explains what ghee really contains, how much is fine, who should be careful, and which beliefs are myths."
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "⚡ Quick answer",
+    "text": "**Ghee does not make you fat by itself, but it is pure fat: one teaspoon has about 45 calories. Extra ghee adds weight like any extra calories.** **1 to 2 teaspoons of ghee a day is fine for most healthy adults, as part of a total of about 5 to 6 teaspoons of all oil, ghee and butter together.** **Ghee is high in saturated fat. People with high cholesterol, heart disease or diabetes should keep it small.** **Eating extra ghee in the 9th month does not make delivery easier. It only adds weight.** **Vanaspati (dalda) is worse than ghee because of trans fat.**"
+  },
+  {
+    "type": "heading",
+    "text": "What Is in Ghee?"
+  },
+  {
+    "type": "paragraph",
+    "text": "Ghee is butter with the water and milk solids removed. It is almost **100 percent fat**, and about 60 percent of that is **saturated fat**. It has small amounts of vitamin A. It does not contain protein, fibre or calcium. One teaspoon (5 g) has about 45 calories, and one tablespoon about 135 calories."
+  },
+  {
+    "type": "paragraph",
+    "text": "Saturated fat can raise LDL (\"bad\") cholesterol in many people. This is why heart guidelines advise keeping saturated fat low, not because ghee is a poison. In small amounts, as part of a diet with plenty of vegetables, dal and whole grains, ghee is not harmful for most people."
+  },
+  {
+    "type": "heading",
+    "text": "How Much Ghee Is Fine?"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Who",
+      "Suggested amount",
+      "Note"
+    ],
+    "rows": [
+      [
+        "Healthy adult",
+        "1 to 2 teaspoons a day",
+        "Count it within about 25 to 30 g (5 to 6 teaspoons) of all fats a day, including cooking oil"
+      ],
+      [
+        "High cholesterol, heart disease, diabetes, overweight",
+        "About 1 teaspoon a day or less",
+        "Use oils like mustard or groundnut for most cooking"
+      ],
+      [
+        "Children with normal weight",
+        "A little in food, as the family eats",
+        "Not needed in large amounts"
+      ],
+      [
+        "Underweight children or adults",
+        "A doctor may suggest a little extra",
+        "Ghee is an easy way to add calories, along with protein foods"
+      ],
+      [
+        "Pregnancy",
+        "Same as a healthy adult",
+        "Extra ghee in the last month only adds weight"
+      ]
     ]
+  },
+  {
+    "type": "heading",
+    "text": "Ghee vs Oil vs Vanaspati"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Ghee:** high in saturated fat. Fine in small amounts. Has a high smoke point, so it suits tadka and roasting",
+      "**Mustard, groundnut, rice bran, til oils:** more unsaturated fat. Better for most daily cooking. Using two oils in rotation is a good habit (see our guide on cooking oil)",
+      "**Vanaspati (dalda) and many bakery fats:** made by hardening vegetable oil, and can contain **trans fat**, which is the worst fat for the heart. Avoid where you can",
+      "**Reused oil or ghee:** repeatedly heating the same fat for frying forms harmful compounds. Do not reuse frying oil again and again"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Common Beliefs About Ghee"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Desi ghee is good for the heart.\"",
+        "No good evidence. Its saturated fat can raise cholesterol. Small amounts are fine; large amounts are not heart-healthy"
+      ],
+      [
+        "\"Ghee lubricates the joints.\"",
+        "Eating ghee does not reach or oil the joints. Joint pain needs weight control, exercise and a doctor’s advice"
+      ],
+      [
+        "\"Ghee in the 9th month helps normal delivery.\"",
+        "There is no evidence. Delivery depends on the baby’s position, the pelvis, labour and medical care. Extra ghee adds weight and can raise sugar"
+      ],
+      [
+        "\"Ghee cures constipation.\"",
+        "A little fat may ease stools slightly, but water, fibre (vegetables, fruit, dal) and walking help far more"
+      ],
+      [
+        "\"Ghee coffee or ghee on an empty stomach burns fat.\"",
+        "No. It adds calories. There is no proven fat-burning effect"
+      ],
+      [
+        "\"Ghee makes children intelligent and strong.\"",
+        "Children need varied food, protein, iron and sleep. Ghee alone does not boost brains or strength"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Simple ways to enjoy ghee sensibly",
+    "text": "Measure with a teaspoon instead of pouring from the jar. Use ghee for flavour at the end (on dal or a roti), not for deep frying. Cook the rest of the meal in oil. Check the label or buy from a trusted source, since ghee can be adulterated (see our guide on food adulteration)."
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Healthy weight, normal cholesterol, 1 to 2 teaspoons of ghee a day",
+        "Carry on, and keep total oil and ghee to 5 to 6 teaspoons a day"
+      ],
+      [
+        "🟡 Consultation",
+        "High cholesterol, diabetes, heart disease, weight going up, or pregnant and confused about what to eat",
+        "Book a consultation. Bring your lipid profile and sugar reports if you have them"
+      ],
+      [
+        "🔴 Urgent",
+        "Chest pain or pressure, breathlessness, or pain spreading to the arm or jaw",
+        "This can be a heart attack. Call 112 or 108 now"
+      ]
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "A short **online consultation** can look at your cholesterol and sugar reports and tell you how much ghee and oil suits you. (See our guides on cooking oil, lipid profile, belly fat and pregnancy diet.)"
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI, WHO guidance on saturated and trans fat, American College of Obstetricians and Gynecologists). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Talk to a doctor from home",
+    "text": "Not sure how much ghee suits your cholesterol or weight? Ask a doctor online."
+  }
+]
   },
   {
     "slug": "eating-sweets-after-meals-meetha-digestion-diabetes-saunf-mishri-paan-supari-myths-guide",
@@ -56997,183 +56997,183 @@ export const articles = [
     "readTime": "7 min",
     "image": "🥣",
     "content": [
-      {
-        "type": "intro",
-        "text": "After delivery, Indian mothers are often given long lists of what to eat and what not to eat: gond laddoo, panjiri, ajwain water and ghee on one side, and no curd, rice, dal or fruit on the other, \"or the baby will get gas or a cold\". Some mothers end up eating very little. This guide explains what a breastfeeding mother really needs, which foods to limit, and what the evidence says about popular milk-boosting foods."
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "⚡ Quick answer",
-        "text": "**A breastfeeding mother needs about 500 to 600 extra calories a day, plenty of protein, and enough water. A normal, varied home diet is right.** **There are very few foods to avoid: alcohol, tobacco, and too much tea or coffee.** **Dal, rice, curd, fruit and vegetables do not give the baby gas or a cold.** **Gond laddoo and panjiri are fine in small amounts but are very high in calories.** **The best way to make more milk is to feed the baby often. No food works as well as that.**"
-      },
-      {
-        "type": "heading",
-        "text": "What a Breastfeeding Mother Needs"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Nutrient",
-          "Why",
-          "Indian sources"
-        ],
-        "rows": [
-          [
-            "Extra energy (about 500 to 600 calories a day)",
-            "Making milk uses energy",
-            "An extra roti or two, a bowl of dal, a glass of milk, a handful of nuts, a fruit"
-          ],
-          [
-            "Protein",
-            "For your recovery and good-quality milk",
-            "Dal, chana, rajma, paneer, curd, milk, eggs, fish, chicken, soya"
-          ],
-          [
-            "Calcium",
-            "Protects your bones",
-            "Milk, curd, paneer, ragi, til. Continue calcium tablets if prescribed"
-          ],
-          [
-            "Iron",
-            "Replaces blood lost at delivery, prevents tiredness",
-            "Green leafy vegetables, dal, jaggery in small amounts, eggs, meat. Continue iron tablets for the time advised"
-          ],
-          [
-            "Vitamin B12",
-            "Needed by the baby’s brain",
-            "Milk, curd, eggs, meat, fish. Vegetarian mothers may need a supplement"
-          ],
-          [
-            "Water",
-            "Milk is mostly water",
-            "Drink to thirst. A glass of water with each feed is an easy habit"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Foods and Drinks to Limit"
-      },
-      {
-        "type": "list",
-        "items": [
-          "**Alcohol:** best avoided. It passes into the milk",
-          "**Tobacco, gutka and smoking:** avoid completely. Nicotine passes into milk and smoke harms the baby. Keep the baby away from anyone smoking",
-          "**Tea and coffee:** up to 2 to 3 cups a day is fine. Too much caffeine can make some babies restless",
-          "**Fish:** fish is good for you. Prefer common river and sea fish like rohu, katla, pomfret and sardine, and avoid very large fish like shark",
-          "**Herbal mixtures and \"tonics\" sold for new mothers:** check with your doctor first, as some contain unknown herbs or steroids"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Common Beliefs"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Belief",
-          "What is true"
-        ],
-        "rows": [
-          [
-            "\"Dal, rajma, cabbage or onion give the baby gas.\"",
-            "There is no good evidence. Gas in babies is normal in the first months. Only stop a food if you clearly see a pattern"
-          ],
-          [
-            "\"Curd, fruit and cold foods give the baby a cold.\"",
-            "Colds come from viruses. These foods are healthy for you"
-          ],
-          [
-            "\"Drink less water, eat only dry food after delivery.\"",
-            "Wrong. You need more water, not less, to make milk and to avoid constipation"
-          ],
-          [
-            "\"Rice and potatoes cause swelling or gas.\"",
-            "They are fine in normal portions"
-          ],
-          [
-            "\"Spicy food upsets the baby.\"",
-            "Most babies are fine. The flavours in milk may even help them accept family food later"
-          ],
-          [
-            "\"Gond laddoo, panjiri and dry fruit laddoo give strength.\"",
-            "They give a lot of calories and fat. One small piece a day is fine. Several a day add weight quickly, and raise sugar in mothers who had diabetes in pregnancy"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Do Methi, Shatavari or Ajwain Increase Milk?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Methi (fenugreek), shatavari, saunf, jeera, ajwain and garlic are traditionally used to increase milk. **The evidence is weak**: a few small studies show a slight effect for some, others show none. They are generally safe as food, but **methi can lower blood sugar and cause gas or loose motions**, and supplements can interact with medicines (see our guide on methi seeds)."
-      },
-      {
-        "type": "paragraph",
-        "text": "**What really increases milk is emptying the breast often**: feeding on demand, night feeds, a good latch, and expressing milk if the baby cannot feed. Stress, pain and long gaps between feeds lower supply. If you feel your supply is low, see our guide on breastfeeding problems before buying any supplement."
-      },
-      {
-        "type": "heading",
-        "text": "Losing the Pregnancy Weight"
-      },
-      {
-        "type": "paragraph",
-        "text": "Breastfeeding uses extra calories and helps many mothers lose weight slowly. Aim for **about half a kilo a week at most**, from about 6 weeks after delivery. Avoid crash diets and skipping meals, which can make you weak and lower milk supply. Walking and gentle exercise are fine once your doctor says so."
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "Look after your mood too",
-        "text": "Feeling low, crying a lot, or not enjoying anything for more than 2 weeks after delivery can be **postpartum depression**. It is common and treatable, and many treatments are safe while breastfeeding. Talk to your doctor (see our guide on postpartum recovery)."
-      },
-      {
-        "type": "heading",
-        "text": "When to See a Doctor"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "",
-          "Your situation",
-          "What to do"
-        ],
-        "rows": [
-          [
-            "🟢 Usually fine",
-            "You eat a varied diet, feel well, and the baby is feeding and growing well",
-            "Keep eating home food with enough protein and water"
-          ],
-          [
-            "🟡 Consultation",
-            "Constant tiredness, dizziness or breathlessness (possible anaemia), you are vegetarian and not taking B12, the baby has a rash or blood in the stool, or you want a diet plan",
-            "Book a consultation. A haemoglobin test may be useful"
-          ],
-          [
-            "🔴 Urgent",
-            "Heavy bleeding, fever, fainting, or thoughts of harming yourself or the baby",
-            "See a doctor today. Call 112 or 108 in an emergency"
-          ]
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "A short **online consultation** can help you plan meals that suit your recovery, your milk and your family’s traditions. (See our guides on breastfeeding problems, postpartum recovery, methi seeds and pregnancy diet.)"
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "A note on sources",
-        "text": "General education based on trusted guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO, NHS, Academy of Breastfeeding Medicine). Family traditions around feeding are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
-      },
-      {
-        "type": "callout",
-        "variant": "tip",
-        "title": "Talk to a doctor from home",
-        "text": "Unsure what to eat while breastfeeding? Ask a doctor online."
-      }
+  {
+    "type": "intro",
+    "text": "After delivery, Indian mothers are often given long lists of what to eat and what not to eat: gond laddoo, panjiri, ajwain water and ghee on one side, and no curd, rice, dal or fruit on the other, \"or the baby will get gas or a cold\". Some mothers end up eating very little. This guide explains what a breastfeeding mother really needs, which foods to limit, and what the evidence says about popular milk-boosting foods."
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "⚡ Quick answer",
+    "text": "**A breastfeeding mother needs about 500 to 600 extra calories a day, plenty of protein, and enough water. A normal, varied home diet is right.** **There are very few foods to avoid: alcohol, tobacco, and too much tea or coffee.** **Dal, rice, curd, fruit and vegetables do not give the baby gas or a cold.** **Gond laddoo and panjiri are fine in small amounts but are very high in calories.** **The best way to make more milk is to feed the baby often. No food works as well as that.**"
+  },
+  {
+    "type": "heading",
+    "text": "What a Breastfeeding Mother Needs"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Nutrient",
+      "Why",
+      "Indian sources"
+    ],
+    "rows": [
+      [
+        "Extra energy (about 500 to 600 calories a day)",
+        "Making milk uses energy",
+        "An extra roti or two, a bowl of dal, a glass of milk, a handful of nuts, a fruit"
+      ],
+      [
+        "Protein",
+        "For your recovery and good-quality milk",
+        "Dal, chana, rajma, paneer, curd, milk, eggs, fish, chicken, soya"
+      ],
+      [
+        "Calcium",
+        "Protects your bones",
+        "Milk, curd, paneer, ragi, til. Continue calcium tablets if prescribed"
+      ],
+      [
+        "Iron",
+        "Replaces blood lost at delivery, prevents tiredness",
+        "Green leafy vegetables, dal, jaggery in small amounts, eggs, meat. Continue iron tablets for the time advised"
+      ],
+      [
+        "Vitamin B12",
+        "Needed by the baby’s brain",
+        "Milk, curd, eggs, meat, fish. Vegetarian mothers may need a supplement"
+      ],
+      [
+        "Water",
+        "Milk is mostly water",
+        "Drink to thirst. A glass of water with each feed is an easy habit"
+      ]
     ]
+  },
+  {
+    "type": "heading",
+    "text": "Foods and Drinks to Limit"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Alcohol:** best avoided. It passes into the milk",
+      "**Tobacco, gutka and smoking:** avoid completely. Nicotine passes into milk and smoke harms the baby. Keep the baby away from anyone smoking",
+      "**Tea and coffee:** up to 2 to 3 cups a day is fine. Too much caffeine can make some babies restless",
+      "**Fish:** fish is good for you. Prefer common river and sea fish like rohu, katla, pomfret and sardine, and avoid very large fish like shark",
+      "**Herbal mixtures and \"tonics\" sold for new mothers:** check with your doctor first, as some contain unknown herbs or steroids"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Common Beliefs"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Dal, rajma, cabbage or onion give the baby gas.\"",
+        "There is no good evidence. Gas in babies is normal in the first months. Only stop a food if you clearly see a pattern"
+      ],
+      [
+        "\"Curd, fruit and cold foods give the baby a cold.\"",
+        "Colds come from viruses. These foods are healthy for you"
+      ],
+      [
+        "\"Drink less water, eat only dry food after delivery.\"",
+        "Wrong. You need more water, not less, to make milk and to avoid constipation"
+      ],
+      [
+        "\"Rice and potatoes cause swelling or gas.\"",
+        "They are fine in normal portions"
+      ],
+      [
+        "\"Spicy food upsets the baby.\"",
+        "Most babies are fine. The flavours in milk may even help them accept family food later"
+      ],
+      [
+        "\"Gond laddoo, panjiri and dry fruit laddoo give strength.\"",
+        "They give a lot of calories and fat. One small piece a day is fine. Several a day add weight quickly, and raise sugar in mothers who had diabetes in pregnancy"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Do Methi, Shatavari or Ajwain Increase Milk?"
+  },
+  {
+    "type": "paragraph",
+    "text": "Methi (fenugreek), shatavari, saunf, jeera, ajwain and garlic are traditionally used to increase milk. **The evidence is weak**: a few small studies show a slight effect for some, others show none. They are generally safe as food, but **methi can lower blood sugar and cause gas or loose motions**, and supplements can interact with medicines (see our guide on methi seeds)."
+  },
+  {
+    "type": "paragraph",
+    "text": "**What really increases milk is emptying the breast often**: feeding on demand, night feeds, a good latch, and expressing milk if the baby cannot feed. Stress, pain and long gaps between feeds lower supply. If you feel your supply is low, see our guide on breastfeeding problems before buying any supplement."
+  },
+  {
+    "type": "heading",
+    "text": "Losing the Pregnancy Weight"
+  },
+  {
+    "type": "paragraph",
+    "text": "Breastfeeding uses extra calories and helps many mothers lose weight slowly. Aim for **about half a kilo a week at most**, from about 6 weeks after delivery. Avoid crash diets and skipping meals, which can make you weak and lower milk supply. Walking and gentle exercise are fine once your doctor says so."
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Look after your mood too",
+    "text": "Feeling low, crying a lot, or not enjoying anything for more than 2 weeks after delivery can be **postpartum depression**. It is common and treatable, and many treatments are safe while breastfeeding. Talk to your doctor (see our guide on postpartum recovery)."
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "You eat a varied diet, feel well, and the baby is feeding and growing well",
+        "Keep eating home food with enough protein and water"
+      ],
+      [
+        "🟡 Consultation",
+        "Constant tiredness, dizziness or breathlessness (possible anaemia), you are vegetarian and not taking B12, the baby has a rash or blood in the stool, or you want a diet plan",
+        "Book a consultation. A haemoglobin test may be useful"
+      ],
+      [
+        "🔴 Urgent",
+        "Heavy bleeding, fever, fainting, or thoughts of harming yourself or the baby",
+        "See a doctor today. Call 112 or 108 in an emergency"
+      ]
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "A short **online consultation** can help you plan meals that suit your recovery, your milk and your family’s traditions. (See our guides on breastfeeding problems, postpartum recovery, methi seeds and pregnancy diet.)"
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO, NHS, Academy of Breastfeeding Medicine). Family traditions around feeding are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Talk to a doctor from home",
+    "text": "Unsure what to eat while breastfeeding? Ask a doctor online."
+  }
+]
   },
   {
     "slug": "expressing-storing-breast-milk-how-long-it-lasts-pumping-going-back-to-work-india-guide",
@@ -59105,6 +59105,580 @@ export const articles = [
         "variant": "tip",
         "title": "Talk to a doctor from home",
         "text": "Hot flashes or night sweats troubling you? Ask a gynaecologist online."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-control-high-bp-diet-salt-exercise-medicines-heart-care-bp-kaise-kam-kare-guide",
+    "title": "How to Control High BP: Diet, Salt, Exercise, Medicines and Heart Care",
+    "description": "How to bring high blood pressure down and keep it down: target numbers, how much salt, an Indian BP diet, exercise, medicines, common myths, and how to protect your heart.",
+    "specialization": "Cardiologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "10 min",
+    "image": "🫀",
+    "content": [
+      {
+        "type": "intro",
+        "text": "High blood pressure (BP) is one of the most common health problems in Indian adults, and many people who have it do not know. It usually causes no symptoms, but over years it damages the heart, brain, kidneys and eyes. It is the biggest cause of heart attack and stroke that can be changed. The good news is that BP can be controlled. Daily habits lower it by a real amount, and modern medicines are safe and cheap. This guide explains your target numbers, what lowers BP and by how much, how to take medicines, common myths, and how to protect your heart."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**For most adults the goal is BP below 130/80, and at least below 140/90.** **Eat less than 5 g of salt a day in total, about one level teaspoon, including hidden salt in pickle, papad, namkeen and packaged food.** **Walk briskly for 30 minutes on at least 5 days a week, keep a healthy weight, stop tobacco and cut alcohol.** **If your doctor starts a BP medicine, take it every day. Do not stop it when the reading becomes normal: it is normal because of the medicine.** **BP of 180/120 or higher with chest pain, severe headache, weakness of one side, or blurred vision is an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "Know Your Numbers"
+      },
+      {
+        "type": "paragraph",
+        "text": "BP is written as two numbers, like 120/80. The top number is the pressure when the heart beats, and the bottom number is the pressure between beats. One high reading does not mean you have high BP. It is confirmed by readings on different days, at rest, or by home readings."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Reading (clinic)",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "Below 120/80",
+            "Normal"
+          ],
+          [
+            "120 to 139 / 80 to 89",
+            "Above normal. Start habit changes now"
+          ],
+          [
+            "140/90 or higher on repeat readings",
+            "High BP. See a doctor"
+          ],
+          [
+            "160/100 or higher",
+            "High BP that usually needs medicine soon"
+          ],
+          [
+            "180/120 or higher",
+            "Very high. With symptoms it is an emergency"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "At home, readings are usually a little lower than at the clinic. An average home reading of **135/85 or higher** counts as high. Measure after sitting quietly for 5 minutes, with the arm resting at heart level and the back supported. Take two readings a minute apart. (See our guide on understanding BP numbers and measuring it right.)"
+      },
+      {
+        "type": "heading",
+        "text": "What Lowers BP and by How Much"
+      },
+      {
+        "type": "paragraph",
+        "text": "Each habit below lowers the top number by a few points in people who have high BP. The effects partly add up, so two or three changes together can lower BP as much as one medicine."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Change",
+          "Lowers the top number by about"
+        ],
+        "rows": [
+          [
+            "DASH-style diet: more vegetables, fruit, dal, whole grains and low-fat dairy, less fried food and sweets",
+            "11 mmHg"
+          ],
+          [
+            "Regular aerobic exercise, like brisk walking, 30 minutes on most days",
+            "5 to 8 mmHg"
+          ],
+          [
+            "Less salt (to under 5 g a day)",
+            "5 to 6 mmHg"
+          ],
+          [
+            "Losing extra weight",
+            "About 1 mmHg for every kg lost"
+          ],
+          [
+            "Drinking less alcohol (if you drink)",
+            "4 mmHg"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Salt: The Biggest Change for Most Indian Families"
+      },
+      {
+        "type": "paragraph",
+        "text": "Studies by ICMR show that Indian adults eat about 8 g of salt a day on average, well above the WHO limit of **5 g a day**. Much of it is hidden. The salt you add while cooking is only part of the total."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Hidden salt:** pickle (achaar), papad, namkeen, bhujia, chips, instant noodles, bread, biscuits, sauces and ketchup, ready masalas, chutney powders, processed cheese, and restaurant food",
+          "**Do not keep salt on the table,** and do not sprinkle extra salt or chaat masala on fruit, salad, curd or raita",
+          "**Add salt at the end of cooking** and use lemon, herbs, garlic, ginger, jeera and other spices for taste",
+          "**Read labels:** sodium of 2,000 mg is about 5 g of salt. Choose packaged foods with less sodium",
+          "**Sendha namak (rock salt) and kala namak (black salt) are still salt.** They contain about as much sodium as normal salt and raise BP the same way",
+          "**Low-sodium salt** (with some potassium in place of sodium) lowered BP, strokes and deaths in a large study of older adults with high BP. Do not use it if you have kidney disease, or take medicines like spironolactone, without asking your doctor, because potassium can rise too high"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Your taste for salt changes within a few weeks. Food that tastes bland at first will start to taste normal."
+      },
+      {
+        "type": "heading",
+        "text": "An Indian BP-Friendly Plate"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Half the plate vegetables:** sabzi, salad, green leafy vegetables like palak and methi",
+          "**Dal, chana, rajma, sprouts,** and eggs, fish or chicken if you eat them",
+          "**Whole grains:** roti made of whole wheat, bajra, jowar or ragi, brown rice or less white rice",
+          "**Fruit every day:** banana, orange, guava, papaya, apple. Whole fruit is better than juice",
+          "**Low-fat curd and buttermilk** without added salt",
+          "**A small handful of unsalted nuts** like peanuts, almonds or walnuts",
+          "**Less:** fried snacks, sweets, sugary drinks, red and processed meat, and vanaspati"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Fruit, vegetables and dal are rich in potassium, which helps lower BP. People with kidney disease may need to limit potassium, so ask your doctor."
+      },
+      {
+        "type": "heading",
+        "text": "Exercise, Weight and Waist"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Aim for 150 minutes a week:** for example a brisk 30-minute walk on 5 days. Brisk means you can talk but not sing",
+          "**Add muscle exercise on 2 days a week:** squats, push-ups against a wall, resistance bands or light weights",
+          "**Holding exercises like a wall sit** (sitting against a wall, knees bent, for 2 minutes at a time) also lower BP well, according to recent research",
+          "**Keep your waist below 90 cm for men and 80 cm for women.** Fat around the belly raises BP and heart risk in Indians even at a normal weight",
+          "**If your BP is 180/110 or higher,** or you have chest pain or breathlessness on walking, see a doctor before starting hard exercise"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tobacco, Alcohol, Sleep and Stress"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stop all tobacco:** cigarettes, bidi, gutkha, khaini and paan masala. Nicotine raises BP, and tobacco greatly increases the risk of heart attack and stroke",
+          "**Alcohol raises BP.** If you drink, drink less. Not drinking is best for the heart",
+          "**Sleep 7 to 8 hours.** Loud snoring with pauses in breathing, and feeling sleepy in the day, can be sleep apnoea, which raises BP and is treatable",
+          "**Manage stress:** regular walks, yoga, slow breathing and time with family help a little. Stress is not a reason to skip medicine"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When Medicines Are Needed"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your doctor may start medicine straight away if your BP is 160/100 or higher, or if you have diabetes, kidney disease, heart disease or a past stroke. If your BP is between 140/90 and 160/100 with no other problems, the doctor may first try habit changes for about 3 months and start medicine if BP is still high."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Common BP medicines** like amlodipine, telmisartan, losartan and chlorthalidone are safe for long-term use and cheap. Many people need two medicines, sometimes in one tablet",
+          "**Take it every day at the same time.** Set a phone alarm or keep the strip next to your toothbrush",
+          "**Do not stop or change the dose on your own,** even if the reading is normal or you feel fine",
+          "**Keep doing the habit changes.** They help the medicine work, and some people can reduce the dose later with their doctor’s advice",
+          "**Tell your doctor about other medicines:** painkillers like ibuprofen and diclofenac, cold medicines with decongestants, steroids and some birth control pills can raise BP",
+          "**If you get side effects** like ankle swelling, dizziness or a dry cough, tell your doctor. There are other medicines to choose from"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on BP tablets like amlodipine, telmisartan and losartan.)"
+      },
+      {
+        "type": "heading",
+        "text": "Taking Care of Your Heart"
+      },
+      {
+        "type": "paragraph",
+        "text": "High BP is one of several risk factors that together cause heart attack and stroke. Controlling all of them protects the heart much more than BP alone. From the age of 30, or earlier with a family history, check these at least once a year:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Check",
+          "Goal for most adults"
+        ],
+        "rows": [
+          [
+            "Blood pressure",
+            "Below 130/80"
+          ],
+          [
+            "Blood sugar (HbA1c)",
+            "Below 5.7% without diabetes. In diabetes, usually below 7%"
+          ],
+          [
+            "LDL (\"bad\") cholesterol",
+            "Below 100 mg/dL. Lower if you have diabetes or heart disease"
+          ],
+          [
+            "Waist",
+            "Below 90 cm for men, 80 cm for women"
+          ],
+          [
+            "Tobacco",
+            "None"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**If you already have heart disease or have had a stroke,** take the medicines your doctor gave you every day, including those for cholesterol and blood thinners, and keep your follow-up visits",
+          "**Do not start aspirin on your own** for prevention. It is helpful for some people and harmful for others because of bleeding",
+          "**Know the warning signs of a heart attack:** chest pain or pressure that may spread to the arm, jaw or back, breathlessness, cold sweat, or sudden weakness. Call 112 or go to hospital at once",
+          "**Know the warning signs of a stroke:** face drooping, arm weakness, or slurred speech. Get to hospital fast. Treatment works best within the first few hours"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on preventing heart disease, cholesterol, heart attack warning signs, and exercise with high BP or heart disease.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"I feel fine, so my BP must be fine.\"",
+            "Most people with high BP feel nothing. Only measuring tells you"
+          ],
+          [
+            "\"A headache or neck pain means my BP is high.\"",
+            "High BP usually causes no symptoms. A headache does not tell you your BP"
+          ],
+          [
+            "\"Once you start BP medicine, you can never stop, so it is better not to start.\"",
+            "Untreated high BP damages the heart, brain and kidneys. Some people can reduce medicine with lifestyle changes, under a doctor’s care"
+          ],
+          [
+            "\"BP medicines damage the kidneys.\"",
+            "Uncontrolled high BP damages the kidneys. BP medicines protect them"
+          ],
+          [
+            "\"Sendha namak is safe for BP.\"",
+            "Rock salt has about as much sodium as normal salt"
+          ],
+          [
+            "\"Garlic, lauki juice or a home remedy can replace BP medicine.\"",
+            "Garlic lowers BP only a little. Bitter lauki juice can be poisonous. None of these replace medicine"
+          ],
+          [
+            "\"BP is a disease of old age.\"",
+            "High BP is common in people in their 30s and 40s. Check it from age 18"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Readings below 130/80, and no diabetes, kidney or heart disease",
+            "Keep the healthy habits. Check BP at least once a year"
+          ],
+          [
+            "🟡 Consultation",
+            "Repeat readings of 130/80 or higher, home average 135/85 or higher, BP not controlled on medicine, or side effects from medicine",
+            "Book a consultation with a doctor in the next few weeks"
+          ],
+          [
+            "🔴 Emergency",
+            "BP 180/120 or higher with chest pain, breathlessness, severe headache, confusion, blurred vision, or weakness or numbness of one side",
+            "Call 112 or go to the nearest hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Reviewing your home readings and adjusting medicines works well in an **online consultation**. Keep a simple record of your readings with date and time, and share it with the doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO hypertension guidance and salt advice, International Society of Hypertension 2020 guideline, ACC/AHA 2017 BP guideline, ICMR-NIN dietary guidelines for Indians 2024, SSaSS salt substitute trial 2021). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Is your BP high, or not coming down on medicine? Share your readings with a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "cousin-marriage-same-family-marriage-risks-to-children-genetic-problems-testing-before-pregnancy-guide",
+    "title": "Marriage in the Same Family: Risks for Children and How to Plan Safely",
+    "description": "Does marrying a cousin or relative cause problems in children? The real risk in numbers, which conditions, why it happens, tests before marriage and pregnancy, and myths.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "9 min",
+    "image": "👪",
+    "content": [
+      {
+        "type": "intro",
+        "text": "In many Indian communities, marriage within the family is common, for example with a mama’s or bua’s daughter, or between a mama and his bhanji in some parts of South India. Couples and parents often ask: will our children have problems? Some people say all such children are born unwell. Others say nothing ever happened in their family, so it is safe. The truth is in the middle. The risk is higher than for unrelated couples, but most children of related parents are born healthy. This guide explains the risk in numbers, why it happens, which problems can occur, and the simple tests that help couples plan."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**For any couple, about 3 to 4 babies in 100 are born with a serious birth defect or genetic condition.** **For first cousins, this rises to about 5 to 6 in 100. So about 94 in 100 children of first cousins do not have such a problem.** **The risk is higher for closer relatives, like uncle and niece (mama-bhanji), and when cousin marriages have happened over many generations.** **If both partners carry the same faulty gene, each pregnancy has a 1 in 4 chance of a child with that condition.** **Tests before marriage or pregnancy, and genetic counselling, help couples know their risk and plan.**"
+      },
+      {
+        "type": "heading",
+        "text": "Why Marriage in the Family Raises the Risk"
+      },
+      {
+        "type": "paragraph",
+        "text": "We get two copies of every gene, one from the mother and one from the father. Many healthy people carry one faulty copy of a gene without knowing it. They are called **carriers**. A carrier is healthy because the other, normal copy does the work."
+      },
+      {
+        "type": "paragraph",
+        "text": "Some conditions, called **recessive conditions**, happen only when a child gets a faulty copy of the same gene from both parents. Relatives share some of the same genes because they come from the same grandparents. So if one partner carries a faulty gene, a relative partner is much more likely to carry the same one than an unrelated person."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "If both parents carry the same faulty gene, in each pregnancy",
+          "Chance"
+        ],
+        "rows": [
+          [
+            "The child is healthy and not a carrier",
+            "1 in 4"
+          ],
+          [
+            "The child is healthy but a carrier, like the parents",
+            "2 in 4"
+          ],
+          [
+            "The child has the condition",
+            "1 in 4"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "This chance is the same in every pregnancy. A healthy first child does not mean the next child will be healthy, and an affected child does not mean the next one will also be affected."
+      },
+      {
+        "type": "heading",
+        "text": "How Close the Relationship Is Matters"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Relationship",
+          "Genes shared",
+          "Risk of a serious birth defect or genetic condition"
+        ],
+        "rows": [
+          [
+            "Unrelated couple",
+            "None from a shared ancestor",
+            "About 3 to 4 in 100"
+          ],
+          [
+            "Second cousins",
+            "About 1 in 32",
+            "Close to an unrelated couple"
+          ],
+          [
+            "First cousins (children of brothers and sisters)",
+            "About 1 in 8",
+            "About 5 to 6 in 100"
+          ],
+          [
+            "Uncle and niece (mama-bhanji)",
+            "About 1 in 4",
+            "Higher than for first cousins"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The risk is higher than these numbers when cousin marriages have happened in the family for several generations, or when someone in the family already has a genetic condition."
+      },
+      {
+        "type": "heading",
+        "text": "Which Problems Can Happen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most of the extra risk comes from recessive conditions. Which ones depends on the community and the family. Some examples:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood disorders:** thalassemia major and sickle cell disease, which can need regular blood transfusions",
+          "**Hearing loss from birth** and some eye problems",
+          "**Intellectual disability** and delayed development",
+          "**Metabolic disorders,** where the body cannot process certain foods. Some cause poor feeding, vomiting or fits in babies",
+          "**Muscle and nerve conditions** like spinal muscular atrophy (SMA)",
+          "**Some birth defects,** such as heart defects, and a slightly higher chance of stillbirth and death in infancy"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Unrelated couples can also be carriers of the same condition. For example, about 3 to 4 in 100 Indians carry thalassemia trait. So testing is useful for every couple, and more so for related couples."
+      },
+      {
+        "type": "heading",
+        "text": "What Couples Can Do Before Marriage or Pregnancy"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Talk about family health openly:** anyone in either family with thalassemia, frequent blood transfusions, deafness from birth, intellectual disability, muscle weakness, a child who died young without a clear reason, or repeated miscarriages",
+          "**Get a carrier test for thalassemia and sickle cell:** a blood count (CBC) and Hb HPLC test. It is cheap and widely available. If both partners are carriers, see a doctor or genetic counsellor",
+          "**If a known condition runs in the family,** a genetic test can check whether each partner carries that specific gene. Testing the affected family member first often makes this possible",
+          "**Ask about a wider carrier test** (expanded carrier screening) for many conditions at once. It costs more, so discuss with a genetic counsellor whether it is useful for you",
+          "**Start folic acid 400 mcg a day** from at least 1 month before trying to get pregnant, as advised for all women. It lowers the risk of spine and brain defects",
+          "**Control health problems** like diabetes, thyroid disease and epilepsy before pregnancy, with your doctor"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Genetic counselling is a meeting with a trained doctor or counsellor who studies the family history, explains the real risk, and discusses options. Large government hospitals and medical colleges in many cities have genetics departments."
+      },
+      {
+        "type": "heading",
+        "text": "During Pregnancy"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Register the pregnancy early,** in the first 2 to 3 months, and tell the doctor that you and your partner are related",
+          "**Scans:** the NT scan at 11 to 14 weeks and the anomaly scan at 18 to 22 weeks can find many structural problems like heart and spine defects",
+          "**If both partners are carriers of the same condition,** the baby can be tested: by CVS at about 11 to 14 weeks, or amniocentesis from about 15 to 16 weeks. The doctor explains the small risk of miscarriage with these tests",
+          "**Test early:** if a serious problem is found, Indian law (the MTP Act) has time limits for some decisions, so early testing gives the family more time and choice",
+          "**These tests are only for health.** Finding out the sex of the baby is illegal in India"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "After the Baby Is Born"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Newborn screening tests,** including a hearing test, can find some conditions before symptoms. Ask the hospital which tests are done",
+          "**Watch for signs:** a baby who is very pale or yellow for long, feeds poorly or vomits often, is floppy, has fits, does not respond to sounds, or is slow to sit, walk or talk",
+          "**Early treatment helps.** Many conditions, like hearing loss, thyroid problems and some metabolic disorders, do much better when found early"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"All children of cousin marriages are born with problems.\"",
+            "Most are healthy. For first cousins, about 94 in 100 children do not have a serious birth defect or genetic condition"
+          ],
+          [
+            "\"Nothing happened in our family, so we are safe.\"",
+            "Carriers are healthy, so a faulty gene can pass silently for generations and show up for the first time"
+          ],
+          [
+            "\"Matching blood groups or kundli checks this.\"",
+            "Neither checks for carrier genes. Only carrier tests and family history do"
+          ],
+          [
+            "\"Our first child is healthy, so the next will be too.\"",
+            "Each pregnancy has the same chance, even if earlier children are healthy"
+          ],
+          [
+            "\"A child with a problem is bad luck or nazar.\"",
+            "It may be a genetic condition. Testing the child helps the family understand it and plan the next pregnancy"
+          ],
+          [
+            "\"Only related couples need these tests.\"",
+            "Unrelated couples can also both be carriers, for example of thalassemia"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Related couple, no known condition in either family, and both carrier tests for thalassemia and sickle cell are normal",
+            "Plan the pregnancy as usual: folic acid, early registration and routine scans. Tell the doctor you are related"
+          ],
+          [
+            "🟡 Consultation",
+            "Related couple planning marriage or pregnancy, a known genetic condition or child death in the family, or one partner is a carrier",
+            "Book a consultation with a gynaecologist, and ask about genetic counselling before pregnancy"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Both partners are carriers of the same condition and you are pregnant, or a scan shows a problem, or a baby has fits, poor feeding, floppiness or is not responding to sounds",
+            "See a doctor within days. Fits or a very unwell baby need emergency care"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** is a good first step to discuss your family history, which tests to do, and whether you need genetic counselling. (See our guides on thalassemia, sickle cell disease, and folic acid before pregnancy.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO, National Society of Genetic Counselors recommendations on counselling consanguineous couples (Bennett et al., 2002), Hamamy 2012 review on consanguineous marriages and preconception counselling, ICMR guidance on thalassemia and sickle cell, NHS). Marriage customs are a family and community choice; this guide covers health only. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Planning a marriage or pregnancy within the family? Ask a doctor online which tests you need."
       }
     ]
   }

@@ -576,4 +576,6 @@ export const titlesHi = {
   "copper-t-iucd-side-effects-after-delivery-ppiucd-myths-periods-removal-contraception-guide": "Copper-T Ke Side Effects, Delivery Ke Baad Copper-T, Myth Aur Nikalwana",
   "menopause-hot-flashes-treatment-hrt-hormone-therapy-safe-night-sweats-vaginal-dryness-guide": "Menopause Mein Garmi Ki Lehar (Hot Flashes): Ilaj, HRT Aur Kya Yeh Surakshit Hai",
   "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide": "Teenagers Mein Akelapan: Sanket, Karan, Social Media, Mata-Pita Kaise Madad Karein Aur Madad Kab Lein",
+  "how-to-control-high-bp-diet-salt-exercise-medicines-heart-care-bp-kaise-kam-kare-guide": "High BP Kaise Control Karein: Khana, Namak, Exercise, Dawai Aur Dil Ki Dekhbhal",
+  "cousin-marriage-same-family-marriage-risks-to-children-genetic-problems-testing-before-pregnancy-guide": "Rishtedari Mein Shaadi (Cousin Marriage): Bachchon Ko Kya Khatra Hai Aur Kaunsi Jaanch Karayein",
 };
