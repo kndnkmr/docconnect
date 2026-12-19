@@ -54004,5 +54004,1104 @@ export const articles = [
         "text": "On regular medicines and unsure what to eat with them? Ask a doctor online."
       }
     ]
+  },
+  {
+    "slug": "breastfeeding-basics-first-feed-colostrum-how-often-positions-no-water-ghutti-myths-guide",
+    "title": "Breastfeeding Basics: First Feed, Colostrum, How Often to Feed and Common Myths",
+    "description": "How soon to start breastfeeding, why the first yellow milk matters, how often to feed, the best positions, and why babies need no water or ghutti for 6 months.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "8 min",
+    "image": "🤱",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Breast milk is the best food a baby can have, and almost every mother can breastfeed with the right start and support. Yet many new mothers in India are told to throw away the first yellow milk, to give honey, ghutti or water first, or to feed only every few hours. These beliefs can make breastfeeding harder and put the baby at risk. This guide explains how to start, how often to feed, comfortable positions, and the common myths, in simple steps."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Start breastfeeding within the first hour after birth, including after a C-section.** **The first thick yellow milk (colostrum) is precious. It protects the baby from infections. Do not throw it away.** **Give nothing else, not even water, honey, ghutti or gripe water, for the first 6 months. Breast milk is about 88 percent water, even in summer.** **Feed whenever the baby shows hunger, usually 8 to 12 times in 24 hours, including at night.** **After 6 months, start other foods and continue breastfeeding up to 2 years or longer.**"
+      },
+      {
+        "type": "heading",
+        "text": "The First Hour and the First Milk"
+      },
+      {
+        "type": "paragraph",
+        "text": "Put the baby **skin to skin** on your chest straight after birth and let the baby find the breast. This first feed helps the milk come in, keeps the baby warm, and helps the womb contract. After a C-section, the baby can still feed within the first hour with help from the nurse."
+      },
+      {
+        "type": "paragraph",
+        "text": "For the first 2 to 4 days the breast makes **colostrum**, a small amount of thick yellow milk. It is rich in antibodies and is often called the baby’s first vaccine. **The small amount is normal**, because a newborn’s stomach is only the size of a marble. The milk \"comes in\" in larger amounts around day 3 to 5."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Do not give anything before breast milk",
+        "text": "Honey, ghutti, gud water, sugar water, cow or buffalo milk, or plain water before or instead of breast milk can cause **infections and loose motions**, fill the baby’s small stomach so they feed less at the breast, and honey can cause **infant botulism**, a serious illness. The only exception is medicine prescribed by a doctor."
+      },
+      {
+        "type": "heading",
+        "text": "How Often and How Long?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Feed on demand**, whenever the baby shows hunger. In the first weeks this is usually **8 to 12 times in 24 hours**, sometimes every hour in the evening",
+          "**Early hunger signs:** turning the head and opening the mouth (rooting), sucking on hands, lip smacking. **Crying is a late sign**, so try to feed before it",
+          "**Let the baby finish one breast** before offering the other. The milk at the end of a feed is richer and more filling",
+          "**Night feeds are important** in the early months. They keep the milk supply strong",
+          "**A feed can take 10 to 40 minutes.** Do not watch the clock. The baby will let go when full",
+          "**Burp the baby** gently after feeds if they seem uncomfortable"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Comfortable Positions"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Position",
+          "How",
+          "Good for"
+        ],
+        "rows": [
+          [
+            "Cradle hold",
+            "Baby lies across your lap, head in the bend of your arm, tummy facing your tummy",
+            "Most mothers once feeding is established"
+          ],
+          [
+            "Cross-cradle hold",
+            "Like the cradle, but you support the baby’s head with the opposite hand",
+            "Newborns and learning a good latch"
+          ],
+          [
+            "Football (rugby) hold",
+            "Baby tucked along your side under your arm, feet towards your back",
+            "After a C-section, large breasts, twins"
+          ],
+          [
+            "Side-lying",
+            "You and the baby lie on your sides facing each other",
+            "Night feeds and rest. Keep pillows and blankets away from the baby’s face"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "In every position, the baby’s **ear, shoulder and hip should be in a straight line**, the baby should be brought to the breast (not the breast to the baby), and the mouth should be wide open, taking in a large part of the dark area around the nipple. If feeding hurts, see our guide on breastfeeding problems."
+      },
+      {
+        "type": "heading",
+        "text": "How Do I Know the Baby Is Getting Enough?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**From day 5, at least 6 wet nappies** a day, with pale urine",
+          "**Yellow, seedy stools** several times a day in the first weeks",
+          "**The baby is back to birth weight by about 2 weeks** and then gains steadily",
+          "**The baby seems content** after most feeds and is alert when awake"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"The first yellow milk is dirty or heavy, throw it away.\"",
+            "Colostrum is the most protective milk. Give all of it to the baby"
+          ],
+          [
+            "\"Babies need water in summer.\"",
+            "Breast milk has enough water for the first 6 months, even in hot weather"
+          ],
+          [
+            "\"Give honey or ghutti at birth for good health.\"",
+            "This can cause infection and infant botulism. Give only breast milk"
+          ],
+          [
+            "\"Small breasts make less milk.\"",
+            "Breast size does not decide milk supply. Frequent feeding does"
+          ],
+          [
+            "\"Feed only every 3 hours on a fixed schedule.\"",
+            "Feed whenever the baby is hungry. Newborns often feed more often"
+          ],
+          [
+            "\"Formula milk is just as good.\"",
+            "Formula feeds the baby but does not have antibodies. Use it only when medically needed"
+          ],
+          [
+            "\"Breastfeeding ruins the figure.\"",
+            "Breast shape changes mainly with pregnancy, age and genes. Breastfeeding also uses extra calories"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Baby feeding often, 6 or more wet nappies a day after day 5, gaining weight",
+            "Keep feeding on demand"
+          ],
+          [
+            "🟡 Consultation",
+            "Painful feeds, cracked nipples, the baby not back to birth weight by 2 weeks, or you are unsure the baby is getting enough",
+            "Book a consultation with a gynaecologist, paediatrician or lactation counsellor"
+          ],
+          [
+            "🔴 Urgent",
+            "Baby too sleepy to feed, fewer than 3 wet nappies a day, yellow skin spreading to the tummy or legs, fever of 38°C or more in a baby under 3 months, or a red painful breast with fever in the mother",
+            "See a doctor today. A newborn with fever needs hospital care"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** in the first weeks can solve many feeding worries early. Your ASHA, ANM or hospital nurse can also help with latching. (See our guides on breastfeeding problems, newborn jaundice and postpartum recovery.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO and UNICEF breastfeeding guidance, Ministry of Health MAA (Mothers’ Absolute Affection) programme, Indian Academy of Pediatrics). Family traditions around feeding are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "New mother with feeding worries? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "breastfeeding-mother-diet-what-to-eat-foods-to-avoid-gond-laddoo-panjiri-milk-boosting-myths-guide",
+    "title": "What to Eat While Breastfeeding: Mother’s Diet, Foods to Avoid, Gond Laddoo and Milk-Boosting Myths",
+    "description": "What should a breastfeeding mother eat? Extra calories, foods to avoid, dal and gas myths, gond laddoo and panjiri, methi and shatavari for milk, safe weight loss.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "🥣",
+    "content": [
+      {
+        "type": "intro",
+        "text": "After delivery, Indian mothers are often given long lists of what to eat and what not to eat: gond laddoo, panjiri, ajwain water and ghee on one side, and no curd, rice, dal or fruit on the other, \"or the baby will get gas or a cold\". Some mothers end up eating very little. This guide explains what a breastfeeding mother really needs, which foods to limit, and what the evidence says about popular milk-boosting foods."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A breastfeeding mother needs about 500 to 600 extra calories a day, plenty of protein, and enough water. A normal, varied home diet is right.** **There are very few foods to avoid: alcohol, tobacco, and too much tea or coffee.** **Dal, rice, curd, fruit and vegetables do not give the baby gas or a cold.** **Gond laddoo and panjiri are fine in small amounts but are very high in calories.** **The best way to make more milk is to feed the baby often. No food works as well as that.**"
+      },
+      {
+        "type": "heading",
+        "text": "What a Breastfeeding Mother Needs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nutrient",
+          "Why",
+          "Indian sources"
+        ],
+        "rows": [
+          [
+            "Extra energy (about 500 to 600 calories a day)",
+            "Making milk uses energy",
+            "An extra roti or two, a bowl of dal, a glass of milk, a handful of nuts, a fruit"
+          ],
+          [
+            "Protein",
+            "For your recovery and good-quality milk",
+            "Dal, chana, rajma, paneer, curd, milk, eggs, fish, chicken, soya"
+          ],
+          [
+            "Calcium",
+            "Protects your bones",
+            "Milk, curd, paneer, ragi, til. Continue calcium tablets if prescribed"
+          ],
+          [
+            "Iron",
+            "Replaces blood lost at delivery, prevents tiredness",
+            "Green leafy vegetables, dal, jaggery in small amounts, eggs, meat. Continue iron tablets for the time advised"
+          ],
+          [
+            "Vitamin B12",
+            "Needed by the baby’s brain",
+            "Milk, curd, eggs, meat, fish. Vegetarian mothers may need a supplement"
+          ],
+          [
+            "Water",
+            "Milk is mostly water",
+            "Drink to thirst. A glass of water with each feed is an easy habit"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Foods and Drinks to Limit"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Alcohol:** best avoided. It passes into the milk",
+          "**Tobacco, gutka and smoking:** avoid completely. Nicotine passes into milk and smoke harms the baby. Keep the baby away from anyone smoking",
+          "**Tea and coffee:** up to 2 to 3 cups a day is fine. Too much caffeine can make some babies restless",
+          "**Fish:** fish is good for you. Prefer common river and sea fish like rohu, katla, pomfret and sardine, and avoid very large fish like shark",
+          "**Herbal mixtures and \"tonics\" sold for new mothers:** check with your doctor first, as some contain unknown herbs or steroids"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Beliefs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Belief",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "\"Dal, rajma, cabbage or onion give the baby gas.\"",
+            "There is no good evidence. Gas in babies is normal in the first months. Only stop a food if you clearly see a pattern"
+          ],
+          [
+            "\"Curd, fruit and cold foods give the baby a cold.\"",
+            "Colds come from viruses. These foods are healthy for you"
+          ],
+          [
+            "\"Drink less water, eat only dry food after delivery.\"",
+            "Wrong. You need more water, not less, to make milk and to avoid constipation"
+          ],
+          [
+            "\"Rice and potatoes cause swelling or gas.\"",
+            "They are fine in normal portions"
+          ],
+          [
+            "\"Spicy food upsets the baby.\"",
+            "Most babies are fine. The flavours in milk may even help them accept family food later"
+          ],
+          [
+            "\"Gond laddoo, panjiri and dry fruit laddoo give strength.\"",
+            "They give a lot of calories and fat. One small piece a day is fine. Several a day add weight quickly, and raise sugar in mothers who had diabetes in pregnancy"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Do Methi, Shatavari or Ajwain Increase Milk?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Methi (fenugreek), shatavari, saunf, jeera, ajwain and garlic are traditionally used to increase milk. **The evidence is weak**: a few small studies show a slight effect for some, others show none. They are generally safe as food, but **methi can lower blood sugar and cause gas or loose motions**, and supplements can interact with medicines (see our guide on methi seeds)."
+      },
+      {
+        "type": "paragraph",
+        "text": "**What really increases milk is emptying the breast often**: feeding on demand, night feeds, a good latch, and expressing milk if the baby cannot feed. Stress, pain and long gaps between feeds lower supply. If you feel your supply is low, see our guide on breastfeeding problems before buying any supplement."
+      },
+      {
+        "type": "heading",
+        "text": "Losing the Pregnancy Weight"
+      },
+      {
+        "type": "paragraph",
+        "text": "Breastfeeding uses extra calories and helps many mothers lose weight slowly. Aim for **about half a kilo a week at most**, from about 6 weeks after delivery. Avoid crash diets and skipping meals, which can make you weak and lower milk supply. Walking and gentle exercise are fine once your doctor says so."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Look after your mood too",
+        "text": "Feeling low, crying a lot, or not enjoying anything for more than 2 weeks after delivery can be **postpartum depression**. It is common and treatable, and many treatments are safe while breastfeeding. Talk to your doctor (see our guide on postpartum recovery)."
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You eat a varied diet, feel well, and the baby is feeding and growing well",
+            "Keep eating home food with enough protein and water"
+          ],
+          [
+            "🟡 Consultation",
+            "Constant tiredness, dizziness or breathlessness (possible anaemia), you are vegetarian and not taking B12, the baby has a rash or blood in the stool, or you want a diet plan",
+            "Book a consultation. A haemoglobin test may be useful"
+          ],
+          [
+            "🔴 Urgent",
+            "Heavy bleeding, fever, fainting, or thoughts of harming yourself or the baby",
+            "See a doctor today. Call 112 or 108 in an emergency"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you plan meals that suit your recovery, your milk and your family’s traditions. (See our guides on breastfeeding problems, postpartum recovery, methi seeds and pregnancy diet.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, WHO, NHS, Academy of Breastfeeding Medicine). Family traditions around feeding are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Unsure what to eat while breastfeeding? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "expressing-storing-breast-milk-how-long-it-lasts-pumping-going-back-to-work-india-guide",
+    "title": "Expressing and Storing Breast Milk: How Long It Lasts, Pumping and Going Back to Work",
+    "description": "How to express breast milk by hand or pump, how long it keeps at room temperature, in fridge and freezer, how to warm it, and breastfeeding after work.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "🍼",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many mothers want to keep giving breast milk when they go back to work, travel, or when the baby cannot feed directly, for example a premature or sick baby. Expressing milk lets you do this. But mothers are often unsure how to express, how long the milk is safe, and whether frozen milk is still good. This guide explains it step by step, with storage times that suit Indian homes."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**You can express milk by hand or with a pump. Both work.** **Freshly expressed milk keeps up to 4 hours at a cool room temperature (up to 25°C), but use it within 1 to 2 hours in a hot room. It keeps up to 4 days in the fridge and about 6 months in the freezer.** **Warm it in a bowl of warm water. Never boil it or use a microwave.** **Feed expressed milk by cup or paladai rather than a bottle if you can.** **Women in India get 26 weeks of paid maternity leave for the first two children, and larger workplaces must have a crèche.**"
+      },
+      {
+        "type": "heading",
+        "text": "How to Express by Hand"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Wash your hands** and use a clean, wide bowl or cup",
+          "**Gently massage the breast** for a minute, or put a warm cloth on it, to help the milk flow",
+          "**Place your thumb and fingers in a C shape** about 2 to 3 cm behind the nipple, on the edge of the dark area",
+          "**Press back towards the chest, then squeeze** your thumb and fingers together, and release. Repeat in a rhythm",
+          "**Move your fingers around** the breast to empty all parts. Switch breasts when the flow slows",
+          "**It should not hurt.** Drops at first are normal. It gets easier with practice"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "**Pumps:** manual pumps are cheap and good for occasional use. Electric pumps are faster if you express every day. Wash all parts that touch milk with hot soapy water after each use and let them dry, and sterilise them once a day if the baby is very young or premature."
+      },
+      {
+        "type": "heading",
+        "text": "How Long Breast Milk Keeps"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Where",
+          "Fresh milk",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Room temperature (up to 25°C)",
+            "Up to 4 hours",
+            "In a hot room or Indian summer, use within 1 to 2 hours, or keep cool"
+          ],
+          [
+            "Cool box with ice packs",
+            "Up to 24 hours",
+            "Useful for carrying milk home from work"
+          ],
+          [
+            "Fridge (4°C or colder, at the back)",
+            "Up to 4 days",
+            "Not in the door, which is warmer"
+          ],
+          [
+            "Freezer (separate freezer door or deep freezer)",
+            "About 6 months is best, up to 12 months acceptable",
+            "Leave space at the top of the container, milk expands"
+          ],
+          [
+            "Thawed milk in the fridge",
+            "Use within 24 hours",
+            "Never refreeze thawed milk"
+          ],
+          [
+            "Milk left over after a feed",
+            "Use within 1 to 2 hours, then throw away",
+            "Germs from the baby’s mouth can grow in it"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Store milk in **clean food-grade containers or breast milk bags**, in small amounts (60 to 120 ml) so less is wasted, and **write the date** on each one. Use the oldest milk first."
+      },
+      {
+        "type": "heading",
+        "text": "Warming and Feeding"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Thaw frozen milk** in the fridge overnight, or by holding the container in warm water",
+          "**Warm it** by standing the container in a bowl of warm water. Swirl gently, do not shake hard",
+          "**Do not boil or microwave** breast milk. It destroys some protective parts and microwaves heat unevenly, which can burn the baby’s mouth",
+          "**Fat separates** when milk is stored. This is normal. Swirl to mix",
+          "**Frozen milk may smell soapy.** This is a normal change and the milk is safe",
+          "**Use a small steel cup, katori or paladai** for young babies. It is easy to clean and helps the baby keep feeding well at the breast"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Going Back to Work"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Know your rights:** under the Maternity Benefit (Amendment) Act 2017, most women get **26 weeks of paid maternity leave** for the first two children. Workplaces with 50 or more employees must provide a **crèche**, and mothers can visit it up to 4 times a day",
+          "**Start expressing about 2 weeks before** you return, once a day after a morning feed, to build a small store",
+          "**At work, express every 3 to 4 hours** if you can, in a private, clean place. Talk to your manager or HR early",
+          "**Feed directly** before you leave, as soon as you come home, at night and on weekends. This keeps your supply strong",
+          "**Whoever looks after the baby** should know how to store, warm and cup-feed the milk"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Expressed milk is less nutritious than direct feeding.\"",
+            "Expressed milk keeps most of its goodness and all of the baby’s needs"
+          ],
+          [
+            "\"Frozen breast milk is useless.\"",
+            "Frozen milk keeps most of its nutrition and many protective factors"
+          ],
+          [
+            "\"Pumping reduces milk supply.\"",
+            "Removing milk often increases supply"
+          ],
+          [
+            "\"Milk that smells soapy has gone bad.\"",
+            "A soapy smell after freezing is normal and safe"
+          ],
+          [
+            "\"Going back to work means stopping breastfeeding.\"",
+            "Many working mothers continue by expressing at work and feeding at home"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You express without pain and the baby feeds well from the breast and cup",
+            "Carry on, and keep to the storage times"
+          ],
+          [
+            "🟡 Consultation",
+            "Expressing is painful, very little milk comes out, the supply drops after going back to work, or a lump in the breast that does not clear",
+            "Book a consultation with a gynaecologist or lactation counsellor"
+          ],
+          [
+            "🔴 Urgent",
+            "A red, hot, painful breast with fever, or a baby who is unwell after feeds (repeated vomiting, fever, very sleepy)",
+            "See a doctor today"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you plan expressing around work and solve supply worries. (See our guides on breastfeeding problems and breastfeeding basics.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (US Centers for Disease Control and Prevention (CDC) breast milk storage guidance, WHO, NHS, Maternity Benefit (Amendment) Act 2017, Government of India). Family traditions around feeding are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Going back to work and want to keep breastfeeding? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "breastfeeding-when-mother-is-sick-fever-medicines-antibiotics-contraception-what-is-safe-guide",
+    "title": "Breastfeeding When You Are Sick or on Medicines: Fever, Antibiotics, Contraception and What Is Safe",
+    "description": "Can you breastfeed with fever, a cold, COVID or dengue? Which medicines and antibiotics are safe, birth control while breastfeeding, and when to pause feeding.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "💊",
+    "content": [
+      {
+        "type": "intro",
+        "text": "When a breastfeeding mother gets fever, a cold or an infection, she is often told to stop feeding \"or the baby will catch it\", or that her milk has become \"hot\" or spoiled. Many mothers also stop feeding when they are given an antibiotic or painkiller. In most cases this is not needed and can harm both mother and baby. This guide explains when to keep breastfeeding, which medicines are usually safe, birth control options, and the few situations where you need a doctor’s advice first."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**With a cold, flu, fever, COVID, loose motions, dengue, typhoid or a urine infection, keep breastfeeding. Your milk passes antibodies to the baby.** **Wash your hands and wear a mask if you have a cough or cold.** **Most common medicines, including paracetamol, ibuprofen and most antibiotics, are safe while breastfeeding. Always tell the doctor you are breastfeeding.** **For birth control, condoms, copper-T, progestin-only pills and injections are safe. Avoid the combined pill in the early months unless your doctor advises it.** **Do not stop or start any medicine on your own.**"
+      },
+      {
+        "type": "heading",
+        "text": "Common Illnesses: Keep Feeding"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Illness in the mother",
+          "Breastfeed?",
+          "Extra care"
+        ],
+        "rows": [
+          [
+            "Cold, cough, flu, COVID",
+            "Yes",
+            "Wash hands, wear a mask while feeding, avoid coughing near the baby’s face"
+          ],
+          [
+            "Fever",
+            "Yes",
+            "Treat the cause. Paracetamol is safe. Drink plenty of fluids"
+          ],
+          [
+            "Loose motions, vomiting",
+            "Yes",
+            "Drink ORS. Wash hands well after the toilet"
+          ],
+          [
+            "Dengue, malaria, typhoid",
+            "Yes",
+            "These do not pass through milk. Take your treatment and rest"
+          ],
+          [
+            "Urine infection, chest infection",
+            "Yes",
+            "Most antibiotics used are safe while feeding"
+          ],
+          [
+            "Mastitis (red, painful breast)",
+            "Yes, keep feeding from that breast",
+            "Feeding helps it clear. See a doctor if fever or pain worsens"
+          ],
+          [
+            "Hepatitis B",
+            "Yes",
+            "The baby should get the hepatitis B vaccine and immunoglobulin at birth"
+          ],
+          [
+            "TB",
+            "Usually yes once on treatment",
+            "Wear a mask. Your doctor will advise on the baby’s preventive medicine"
+          ],
+          [
+            "HIV",
+            "Depends on treatment",
+            "In India, mothers on regular ART are usually advised to breastfeed. Follow your ART centre’s advice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Medicines While Breastfeeding"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most medicines pass into breast milk in very small amounts, much less than the baby would get as a dose. **Most common medicines are compatible with breastfeeding.** Examples that are usually considered safe include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pain and fever:** paracetamol, ibuprofen",
+          "**Antibiotics:** amoxicillin, amoxicillin-clavulanate, cephalexin, azithromycin, and many others",
+          "**Allergy:** cetirizine, loratadine (some babies may be a little sleepy with older antihistamines)",
+          "**Long-term conditions:** thyroxine, insulin, metformin, many BP medicines, asthma inhalers",
+          "**Iron, calcium and vitamins** prescribed after delivery",
+          "**Vaccines** such as flu, COVID and tetanus are safe for breastfeeding mothers"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Medicines that need a doctor’s check first",
+        "text": "Some medicines need care or a different choice while breastfeeding: **codeine and some strong painkillers**, **decongestant cold tablets** (can reduce milk), **high-dose aspirin**, **some medicines for epilepsy, mental health or migraine**, **cancer medicines**, and **radioactive scans or treatments**. Many mothers with long-term conditions can still breastfeed with the right medicine. Ask your doctor, and do not stop prescribed medicines on your own."
+      },
+      {
+        "type": "heading",
+        "text": "Birth Control While Breastfeeding"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Method",
+          "Safe while breastfeeding?",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Breastfeeding alone (LAM)",
+            "Works only if all 3 are true",
+            "Baby under 6 months, feeding only breast milk day and night, and periods have not returned"
+          ],
+          [
+            "Condoms",
+            "Yes",
+            "Can be used any time"
+          ],
+          [
+            "Copper-T (IUCD)",
+            "Yes",
+            "Can be put in right after delivery or from about 6 weeks"
+          ],
+          [
+            "Progestin-only pill (mini-pill)",
+            "Yes",
+            "Take at the same time every day"
+          ],
+          [
+            "Injection (such as Antara, every 3 months)",
+            "Yes",
+            "Available free at government hospitals"
+          ],
+          [
+            "Combined pill (estrogen and progestin)",
+            "Better avoided in the first 6 months",
+            "Can reduce milk supply. Use only if your doctor advises it"
+          ],
+          [
+            "Sterilisation (for the mother or the father)",
+            "Yes",
+            "Permanent. Choose only if your family is complete"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "You can get pregnant before your periods return. If you do not want another baby soon, start a method by about 6 weeks after delivery (see our guide on contraception)."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A mother with fever should stop breastfeeding.\"",
+            "Keep feeding. Your milk gives the baby antibodies"
+          ],
+          [
+            "\"Milk becomes hot or spoiled when the mother is sick.\"",
+            "Breast milk does not spoil when you are ill"
+          ],
+          [
+            "\"Throw away milk after taking an antibiotic.\"",
+            "Not needed for most antibiotics. Ask your doctor about any specific medicine"
+          ],
+          [
+            "\"You cannot get pregnant while breastfeeding.\"",
+            "You can, especially after 6 months or once you give other feeds"
+          ],
+          [
+            "\"Vaccines are unsafe while breastfeeding.\"",
+            "Most vaccines are safe for breastfeeding mothers"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A cold or mild fever, feeding as usual, taking paracetamol",
+            "Rest, fluids, hand washing and a mask"
+          ],
+          [
+            "🟡 Consultation",
+            "You need a new medicine, you have a long-term condition, fever for more than 2 days, or you want birth control advice",
+            "Book a consultation and say that you are breastfeeding"
+          ],
+          [
+            "🔴 Urgent",
+            "High fever with a red hot breast, heavy bleeding, severe headache, breathlessness, or a baby under 3 months with fever or poor feeding",
+            "See a doctor today. Call 112 or 108 in an emergency"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can check whether a medicine is safe with breastfeeding and suggest a safe alternative if needed. (See our guides on breastfeeding problems, contraception and postpartum recovery.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO, Indian Academy of Pediatrics, NACO, NHS and LactMed (US National Library of Medicine) on medicines in breast milk, WHO Medical Eligibility Criteria for Contraceptive Use). Family traditions around feeding are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Sick or on medicines and worried about breastfeeding? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-increase-breast-milk-supply-foods-indian-diet-plan-methi-shatavari-what-really-works-guide",
+    "title": "How to Increase Breast Milk: Foods, an Indian Diet Plan for Mothers and What Really Works",
+    "description": "Which foods increase breast milk? An Indian daily meal plan for mothers, methi, shatavari and gond laddoo, the steps that really raise supply, and signs of low milk.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "8 min",
+    "image": "🥛",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Doodh kam aa raha hai, kya khaun?\" is one of the most common worries of new mothers in India. Families suggest methi laddoo, gond laddoo, panjiri, shatavari, extra milk and ghee. Good food matters, because a mother who eats too little can feel weak and make less milk. But the body makes milk mainly in response to the baby feeding, so the most powerful steps are about feeding, not food. This guide explains both: what to eat every day, an Indian meal plan, what the evidence says about milk-boosting foods, and the steps that really increase supply."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**The breast makes milk when milk is removed. Feeding the baby 8 to 12 times in 24 hours, including at night, with a good latch, is the strongest way to increase milk.** **Eat enough: about 500 to 600 extra calories a day, with protein at every meal, and drink to thirst.** **Methi, shatavari, saunf, jeera, garlic and oats are safe as food, but the proof that they increase milk is weak.** **Many mothers who think they have low milk actually have enough. Check the baby’s wet nappies and weight before worrying.** **Do not start any milk-boosting tablet without a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "First, Is Your Milk Really Low?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many mothers feel their milk is low because the breasts feel softer after the first weeks, the baby feeds often in the evening, or the baby cries. **These are normal and do not mean low milk.** Your baby is very likely getting enough if:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**6 or more wet nappies** a day after day 5, with pale urine",
+          "**Regular yellow stools** in the first 6 weeks",
+          "**Back to birth weight by 2 weeks**, then gaining about 150 to 200 g a week in the first 3 months",
+          "**Content after most feeds** and alert when awake"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If these are not happening, see a doctor or lactation counsellor soon. They will check the latch, the baby’s weight and your health (see our guide on breastfeeding problems)."
+      },
+      {
+        "type": "heading",
+        "text": "Steps That Really Increase Milk"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Feed often:** 8 to 12 times in 24 hours. Do not wait for crying. Night feeds matter most for supply",
+          "**Check the latch:** the baby’s mouth wide open, lips turned out, chin touching the breast. Pain usually means a poor latch",
+          "**Offer both breasts** at each feed. Let the baby finish the first before switching",
+          "**Breast compression:** when the baby slows down, gently squeeze the breast to keep milk flowing",
+          "**Skin-to-skin contact** for a while every day helps milk-making hormones",
+          "**Express after feeds** by hand or pump for 5 to 10 minutes, a few times a day, if you need to build supply. Give this milk to the baby by cup",
+          "**Avoid unneeded top-ups:** water, ghutti, formula and dummies fill the baby and reduce feeding at the breast, which lowers supply",
+          "**Rest and ask for help** with housework. Pain, stress and exhaustion lower milk flow"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Eat Every Day"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food group",
+          "How much",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Grains",
+            "At every meal",
+            "Roti, rice, daliya, poha, upma, millets like ragi and bajra, oats"
+          ],
+          [
+            "Protein",
+            "At every meal",
+            "Dal, chana, rajma, moong, paneer, curd, eggs, fish, chicken, soya"
+          ],
+          [
+            "Milk and milk products",
+            "2 to 3 servings a day",
+            "Milk, curd, buttermilk, paneer"
+          ],
+          [
+            "Vegetables, especially green leafy",
+            "2 to 3 katoris a day",
+            "Palak, methi, bathua, lauki, carrots, beans"
+          ],
+          [
+            "Fruit",
+            "2 to 3 a day",
+            "Any seasonal fruit: banana, papaya (ripe), guava, orange, apple"
+          ],
+          [
+            "Nuts and seeds",
+            "A small handful a day",
+            "Badam, akhrot, til, alsi (flaxseed)"
+          ],
+          [
+            "Fluids",
+            "Drink to thirst",
+            "Water, milk, buttermilk, dal water, soups, coconut water"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "A Sample Indian Day for a Breastfeeding Mother"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Time",
+          "What to eat"
+        ],
+        "rows": [
+          [
+            "Early morning",
+            "A glass of water, a few soaked almonds or a small bowl of methi or saunf water if you like it"
+          ],
+          [
+            "Breakfast",
+            "Daliya or oats with milk, or 2 besan or moong chillas with curd, or poha with peanuts"
+          ],
+          [
+            "Mid-morning",
+            "A fruit and a glass of buttermilk or coconut water"
+          ],
+          [
+            "Lunch",
+            "2 to 3 rotis or rice, dal, a green vegetable, curd and salad. Non-vegetarian mothers can add egg, fish or chicken"
+          ],
+          [
+            "Evening",
+            "A glass of milk with roasted chana or makhana, or one small gond or methi laddoo"
+          ],
+          [
+            "Dinner",
+            "Khichdi, or roti with dal and vegetables, or rice with fish curry"
+          ],
+          [
+            "Bedtime or night feeds",
+            "A glass of milk or water by the bed. A banana or a few nuts if you feel hungry at night"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "This is only a guide. Eat according to your hunger, your family’s food and your doctor’s advice. If you had diabetes in pregnancy, keep laddoos, sweets and rice portions small and check your sugar."
+      },
+      {
+        "type": "heading",
+        "text": "Traditional Milk-Boosting Foods: What the Evidence Says"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "Evidence for more milk",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Methi (fenugreek)",
+            "Weak, a few small studies",
+            "Can cause gas and loose motions, and lowers blood sugar. Care if you take diabetes medicines"
+          ],
+          [
+            "Shatavari",
+            "Weak, small studies",
+            "Use only trusted brands. Ask your doctor before taking it as a supplement"
+          ],
+          [
+            "Saunf, jeera, ajwain",
+            "Very little",
+            "Safe in food and may help digestion"
+          ],
+          [
+            "Garlic",
+            "Very little",
+            "Safe in food"
+          ],
+          [
+            "Oats, daliya, barley",
+            "No strong proof",
+            "Good, filling foods anyway"
+          ],
+          [
+            "Gond, panjiri, dry fruit laddoo",
+            "No proof for milk",
+            "Very high in calories. One small piece a day is enough"
+          ],
+          [
+            "Extra cow or buffalo milk",
+            "No",
+            "Drinking more milk does not make more breast milk, but 2 to 3 servings are good for your calcium"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Milk-boosting tablets need a doctor",
+        "text": "Doctors sometimes prescribe a medicine such as domperidone for low supply, but only after checking feeding and the mother’s health, because it can affect the heart rhythm in some people. **Do not buy milk-boosting tablets or \"lactation\" powders on your own**, and tell your doctor about any herbal product you take."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Eating more ghee and laddoos makes more milk.\"",
+            "Extra calories beyond your needs add weight, not milk. Frequent feeding makes milk"
+          ],
+          [
+            "\"Drinking a lot of milk increases breast milk.\"",
+            "It does not. Drink to thirst"
+          ],
+          [
+            "\"Soft breasts mean the milk has dried up.\"",
+            "Breasts often feel softer after the first weeks as supply settles. This is normal"
+          ],
+          [
+            "\"Small breasts cannot make enough milk.\"",
+            "Breast size does not decide supply"
+          ],
+          [
+            "\"The baby feeding every hour in the evening means low milk.\"",
+            "Cluster feeding in the evening is normal and helps build supply"
+          ],
+          [
+            "\"Give formula at night so the mother can rest and make more milk.\"",
+            "Skipping night feeds lowers supply. Ask family to help with other tasks instead"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Baby has 6 or more wet nappies a day after day 5 and is gaining weight",
+            "Your milk is enough. Keep feeding on demand and eating well"
+          ],
+          [
+            "🟡 Consultation",
+            "Baby not back to birth weight by 2 weeks, slow weight gain, painful feeds, or you feel very tired or dizzy",
+            "Book a consultation with a gynaecologist, paediatrician or lactation counsellor. A haemoglobin and thyroid test may help"
+          ],
+          [
+            "🔴 Urgent",
+            "Baby very sleepy and not feeding, fewer than 3 wet nappies a day, or yellow skin spreading to the legs",
+            "See a doctor today"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can check the signs, the latch and your diet, and help you make more milk without unnecessary tablets. (See our guides on breastfeeding problems, breastfeeding basics, breastfeeding mother diet and methi seeds.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO and UNICEF, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, Academy of Breastfeeding Medicine, NHS). Family traditions around feeding are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried your milk is not enough? Ask a doctor online."
+      }
+    ]
   }
 ];

@@ -564,5 +564,10 @@ export const titlesHi = {
   "eating-sweets-after-meals-meetha-digestion-diabetes-saunf-mishri-paan-supari-myths-guide": "Khane Ke Baad Meetha Khana Chahiye? Meetha Aur Pachan, Sugar, Saunf, Mishri Aur Paan",
   "onion-in-pocket-heat-stroke-loo-myth-raw-onion-summer-what-really-protects-guide": "Kya Jeb Mein Pyaz Rakhne Se Loo Nahi Lagti? Garmi Ke Myth Aur Loo Se Bachne Ke Sahi Tarike",
   "food-combinations-myths-egg-and-fish-egg-milk-honey-ghee-radish-milk-viruddh-ahaar-guide": "Anda Aur Machhli Saath Mein, Doodh Aur Nimbu, Shahad Aur Ghee: Viruddh Aahar Ke Myth Aur Sach",
+  "breastfeeding-basics-first-feed-colostrum-how-often-positions-no-water-ghutti-myths-guide": "Stanpan Kaise Karayein: Pehla Doodh, Kitni Baar Doodh Pilayein Aur 6 Mahine Tak Paani Ya Ghutti Kyon Nahi",
+  "breastfeeding-mother-diet-what-to-eat-foods-to-avoid-gond-laddoo-panjiri-milk-boosting-myths-guide": "Stanpan Ke Dauran Maa Kya Khaye: Kin Cheezon Se Bachein, Gond Ke Laddoo Aur Doodh Badhane Ke Myth",
+  "expressing-storing-breast-milk-how-long-it-lasts-pumping-going-back-to-work-india-guide": "Maa Ka Doodh Nikalna Aur Rakhna: Kitni Der Theek Rehta Hai, Pump Aur Office Jaane Wali Maa",
+  "breastfeeding-when-mother-is-sick-fever-medicines-antibiotics-contraception-what-is-safe-guide": "Bukhar Ya Dawa Mein Stanpan Kara Sakte Hain? Antibiotic, Garbhnirodhak Aur Kya Surakshit Hai",
+  "how-to-increase-breast-milk-supply-foods-indian-diet-plan-methi-shatavari-what-really-works-guide": "Maa Ka Doodh Kaise Badhayein: Doodh Badhane Ke Liye Kya Khayein, Diet Plan Aur Kya Sach Mein Kaam Karta Hai",
   "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide": "Teenagers Mein Akelapan: Sanket, Karan, Social Media, Mata-Pita Kaise Madad Karein Aur Madad Kab Lein",
 };
