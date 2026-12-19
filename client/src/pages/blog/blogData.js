@@ -588,44 +588,150 @@ export const articles = [
     readTime: '5 min',
     image: '🤕',
     content: [
-      { type: 'intro', text: 'Almost everyone gets headaches — but when they become frequent or severe, they can quietly steal your days, and just occasionally they signal something that needs attention. The good news: most headaches have simple, findable causes. Here is how to understand yours and know when it is time to see a doctor.' },
-      { type: 'heading', text: 'Common Causes of Frequent Headaches' },
-      { type: 'list', items: [
-        'Stress and tension — the most common cause by far',
-        'Dehydration and skipping meals',
-        'Poor sleep or too much screen time',
-        'Eye strain or an outdated spectacle prescription',
-        'Caffeine — too much, or withdrawal',
-        'Sinus problems',
-        'Migraine'
-      ]},
-      { type: 'heading', text: 'Tension Headache vs Migraine' },
-      { type: 'table', headers: ['', 'Tension Headache', 'Migraine'], rows: [
-        ['Feels like', 'Tight band, dull', 'Throbbing, pulsing'],
-        ['Location', 'Both sides', 'Often one side'],
-        ['With it', 'Little else', 'Nausea, light/sound sensitivity'],
-        ['Needs', 'Rest, stress relief', 'Proper treatment, not just painkillers'],
-      ]},
-      { type: 'heading', text: 'Simple Remedies to Try First' },
-      { type: 'list', items: [
-        'Drink water — dehydration is an underrated cause',
-        'Take regular screen breaks (the 20-20-20 rule)',
-        'Keep regular sleep and meal times',
-        'Manage stress with short walks or slow breathing',
-        'Limit painkillers to a few days a week — overuse causes "rebound" headaches'
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Warning signs — see a doctor', items: [
-        'A sudden, severe "worst headache of my life"',
-        'Headache with fever, stiff neck, or confusion',
-        'Headache after a head injury',
-        'Headaches that keep worsening over days or weeks',
-        'Headache with vision loss, weakness, or trouble speaking',
-        'A new type of headache after age 50'
-      ]},
-      { type: 'paragraph', text: 'The first three can be **emergencies** — seek care immediately, do not wait.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'For recurring or chronic headaches (short of the emergency signs above), a doctor can review your pattern, pin down triggers, treat migraine properly, and advise whether a scan is needed — all through an **online consultation**.' },
+  {
+    "type": "intro",
+    "text": "Almost everyone gets headaches — but when they become frequent or severe, they can quietly steal your days, and just occasionally they signal something that needs attention. The good news: most headaches have simple, findable causes. Here is how to understand yours and know when it is time to see a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "Common Causes of Frequent Headaches"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Stress and tension — the most common cause by far",
+      "Dehydration and skipping meals",
+      "Poor sleep or too much screen time",
+      "Eye strain or an outdated spectacle prescription",
+      "Caffeine — too much, or withdrawal",
+      "Sinus problems",
+      "Migraine"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Tension Headache vs Migraine"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Tension Headache",
+      "Migraine"
     ],
+    "rows": [
+      [
+        "Feels like",
+        "Tight band, dull",
+        "Throbbing, pulsing"
+      ],
+      [
+        "Location",
+        "Both sides",
+        "Often one side"
+      ],
+      [
+        "With it",
+        "Little else",
+        "Nausea, light/sound sensitivity"
+      ],
+      [
+        "Needs",
+        "Rest, stress relief",
+        "Proper treatment, not just painkillers"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Simple Remedies to Try First"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Drink water — dehydration is an underrated cause",
+      "Take regular screen breaks (the 20-20-20 rule)",
+      "Keep regular sleep and meal times",
+      "Manage stress with short walks or slow breathing",
+      "Limit painkillers to a few days a week — overuse causes \"rebound\" headaches"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Warning signs — see a doctor",
+    "items": [
+      "A sudden, severe \"worst headache of my life\"",
+      "Headache with fever, stiff neck, or confusion",
+      "Headache after a head injury",
+      "Headaches that keep worsening over days or weeks",
+      "Headache with vision loss, weakness, or trouble speaking",
+      "A new type of headache after age 50"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "The first three can be **emergencies** — seek care immediately, do not wait."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"A painkiller every day is fine for headaches.\"",
+        "Painkillers on more than a few days a week can cause rebound headaches"
+      ],
+      [
+        "\"Migraine is just a bad headache.\"",
+        "Migraine is throbbing, often one-sided, with nausea and light sensitivity, and needs proper treatment"
+      ],
+      [
+        "\"Frequent headaches always mean something serious.\"",
+        "Most come from stress, dehydration, poor sleep, screens or eye strain"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "For recurring or chronic headaches (short of the emergency signs above), a doctor can review your pattern, pin down triggers, treat migraine properly, and advise whether a scan is needed — all through an **online consultation**."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "An occasional headache from stress, poor sleep, skipped meals or screens, better with water and rest",
+        "Try the simple remedies first"
+      ],
+      [
+        "🟡 See a doctor",
+        "Headaches that keep coming back, need painkillers often, keep getting worse over weeks, or a new type of headache after 50",
+        "Book a consultation to find the pattern and treat it"
+      ],
+      [
+        "🔴 Emergency",
+        "A sudden, severe \"worst headache\", headache with fever, stiff neck or confusion, after a head injury, or with vision loss, weakness or trouble speaking",
+        "Seek care immediately. Call 112 or 108"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'fever-home-care-vs-see-doctor',
@@ -734,33 +840,150 @@ export const articles = [
     readTime: '6 min',
     image: '😴',
     content: [
-      { type: 'intro', text: '"I\'m tired all the time" is one of the most common things people tell their doctor — and one of the most ignored. If you are exhausted despite sleeping enough, your body may be signalling something treatable. Here are 8 common reasons, most of which are easy to test for.' },
-      { type: 'callout', variant: 'info', title: 'The reassuring part', text: 'Most causes of constant tiredness show up on a handful of **simple, cheap blood tests** — iron, thyroid, sugar, vitamin D and B12. You do not have to just "live with" being exhausted.' },
-      { type: 'heading', text: '1. Low Iron (Anaemia)' },
-      { type: 'paragraph', text: 'Extremely common in India, especially in women. Low iron means less oxygen reaching your muscles and brain — leaving you tired, breathless, and pale. A simple blood test confirms it, and it\'s very treatable.' },
-      { type: 'heading', text: '2. Thyroid Problems' },
-      { type: 'paragraph', text: 'An underactive thyroid (hypothyroidism) slows your whole body down — fatigue, weight gain, feeling cold, low mood. It affects 1 in 10 Indians and is easily managed once diagnosed.' },
-      { type: 'heading', text: '3. Vitamin D or B12 Deficiency' },
-      { type: 'paragraph', text: 'Despite all our sunshine, vitamin D deficiency is widespread (we stay indoors). B12 deficiency is common too, especially in vegetarians. Both cause deep tiredness, body aches, and low mood — and both are fixed with supplements.' },
-      { type: 'heading', text: '4. Uncontrolled Blood Sugar' },
-      { type: 'paragraph', text: 'Both high and low blood sugar cause fatigue. Persistent tiredness with thirst or frequent urination is worth a sugar test.' },
-      { type: 'heading', text: '5. Poor Sleep Quality (Not Just Quantity)' },
-      { type: 'paragraph', text: 'You can sleep 8 hours and still be exhausted if the sleep is broken — often from snoring/sleep apnoea, late-night screens, or stress. Quality matters as much as hours.' },
-      { type: 'heading', text: '6. Stress, Anxiety, or Depression' },
-      { type: 'paragraph', text: 'Mental health drains physical energy. Constant fatigue with low motivation, poor sleep, or feeling low can be a sign that your mind needs support — and that\'s treatable too.' },
-      { type: 'heading', text: '7. Dehydration and Poor Diet' },
-      { type: 'paragraph', text: 'Skipping meals, too much tea/coffee, and not enough water leave your body running on empty. Sometimes the fix is as simple as regular meals and hydration.' },
-      { type: 'heading', text: '8. Doing Too Much, Resting Too Little' },
-      { type: 'paragraph', text: 'Sometimes fatigue is genuinely your body asking for rest. But if you\'ve rested and it hasn\'t helped, don\'t just push through — get it checked.' },
-      { type: 'callout', variant: 'warning', title: 'Don\'t ignore fatigue that comes with', items: [
-        'Unexplained weight loss',
-        'Breathlessness or a racing heart',
-        'Persistent low mood or loss of interest',
-        'Tiredness that keeps worsening despite rest'
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'If tiredness lasts more than 2–3 weeks despite rest, or comes with any of the signs above, see a doctor. A few basic blood tests usually reveal the cause. You can start with an **online consultation** — the doctor will tell you which tests to do and review the results with you.' },
+  {
+    "type": "intro",
+    "text": "\"I'm tired all the time\" is one of the most common things people tell their doctor — and one of the most ignored. If you are exhausted despite sleeping enough, your body may be signalling something treatable. Here are 8 common reasons, most of which are easy to test for."
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "The reassuring part",
+    "text": "Most causes of constant tiredness show up on a handful of **simple, cheap blood tests** — iron, thyroid, sugar, vitamin D and B12. You do not have to just \"live with\" being exhausted."
+  },
+  {
+    "type": "heading",
+    "text": "1. Low Iron (Anaemia)"
+  },
+  {
+    "type": "paragraph",
+    "text": "Extremely common in India, especially in women. Low iron means less oxygen reaching your muscles and brain — leaving you tired, breathless, and pale. A simple blood test confirms it, and it's very treatable."
+  },
+  {
+    "type": "heading",
+    "text": "2. Thyroid Problems"
+  },
+  {
+    "type": "paragraph",
+    "text": "An underactive thyroid (hypothyroidism) slows your whole body down — fatigue, weight gain, feeling cold, low mood. It affects 1 in 10 Indians and is easily managed once diagnosed."
+  },
+  {
+    "type": "heading",
+    "text": "3. Vitamin D or B12 Deficiency"
+  },
+  {
+    "type": "paragraph",
+    "text": "Despite all our sunshine, vitamin D deficiency is widespread (we stay indoors). B12 deficiency is common too, especially in vegetarians. Both cause deep tiredness, body aches, and low mood — and both are fixed with supplements."
+  },
+  {
+    "type": "heading",
+    "text": "4. Uncontrolled Blood Sugar"
+  },
+  {
+    "type": "paragraph",
+    "text": "Both high and low blood sugar cause fatigue. Persistent tiredness with thirst or frequent urination is worth a sugar test."
+  },
+  {
+    "type": "heading",
+    "text": "5. Poor Sleep Quality (Not Just Quantity)"
+  },
+  {
+    "type": "paragraph",
+    "text": "You can sleep 8 hours and still be exhausted if the sleep is broken — often from snoring/sleep apnoea, late-night screens, or stress. Quality matters as much as hours."
+  },
+  {
+    "type": "heading",
+    "text": "6. Stress, Anxiety, or Depression"
+  },
+  {
+    "type": "paragraph",
+    "text": "Mental health drains physical energy. Constant fatigue with low motivation, poor sleep, or feeling low can be a sign that your mind needs support — and that's treatable too."
+  },
+  {
+    "type": "heading",
+    "text": "7. Dehydration and Poor Diet"
+  },
+  {
+    "type": "paragraph",
+    "text": "Skipping meals, too much tea/coffee, and not enough water leave your body running on empty. Sometimes the fix is as simple as regular meals and hydration."
+  },
+  {
+    "type": "heading",
+    "text": "8. Doing Too Much, Resting Too Little"
+  },
+  {
+    "type": "paragraph",
+    "text": "Sometimes fatigue is genuinely your body asking for rest. But if you've rested and it hasn't helped, don't just push through — get it checked."
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Don't ignore fatigue that comes with",
+    "items": [
+      "Unexplained weight loss",
+      "Breathlessness or a racing heart",
+      "Persistent low mood or loss of interest",
+      "Tiredness that keeps worsening despite rest"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Tiredness is just age or overwork. Live with it.\"",
+        "Most causes show up on simple blood tests: iron, thyroid, sugar, vitamin D and B12"
+      ],
+      [
+        "\"More tea or coffee will fix tiredness.\"",
+        "Too much tea or coffee and skipped meals leave you more tired. Regular meals and water help"
+      ],
+      [
+        "\"8 hours in bed means good sleep.\"",
+        "Broken sleep from snoring, screens or stress can leave you tired even after 8 hours"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "If tiredness lasts more than 2–3 weeks despite rest, or comes with any of the signs above, see a doctor. A few basic blood tests usually reveal the cause. You can start with an **online consultation** — the doctor will tell you which tests to do and review the results with you."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Tired after a busy period, and better with rest, regular meals and sleep",
+        "Rest, water, regular meals and good sleep"
+      ],
+      [
+        "🟡 See a doctor",
+        "Tiredness lasting more than 2 to 3 weeks despite rest, or with thirst, frequent urination, weight gain, feeling cold or low mood",
+        "Book a consultation. A few blood tests usually find the cause"
+      ],
+      [
+        "🔴 See a doctor soon",
+        "Unexplained weight loss, breathlessness or a racing heart, persistent low mood, or tiredness that keeps getting worse despite rest",
+        "See a doctor within a few days"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'high-bp-the-silent-killer',
@@ -2514,37 +2737,131 @@ export const articles = [
     readTime: '6 min',
     image: '👀',
     content: [
-      { type: 'intro', text: 'By the end of a long day at the laptop, your eyes feel gritty and heavy, the screen goes a little blurry, and a dull ache settles behind your forehead. Maybe your eyes even water — which feels backwards when the problem is dryness. Welcome to digital eye strain and dry eye, two of the most common complaints of modern life. The reassuring news: it is rarely a sign of damage, and simple changes bring real relief. Here is how to give your eyes a break.' },
-      { type: 'heading', text: 'Why Screens Tire Your Eyes' },
-      { type: 'paragraph', text: 'Here is the surprising culprit: blinking. Normally you blink often, spreading a fresh film of tears across your eyes. But when you stare at a screen, you blink far less — sometimes less than half as often — so the surface of the eye dries out. Add hours of focusing at one fixed distance, and the tiny focusing muscles get tired too. That combination is what leaves your eyes dry, strained, and achy.' },
-      { type: 'heading', text: 'The Telltale Symptoms' },
-      { type: 'list', items: [
-        'Dry, **gritty**, or burning eyes — or, confusingly, **watery** eyes (the eye over-produces tears to compensate)',
-        'Tired, heavy eyes and **blurred vision** that clears when you look away',
-        'A dull **headache** or ache around the eyes',
-        'Sensitivity to light, or trouble refocusing between near and far',
-      ]},
-      { type: 'heading', text: 'The One Rule Worth Remembering: 20-20-20' },
-      { type: 'callout', variant: 'tip', title: 'The 20-20-20 rule', text: 'Every **20 minutes**, look at something about **20 feet** (6 metres) away for **20 seconds**. It lets your focusing muscles relax and reminds you to blink. It is the single most effective habit for screen-tired eyes — and it is free.' },
-      { type: 'heading', text: 'More Simple Relief' },
-      { type: 'list', items: [
-        '**Blink consciously** and fully, especially during long screen sessions',
-        'Position the screen **slightly below eye level**, about an arm\'s length away',
-        'Cut **glare** — adjust lighting, avoid working with a bright window behind the screen',
-        'Keep the room from getting too dry; fans and AC blowing at your face make dry eye worse',
-        'Use **lubricating eye drops** (artificial tears) if your eyes feel dry — a pharmacist or doctor can guide the right type',
-        'Take real screen breaks, and get enough sleep — tired bodies mean tired eyes',
-      ]},
-      { type: 'callout', variant: 'info', text: 'Uncorrected vision or an outdated spectacle number quietly makes eye strain much worse — if you have not had an eye test in a while, that alone may be the fix.' },
-      { type: 'heading', text: 'When It Is More Than Just Strain' },
-      { type: 'callout', variant: 'warning', title: 'See an eye doctor if you have', items: [
-        'Eye **pain** (not just tiredness), or persistent redness',
-        'A **sudden** change in vision, or new blurring that does not clear',
-        'Seeing **halos**, flashes, or new floaters',
-        'Symptoms that carry on despite good screen habits and breaks',
-      ]},
-      { type: 'paragraph', text: 'Most screen-tired eyes settle with better habits, but see an **ophthalmologist** if symptoms persist, if your vision itself is changing, or if you simply have not had an eye check in over a year or two. A quick exam can update your glasses, treat dry eye properly, and rule out anything more. An **online consultation** is a good first step to describe your symptoms and find out whether an in-person eye exam is the next move.' },
+  {
+    "type": "intro",
+    "text": "By the end of a long day at the laptop, your eyes feel gritty and heavy, the screen goes a little blurry, and a dull ache settles behind your forehead. Maybe your eyes even water — which feels backwards when the problem is dryness. Welcome to digital eye strain and dry eye, two of the most common complaints of modern life. The reassuring news: it is rarely a sign of damage, and simple changes bring real relief. Here is how to give your eyes a break."
+  },
+  {
+    "type": "heading",
+    "text": "Why Screens Tire Your Eyes"
+  },
+  {
+    "type": "paragraph",
+    "text": "Here is the surprising culprit: blinking. Normally you blink often, spreading a fresh film of tears across your eyes. But when you stare at a screen, you blink far less — sometimes less than half as often — so the surface of the eye dries out. Add hours of focusing at one fixed distance, and the tiny focusing muscles get tired too. That combination is what leaves your eyes dry, strained, and achy."
+  },
+  {
+    "type": "heading",
+    "text": "The Telltale Symptoms"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Dry, **gritty**, or burning eyes — or, confusingly, **watery** eyes (the eye over-produces tears to compensate)",
+      "Tired, heavy eyes and **blurred vision** that clears when you look away",
+      "A dull **headache** or ache around the eyes",
+      "Sensitivity to light, or trouble refocusing between near and far"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "The One Rule Worth Remembering: 20-20-20"
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "The 20-20-20 rule",
+    "text": "Every **20 minutes**, look at something about **20 feet** (6 metres) away for **20 seconds**. It lets your focusing muscles relax and reminds you to blink. It is the single most effective habit for screen-tired eyes — and it is free."
+  },
+  {
+    "type": "heading",
+    "text": "More Simple Relief"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Blink consciously** and fully, especially during long screen sessions",
+      "Position the screen **slightly below eye level**, about an arm's length away",
+      "Cut **glare** — adjust lighting, avoid working with a bright window behind the screen",
+      "Keep the room from getting too dry; fans and AC blowing at your face make dry eye worse",
+      "Use **lubricating eye drops** (artificial tears) if your eyes feel dry — a pharmacist or doctor can guide the right type",
+      "Take real screen breaks, and get enough sleep — tired bodies mean tired eyes"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "Uncorrected vision or an outdated spectacle number quietly makes eye strain much worse — if you have not had an eye test in a while, that alone may be the fix."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Watery eyes means my eyes are not dry.\"",
+        "Watery eyes can be a sign of dry eye: the eye makes extra tears to make up"
+      ],
+      [
+        "\"Eye strain only needs rest; glasses do not matter.\"",
+        "An old spectacle number quietly makes strain worse. An eye test may be the fix"
+      ],
+      [
+        "\"Any eye drops will do.\"",
+        "Use lubricating drops (artificial tears) of the type a pharmacist or doctor suggests"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When It Is More Than Just Strain"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See an eye doctor if you have",
+    "items": [
+      "Eye **pain** (not just tiredness), or persistent redness",
+      "A **sudden** change in vision, or new blurring that does not clear",
+      "Seeing **halos**, flashes, or new floaters",
+      "Symptoms that carry on despite good screen habits and breaks"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Most screen-tired eyes settle with better habits, but see an **ophthalmologist** if symptoms persist, if your vision itself is changing, or if you simply have not had an eye check in over a year or two. A quick exam can update your glasses, treat dry eye properly, and rule out anything more. An **online consultation** is a good first step to describe your symptoms and find out whether an in-person eye exam is the next move."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Dry, tired eyes after screen time that settle with breaks",
+        "The 20-20-20 rule, full blinks and lubricating drops"
+      ],
+      [
+        "🟡 See an eye doctor",
+        "Symptoms carry on despite good screen habits, or no eye test in over a year or two",
+        "Book a check with an ophthalmologist"
+      ],
+      [
+        "🔴 See an eye doctor soon",
+        "Eye pain, persistent redness, a sudden change in vision, blurring that does not clear, halos, flashes or new floaters",
+        "See an eye doctor promptly"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'bone-health-osteoporosis-after-50-guide',
@@ -5665,47 +5982,159 @@ export const articles = [
     readTime: '7 min',
     image: '🌡️',
     content: [
-      { type: 'intro', text: 'A fever that climbs a little higher each day, along with tiredness, headache, tummy discomfort, and a general feeling of being wiped out — especially in the weeks after eating out or drinking untreated water — can be typhoid. It is a common infection in India and much of the developing world, spread through contaminated food and water. The good news is that it is treatable and largely preventable. Here is a clear, plain-language guide to the signs, safe care, and prevention.' },
-      { type: 'heading', text: 'What Typhoid Is' },
-      { type: 'paragraph', text: 'Typhoid fever is an infection caused by bacteria (Salmonella Typhi) that you catch by consuming **food or water contaminated** with the germs — often from poor sanitation or unhygienic food handling. It multiplies in the gut and spreads, causing a characteristic prolonged fever and whole-body illness. Because it is bacterial, it does need proper medical treatment — this is not a "wait it out" infection.' },
-      { type: 'heading', text: 'Typical Symptoms' },
-      { type: 'list', items: [
-        'A **fever that rises gradually** over days (sometimes described as "step-ladder"), often high',
-        '**Headache, weakness, and tiredness**',
-        '**Tummy pain**, and either constipation or diarrhoea',
-        'Poor appetite and sometimes a **coated tongue**',
-        'Occasionally a faint rash of rose-coloured spots',
-      ]},
-      { type: 'callout', variant: 'info', text: 'Typhoid fever tends to be more prolonged and "dragging" than an ordinary viral fever — a fever lasting many days with these symptoms, especially in an area where typhoid is common, is a reason to see a doctor and get tested.' },
-      { type: 'heading', text: 'Why It Needs a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'Do not self-treat typhoid', text: 'Typhoid is a **bacterial** infection that needs proper medical diagnosis (usually a blood test) and the **correct antibiotics** prescribed by a doctor. Taking leftover or random antibiotics, or not completing the course, can lead to relapse and fuels antibiotic resistance — a serious problem with typhoid. Untreated, it can cause dangerous complications.' },
-      { type: 'heading', text: 'Safe Care Alongside Medical Treatment' },
-      { type: 'list', items: [
-        'Take the **full course** of prescribed antibiotics exactly as directed — even after you feel better',
-        '**Rest** — recovery takes time and energy',
-        'Stay **hydrated** — water, ORS, and fluids, especially with fever or loose motions',
-        'Eat **light, soft, easily digestible** food as your appetite allows',
-        'Practise strict **hand hygiene** to avoid passing it to family',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Seek urgent care if there is', items: [
-        'Severe or worsening **tummy pain**, or a hard, swollen belly',
-        '**Blood in the stool**, or black stools',
-        'Persistent vomiting, or being unable to keep fluids down',
-        'Confusion, very high fever, or signs of **dehydration**',
-      ]},
-      { type: 'paragraph', text: 'These can signal complications that need prompt hospital attention.' },
-      { type: 'heading', text: 'How to Prevent It' },
-      { type: 'list', items: [
-        'Drink **safe water** — boiled, filtered, or sealed bottled; avoid ice of unknown origin',
-        'Eat **freshly cooked, hot** food; be cautious with street food and raw/washed salads when unsure of hygiene',
-        'Wash hands well **before eating** and after the toilet',
-        'Wash fruit/vegetables in safe water, and peel where you can',
-        'A **typhoid vaccine** is available and worth discussing with a doctor, especially before travel to high-risk areas',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'See a doctor for any fever lasting more than a few days, especially with the symptoms above or in an area where typhoid is common — a simple blood test can confirm it, and the right antibiotics treat it well. Get **urgent** care for severe tummy pain, bleeding, or signs of dehydration. A **general physician** can diagnose and treat typhoid and advise on prevention and vaccination. The initial assessment and follow-up suit an **online consultation**, with the blood test done locally.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (WHO, NIH, and national health guidance). It does not replace an examination by a doctor, who can diagnose and treat typhoid.' },
+  {
+    "type": "intro",
+    "text": "A fever that climbs a little higher each day, along with tiredness, headache, tummy discomfort, and a general feeling of being wiped out — especially in the weeks after eating out or drinking untreated water — can be typhoid. It is a common infection in India and much of the developing world, spread through contaminated food and water. The good news is that it is treatable and largely preventable. Here is a clear, plain-language guide to the signs, safe care, and prevention."
+  },
+  {
+    "type": "heading",
+    "text": "What Typhoid Is"
+  },
+  {
+    "type": "paragraph",
+    "text": "Typhoid fever is an infection caused by bacteria (Salmonella Typhi) that you catch by consuming **food or water contaminated** with the germs — often from poor sanitation or unhygienic food handling. It multiplies in the gut and spreads, causing a characteristic prolonged fever and whole-body illness. Because it is bacterial, it does need proper medical treatment — this is not a \"wait it out\" infection."
+  },
+  {
+    "type": "heading",
+    "text": "Typical Symptoms"
+  },
+  {
+    "type": "list",
+    "items": [
+      "A **fever that rises gradually** over days (sometimes described as \"step-ladder\"), often high",
+      "**Headache, weakness, and tiredness**",
+      "**Tummy pain**, and either constipation or diarrhoea",
+      "Poor appetite and sometimes a **coated tongue**",
+      "Occasionally a faint rash of rose-coloured spots"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "Typhoid fever tends to be more prolonged and \"dragging\" than an ordinary viral fever — a fever lasting many days with these symptoms, especially in an area where typhoid is common, is a reason to see a doctor and get tested."
+  },
+  {
+    "type": "heading",
+    "text": "Why It Needs a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Do not self-treat typhoid",
+    "text": "Typhoid is a **bacterial** infection that needs proper medical diagnosis (usually a blood test) and the **correct antibiotics** prescribed by a doctor. Taking leftover or random antibiotics, or not completing the course, can lead to relapse and fuels antibiotic resistance — a serious problem with typhoid. Untreated, it can cause dangerous complications."
+  },
+  {
+    "type": "heading",
+    "text": "Safe Care Alongside Medical Treatment"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Take the **full course** of prescribed antibiotics exactly as directed — even after you feel better",
+      "**Rest** — recovery takes time and energy",
+      "Stay **hydrated** — water, ORS, and fluids, especially with fever or loose motions",
+      "Eat **light, soft, easily digestible** food as your appetite allows",
+      "Practise strict **hand hygiene** to avoid passing it to family"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Seek urgent care if there is",
+    "items": [
+      "Severe or worsening **tummy pain**, or a hard, swollen belly",
+      "**Blood in the stool**, or black stools",
+      "Persistent vomiting, or being unable to keep fluids down",
+      "Confusion, very high fever, or signs of **dehydration**"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "These can signal complications that need prompt hospital attention."
+  },
+  {
+    "type": "heading",
+    "text": "How to Prevent It"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Drink **safe water** — boiled, filtered, or sealed bottled; avoid ice of unknown origin",
+      "Eat **freshly cooked, hot** food; be cautious with street food and raw/washed salads when unsure of hygiene",
+      "Wash hands well **before eating** and after the toilet",
+      "Wash fruit/vegetables in safe water, and peel where you can",
+      "A **typhoid vaccine** is available and worth discussing with a doctor, especially before travel to high-risk areas"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Any antibiotic from the chemist will cure typhoid.\"",
+        "Typhoid needs a doctor’s diagnosis and the right antibiotic. Random or leftover antibiotics lead to relapse and resistance"
+      ],
+      [
+        "\"Stop the antibiotics once the fever goes.\"",
+        "Complete the full course, even after you feel better, or it can come back"
+      ],
+      [
+        "\"Typhoid comes from too many sweets or garmi.\"",
+        "It is caused by bacteria in contaminated food or water"
+      ],
+      [
+        "\"Only street food is risky.\"",
+        "Any unsafe water, ice, or food handled without hand-washing can spread it"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "See a doctor for any fever lasting more than a few days, especially with the symptoms above or in an area where typhoid is common — a simple blood test can confirm it, and the right antibiotics treat it well. Get **urgent** care for severe tummy pain, bleeding, or signs of dehydration. A **general physician** can diagnose and treat typhoid and advise on prevention and vaccination. The initial assessment and follow-up suit an **online consultation**, with the blood test done locally."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 On treatment",
+        "Already diagnosed, taking the full antibiotic course, fever slowly settling, drinking well",
+        "Rest, fluids, soft food and hand hygiene"
+      ],
+      [
+        "🟡 See a doctor",
+        "Fever lasting more than a few days, especially with tiredness, headache or tummy pain",
+        "See a doctor for a blood test and the right treatment"
+      ],
+      [
+        "🔴 Urgent",
+        "Severe or worsening tummy pain, a hard swollen belly, blood in stool or black stools, persistent vomiting, confusion, or signs of dehydration",
+        "Go to hospital now"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health sources (WHO, NIH, and national health guidance). It does not replace an examination by a doctor, who can diagnose and treat typhoid."
+  }
+],
   },
   {
     slug: 'malaria-symptoms-prevention-when-urgent-guide',
@@ -7129,39 +7558,136 @@ export const articles = [
     readTime: '6 min',
     image: '😵',
     content: [
-      { type: 'intro', text: 'One moment you (or someone near you) feel hot, sweaty, and light-headed — the next, everything goes dim and you slump to the ground, coming round a few seconds later, confused about what happened. Fainting is common and, most of the time, harmless. But because it occasionally signals a heart or other problem — and because the fall itself can injure you — it is worth understanding. Here is a clear guide to why fainting happens, what to do, and the red flags that need a doctor.' },
-      { type: 'heading', text: 'What Fainting Is' },
-      { type: 'paragraph', text: 'Fainting (the medical word is syncope) is a brief loss of consciousness caused by a **temporary drop in blood flow to the brain**. The body\'s response is actually protective — by collapsing, you go flat, which helps blood flow back to the brain, and you usually come round quickly. The most common type is a harmless "reflex" faint triggered by things like standing too long, heat, pain, fear, or the sight of blood.' },
-      { type: 'heading', text: 'Common (Usually Harmless) Triggers' },
-      { type: 'list', items: [
-        'Standing for a **long time**, especially in heat or a crowded room',
-        '**Dehydration**, hunger, or standing up too quickly',
-        'Sudden **pain, fear, shock, or the sight of blood/needles**',
-        'Straining (e.g. on the toilet), or coughing hard',
-        'Often preceded by warning signs: feeling **hot, sweaty, dizzy, nauseous, or seeing spots**',
-      ]},
-      { type: 'callout', variant: 'info', text: 'A faint with clear warning signs (hot, sweaty, light-headed) in a harmless situation (long queue, hot day, blood test) is usually the benign kind. Fainting that comes with no warning, or during exertion, is more concerning (see red flags).' },
-      { type: 'heading', text: 'What to Do' },
-      { type: 'steps', items: [
-        'If you feel faint: **sit or lie down** at once, and raise your legs if you can — do not try to "power through" standing.',
-        'If someone faints: **lay them flat and raise their legs**; loosen tight clothing.',
-        'Ensure they have **fresh air** and space; check they are breathing.',
-        'They should come round within a **minute or so** — keep them lying a little longer before getting up slowly.',
-        'Once alert, offer **water** (and food if they were hungry).',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Call emergency help if the person', items: [
-        'Does **not come round** quickly (treat prolonged unconsciousness as an emergency)',
-        'Has **chest pain, palpitations, or breathlessness** with the faint',
-        'Fainted **during exercise/exertion**, or with no warning at all',
-        'Has **jerking/convulsions**, injured themselves, or seems confused for a while after',
-        'Is pregnant, elderly, or has a known heart condition',
-      ]},
-      { type: 'heading', text: 'When Fainting Needs Investigating' },
-      { type: 'paragraph', text: 'While most fainting is harmless, some causes are important — such as heart rhythm problems, a big drop in blood pressure, anaemia, or (rarely) other conditions. Fainting **during exertion**, **without any warning**, **repeatedly**, or with **chest pain/palpitations** is exactly the pattern doctors want to check, because the cause may be treatable and worth catching.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'A single, typical faint in a hot room or during a blood test, with a quick full recovery, usually needs no more than sensible caution. But see a doctor if you faint **repeatedly**, **during exertion**, **without warning**, or with chest pain, palpitations, or breathlessness — and treat prolonged unconsciousness or a faint with chest pain as an **emergency**. A **general physician** or cardiologist can check your heart rhythm, blood pressure, and blood count to find any cause. Reviewing the pattern suits an **online consultation** well, with tests arranged as needed.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (NHS, Mayo Clinic, NIH). It does not replace an examination by a doctor, who can assess your specific situation.' },
+  {
+    "type": "intro",
+    "text": "One moment you (or someone near you) feel hot, sweaty, and light-headed — the next, everything goes dim and you slump to the ground, coming round a few seconds later, confused about what happened. Fainting is common and, most of the time, harmless. But because it occasionally signals a heart or other problem — and because the fall itself can injure you — it is worth understanding. Here is a clear guide to why fainting happens, what to do, and the red flags that need a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "What Fainting Is"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fainting (the medical word is syncope) is a brief loss of consciousness caused by a **temporary drop in blood flow to the brain**. The body's response is actually protective — by collapsing, you go flat, which helps blood flow back to the brain, and you usually come round quickly. The most common type is a harmless \"reflex\" faint triggered by things like standing too long, heat, pain, fear, or the sight of blood."
+  },
+  {
+    "type": "heading",
+    "text": "Common (Usually Harmless) Triggers"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Standing for a **long time**, especially in heat or a crowded room",
+      "**Dehydration**, hunger, or standing up too quickly",
+      "Sudden **pain, fear, shock, or the sight of blood/needles**",
+      "Straining (e.g. on the toilet), or coughing hard",
+      "Often preceded by warning signs: feeling **hot, sweaty, dizzy, nauseous, or seeing spots**"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "A faint with clear warning signs (hot, sweaty, light-headed) in a harmless situation (long queue, hot day, blood test) is usually the benign kind. Fainting that comes with no warning, or during exertion, is more concerning (see red flags)."
+  },
+  {
+    "type": "heading",
+    "text": "What to Do"
+  },
+  {
+    "type": "steps",
+    "items": [
+      "If you feel faint: **sit or lie down** at once, and raise your legs if you can — do not try to \"power through\" standing.",
+      "If someone faints: **lay them flat and raise their legs**; loosen tight clothing.",
+      "Ensure they have **fresh air** and space; check they are breathing.",
+      "They should come round within a **minute or so** — keep them lying a little longer before getting up slowly.",
+      "Once alert, offer **water** (and food if they were hungry)."
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Call emergency help if the person",
+    "items": [
+      "Does **not come round** quickly (treat prolonged unconsciousness as an emergency)",
+      "Has **chest pain, palpitations, or breathlessness** with the faint",
+      "Fainted **during exercise/exertion**, or with no warning at all",
+      "Has **jerking/convulsions**, injured themselves, or seems confused for a while after",
+      "Is pregnant, elderly, or has a known heart condition"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Sit the person up right away.\"",
+        "Lay them flat and raise their legs. Let them get up slowly after they come round"
+      ],
+      [
+        "\"If you feel faint, push through and keep standing.\"",
+        "Sit or lie down at once, and raise your legs if you can"
+      ],
+      [
+        "\"Fainting always means a heart problem.\"",
+        "Most fainting is harmless, from heat, standing long, dehydration, or the sight of blood or needles"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When Fainting Needs Investigating"
+  },
+  {
+    "type": "paragraph",
+    "text": "While most fainting is harmless, some causes are important — such as heart rhythm problems, a big drop in blood pressure, anaemia, or (rarely) other conditions. Fainting **during exertion**, **without any warning**, **repeatedly**, or with **chest pain/palpitations** is exactly the pattern doctors want to check, because the cause may be treatable and worth catching."
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "A single, typical faint in a hot room or during a blood test, with a quick full recovery, usually needs no more than sensible caution. But see a doctor if you faint **repeatedly**, **during exertion**, **without warning**, or with chest pain, palpitations, or breathlessness — and treat prolonged unconsciousness or a faint with chest pain as an **emergency**. A **general physician** or cardiologist can check your heart rhythm, blood pressure, and blood count to find any cause. Reviewing the pattern suits an **online consultation** well, with tests arranged as needed."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "A single faint with warning signs in a hot room, a long queue or a blood test, with a quick full recovery",
+        "Lie flat, raise the legs, then water and food, and get up slowly"
+      ],
+      [
+        "🟡 See a doctor",
+        "Fainting more than once, or often feeling faint",
+        "Book a consultation to find the cause"
+      ],
+      [
+        "🔴 Emergency",
+        "Does not come round quickly; chest pain, palpitations or breathlessness; fainting during exercise or with no warning; fits, injury or confusion after; or pregnant, elderly or a heart condition",
+        "Call 112 or 108"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health sources (NHS, Mayo Clinic, NIH). It does not replace an examination by a doctor, who can assess your specific situation."
+  }
+],
   },
   {
     slug: 'cuts-wounds-home-care-when-stitches-guide',
@@ -9686,36 +10212,128 @@ export const articles = [
     readTime: '6 min',
     image: '😮‍💨',
     content: [
-      { type: 'intro', text: 'You feel like there\'s a lump, a ball, or something stuck in your throat — yet you can swallow food and drink perfectly well, and nothing is actually there. It is a surprisingly common and unsettling sensation, and it even has a medical name: **globus**. The reassuring part is that it is usually harmless. This is a clear, plain-language guide to why that lump-in-the-throat feeling happens, and the signs that mean it should be checked.' },
-      { type: 'heading', text: 'What Is the "Globus" Sensation?' },
-      { type: 'paragraph', text: 'Globus is the feeling of a lump, tightness, or something stuck in the throat **when there is nothing physically there** — and, importantly, when swallowing food and drink is not actually blocked. It can come and go, and is often more noticeable when swallowing your own saliva than when eating. It is common and, on its own, usually not a sign of anything serious.' },
-      { type: 'heading', text: 'Why It Happens' },
-      { type: 'list', items: [
-        '**Stress and anxiety** — a classic trigger (that "choked up" feeling with strong emotion is related)',
-        '**Acid reflux** — stomach acid irritating the throat is a very common cause (see our acidity guide)',
-        'A recent **throat infection, cough, or throat-clearing** habit that irritates the area',
-        'Post-nasal drip from a cold or allergies',
-        'Muscle tension in the throat',
-      ]},
-      { type: 'callout', variant: 'tip', title: 'The reassuring test', text: 'A key reassuring feature of harmless globus: you can **swallow food and drink normally** — the sensation is there, but eating isn\'t actually obstructed. It often eases when you\'re distracted or eating, and feels worse when anxious or swallowing saliva. That pattern points to the common, benign globus rather than a physical blockage.' },
-      { type: 'heading', text: 'What Helps' },
-      { type: 'list', items: [
-        'Manage **stress and anxiety** — often the sensation eases as tension does',
-        'Treat **acid reflux** if that\'s the cause (avoid triggers, don\'t eat late, raise the bed head)',
-        'Stay **hydrated**; sip water; avoid constant throat-clearing (it makes it worse)',
-        'Give it **time** — many cases settle once any irritation calms down',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a doctor if you have', items: [
-        '**Actual difficulty or pain swallowing** food or drink (not just the lump feeling)',
-        'A **feeling that food gets stuck**, or is worsening over time',
-        '**Unexplained weight loss**, a hoarse voice lasting weeks, or coughing up blood',
-        'A **visible or felt lump** in the neck',
-        'Symptoms only on **one side**, or that steadily worsen',
-      ]},
-      { type: 'paragraph', text: 'The harmless globus sensation often settles with reassurance, managing stress, and treating reflux. But see a **doctor or ENT specialist** for the warning signs above — genuine difficulty swallowing, food sticking, a neck lump, persistent hoarseness, or weight loss should always be checked promptly, as these are different from simple globus. An **online consultation** is a good first step to describe the sensation and decide whether you need to be examined. (See our guides on acidity/heartburn, swollen lymph nodes, and thyroid nodule/neck lump.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (NHS, NIH). It does not replace an assessment by a doctor; genuine swallowing difficulty or a neck lump should always be examined.' },
+  {
+    "type": "intro",
+    "text": "You feel like there's a lump, a ball, or something stuck in your throat — yet you can swallow food and drink perfectly well, and nothing is actually there. It is a surprisingly common and unsettling sensation, and it even has a medical name: **globus**. The reassuring part is that it is usually harmless. This is a clear, plain-language guide to why that lump-in-the-throat feeling happens, and the signs that mean it should be checked."
+  },
+  {
+    "type": "heading",
+    "text": "What Is the \"Globus\" Sensation?"
+  },
+  {
+    "type": "paragraph",
+    "text": "Globus is the feeling of a lump, tightness, or something stuck in the throat **when there is nothing physically there** — and, importantly, when swallowing food and drink is not actually blocked. It can come and go, and is often more noticeable when swallowing your own saliva than when eating. It is common and, on its own, usually not a sign of anything serious."
+  },
+  {
+    "type": "heading",
+    "text": "Why It Happens"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Stress and anxiety** — a classic trigger (that \"choked up\" feeling with strong emotion is related)",
+      "**Acid reflux** — stomach acid irritating the throat is a very common cause (see our acidity guide)",
+      "A recent **throat infection, cough, or throat-clearing** habit that irritates the area",
+      "Post-nasal drip from a cold or allergies",
+      "Muscle tension in the throat"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "The reassuring test",
+    "text": "A key reassuring feature of harmless globus: you can **swallow food and drink normally** — the sensation is there, but eating isn't actually obstructed. It often eases when you're distracted or eating, and feels worse when anxious or swallowing saliva. That pattern points to the common, benign globus rather than a physical blockage."
+  },
+  {
+    "type": "heading",
+    "text": "What Helps"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Manage **stress and anxiety** — often the sensation eases as tension does",
+      "Treat **acid reflux** if that's the cause (avoid triggers, don't eat late, raise the bed head)",
+      "Stay **hydrated**; sip water; avoid constant throat-clearing (it makes it worse)",
+      "Give it **time** — many cases settle once any irritation calms down"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"A lump feeling in the throat means cancer.\"",
+        "Usually it is globus, which is harmless, especially when food and drink go down normally"
+      ],
+      [
+        "\"Clearing the throat often will remove it.\"",
+        "Constant throat-clearing irritates the throat and makes it worse. Sip water instead"
+      ],
+      [
+        "\"It is all in the mind, so ignore it.\"",
+        "Stress is a common trigger, but reflux and post-nasal drip are common too, and both can be treated"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a doctor if you have",
+    "items": [
+      "**Actual difficulty or pain swallowing** food or drink (not just the lump feeling)",
+      "A **feeling that food gets stuck**, or is worsening over time",
+      "**Unexplained weight loss**, a hoarse voice lasting weeks, or coughing up blood",
+      "A **visible or felt lump** in the neck",
+      "Symptoms only on **one side**, or that steadily worsen"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "The harmless globus sensation often settles with reassurance, managing stress, and treating reflux. But see a **doctor or ENT specialist** for the warning signs above — genuine difficulty swallowing, food sticking, a neck lump, persistent hoarseness, or weight loss should always be checked promptly, as these are different from simple globus. An **online consultation** is a good first step to describe the sensation and decide whether you need to be examined. (See our guides on acidity/heartburn, swollen lymph nodes, and thyroid nodule/neck lump.)"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "A lump feeling, but food and drink go down normally, and it eases when eating or distracted",
+        "Manage stress, treat reflux, sip water, and give it time"
+      ],
+      [
+        "🟡 See a doctor",
+        "The feeling lasts for weeks, a hoarse voice for weeks, or symptoms on one side that keep getting worse",
+        "Book a consultation with a doctor or ENT specialist"
+      ],
+      [
+        "🔴 See a doctor soon",
+        "Real difficulty or pain swallowing, food getting stuck, a lump in the neck, weight loss, or coughing up blood",
+        "See a doctor promptly, within a few days"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health sources (NHS, NIH). It does not replace an assessment by a doctor; genuine swallowing difficulty or a neck lump should always be examined."
+  }
+],
   },
   {
     slug: 'hiccups-why-they-happen-how-to-stop-guide',
@@ -12422,37 +13040,138 @@ export const articles = [
     readTime: '6 min',
     image: '🔥',
     content: [
-      { type: 'intro', text: 'A gnawing or burning pain in the upper stomach that comes and goes — often between meals or at night — could be a **peptic ulcer**: an open sore in the lining of the stomach or the first part of the small intestine. Ulcers are common and very treatable, but they\'re also widely misunderstood — most people blame stress and spicy food, when the real causes are usually different. This is a clear, plain-language guide to peptic ulcers: what actually causes them, the symptoms, and how they\'re treated.' },
-      { type: 'heading', text: 'What Is a Peptic Ulcer?' },
-      { type: 'paragraph', text: 'A peptic ulcer is a sore that forms where stomach acid has damaged the protective lining of the **stomach** (gastric ulcer) or the **duodenum** (the first part of the small intestine). Normally the lining protects against acid; when that protection breaks down, an ulcer can form. This causes the characteristic pain and, if untreated, can lead to complications.' },
-      { type: 'heading', text: 'The Real Causes (It\'s Usually Not Spicy Food)' },
-      { type: 'callout', variant: 'tip', title: 'Busting the ulcer myths', text: 'Contrary to popular belief, ulcers are **not usually caused by stress or spicy food** — those can aggravate symptoms, but they\'re rarely the cause. The two main causes are actually a bacterium called **H. pylori** (a common stomach infection) and regular use of certain **painkillers (NSAIDs** like some anti-inflammatory tablets). Knowing this matters, because it points to the real treatment.' },
-      { type: 'list', items: [
-        '**H. pylori infection** — a very common cause, treatable with specific medicines',
-        'Regular **NSAID painkillers** (like ibuprofen-type drugs), especially long-term',
-        'Smoking and heavy alcohol can contribute',
-        'Spicy food and stress may worsen symptoms but usually aren\'t the root cause',
-      ]},
-      { type: 'heading', text: 'Symptoms' },
-      { type: 'list', items: [
-        'A **burning or gnawing pain** in the upper abdomen — often between meals or at night',
-        'Pain that may **ease or worsen** with eating (varies by ulcer type)',
-        'Bloating, feeling full quickly, nausea, or indigestion',
-        'Sometimes no symptoms until a complication occurs',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Warning signs — seek urgent care', items: [
-        '**Vomiting blood**, or vomit that looks like coffee grounds',
-        '**Black, tarry stools** or blood in stool (signs of bleeding)',
-        '**Sudden, severe, or worsening** stomach pain',
-        'Feeling faint, or a rigid, very tender abdomen — seek emergency care',
-      ]},
-      { type: 'paragraph', text: 'These can signal a bleeding or perforated ulcer — a medical emergency needing immediate attention.' },
-      { type: 'heading', text: 'How It\'s Treated' },
-      { type: 'paragraph', text: 'The good news: peptic ulcers usually heal well with the right treatment. This typically means **medicines to reduce stomach acid** (allowing the ulcer to heal), and — crucially — **treating the cause**: antibiotics to clear H. pylori if present, and stopping or changing the painkillers responsible. A doctor may arrange tests (for H. pylori, and sometimes an endoscopy). Because the cause matters, self-treating with antacids alone often isn\'t enough — see a doctor to sort out the underlying reason.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'See a **doctor** for persistent or recurring upper-stomach pain, indigestion that doesn\'t settle, or if you regularly take painkillers and get stomach pain — proper diagnosis and treating the cause (H. pylori, painkillers) is what actually heals an ulcer. Treat **vomiting blood, black stools, or severe pain as an emergency**. An **online consultation** is a good first step to describe symptoms, arrange testing (like for H. pylori), and get the right treatment. Ulcers are very treatable once the real cause is addressed. (See our guides on acidity/heartburn, chronic acid reflux/GERD, and using antibiotics wisely.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health and gastroenterology sources (NHS, NIH). It does not replace an assessment by a doctor, who diagnoses the cause and treats peptic ulcers.' },
+  {
+    "type": "intro",
+    "text": "A gnawing or burning pain in the upper stomach that comes and goes — often between meals or at night — could be a **peptic ulcer**: an open sore in the lining of the stomach or the first part of the small intestine. Ulcers are common and very treatable, but they're also widely misunderstood — most people blame stress and spicy food, when the real causes are usually different. This is a clear, plain-language guide to peptic ulcers: what actually causes them, the symptoms, and how they're treated."
+  },
+  {
+    "type": "heading",
+    "text": "What Is a Peptic Ulcer?"
+  },
+  {
+    "type": "paragraph",
+    "text": "A peptic ulcer is a sore that forms where stomach acid has damaged the protective lining of the **stomach** (gastric ulcer) or the **duodenum** (the first part of the small intestine). Normally the lining protects against acid; when that protection breaks down, an ulcer can form. This causes the characteristic pain and, if untreated, can lead to complications."
+  },
+  {
+    "type": "heading",
+    "text": "The Real Causes (It's Usually Not Spicy Food)"
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Busting the ulcer myths",
+    "text": "Contrary to popular belief, ulcers are **not usually caused by stress or spicy food** — those can aggravate symptoms, but they're rarely the cause. The two main causes are actually a bacterium called **H. pylori** (a common stomach infection) and regular use of certain **painkillers (NSAIDs** like some anti-inflammatory tablets). Knowing this matters, because it points to the real treatment."
+  },
+  {
+    "type": "list",
+    "items": [
+      "**H. pylori infection** — a very common cause, treatable with specific medicines",
+      "Regular **NSAID painkillers** (like ibuprofen-type drugs), especially long-term",
+      "Smoking and heavy alcohol can contribute",
+      "Spicy food and stress may worsen symptoms but usually aren't the root cause"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Symptoms"
+  },
+  {
+    "type": "list",
+    "items": [
+      "A **burning or gnawing pain** in the upper abdomen — often between meals or at night",
+      "Pain that may **ease or worsen** with eating (varies by ulcer type)",
+      "Bloating, feeling full quickly, nausea, or indigestion",
+      "Sometimes no symptoms until a complication occurs"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Warning signs — seek urgent care",
+    "items": [
+      "**Vomiting blood**, or vomit that looks like coffee grounds",
+      "**Black, tarry stools** or blood in stool (signs of bleeding)",
+      "**Sudden, severe, or worsening** stomach pain",
+      "Feeling faint, or a rigid, very tender abdomen — seek emergency care"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "These can signal a bleeding or perforated ulcer — a medical emergency needing immediate attention."
+  },
+  {
+    "type": "heading",
+    "text": "How It's Treated"
+  },
+  {
+    "type": "paragraph",
+    "text": "The good news: peptic ulcers usually heal well with the right treatment. This typically means **medicines to reduce stomach acid** (allowing the ulcer to heal), and — crucially — **treating the cause**: antibiotics to clear H. pylori if present, and stopping or changing the painkillers responsible. A doctor may arrange tests (for H. pylori, and sometimes an endoscopy). Because the cause matters, self-treating with antacids alone often isn't enough — see a doctor to sort out the underlying reason."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Ulcers are caused by spicy food and stress.\"",
+        "The main causes are H. pylori infection and regular painkillers. Spice and stress can worsen symptoms but are rarely the cause"
+      ],
+      [
+        "\"Antacids alone will heal an ulcer.\"",
+        "Treating the cause (H. pylori, painkillers) is what actually heals it"
+      ],
+      [
+        "\"No pain means no ulcer.\"",
+        "Some ulcers cause no symptoms until a complication like bleeding happens"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "See a **doctor** for persistent or recurring upper-stomach pain, indigestion that doesn't settle, or if you regularly take painkillers and get stomach pain — proper diagnosis and treating the cause (H. pylori, painkillers) is what actually heals an ulcer. Treat **vomiting blood, black stools, or severe pain as an emergency**. An **online consultation** is a good first step to describe symptoms, arrange testing (like for H. pylori), and get the right treatment. Ulcers are very treatable once the real cause is addressed. (See our guides on acidity/heartburn, chronic acid reflux/GERD, and using antibiotics wisely.)"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Mild indigestion now and then that settles",
+        "Avoid your triggers and watch"
+      ],
+      [
+        "🟡 See a doctor",
+        "Upper stomach pain that keeps coming back, indigestion that does not settle, or stomach pain while taking painkillers regularly",
+        "Book a consultation. You may need an H. pylori test"
+      ],
+      [
+        "🔴 Emergency",
+        "Vomiting blood or vomit like coffee grounds, black or bloody stools, sudden severe pain, feeling faint, or a rigid, very tender belly",
+        "Go to hospital now. Call 112 or 108"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health and gastroenterology sources (NHS, NIH). It does not replace an assessment by a doctor, who diagnoses the cause and treats peptic ulcers."
+  }
+],
   },
   {
     slug: 'pancreatitis-inflamed-pancreas-symptoms-guide',
@@ -14977,47 +15696,149 @@ export const articles = [
     readTime: '6 min',
     image: '👃',
     content: [
-      { type: 'intro', text: 'Constantly clearing your throat, feeling like mucus is trickling down the back of it, a tickly cough that is worse at night, or a feeling of something stuck in the throat — these are the classic signs of post-nasal drip. It is extremely common, usually harmless, and very treatable once you know the cause. This is a clear, plain-language guide to what post-nasal drip is, why it happens, how to get relief, and when it is worth seeing a doctor. (Sources: NHS, Mayo Clinic, ENT guidance — rephrased.)' },
-      { type: 'heading', text: 'What Post-Nasal Drip Is' },
-      { type: 'paragraph', text: 'Your nose and sinuses make mucus all the time — it is normal and keeps the airways moist and clean. Usually you swallow it without noticing. Post-nasal drip is when you become **aware** of mucus dripping from the back of the nose down into the throat — either because there is more of it, it is thicker, or the throat is more sensitive. It is a symptom, not a disease in itself, so the key is finding what is driving it.' },
-      { type: 'heading', text: 'The Common Causes' },
-      { type: 'list', items: [
-        '**Allergies** (dust, pollen) — one of the most common causes, often with sneezing and a blocked/runny nose',
-        '**Sinus problems** or a lingering cold/infection',
-        '**Acid reflux** — stomach acid irritating the throat can feel just like post-nasal drip (a common, missed cause)',
-        'Dry air, smoke, pollution, or certain foods/spices',
-        'Sometimes a structural issue in the nose (like a deviated septum)',
-      ]},
-      { type: 'callout', variant: 'info', text: 'Because post-nasal drip has several possible drivers — especially allergy, sinus, and reflux — the relief that works depends on the cause. That is why persistent symptoms are worth a doctor\'s assessment rather than endless cough syrups.' },
-      { type: 'heading', text: 'The Symptoms It Causes' },
-      { type: 'list', items: [
-        'Frequent **throat clearing** and a feeling of mucus at the back of the throat',
-        'A **cough**, often worse when lying down at night',
-        'A **sore or irritated throat**, or a hoarse voice',
-        'A sensation of a **lump or something stuck** in the throat',
-        'Sometimes bad breath or a blocked/runny nose alongside',
-      ]},
-      { type: 'heading', text: 'How to Get Relief' },
-      { type: 'list', items: [
-        '**Stay well hydrated** — fluids thin the mucus so it is less noticeable',
-        '**Steam inhalation** or a warm shower, and **saline nasal drops/sprays or rinses** to clear the nose',
-        'If **allergies** are the cause, reduce exposure (dust, etc.) and treat them as advised (see our allergic rhinitis guide)',
-        'If **reflux** is likely, avoid late/heavy/spicy meals, do not lie down right after eating, and raise the head of the bed',
-        'Avoid **smoke, pollution, and known irritants**; keep indoor air from being too dry',
-        'Prop your **head up** at night to reduce the night-time cough',
-      ]},
-      { type: 'callout', variant: 'tip', title: 'Treat the cause, not just the cough', text: 'Reaching for cough syrup rarely fixes post-nasal drip, because the problem is upstream — in the nose, sinuses, or from reflux. Working out the cause (allergy vs sinus vs reflux) with a doctor, and treating that, is what actually clears it for good.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a doctor if', items: [
-        'Symptoms **last for weeks** despite simple measures, or keep coming back',
-        'There is **thick green/yellow mucus with facial pain or fever** (possible sinus infection)',
-        'A **hoarse voice lasting more than ~3 weeks**, or difficulty swallowing',
-        '**Coughing up blood**, unexplained weight loss, or a persistent one-sided blocked nose (needs prompt checking)',
-        'The post-nasal drip is clearly affecting sleep or daily life',
-      ]},
-      { type: 'paragraph', text: 'Post-nasal drip is usually a harmless nuisance that improves once the underlying cause — most often allergy, sinus trouble, or reflux — is addressed. See a **doctor or ENT specialist** if it lasts for weeks, keeps returning, comes with facial pain and fever, or if there is a long-lasting hoarse voice, difficulty swallowing, or any coughing up of blood (which needs prompt assessment). An **online consultation** is a good first step to work out the likely cause, get targeted relief, and decide if you need an in-person ENT exam. The trick is treating what is causing it, not just suppressing the cough. (See our guides on sinus trouble, allergic rhinitis, acidity/reflux, and a cough that won\'t go away.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health and ENT sources (NHS, Mayo Clinic). It does not replace an examination by a doctor, who can find the cause of post-nasal drip and treat it. Content was rephrased for compliance with licensing restrictions.' },
+  {
+    "type": "intro",
+    "text": "Constantly clearing your throat, feeling like mucus is trickling down the back of it, a tickly cough that is worse at night, or a feeling of something stuck in the throat — these are the classic signs of post-nasal drip. It is extremely common, usually harmless, and very treatable once you know the cause. This is a clear, plain-language guide to what post-nasal drip is, why it happens, how to get relief, and when it is worth seeing a doctor. (Sources: NHS, Mayo Clinic, ENT guidance — rephrased.)"
+  },
+  {
+    "type": "heading",
+    "text": "What Post-Nasal Drip Is"
+  },
+  {
+    "type": "paragraph",
+    "text": "Your nose and sinuses make mucus all the time — it is normal and keeps the airways moist and clean. Usually you swallow it without noticing. Post-nasal drip is when you become **aware** of mucus dripping from the back of the nose down into the throat — either because there is more of it, it is thicker, or the throat is more sensitive. It is a symptom, not a disease in itself, so the key is finding what is driving it."
+  },
+  {
+    "type": "heading",
+    "text": "The Common Causes"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Allergies** (dust, pollen) — one of the most common causes, often with sneezing and a blocked/runny nose",
+      "**Sinus problems** or a lingering cold/infection",
+      "**Acid reflux** — stomach acid irritating the throat can feel just like post-nasal drip (a common, missed cause)",
+      "Dry air, smoke, pollution, or certain foods/spices",
+      "Sometimes a structural issue in the nose (like a deviated septum)"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "Because post-nasal drip has several possible drivers — especially allergy, sinus, and reflux — the relief that works depends on the cause. That is why persistent symptoms are worth a doctor's assessment rather than endless cough syrups."
+  },
+  {
+    "type": "heading",
+    "text": "The Symptoms It Causes"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Frequent **throat clearing** and a feeling of mucus at the back of the throat",
+      "A **cough**, often worse when lying down at night",
+      "A **sore or irritated throat**, or a hoarse voice",
+      "A sensation of a **lump or something stuck** in the throat",
+      "Sometimes bad breath or a blocked/runny nose alongside"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "How to Get Relief"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Stay well hydrated** — fluids thin the mucus so it is less noticeable",
+      "**Steam inhalation** or a warm shower, and **saline nasal drops/sprays or rinses** to clear the nose",
+      "If **allergies** are the cause, reduce exposure (dust, etc.) and treat them as advised (see our allergic rhinitis guide)",
+      "If **reflux** is likely, avoid late/heavy/spicy meals, do not lie down right after eating, and raise the head of the bed",
+      "Avoid **smoke, pollution, and known irritants**; keep indoor air from being too dry",
+      "Prop your **head up** at night to reduce the night-time cough"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Treat the cause, not just the cough",
+    "text": "Reaching for cough syrup rarely fixes post-nasal drip, because the problem is upstream — in the nose, sinuses, or from reflux. Working out the cause (allergy vs sinus vs reflux) with a doctor, and treating that, is what actually clears it for good."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Cough syrup will cure it.\"",
+        "Syrups rarely help, because the cause is in the nose, sinuses or reflux. Treat the cause"
+      ],
+      [
+        "\"Mucus going down the throat is dangerous.\"",
+        "The nose makes mucus all the time and we swallow it. It is usually harmless"
+      ],
+      [
+        "\"Green mucus always needs antibiotics.\"",
+        "Not always. If thick green or yellow mucus comes with facial pain or fever, see a doctor to decide"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a doctor if",
+    "items": [
+      "Symptoms **last for weeks** despite simple measures, or keep coming back",
+      "There is **thick green/yellow mucus with facial pain or fever** (possible sinus infection)",
+      "A **hoarse voice lasting more than ~3 weeks**, or difficulty swallowing",
+      "**Coughing up blood**, unexplained weight loss, or a persistent one-sided blocked nose (needs prompt checking)",
+      "The post-nasal drip is clearly affecting sleep or daily life"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Post-nasal drip is usually a harmless nuisance that improves once the underlying cause — most often allergy, sinus trouble, or reflux — is addressed. See a **doctor or ENT specialist** if it lasts for weeks, keeps returning, comes with facial pain and fever, or if there is a long-lasting hoarse voice, difficulty swallowing, or any coughing up of blood (which needs prompt assessment). An **online consultation** is a good first step to work out the likely cause, get targeted relief, and decide if you need an in-person ENT exam. The trick is treating what is causing it, not just suppressing the cough. (See our guides on sinus trouble, allergic rhinitis, acidity/reflux, and a cough that won't go away.)"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Throat clearing or a night-time cough that improves with fluids, steam and saline drops",
+        "Keep up simple relief and avoid smoke and irritants"
+      ],
+      [
+        "🟡 See a doctor",
+        "Lasts for weeks or keeps coming back, thick green or yellow mucus with facial pain or fever, or it affects sleep or daily life",
+        "Book a consultation with a doctor or ENT specialist"
+      ],
+      [
+        "🔴 See a doctor soon",
+        "A hoarse voice for more than 3 weeks, difficulty swallowing, coughing up blood, weight loss, or a one-sided blocked nose that does not clear",
+        "See a doctor promptly"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health and ENT sources (NHS, Mayo Clinic). It does not replace an examination by a doctor, who can find the cause of post-nasal drip and treat it. Content was rephrased for compliance with licensing restrictions."
+  }
+],
   },
   {
     slug: 'nail-fungus-thick-discoloured-nails-treatment-guide',
@@ -15753,158 +16574,192 @@ export const articles = [
     "readTime": "6 min",
     "image": "😐",
     "content": [
-      {
-        "type": "intro",
-        "text": "You look in the mirror and one side of your face won't move. Your smile is lopsided, water dribbles from one corner of your mouth, and one eye won't close. It's frightening, and many families immediately fear a \"lakwa\" (stroke). Often the cause is **Bell's palsy**, a sudden but usually temporary weakness of the facial nerve. Most people recover well, **especially when treatment starts early**."
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "⚡ Quick answer",
-        "text": "**Any sudden face droop should be checked the same day.** Go to an emergency right away if there is also arm or leg weakness, slurred speech, confusion, or severe headache, because it could be a stroke. If it is Bell's palsy, medicine started **within 72 hours** improves recovery, so don't wait to \"see if it settles\"."
-      },
-      {
-        "type": "heading",
-        "text": "Bell's Palsy or Stroke? Key Differences"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "",
-          "Bell's palsy",
-          "Stroke"
-        ],
-        "rows": [
-          [
-            "Forehead",
-            "Usually **can't wrinkle the forehead** on the weak side",
-            "Forehead often still moves"
-          ],
-          [
-            "Eye",
-            "Can't close the eye fully on that side",
-            "Eye usually closes"
-          ],
-          [
-            "Arm and leg",
-            "Normal",
-            "Often weak or numb on the same side"
-          ],
-          [
-            "Speech",
-            "Words clear (lips may be clumsy)",
-            "Slurred, confused, or can't find words"
-          ],
-          [
-            "Onset",
-            "Over hours to 2–3 days, often noticed on waking",
-            "Sudden, within minutes"
-          ]
-        ]
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "Don't self-diagnose a stroke away",
-        "text": "This table helps you understand, not decide. Only a doctor's examination (sometimes with a brain scan) can tell them apart for sure. When in doubt, treat it as an emergency. With a stroke, minutes matter."
-      },
-      {
-        "type": "heading",
-        "text": "Other Signs of Bell's Palsy"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Pain **behind the ear** a day or two before",
-          "Changed **taste** on one side of the tongue",
-          "Sounds seem **louder** in one ear",
-          "A watery eye, or a dry eye that stings",
-          "Food collecting in the cheek, drooling"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "It's caused by **swelling of the facial nerve**, often after a viral infection. It's more common in pregnancy, diabetes, and after a cold. A painful **rash or blisters in or around the ear** with face weakness suggests a related condition (Ramsay Hunt syndrome) that needs antiviral treatment quickly."
-      },
-      {
-        "type": "heading",
-        "text": "The Eye Is the Priority"
-      },
-      {
-        "type": "paragraph",
-        "text": "When the eyelid can't close, the eye dries out and can get scratched. That damage can last longer than the palsy itself."
-      },
-      {
-        "type": "list",
-        "items": [
-          "**Lubricating eye drops** in the day, and an eye gel or ointment at night (as your doctor advises)",
-          "At night, gently **tape the eyelid closed** or use an eye pad",
-          "**Glasses or sunglasses** outdoors against dust and wind",
-          "Get help quickly if the eye becomes **red, painful, or your vision blurs**"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Recovery: What to Expect"
-      },
-      {
-        "type": "paragraph",
-        "text": "Most people start improving within **2–3 weeks**, and the majority recover fully within **3–6 months**. Early steroid medicine prescribed by a doctor helps. Gentle facial exercises shown by a doctor or physiotherapist can help as movement returns. If there is no improvement at all after 3 weeks, go back to your doctor."
-      },
-      {
-        "type": "heading",
-        "text": "Myth vs Fact"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Myth",
-          "Fact"
-        ],
-        "rows": [
-          [
-            "\"AC ki thandi hawa lagne se chehra tedha ho gaya.\"",
-            "There's no good evidence that cold air causes it. It's nerve swelling, usually after a virus"
-          ],
-          [
-            "\"Every face droop is lakwa (stroke).\"",
-            "Many are Bell's palsy, but because some are strokes, every one needs urgent checking"
-          ],
-          [
-            "\"Massage, hot oil or chewing gum will fix it fast.\"",
-            "They don't speed recovery. Early medicine and eye care matter most. Avoid strong rubbing"
-          ],
-          [
-            "\"It's permanent.\"",
-            "Most people recover fully, particularly with early treatment"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Before You Consult, Note These"
-      },
-      {
-        "type": "steps",
-        "items": [
-          "**Exact time** you first noticed it (this matters for the 72-hour window)",
-          "Whether your **arm, leg or speech** are affected at all",
-          "Ear pain, ear rash, or recent cold or fever",
-          "Pregnancy, diabetes, or high blood pressure",
-          "A short **video** of you raising your eyebrows, closing your eyes and smiling"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "If there are **no** stroke signs, an **online video consultation** can be a quick way to be assessed the same day and start treatment within the window. The doctor will tell you if you need to be seen in person. Seek emergency care immediately for any stroke warning signs. (See our stroke FAST guide and our headache guides.)"
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "A note on sources",
-        "text": "General education based on trusted public health guidance (NHS, NINDS, American Academy of Neurology). It does not replace an assessment by a doctor."
-      }
+  {
+    "type": "intro",
+    "text": "You look in the mirror and one side of your face won't move. Your smile is lopsided, water dribbles from one corner of your mouth, and one eye won't close. It's frightening, and many families immediately fear a \"lakwa\" (stroke). Often the cause is **Bell's palsy**, a sudden but usually temporary weakness of the facial nerve. Most people recover well, **especially when treatment starts early**."
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "⚡ Quick answer",
+    "text": "**Any sudden face droop should be checked the same day.** Go to an emergency right away if there is also arm or leg weakness, slurred speech, confusion, or severe headache, because it could be a stroke. If it is Bell's palsy, medicine started **within 72 hours** improves recovery, so don't wait to \"see if it settles\"."
+  },
+  {
+    "type": "heading",
+    "text": "Bell's Palsy or Stroke? Key Differences"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Bell's palsy",
+      "Stroke"
     ],
+    "rows": [
+      [
+        "Forehead",
+        "Usually **can't wrinkle the forehead** on the weak side",
+        "Forehead often still moves"
+      ],
+      [
+        "Eye",
+        "Can't close the eye fully on that side",
+        "Eye usually closes"
+      ],
+      [
+        "Arm and leg",
+        "Normal",
+        "Often weak or numb on the same side"
+      ],
+      [
+        "Speech",
+        "Words clear (lips may be clumsy)",
+        "Slurred, confused, or can't find words"
+      ],
+      [
+        "Onset",
+        "Over hours to 2–3 days, often noticed on waking",
+        "Sudden, within minutes"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Don't self-diagnose a stroke away",
+    "text": "This table helps you understand, not decide. Only a doctor's examination (sometimes with a brain scan) can tell them apart for sure. When in doubt, treat it as an emergency. With a stroke, minutes matter."
+  },
+  {
+    "type": "heading",
+    "text": "Other Signs of Bell's Palsy"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Pain **behind the ear** a day or two before",
+      "Changed **taste** on one side of the tongue",
+      "Sounds seem **louder** in one ear",
+      "A watery eye, or a dry eye that stings",
+      "Food collecting in the cheek, drooling"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "It's caused by **swelling of the facial nerve**, often after a viral infection. It's more common in pregnancy, diabetes, and after a cold. A painful **rash or blisters in or around the ear** with face weakness suggests a related condition (Ramsay Hunt syndrome) that needs antiviral treatment quickly."
+  },
+  {
+    "type": "heading",
+    "text": "The Eye Is the Priority"
+  },
+  {
+    "type": "paragraph",
+    "text": "When the eyelid can't close, the eye dries out and can get scratched. That damage can last longer than the palsy itself."
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Lubricating eye drops** in the day, and an eye gel or ointment at night (as your doctor advises)",
+      "At night, gently **tape the eyelid closed** or use an eye pad",
+      "**Glasses or sunglasses** outdoors against dust and wind",
+      "Get help quickly if the eye becomes **red, painful, or your vision blurs**"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Recovery: What to Expect"
+  },
+  {
+    "type": "paragraph",
+    "text": "Most people start improving within **2–3 weeks**, and the majority recover fully within **3–6 months**. Early steroid medicine prescribed by a doctor helps. Gentle facial exercises shown by a doctor or physiotherapist can help as movement returns. If there is no improvement at all after 3 weeks, go back to your doctor."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"AC ki thandi hawa lagne se chehra tedha ho gaya.\"",
+        "There's no good evidence that cold air causes it. It's nerve swelling, usually after a virus"
+      ],
+      [
+        "\"Every face droop is lakwa (stroke).\"",
+        "Many are Bell's palsy, but because some are strokes, every one needs urgent checking"
+      ],
+      [
+        "\"Massage, hot oil or chewing gum will fix it fast.\"",
+        "They don't speed recovery. Early medicine and eye care matter most. Avoid strong rubbing"
+      ],
+      [
+        "\"It's permanent.\"",
+        "Most people recover fully, particularly with early treatment"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "How Worried Should I Be?"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🔴 Emergency",
+        "Face droop with arm or leg weakness, slurred speech, confusion or a severe headache",
+        "It could be a stroke. Call 112 or 108 now"
+      ],
+      [
+        "🟡 Same day",
+        "Face droop on one side only, with the arm, leg and speech normal",
+        "See a doctor today. Medicine started within 72 hours improves recovery"
+      ],
+      [
+        "🟡 See a doctor quickly",
+        "The eye on the weak side becomes red or painful, vision blurs, or there is a painful rash or blisters around the ear",
+        "Get checked quickly to protect the eye or start antiviral treatment"
+      ],
+      [
+        "🟡 Follow-up",
+        "No improvement at all after 3 weeks",
+        "Go back to your doctor for a review"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Before You Consult, Note These"
+  },
+  {
+    "type": "steps",
+    "items": [
+      "**Exact time** you first noticed it (this matters for the 72-hour window)",
+      "Whether your **arm, leg or speech** are affected at all",
+      "Ear pain, ear rash, or recent cold or fever",
+      "Pregnancy, diabetes, or high blood pressure",
+      "A short **video** of you raising your eyebrows, closing your eyes and smiling"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "If there are **no** stroke signs, an **online video consultation** can be a quick way to be assessed the same day and start treatment within the window. The doctor will tell you if you need to be seen in person. Seek emergency care immediately for any stroke warning signs. (See our stroke FAST guide and our headache guides.)"
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health guidance (NHS, NINDS, American Academy of Neurology). It does not replace an assessment by a doctor."
+  }
+],
   },
   {
     "slug": "tension-headache-stress-headache-relief-guide",
@@ -16936,190 +17791,219 @@ export const articles = [
     "readTime": "8 min",
     "image": "🥣",
     "content": [
-      {
-        "type": "intro",
-        "text": "Somewhere around 6 months, breast milk or formula alone stops being enough, especially for **iron**. Starting solids (often marked with **annaprashan**) is exciting, but it comes with a flood of advice: \"start with dal ka paani\", \"give biscuits\", \"add a little salt for taste\". Here's a clear, practical plan based on what paediatric guidance actually recommends, using everyday Indian foods."
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "⚡ Quick answer",
-        "text": "Start solids at **about 6 months**, when your baby can sit with support and shows interest. Begin with **thick, iron-rich mashes** (dal-rice khichdi, ragi porridge, mashed vegetables and fruit), not thin \"water\" feeds. Keep breastfeeding. **No honey, added salt or sugar, or whole nuts before 1 year.**"
-      },
-      {
-        "type": "heading",
-        "text": "Is My Baby Ready?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Can **sit up with a little support** and hold the head steady",
-          "Shows **interest in food**: watching you eat, reaching, opening the mouth",
-          "Has **lost the tongue-thrust reflex** (doesn't automatically push food out with the tongue)",
-          "Usually around **6 months**. Not before 4 months. Premature babies may need adjusted timing, so ask your doctor"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "First Foods That Work Well"
-      },
-      {
-        "type": "list",
-        "items": [
-          "**Khichdi** (rice and moong dal, cooked very soft and mashed), with a few drops of ghee",
-          "**Ragi (nachni) porridge**: rich in calcium, cooked in water or the baby's usual milk",
-          "**Mashed vegetables**: pumpkin, carrot, potato, sweet potato, bottle gourd (lauki), spinach mixed in",
-          "**Mashed fruit**: banana, ripe papaya, stewed apple or pear, chikoo",
-          "**Iron-rich foods early**: dal, well-cooked mashed egg yolk then whole egg, mashed rajma or chana, and finely minced chicken or fish for non-vegetarian families",
-          "Thick **curd** (dahi) is fine from 6 months"
-        ]
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "Thin \"dal ka paani\" or \"chawal ka paani\" is not a good first food",
-        "text": "These are mostly water, with very little energy, protein or iron, and they fill a small tummy. Give the **thick dal and rice mashed together** instead. The texture should drop off a spoon slowly, not run like water."
-      },
-      {
-        "type": "heading",
-        "text": "A Simple Month-by-Month Plan"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Age",
-          "Texture",
-          "How much and how often",
-          "Examples"
-        ],
-        "rows": [
-          [
-            "6 months",
-            "Smooth, thick mash",
-            "2–3 teaspoons, 1–2 times a day, increasing slowly",
-            "Khichdi, ragi porridge, mashed banana, pumpkin"
-          ],
-          [
-            "7–8 months",
-            "Lumpy mash, soft pieces",
-            "A few tablespoons, 2–3 meals a day",
-            "Mashed dal-roti, upma, idli soaked in dal, egg, soft paneer"
-          ],
-          [
-            "9–11 months",
-            "Finely chopped, finger foods",
-            "3 meals and 1–2 snacks",
-            "Soft roti pieces, steamed vegetable sticks, soft fruit pieces, poha"
-          ],
-          [
-            "12 months",
-            "Family food, mashed or chopped",
-            "3 meals and 2 snacks",
-            "Most family food, less spicy, without extra salt"
-          ]
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Keep **breastfeeding on demand** alongside solids, ideally up to 2 years and beyond. Introduce **one new food every 2–3 days** so you can spot any reaction. Common allergy foods like **egg and peanut** (as a smooth paste mixed into food, never whole) can be introduced from around 6 months. If your baby has severe eczema or a known allergy, ask your doctor first."
-      },
-      {
-        "type": "heading",
-        "text": "Foods to Avoid Before 1 Year"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Avoid",
-          "Why"
-        ],
-        "rows": [
-          [
-            "**Honey**",
-            "Risk of infant botulism, a serious illness"
-          ],
-          [
-            "**Added salt, sugar, masala packets, biscuits, namkeen**",
-            "Baby kidneys can't handle much salt, and sugar builds a sweet habit"
-          ],
-          [
-            "**Cow's or buffalo milk as the main drink**",
-            "Low in iron. Small amounts in cooking are fine"
-          ],
-          [
-            "**Fruit juice, tea, soft drinks**",
-            "No nutritional benefit, and they harm teeth"
-          ],
-          [
-            "**Whole nuts, whole grapes, popcorn, hard raw vegetables**",
-            "Choking hazards. Grind nuts, and quarter grapes lengthwise"
-          ]
-        ]
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "Choking safety",
-        "text": "Always feed your baby **sitting upright** and **stay with them**. **Gagging** (coughing, red face, pushing food forward) is a normal part of learning. **Choking** is silent: the baby can't cry, cough or breathe. Learn infant first aid (back blows and chest thrusts) before starting solids."
-      },
-      {
-        "type": "heading",
-        "text": "Myth vs Fact"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Myth",
-          "Fact"
-        ],
-        "rows": [
-          [
-            "\"Give water and ghutti before 6 months.\"",
-            "Under 6 months, breast milk or formula meets all needs, even in summer"
-          ],
-          [
-            "\"Start with dal ka paani, it's easy to digest.\"",
-            "It's too watery to nourish. A thick, mashed dal-rice is better"
-          ],
-          [
-            "\"Babies need salt and sugar for taste.\"",
-            "Babies don't need them. Natural flavours of food are enough"
-          ],
-          [
-            "\"A chubby baby means a healthy baby.\"",
-            "Steady growth along their own curve matters more than size"
-          ],
-          [
-            "\"Bottle-feed porridge so they eat more.\"",
-            "Spoon-feed or let them self-feed. Bottles with porridge risk overfeeding and choking"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Before You Consult, Note These"
-      },
-      {
-        "type": "steps",
-        "items": [
-          "Baby's **age**, current **weight**, and growth chart if you have it",
-          "What and how much the baby eats now, and breastfeeding or formula",
-          "Any **reaction** to a food (rash, vomiting, swelling)",
-          "Any eczema, allergies in the family, or a premature birth",
-          "Your specific worries: refusal, constipation, slow weight gain"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "An **online consultation** with a pediatrician is a great way to get a personalised feeding plan for your baby's age, growth and family food habits. (See our guides on fussy eaters, your baby's first year, and childhood vaccines.)"
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "A note on sources",
-        "text": "General education based on trusted public health guidance (WHO, Indian Academy of Pediatrics, NHS, American Academy of Pediatrics). It does not replace an assessment by a doctor."
-      }
+  {
+    "type": "intro",
+    "text": "Somewhere around 6 months, breast milk or formula alone stops being enough, especially for **iron**. Starting solids (often marked with **annaprashan**) is exciting, but it comes with a flood of advice: \"start with dal ka paani\", \"give biscuits\", \"add a little salt for taste\". Here's a clear, practical plan based on what paediatric guidance actually recommends, using everyday Indian foods."
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "⚡ Quick answer",
+    "text": "Start solids at **about 6 months**, when your baby can sit with support and shows interest. Begin with **thick, iron-rich mashes** (dal-rice khichdi, ragi porridge, mashed vegetables and fruit), not thin \"water\" feeds. Keep breastfeeding. **No honey, added salt or sugar, or whole nuts before 1 year.**"
+  },
+  {
+    "type": "heading",
+    "text": "Is My Baby Ready?"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Can **sit up with a little support** and hold the head steady",
+      "Shows **interest in food**: watching you eat, reaching, opening the mouth",
+      "Has **lost the tongue-thrust reflex** (doesn't automatically push food out with the tongue)",
+      "Usually around **6 months**. Not before 4 months. Premature babies may need adjusted timing, so ask your doctor"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "First Foods That Work Well"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Khichdi** (rice and moong dal, cooked very soft and mashed), with a few drops of ghee",
+      "**Ragi (nachni) porridge**: rich in calcium, cooked in water or the baby's usual milk",
+      "**Mashed vegetables**: pumpkin, carrot, potato, sweet potato, bottle gourd (lauki), spinach mixed in",
+      "**Mashed fruit**: banana, ripe papaya, stewed apple or pear, chikoo",
+      "**Iron-rich foods early**: dal, well-cooked mashed egg yolk then whole egg, mashed rajma or chana, and finely minced chicken or fish for non-vegetarian families",
+      "Thick **curd** (dahi) is fine from 6 months"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Thin \"dal ka paani\" or \"chawal ka paani\" is not a good first food",
+    "text": "These are mostly water, with very little energy, protein or iron, and they fill a small tummy. Give the **thick dal and rice mashed together** instead. The texture should drop off a spoon slowly, not run like water."
+  },
+  {
+    "type": "heading",
+    "text": "A Simple Month-by-Month Plan"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Age",
+      "Texture",
+      "How much and how often",
+      "Examples"
     ],
+    "rows": [
+      [
+        "6 months",
+        "Smooth, thick mash",
+        "2–3 teaspoons, 1–2 times a day, increasing slowly",
+        "Khichdi, ragi porridge, mashed banana, pumpkin"
+      ],
+      [
+        "7–8 months",
+        "Lumpy mash, soft pieces",
+        "A few tablespoons, 2–3 meals a day",
+        "Mashed dal-roti, upma, idli soaked in dal, egg, soft paneer"
+      ],
+      [
+        "9–11 months",
+        "Finely chopped, finger foods",
+        "3 meals and 1–2 snacks",
+        "Soft roti pieces, steamed vegetable sticks, soft fruit pieces, poha"
+      ],
+      [
+        "12 months",
+        "Family food, mashed or chopped",
+        "3 meals and 2 snacks",
+        "Most family food, less spicy, without extra salt"
+      ]
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Keep **breastfeeding on demand** alongside solids, ideally up to 2 years and beyond. Introduce **one new food every 2–3 days** so you can spot any reaction. Common allergy foods like **egg and peanut** (as a smooth paste mixed into food, never whole) can be introduced from around 6 months. If your baby has severe eczema or a known allergy, ask your doctor first."
+  },
+  {
+    "type": "heading",
+    "text": "Foods to Avoid Before 1 Year"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Avoid",
+      "Why"
+    ],
+    "rows": [
+      [
+        "**Honey**",
+        "Risk of infant botulism, a serious illness"
+      ],
+      [
+        "**Added salt, sugar, masala packets, biscuits, namkeen**",
+        "Baby kidneys can't handle much salt, and sugar builds a sweet habit"
+      ],
+      [
+        "**Cow's or buffalo milk as the main drink**",
+        "Low in iron. Small amounts in cooking are fine"
+      ],
+      [
+        "**Fruit juice, tea, soft drinks**",
+        "No nutritional benefit, and they harm teeth"
+      ],
+      [
+        "**Whole nuts, whole grapes, popcorn, hard raw vegetables**",
+        "Choking hazards. Grind nuts, and quarter grapes lengthwise"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Choking safety",
+    "text": "Always feed your baby **sitting upright** and **stay with them**. **Gagging** (coughing, red face, pushing food forward) is a normal part of learning. **Choking** is silent: the baby can't cry, cough or breathe. Learn infant first aid (back blows and chest thrusts) before starting solids."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Give water and ghutti before 6 months.\"",
+        "Under 6 months, breast milk or formula meets all needs, even in summer"
+      ],
+      [
+        "\"Start with dal ka paani, it's easy to digest.\"",
+        "It's too watery to nourish. A thick, mashed dal-rice is better"
+      ],
+      [
+        "\"Babies need salt and sugar for taste.\"",
+        "Babies don't need them. Natural flavours of food are enough"
+      ],
+      [
+        "\"A chubby baby means a healthy baby.\"",
+        "Steady growth along their own curve matters more than size"
+      ],
+      [
+        "\"Bottle-feed porridge so they eat more.\"",
+        "Spoon-feed or let them self-feed. Bottles with porridge risk overfeeding and choking"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "How Worried Should I Be?"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Eating more on some days and less on others, growing steadily, gagging sometimes while learning",
+        "Keep offering a variety of thick, iron-rich foods"
+      ],
+      [
+        "🟡 Consultation",
+        "Not gaining weight, refuses almost all food, hard stools with straining, or a rash after a new food",
+        "Book a consultation with a pediatrician"
+      ],
+      [
+        "🔴 Urgent",
+        "Choking (silent, cannot cry or breathe), swelling of the lips or face or breathing trouble after a food, or repeated vomiting with drowsiness",
+        "Call 112 or 108, or go to hospital now"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Before You Consult, Note These"
+  },
+  {
+    "type": "steps",
+    "items": [
+      "Baby's **age**, current **weight**, and growth chart if you have it",
+      "What and how much the baby eats now, and breastfeeding or formula",
+      "Any **reaction** to a food (rash, vomiting, swelling)",
+      "Any eczema, allergies in the family, or a premature birth",
+      "Your specific worries: refusal, constipation, slow weight gain"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "An **online consultation** with a pediatrician is a great way to get a personalised feeding plan for your baby's age, growth and family food habits. (See our guides on fussy eaters, your baby's first year, and childhood vaccines.)"
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health guidance (WHO, Indian Academy of Pediatrics, NHS, American Academy of Pediatrics). It does not replace an assessment by a doctor."
+  }
+],
   },
   {
     "slug": "body-ache-all-over-causes-when-to-worry-guide",
