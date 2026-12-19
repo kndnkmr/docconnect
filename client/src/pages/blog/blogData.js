@@ -55103,5 +55103,1217 @@ export const articles = [
         "text": "Worried your milk is not enough? Ask a doctor online."
       }
     ]
+  },
+  {
+    "slug": "baby-food-chart-7-to-12-months-indian-diet-plan-how-much-how-often-finger-foods-guide",
+    "title": "Baby Food Chart 7 to 12 Months: Indian Diet Plan, How Much and How Often",
+    "description": "What to feed a baby from 7 to 12 months: an Indian food chart by month, how much and how often, sample daily menus, finger foods, foods to avoid, and choking safety.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-12-19",
+    "readTime": "8 min",
+    "image": "🥣",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Once a baby has started solids at 6 months, parents often ask: what next, how much, and how often? Between 7 and 12 months a baby moves from a few spoons of mashed food to eating soft family food at the table. This guide gives a simple Indian food chart for each stage, sample daily menus, how to know the baby is eating enough, and what to avoid. (For the very first foods, see our guide on starting solids.)"
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**7 to 8 months: thick mashed food 2 to 3 times a day, about half a katori each time.** **9 to 11 months: mashed and chopped food 3 to 4 times a day plus 1 to 2 snacks, and soft finger foods.** **12 months: soft family food 3 to 4 meals plus 1 to 2 snacks, about three-quarters to one katori a meal.** **Keep breastfeeding throughout. Give iron-rich foods every day: egg, dal, ragi, green vegetables, meat or fish.** **No salt or sugar added, no honey, no tea or biscuits, and no whole nuts before 1 year.**"
+      },
+      {
+        "type": "heading",
+        "text": "Food Chart by Age"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Age",
+          "Texture",
+          "How often",
+          "How much per meal",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "7 to 8 months",
+            "Thick, mashed, no lumps at first, then soft lumps",
+            "2 to 3 meals, plus breastfeeding",
+            "Start with 2 to 3 spoons, build up to half a katori (about 125 ml)",
+            "Dal-rice khichdi, ragi or suji porridge, mashed banana, papaya, potato, carrot, egg yolk, curd"
+          ],
+          [
+            "9 to 11 months",
+            "Mashed and finely chopped, soft finger foods",
+            "3 to 4 meals, plus 1 to 2 snacks",
+            "Half to three-quarters of a katori",
+            "Soft roti pieces soaked in dal, idli, upma, paneer, whole egg, minced chicken or fish, vegetable pieces, fruit pieces"
+          ],
+          [
+            "12 months",
+            "Soft family food, chopped",
+            "3 to 4 meals, plus 1 to 2 snacks",
+            "Three-quarters to 1 katori (about 250 ml)",
+            "What the family eats, with less salt and chilli: dal, roti, rice, sabzi, curd, eggs, meat"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sample Day at 9 Months"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Time",
+          "Food"
+        ],
+        "rows": [
+          [
+            "Early morning",
+            "Breastfeed"
+          ],
+          [
+            "Breakfast",
+            "Ragi or daliya porridge cooked in milk or water, with mashed banana"
+          ],
+          [
+            "Mid-morning",
+            "Soft fruit pieces (papaya, banana, chikoo) or a mashed boiled egg"
+          ],
+          [
+            "Lunch",
+            "Khichdi with dal, rice and vegetables, with half a teaspoon of ghee"
+          ],
+          [
+            "Evening",
+            "Curd, or a small soft idli, and breastfeed"
+          ],
+          [
+            "Dinner",
+            "Soft roti pieces soaked in dal, or mashed vegetable and paneer"
+          ],
+          [
+            "Night",
+            "Breastfeed as needed"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Simple Rules That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Iron every day:** babies’ iron stores run low after 6 months. Egg, dal, chana, ragi, green leafy vegetables, and meat, chicken or fish if you eat them",
+          "**Add a little ghee or oil** (about half a teaspoon) to meals for energy",
+          "**Let the baby touch and hold food**, and offer soft finger foods from about 8 to 9 months. Messy eating is learning",
+          "**Feed responsively:** sit with the baby, offer, and stop when the baby turns away or closes the mouth. Do not force-feed or use the phone to distract",
+          "**Offer sips of water** in a cup with meals",
+          "**Common allergy foods** like egg and peanut (as smooth paste or powder) can be introduced early, one at a time, unless the baby has severe eczema or a known allergy. Ask your doctor in that case"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Foods to Avoid Before 1 Year"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Avoid",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Added salt and sugar, packaged foods, biscuits, namkeen",
+            "Babies’ kidneys are not ready for much salt. Sugar builds a sweet habit and harms teeth"
+          ],
+          [
+            "Honey",
+            "Can cause infant botulism before 1 year"
+          ],
+          [
+            "Tea, coffee, cold drinks, fruit juice",
+            "Tea and coffee reduce iron absorption. Juice is just sugar"
+          ],
+          [
+            "Cow’s or buffalo milk as the main drink",
+            "It is low in iron. Small amounts in cooking (porridge, kheer) are fine"
+          ],
+          [
+            "Whole nuts, whole grapes, hard pieces, popcorn",
+            "Choking risk. Use nut powder and cut grapes into quarters"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Choking safety",
+        "text": "Always seat the baby upright and stay with them while they eat. **Gagging** (coughing, going red) is normal while learning. **Choking is silent**: the baby cannot cry or breathe. Learn infant first aid: 5 back blows face down on your forearm, then 5 chest thrusts with two fingers, and call 112 or 108."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Babies need only dal water and rice water.\"",
+            "These are mostly water. Babies need thick food with the dal and rice in it"
+          ],
+          [
+            "\"Egg is too heating for babies.\"",
+            "Egg is one of the best first foods, rich in protein and iron"
+          ],
+          [
+            "\"A fat baby is a healthy baby.\"",
+            "Steady growth on the growth chart matters, not being chubby"
+          ],
+          [
+            "\"Stop breastfeeding once solids start.\"",
+            "Continue breastfeeding up to 2 years or longer"
+          ],
+          [
+            "\"Bananas and curd give babies a cold.\"",
+            "Colds come from viruses. Both are good foods"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Baby eats some days more, some days less, but grows steadily on the chart",
+            "Keep offering a variety of foods"
+          ],
+          [
+            "🟡 Consultation",
+            "Not gaining weight, refuses almost all solids by 9 months, very pale, hard stools with blood, or a rash after a new food",
+            "Book a consultation with a paediatrician"
+          ],
+          [
+            "🔴 Urgent",
+            "Choking, swelling of the lips or face or breathing trouble after a food, or repeated vomiting with drowsiness",
+            "Call 112 or 108, or go to hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a paediatrician can look at your baby’s growth chart and help you plan meals. (See our guides on starting solids, breastfeeding basics, child growth and worms in children.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO guidance on complementary feeding 2023, Indian Academy of Pediatrics, ICMR-National Institute of Nutrition, Ministry of Health). Family traditions are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure your baby is eating enough? Ask a paediatrician online."
+      }
+    ]
+  },
+  {
+    "slug": "newborn-care-myths-janam-ghutti-kajal-surma-oil-massage-gripe-water-navel-india-guide",
+    "title": "Newborn Care Myths: Janam Ghutti, Kajal, Oil Massage, Gripe Water and the Navel",
+    "description": "Is janam ghutti, kajal or gripe water safe for a newborn? Oil in the ears, ghee on the navel, oil massage and other traditions: what is safe and what is risky.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-12-19",
+    "readTime": "8 min",
+    "image": "👶",
+    "content": [
+      {
+        "type": "intro",
+        "text": "When a baby is born, every grandmother, aunt and neighbour has advice: give janam ghutti, put kajal in the eyes for nazar, put oil in the ears and nose, put ghee or haldi on the navel, give gripe water for crying. Many traditions come from love and some are harmless. A few can cause infections, eye problems or poisoning. This guide goes through the common ones so families can keep the loving traditions and drop the risky ones."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Give a newborn only breast milk: no janam ghutti, honey, water or gripe water.** **Do not put kajal or surma in a baby’s eyes. Many kinds contain lead and can cause eye infections.** **Gentle oil massage is fine, but do not put oil in the ears, nose or navel.** **Keep the umbilical cord stump clean and dry. Do not apply ghee, haldi, ash or powder.** **Get the baby checked urgently for fever, poor feeding, yellow skin spreading to the legs, or a red, smelly navel.**"
+      },
+      {
+        "type": "heading",
+        "text": "Common Traditions: Safe or Risky?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tradition",
+          "Safe?",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "Janam ghutti, honey, gud water at birth",
+            "No",
+            "Can cause infection and loose motions, and honey can cause infant botulism. Breast milk is the first food"
+          ],
+          [
+            "Kajal or surma in the eyes",
+            "No",
+            "Many contain lead, which is a poison, and rubbing the eyes can cause infection. Kajal does not make eyes bigger or protect from nazar"
+          ],
+          [
+            "A small black dot (nazar tika) on the forehead or behind the ear",
+            "Usually harmless",
+            "Use a lead-free product, keep it away from the eyes and mouth, and wash it off daily"
+          ],
+          [
+            "Oil massage",
+            "Yes, gently",
+            "A gentle massage with a plain oil (coconut, sunflower or til) is relaxing. Do not press the soft spot on the head or stretch the limbs forcefully"
+          ],
+          [
+            "Oil in the ears, nose or navel",
+            "No",
+            "Can cause ear infection, breathing problems if oil goes into the lungs, and navel infection"
+          ],
+          [
+            "Ghee, haldi, ash or powder on the cord stump",
+            "No",
+            "Can cause infection and tetanus. Keep it clean and dry"
+          ],
+          [
+            "Gripe water for crying",
+            "Not advised",
+            "No proof that it helps. Some brands contain sugar or alcohol. Crying is often colic or hunger (see our guide on colic)"
+          ],
+          [
+            "Squeezing the baby’s nipples (to remove \"milk\")",
+            "No",
+            "Small breast swelling in newborns is normal and goes away. Squeezing can cause infection"
+          ],
+          [
+            "Pressing or shaping the head and nose",
+            "No",
+            "The skull is soft. Head shape improves on its own; change the baby’s head position during sleep"
+          ],
+          [
+            "Tight swaddling of the legs",
+            "Avoid",
+            "Can harm the hips. Keep the legs loose and bent, like a frog"
+          ],
+          [
+            "Black thread on the wrist or waist",
+            "Usually harmless",
+            "Keep it loose and check the skin daily. Avoid beads that can be swallowed"
+          ],
+          [
+            "Shaving the head to make hair thick",
+            "Harmless, but no effect",
+            "Hair thickness depends on genes. If you do it, use a clean razor and avoid cuts"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Bathing and Skin"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sponge bath** until the cord stump falls off, usually in 1 to 2 weeks. Then a quick bath in warm water is fine",
+          "**Keep baths short** and the room warm. Dry the baby well, especially in skin folds",
+          "**Avoid besan or ubtan rubbing** to remove baby hair. The fine hair falls off on its own and rubbing can irritate the skin",
+          "**Use little or no soap** in the first weeks. A mild baby cleanser is enough",
+          "**No talcum powder near the face.** Breathing in powder can harm the lungs"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sunlight and Jaundice"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many families put a yellow baby in the sun. **Sunlight is not a safe treatment for newborn jaundice**: it is not strong enough to help and can cause sunburn and overheating. Jaundice that spreads to the tummy, arms or legs, or starts in the first 24 hours, needs a doctor and sometimes a blood test and light therapy in hospital (see our guide on newborn jaundice)."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Janam ghutti cleans the baby’s stomach.\"",
+            "A newborn’s stomach does not need cleaning. Colostrum is the best first food"
+          ],
+          [
+            "\"Kajal makes the eyes big and beautiful.\"",
+            "Eye size is natural. Kajal can carry lead and germs"
+          ],
+          [
+            "\"Oil in the ears keeps them clean.\"",
+            "Ears clean themselves. Oil can cause infections"
+          ],
+          [
+            "\"Babies need water in summer.\"",
+            "Breast milk is enough for 6 months, even in heat"
+          ],
+          [
+            "\"Putting the baby in sunlight cures jaundice.\"",
+            "It does not. Spreading jaundice needs a doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Baby feeds well, has 6 or more wet nappies a day after day 5, and is alert",
+            "Gentle care, breast milk only, routine check-ups and vaccines"
+          ],
+          [
+            "🟡 Consultation",
+            "Sticky eyes, a rash, a small swelling of the breasts that is red, or crying that seems excessive",
+            "Book a consultation with a paediatrician"
+          ],
+          [
+            "🔴 Urgent",
+            "Fever of 38°C or more, poor feeding or very sleepy, yellow skin spreading to the legs, a red, swollen or smelly navel, fits, or breathing difficulty",
+            "Go to a doctor or hospital today. A newborn with fever needs hospital care"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** with a paediatrician can help you decide which family traditions are safe for your baby. (See our guides on newborn jaundice, colic, breastfeeding basics and newborn concerns.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO Essential Newborn Care, Indian Academy of Pediatrics, Ministry of Health Home-Based Newborn Care guidelines). Family traditions are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Confused by newborn care advice? Ask a paediatrician online."
+      }
+    ]
+  },
+  {
+    "slug": "jaapa-sava-mahina-40-days-after-delivery-customs-bathing-water-diet-belt-what-is-safe-guide",
+    "title": "Jaapa or Sava Mahina: 40 Days After Delivery, Which Customs Help and Which Are Risky",
+    "description": "The 40 days after delivery (jaapa, sava mahina): bathing, water, closed rooms, belly belt, food rules and massage. What helps, what is risky, and warning signs.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "🛏️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "In many Indian homes, a new mother rests for about 40 days after delivery, called jaapa, sava mahina, chilla or confinement. Family members cook for her, take care of the house and help with the baby. This rest and support is valuable. But some rules that come with it, such as no bathing, drinking very little water, or keeping the mother in a closed hot room, can cause infections, constipation, urine infections and even heat stroke. This guide explains which customs help and which to change."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Rest, help with housework, good food and massage are helpful. Keep them.** **Bathe daily and wash your hair whenever you want. Bathing does not cause illness.** **Drink plenty of water. Too little water causes constipation, urine infection and low milk.** **Do not keep the mother in a closed hot room in summer. It can cause heat stroke.** **Walk a little every day from the first days. Lying still for weeks raises the risk of blood clots.** **See a doctor for heavy bleeding, fever, a painful swollen leg, breathlessness, severe headache, or feeling very low.**"
+      },
+      {
+        "type": "heading",
+        "text": "Common Customs, One by One"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Custom",
+          "Helpful or risky?",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Rest and help with housework",
+            "Helpful",
+            "Keep it. Let family cook, clean and help with the baby so you can rest and feed"
+          ],
+          [
+            "Not bathing or not washing hair for days or weeks",
+            "Risky",
+            "Bathe daily with warm water. It keeps stitches and the vaginal area clean and lowers infection"
+          ],
+          [
+            "Drinking very little water",
+            "Risky",
+            "Drink to thirst, usually 8 to 12 glasses a day, more in summer and while breastfeeding"
+          ],
+          [
+            "Closed windows, covering the mother in heavy clothes in summer",
+            "Risky",
+            "Keep the room airy and at a comfortable temperature. Overheating can cause heat stroke in mother and baby"
+          ],
+          [
+            "Eating only dry food, no vegetables or fruit",
+            "Risky",
+            "Eat normal home food with dal, vegetables, fruit, curd and protein. This prevents constipation and anaemia"
+          ],
+          [
+            "Gond laddoo, panjiri, ajwain water, dry ginger",
+            "Fine in small amounts",
+            "They are high in calories. One small laddoo a day is enough"
+          ],
+          [
+            "Tight belly belt or binding",
+            "Comfort only",
+            "A soft binder can feel supportive after a C-section. It does not flatten the tummy. Avoid very tight binding"
+          ],
+          [
+            "Oil massage for the mother",
+            "Helpful",
+            "Relaxing. Avoid pressing on the stitches or the C-section wound"
+          ],
+          [
+            "Staying in bed all the time",
+            "Risky",
+            "Walk gently around the house from the first days. It helps bowel movement and prevents clots"
+          ],
+          [
+            "No intercourse for about 6 weeks",
+            "Sensible",
+            "Wait until bleeding stops and you feel ready, and start contraception (see our guide on copper-T)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Your Body Recovers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bleeding (lochia)** is heavy for the first few days, then becomes lighter, pink and then whitish over 4 to 6 weeks",
+          "**Stitches** usually heal in 1 to 2 weeks. Keep them clean and dry after the toilet",
+          "**Constipation** is common. Water, fibre, walking and a mild stool softener from your doctor help",
+          "**Tiredness** is normal, but extreme tiredness, breathlessness or paleness can mean anaemia. Continue iron tablets",
+          "**Postnatal check-ups:** attend the check-ups with your doctor or ANM, including at about 6 weeks after delivery"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Warning signs after delivery",
+        "text": "**Go to a doctor or hospital today** for: bleeding that soaks a pad in an hour or large clots, fever or chills, smelly vaginal discharge, a red or leaking wound, pain or swelling in one leg, chest pain or breathlessness, severe headache or blurred vision (high BP can start after delivery), fits, or thoughts of harming yourself or the baby."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Bathing after delivery causes cold and body pain.\"",
+            "Bathing is safe and prevents infections"
+          ],
+          [
+            "\"Less water prevents the belly from staying big.\"",
+            "Water does not make the belly bigger. Too little water causes constipation and infections"
+          ],
+          [
+            "\"A tight belt brings the stomach back in shape.\"",
+            "It may feel supportive but does not reduce the tummy. Gentle exercise after your doctor says so helps"
+          ],
+          [
+            "\"The mother must not walk for 40 days.\"",
+            "Gentle walking speeds recovery and prevents blood clots"
+          ],
+          [
+            "\"Feeling sad after delivery is weakness.\"",
+            "Low mood is common and treatable (see our guide on postpartum depression)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Bleeding getting lighter, eating and drinking well, walking a little, feeding the baby",
+            "Rest, eat well and keep your check-ups"
+          ],
+          [
+            "🟡 Consultation",
+            "Constipation or piles, pain at the stitches, leaking urine, tiredness, or feeling low for more than 2 weeks",
+            "Book a consultation with a gynaecologist"
+          ],
+          [
+            "🔴 Urgent",
+            "Heavy bleeding, fever, a painful swollen leg, chest pain, breathlessness, severe headache, or thoughts of self-harm",
+            "Go to hospital now. Call 112 or 108"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can answer recovery questions without the mother having to travel in the first weeks. (See our guides on postpartum recovery, C-section recovery, breastfeeding mother diet and postpartum depression.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO recommendations on maternal and newborn care for a positive postnatal experience 2022, Ministry of Health, Federation of Obstetric and Gynaecological Societies of India). Family traditions are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Questions about recovery after delivery? Ask a gynaecologist online."
+      }
+    ]
+  },
+  {
+    "slug": "postpartum-depression-baby-blues-signs-after-delivery-mother-sad-crying-help-india-guide",
+    "title": "Postpartum Depression and Baby Blues: Signs, How Common It Is and How to Get Help",
+    "description": "Feeling sad or anxious after delivery? Baby blues vs postpartum depression, warning signs, help that is safe with breastfeeding, how family can help, helplines.",
+    "specialization": "Psychiatrist",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "💙",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Everyone expects a new mother to be happy. So when she feels sad, cries for no reason, cannot sleep even when the baby sleeps, or feels nothing for the baby, she often hides it out of guilt or fear of being judged. Families may call it weakness, tiredness or even nazar. In fact, depression after childbirth is common, it is an illness and not a failure, and it can be treated. This guide explains the difference between baby blues and postpartum depression, the warning signs, and where to get help."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Baby blues are common in the first 2 weeks: mood swings, tearfulness and worry that settle on their own with rest and support.** **If low mood, anxiety or loss of interest lasts more than 2 weeks, or is severe, it may be postpartum depression. About 1 in 5 mothers in India are affected.** **It is treatable with support, talking therapy and, if needed, medicines that are safe with breastfeeding.** **Confusion, seeing or hearing things, or thoughts of harming yourself or the baby are an emergency. Call 112 or the free Tele-MANAS helpline 14416.**"
+      },
+      {
+        "type": "heading",
+        "text": "Baby Blues or Postpartum Depression?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Baby blues",
+          "Postpartum depression"
+        ],
+        "rows": [
+          [
+            "How common",
+            "Very common, more than half of mothers",
+            "About 1 in 5 mothers in India"
+          ],
+          [
+            "When",
+            "Starts in the first few days, settles within 2 weeks",
+            "Any time in the first year, lasts more than 2 weeks"
+          ],
+          [
+            "Feelings",
+            "Tearful, irritable, worried, mood changes",
+            "Sad or empty most of the day, loss of interest, hopelessness, guilt, anxiety"
+          ],
+          [
+            "Daily life",
+            "Can still cope with care and support",
+            "Hard to cope, care for yourself or enjoy the baby"
+          ],
+          [
+            "What helps",
+            "Rest, sleep, support, reassurance",
+            "Needs a doctor: support, therapy, sometimes medicines"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs to Watch For"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sadness, emptiness or crying** most days for more than 2 weeks",
+          "**Losing interest** in things, or feeling no bond with the baby",
+          "**Constant worry or panic**, or frightening unwanted thoughts about the baby being harmed",
+          "**Sleep problems** even when the baby sleeps, or sleeping all the time",
+          "**Changes in appetite**, feeling worthless or guilty, or \"I am a bad mother\" thoughts",
+          "**Withdrawing** from family and friends",
+          "**Thoughts that life is not worth living** or of harming yourself. This needs help today"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Fathers can also get depression after a baby is born. The same signs and the same help apply."
+      },
+      {
+        "type": "heading",
+        "text": "Why It Happens"
+      },
+      {
+        "type": "paragraph",
+        "text": "There is no single cause. Hormone changes after delivery, lack of sleep, a difficult delivery, a baby who is unwell or in the NICU, past depression or anxiety, family conflict, money worries, pressure to have a boy, and lack of support all raise the risk. **It is not caused by the mother being weak, and it is not nazar.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Talk to someone you trust**, and tell your doctor, ANM or ASHA. Saying it aloud is the first step",
+          "**Sleep and rest:** let family take a night feed with expressed milk, or care for the baby while you sleep in the day",
+          "**Practical help** with cooking, housework and older children",
+          "**Talking therapy** (counselling) works well for mild to moderate depression",
+          "**Medicines:** some antidepressants, such as sertraline, are considered safe with breastfeeding. Your doctor will choose one. Do not stop breastfeeding unless advised",
+          "**Small daily steps:** a short walk, sunlight, eating regularly, and time with people who support you"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Postpartum psychosis is an emergency",
+        "text": "Rarely, usually in the first 2 weeks, a mother may become confused, very restless, not sleep at all, see or hear things that are not there, or have strange beliefs. **This is a medical emergency.** Do not leave her alone with the baby, and go to hospital now or call 112 or 108."
+      },
+      {
+        "type": "heading",
+        "text": "How Family Can Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Listen without judging.** Do not say \"every mother manages\" or \"think positive\"",
+          "**Take over tasks** so she can rest, eat and see a doctor",
+          "**Encourage treatment** and go with her to the appointment",
+          "**Watch for warning signs**, and act quickly if she talks about self-harm"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A new mother should only feel happy.\"",
+            "Mixed and low feelings are common. Depression is an illness that can be treated"
+          ],
+          [
+            "\"It is weakness or nazar.\"",
+            "It is a health condition linked to hormones, sleep and stress"
+          ],
+          [
+            "\"It will go away on its own.\"",
+            "Baby blues do. Depression lasting more than 2 weeks needs help"
+          ],
+          [
+            "\"Medicines mean you must stop breastfeeding.\"",
+            "Several antidepressants are safe with breastfeeding"
+          ],
+          [
+            "\"Only mothers get it.\"",
+            "Fathers can get depression after a baby too"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mood swings or tears in the first 2 weeks that are getting better with rest and support",
+            "Rest, accept help, and talk about how you feel"
+          ],
+          [
+            "🟡 Consultation",
+            "Low mood, anxiety or loss of interest for more than 2 weeks, or trouble coping",
+            "Book a consultation with a psychiatrist, gynaecologist or general physician"
+          ],
+          [
+            "🔴 Urgent",
+            "Thoughts of harming yourself or the baby, confusion, seeing or hearing things, or not sleeping at all",
+            "Call 112 or 108, or Tele-MANAS 14416, or go to hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** lets a mother talk to a doctor from home, without having to travel with a newborn or explain to others. (See our guides on postpartum recovery, depression, anxiety and jaapa.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO maternal mental health guidance, Indian Psychiatric Society, Tele-MANAS (Ministry of Health), studies on postpartum depression in India). Family traditions are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Feeling low after delivery? Talk to a doctor privately online."
+      }
+    ]
+  },
+  {
+    "slug": "copper-t-iucd-side-effects-after-delivery-ppiucd-myths-periods-removal-contraception-guide",
+    "title": "Copper-T: Side Effects, Copper-T After Delivery, Myths and Removal",
+    "description": "Is Copper-T safe? How it works, how long it lasts, Copper-T after delivery (PPIUCD), side effects like heavy periods, myths, removal, and other options.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "8 min",
+    "image": "🛡️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Copper-T is one of the most effective and cheapest methods of family planning, and it is free at government hospitals. Yet many women in India are afraid of it because of stories: that it moves to the stomach or heart, causes cancer, makes you infertile, or stops you from doing housework. This guide explains how Copper-T works, who it suits, the real side effects, Copper-T after delivery, and other birth control choices for new mothers."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Copper-T is a small T-shaped device placed in the womb. It prevents more than 99 percent of pregnancies and lasts 5 or 10 years depending on the type.** **It can be put in within 48 hours of delivery, or from about 6 weeks after, and is safe while breastfeeding.** **The common side effect is heavier, more painful periods for the first 3 to 6 months.** **It does not cause cancer, infertility or weight gain, and it cannot travel to the heart or stomach.** **It can be removed any time, and fertility returns quickly.**"
+      },
+      {
+        "type": "heading",
+        "text": "How Copper-T Works"
+      },
+      {
+        "type": "paragraph",
+        "text": "The copper in the device makes the womb an unfriendly place for sperm, so they cannot reach and fertilise the egg. It does not contain hormones. In India, the common types are **Cu-T 380A, which lasts 10 years**, and **Cu 375, which lasts 5 years**. A doctor or trained nurse puts it in through the vagina in a few minutes. Two thin threads hang into the vagina so it can be checked and removed later."
+      },
+      {
+        "type": "heading",
+        "text": "Copper-T After Delivery (PPIUCD)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Within 10 minutes of the placenta coming out**, or **within 48 hours** of a normal delivery, or **during a C-section**. This is called PPIUCD and is offered free at many government hospitals",
+          "**Or from about 6 weeks after delivery**, at the postnatal check-up",
+          "**Safe while breastfeeding**, because it has no hormones",
+          "**Slightly higher chance of it slipping out** when put in right after delivery, so go for the check-up at 6 weeks"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Risks"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "What may happen",
+          "How common",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Heavier, longer periods and more cramps",
+            "Common in the first 3 to 6 months, often settles",
+            "Painkillers like ibuprofen help. See a doctor if bleeding is very heavy"
+          ],
+          [
+            "Spotting between periods",
+            "Common at first",
+            "Usually settles. Get checked if it continues"
+          ],
+          [
+            "Copper-T slipping out (expulsion)",
+            "Uncommon, more likely in the first months or after delivery insertion",
+            "Check the threads after each period. See a doctor if you cannot feel them"
+          ],
+          [
+            "Infection",
+            "Rare, mainly in the first 3 weeks after insertion",
+            "See a doctor for fever, lower tummy pain or smelly discharge"
+          ],
+          [
+            "Perforation (a hole in the womb)",
+            "Very rare, about 1 in 1,000 insertions",
+            "Severe pain after insertion needs a check"
+          ],
+          [
+            "Pregnancy with Copper-T",
+            "Very rare",
+            "If a period is missed, take a test and see a doctor quickly, as ectopic pregnancy must be ruled out"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Copper-T may not suit women with a current pelvic infection, unexplained vaginal bleeding, very heavy painful periods already, or some shapes of the womb. A hormonal device (LNG-IUS) is another option that makes periods lighter. Ask your gynaecologist."
+      },
+      {
+        "type": "heading",
+        "text": "Common Myths"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Copper-T can move to the stomach or heart.\"",
+            "It cannot travel through the body. Very rarely it can pass through the wall of the womb, which is found and treated"
+          ],
+          [
+            "\"It causes cancer.\"",
+            "No. It does not cause cancer of the womb or cervix"
+          ],
+          [
+            "\"It makes you infertile.\"",
+            "Fertility returns soon after removal"
+          ],
+          [
+            "\"You cannot do heavy work or lift things.\"",
+            "You can do all your normal work"
+          ],
+          [
+            "\"The husband will feel it.\"",
+            "Usually not. If the threads are felt, the doctor can trim them"
+          ],
+          [
+            "\"It causes weight gain.\"",
+            "Copper-T has no hormones and does not cause weight gain"
+          ],
+          [
+            "\"It protects against STIs.\"",
+            "It does not. Use condoms for protection from infections"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Other Choices After a Baby"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Method",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Condoms",
+            "Safe any time, also protect against infections"
+          ],
+          [
+            "Progestin-only pill (mini-pill)",
+            "Safe while breastfeeding. Take at the same time daily"
+          ],
+          [
+            "Antara injection (every 3 months)",
+            "Free at government hospitals. Periods may become irregular"
+          ],
+          [
+            "Chhaya weekly pill (centchroman)",
+            "Non-hormonal pill from the government programme, generally considered suitable while breastfeeding. Ask your doctor how to start it"
+          ],
+          [
+            "Combined pill (such as Mala-N)",
+            "Better avoided in the first 6 months of breastfeeding, as it can reduce milk"
+          ],
+          [
+            "Sterilisation for the woman or man",
+            "Permanent. Male sterilisation (vasectomy) is simpler and safer"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Copper-T can also be used as **emergency contraception** if put in within 5 days of unprotected sex, and it is the most effective emergency method (see our guide on contraception)."
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Heavier periods in the first months that are slowly improving, threads felt after periods",
+            "Painkillers if needed and routine check-up"
+          ],
+          [
+            "🟡 Consultation",
+            "Very heavy or long periods after 6 months, cannot feel the threads, pain during sex, or you want it removed",
+            "Book a consultation with a gynaecologist"
+          ],
+          [
+            "🔴 Urgent",
+            "Fever with lower tummy pain or smelly discharge, severe pain, or a missed period with pain or bleeding",
+            "See a doctor today"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you choose the right birth control for your health and family plans. (See our guides on contraception, emergency contraceptive pill, jaapa and medicines while breastfeeding.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO Medical Eligibility Criteria for Contraceptive Use, Ministry of Health Family Planning Division (PPIUCD reference manual), Federation of Obstetric and Gynaecological Societies of India). Family traditions are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Thinking about Copper-T or other birth control? Ask a gynaecologist online."
+      }
+    ]
+  },
+  {
+    "slug": "menopause-hot-flashes-treatment-hrt-hormone-therapy-safe-night-sweats-vaginal-dryness-guide",
+    "title": "Hot Flashes in Menopause: Treatment, HRT (Hormone Therapy) and Is It Safe?",
+    "description": "How to manage hot flashes and night sweats, who can take HRT and is it safe, non-hormonal medicines, vaginal dryness, and why bleeding after menopause needs a check.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-19",
+    "readTime": "8 min",
+    "image": "🌡️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Sudden waves of heat in the face and chest, sweating at night, poor sleep and mood changes are common during menopause. Many Indian women are told to simply bear it, and many fear hormone therapy because of old news reports about cancer. Hot flashes can last for years and affect work, sleep and family life, and there are safe, effective treatments. This guide explains what helps, who can take HRT, what the risks really are, and other options."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Hot flashes affect most women around menopause and last about 7 years on average, sometimes longer.** **Simple steps help: layers, a fan, cool drinks, and avoiding triggers like hot drinks, spicy food and alcohol.** **HRT (hormone therapy) is the most effective treatment. For most healthy women under 60 or within 10 years of menopause, the benefits usually outweigh the risks.** **There are also non-hormonal medicines for women who cannot take HRT.** **Any bleeding after menopause must be checked by a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "Simple Steps That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dress in layers** of cotton clothing that you can remove, and keep a fan near you at night",
+          "**Notice your triggers:** hot tea, spicy food, alcohol, caffeine, warm rooms and stress often bring on flashes",
+          "**Keep a cool drink** nearby and use a light cotton bedsheet",
+          "**Lose extra weight and stop smoking.** Both reduce hot flashes",
+          "**Exercise regularly**, which also protects bones and heart",
+          "**Cognitive behavioural therapy (CBT)** and paced breathing help many women cope better"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HRT: Who It Suits and What the Risks Are"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hormone therapy replaces the estrogen that falls at menopause. Women who still have a womb also need a **progestogen** to protect the womb lining. Women who have had a hysterectomy can take **estrogen alone**. HRT comes as tablets, skin patches or gels. **Patches and gels have a lower risk of blood clots than tablets.**"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What the evidence shows"
+        ],
+        "rows": [
+          [
+            "Benefits",
+            "Greatly reduces hot flashes and night sweats, improves sleep and vaginal dryness, and protects bones"
+          ],
+          [
+            "Breast cancer",
+            "Combined HRT taken for several years slightly increases the risk. Estrogen alone has little or no increase"
+          ],
+          [
+            "Blood clots and stroke",
+            "Slightly higher with tablets, much less with patches or gels"
+          ],
+          [
+            "Heart",
+            "Started before 60 or within 10 years of menopause, HRT does not appear to raise heart risk"
+          ],
+          [
+            "Best for",
+            "Healthy women under 60 or within 10 years of their last period, with troublesome symptoms"
+          ],
+          [
+            "Not for",
+            "Women with past breast cancer, blood clots, stroke, active liver disease or unexplained vaginal bleeding"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "**Early menopause** (before 40) or menopause after removal of the ovaries is different: doctors usually advise HRT until about 51, the normal age of menopause, to protect the bones and heart."
+      },
+      {
+        "type": "heading",
+        "text": "Non-Hormonal Options"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Certain low-dose antidepressants** (such as paroxetine, venlafaxine) reduce hot flashes even in women who are not depressed",
+          "**Gabapentin** can help, especially with night sweats",
+          "**Newer non-hormonal medicines** for hot flashes are being introduced. Ask your doctor what is available",
+          "**Soy foods, flaxseed and herbal products** (such as black cohosh) have weak evidence. Black cohosh has been linked to liver problems in rare cases. Tell your doctor before taking any supplement"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Vaginal Dryness and Painful Sex"
+      },
+      {
+        "type": "paragraph",
+        "text": "Falling estrogen makes the vagina dry and thin, which can cause pain during sex, itching and repeated urine infections. **Vaginal moisturisers and lubricants** help. **Low-dose vaginal estrogen cream** works very well and is safe for most women, because very little enters the blood. Do not feel shy to ask your doctor about it."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Bleeding after menopause must be checked",
+        "text": "Any vaginal bleeding or spotting **one year or more after your last period** must be checked by a doctor, even if it is a small amount. Most causes are harmless, but it can be an early sign of cancer of the womb, which is very treatable when found early."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Every woman must suffer hot flashes silently.\"",
+            "Effective treatments exist. Talk to a doctor if symptoms affect your life"
+          ],
+          [
+            "\"HRT always causes cancer.\"",
+            "The increase in breast cancer risk with combined HRT is small. For many women benefits outweigh risks"
+          ],
+          [
+            "\"Herbal products are safer than HRT.\"",
+            "Most have weak evidence, and some can harm the liver"
+          ],
+          [
+            "\"Menopause means the end of a woman’s health or sex life.\"",
+            "With care, women stay healthy and active. Vaginal dryness is treatable"
+          ],
+          [
+            "\"A little bleeding after menopause is normal.\"",
+            "It is not normal and must be checked"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild hot flashes that you can manage with simple steps",
+            "Lifestyle changes and a yearly health check"
+          ],
+          [
+            "🟡 Consultation",
+            "Hot flashes or night sweats affecting sleep or work, mood changes, vaginal dryness or painful sex, menopause before 40, or you want to discuss HRT",
+            "Book a consultation with a gynaecologist"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Any bleeding after menopause, a breast lump, or chest pain, breathlessness or leg swelling while on HRT",
+            "See a doctor within a few days. Chest pain or sudden breathlessness needs emergency care"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** can help you decide whether HRT or another treatment suits you, based on your health and family history. (See our guides on menopause, perimenopause, osteoporosis and breast lump.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (The Menopause Society (NAMS) 2022 hormone therapy position statement, NICE menopause guidance, Indian Menopause Society, WHO). Family traditions are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Hot flashes or night sweats troubling you? Ask a gynaecologist online."
+      }
+    ]
   }
 ];

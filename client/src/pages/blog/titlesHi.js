@@ -569,5 +569,11 @@ export const titlesHi = {
   "expressing-storing-breast-milk-how-long-it-lasts-pumping-going-back-to-work-india-guide": "Maa Ka Doodh Nikalna Aur Rakhna: Kitni Der Theek Rehta Hai, Pump Aur Office Jaane Wali Maa",
   "breastfeeding-when-mother-is-sick-fever-medicines-antibiotics-contraception-what-is-safe-guide": "Bukhar Ya Dawa Mein Stanpan Kara Sakte Hain? Antibiotic, Garbhnirodhak Aur Kya Surakshit Hai",
   "how-to-increase-breast-milk-supply-foods-indian-diet-plan-methi-shatavari-what-really-works-guide": "Maa Ka Doodh Kaise Badhayein: Doodh Badhane Ke Liye Kya Khayein, Diet Plan Aur Kya Sach Mein Kaam Karta Hai",
+  "baby-food-chart-7-to-12-months-indian-diet-plan-how-much-how-often-finger-foods-guide": "7 Se 12 Mahine Ke Bachche Ka Diet Chart: Kya Khilayein, Kitna Aur Kitni Baar",
+  "newborn-care-myths-janam-ghutti-kajal-surma-oil-massage-gripe-water-navel-india-guide": "Navjaat Shishu Ki Dekhbhal Ke Myth: Janam Ghutti, Kajal, Tel Maalish, Gripe Water Aur Naal",
+  "jaapa-sava-mahina-40-days-after-delivery-customs-bathing-water-diet-belt-what-is-safe-guide": "Jaapa Ya Sava Mahina: Delivery Ke Baad 40 Din, Kaun Si Paramparayein Madad Karti Hain Aur Kaun Si Khatarnak",
+  "postpartum-depression-baby-blues-signs-after-delivery-mother-sad-crying-help-india-guide": "Delivery Ke Baad Depression Aur Baby Blues: Lakshan Aur Madad Kaise Lein",
+  "copper-t-iucd-side-effects-after-delivery-ppiucd-myths-periods-removal-contraception-guide": "Copper-T Ke Side Effects, Delivery Ke Baad Copper-T, Myth Aur Nikalwana",
+  "menopause-hot-flashes-treatment-hrt-hormone-therapy-safe-night-sweats-vaginal-dryness-guide": "Menopause Mein Garmi Ki Lehar (Hot Flashes): Ilaj, HRT Aur Kya Yeh Surakshit Hai",
   "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide": "Teenagers Mein Akelapan: Sanket, Karan, Social Media, Mata-Pita Kaise Madad Karein Aur Madad Kab Lein",
 };
