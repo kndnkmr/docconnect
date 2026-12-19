@@ -2083,38 +2083,138 @@ export const articles = [
     readTime: '8 min',
     image: '🤰',
     content: [
-      { type: 'intro', text: 'A missed period, a strange wave of nausea, breasts that feel tender, an exhaustion you cannot explain — and a quiet question begins to form: could I be pregnant? Whether that thought fills you with joy, nerves, or a swirl of both, this is a warm, clear guide to the early signs, how to confirm it, and how to look after yourself and your baby through the important first trimester.' },
-      { type: 'heading', text: 'The Early Signs (They Vary a Lot)' },
-      { type: 'paragraph', text: 'Every pregnancy is different — some women notice many signs early, others barely any. Common early clues include:' },
-      { type: 'list', items: [
-        'A **missed period** (often the first and clearest)',
-        '**Nausea**, with or without vomiting — the famous "morning sickness" that can strike at any hour',
-        'Tender, heavier, or tingling breasts',
-        'Unusual tiredness',
-        'Needing to pee more often',
-        'Going off certain foods or smells, or new cravings',
-        'Mild spotting or light cramping as the pregnancy settles in',
-      ]},
-      { type: 'callout', variant: 'info', text: 'These overlap with ordinary pre-period symptoms, so they are **hints, not proof** — a test confirms it.' },
-      { type: 'heading', text: 'How to Confirm It' },
-      { type: 'paragraph', text: 'A home urine pregnancy test is a good first step, and is most reliable done a few days after a missed period, using your first morning urine. A positive result is very likely to be correct. If it is negative but your period still has not come, wait a few days and test again — it may simply have been too early. A blood test and a scan with your doctor confirm things clearly and tell you how far along you are.' },
-      { type: 'heading', text: 'Why the First Trimester Matters So Much' },
-      { type: 'paragraph', text: 'The first three months are when your baby\'s major organs are forming — a delicate, important window. It is also when early care makes the biggest difference. Booking that first check-up (the "antenatal" visit) early lets a doctor confirm the pregnancy is healthy, check for anything that needs attention, and set you on the right path from the start.' },
-      { type: 'heading', text: 'Looking After Yourself Early On' },
-      { type: 'list', items: [
-        'Start **folic acid** — ideally as soon as you know (or even when planning), as it protects the baby\'s development; your doctor will guide the details',
-        'Eat **balanced, regular meals**; small frequent snacks help with nausea',
-        'Stay **hydrated** and rest when your body asks for it',
-        'Avoid **alcohol and smoking** completely',
-        'Be careful with **medicines** — check with a doctor before taking anything, even familiar ones',
-        'Gentle activity is usually good, but get advice on what is right for you',
-        'Wash and cook food well to avoid infections',
-      ]},
-      { type: 'heading', text: 'A Word on Nausea and Worry' },
-      { type: 'paragraph', text: 'Morning sickness, though miserable, is usually a normal part of early pregnancy and often eases after the first trimester. Small, frequent meals, ginger, and staying hydrated help many women. But do reach out to a doctor if you cannot keep any food or fluids down, as that needs attention. And try to be gentle with the emotional ups and downs — they are normal too.' },
-      { type: 'heading', text: 'When to See a Doctor Promptly' },
-      { type: 'paragraph', text: 'Book an early antenatal visit once you have a positive test — and seek care sooner if you have heavy bleeding, severe tummy or one-sided pain, fainting, high fever, or persistent vomiting where nothing stays down. These need prompt assessment. If you are newly pregnant and not sure what to do first, an online consultation with a gynaecologist is a comfortable way to confirm your next steps and start your care with confidence.' },
+  {
+    "type": "intro",
+    "text": "A missed period, a strange wave of nausea, breasts that feel tender, an exhaustion you cannot explain — and a quiet question begins to form: could I be pregnant? Whether that thought fills you with joy, nerves, or a swirl of both, this is a warm, clear guide to the early signs, how to confirm it, and how to look after yourself and your baby through the important first trimester."
+  },
+  {
+    "type": "heading",
+    "text": "The Early Signs (They Vary a Lot)"
+  },
+  {
+    "type": "paragraph",
+    "text": "Every pregnancy is different — some women notice many signs early, others barely any. Common early clues include:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "A **missed period** (often the first and clearest)",
+      "**Nausea**, with or without vomiting — the famous \"morning sickness\" that can strike at any hour",
+      "Tender, heavier, or tingling breasts",
+      "Unusual tiredness",
+      "Needing to pee more often",
+      "Going off certain foods or smells, or new cravings",
+      "Mild spotting or light cramping as the pregnancy settles in"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "These overlap with ordinary pre-period symptoms, so they are **hints, not proof** — a test confirms it."
+  },
+  {
+    "type": "heading",
+    "text": "How to Confirm It"
+  },
+  {
+    "type": "paragraph",
+    "text": "A home urine pregnancy test is a good first step, and is most reliable done a few days after a missed period, using your first morning urine. A positive result is very likely to be correct. If it is negative but your period still has not come, wait a few days and test again — it may simply have been too early. A blood test and a scan with your doctor confirm things clearly and tell you how far along you are."
+  },
+  {
+    "type": "heading",
+    "text": "Why the First Trimester Matters So Much"
+  },
+  {
+    "type": "paragraph",
+    "text": "The first three months are when your baby's major organs are forming — a delicate, important window. It is also when early care makes the biggest difference. Booking that first check-up (the \"antenatal\" visit) early lets a doctor confirm the pregnancy is healthy, check for anything that needs attention, and set you on the right path from the start."
+  },
+  {
+    "type": "heading",
+    "text": "Looking After Yourself Early On"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Start **folic acid** — ideally as soon as you know (or even when planning), as it protects the baby's development; your doctor will guide the details",
+      "Eat **balanced, regular meals**; small frequent snacks help with nausea",
+      "Stay **hydrated** and rest when your body asks for it",
+      "Avoid **alcohol and smoking** completely",
+      "Be careful with **medicines** — check with a doctor before taking anything, even familiar ones",
+      "Gentle activity is usually good, but get advice on what is right for you",
+      "Wash and cook food well to avoid infections"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "A Word on Nausea and Worry"
+  },
+  {
+    "type": "paragraph",
+    "text": "Morning sickness, though miserable, is usually a normal part of early pregnancy and often eases after the first trimester. Small, frequent meals, ginger, and staying hydrated help many women. But do reach out to a doctor if you cannot keep any food or fluids down, as that needs attention. And try to be gentle with the emotional ups and downs — they are normal too."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Morning sickness only happens in the morning.\"",
+        "It can strike at any hour of the day"
+      ],
+      [
+        "\"Any spotting means a miscarriage.\"",
+        "Mild spotting or light cramping can happen as the pregnancy settles in. Heavy bleeding needs prompt care"
+      ],
+      [
+        "\"Familiar medicines are safe in pregnancy.\"",
+        "Check with a doctor before taking anything, even medicines you know"
+      ],
+      [
+        "\"Early signs prove you are pregnant.\"",
+        "They overlap with pre-period symptoms. A test confirms it"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor Promptly"
+  },
+  {
+    "type": "paragraph",
+    "text": "Book an early antenatal visit once you have a positive test — and seek care sooner if you have heavy bleeding, severe tummy or one-sided pain, fainting, high fever, or persistent vomiting where nothing stays down. These need prompt assessment. If you are newly pregnant and not sure what to do first, an online consultation with a gynaecologist is a comfortable way to confirm your next steps and start your care with confidence."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Missed period, nausea, tiredness, tender breasts, mild spotting or light cramping",
+        "Take a test, start folic acid, eat small frequent meals"
+      ],
+      [
+        "🟡 Book a visit",
+        "A positive test, or nausea that makes it hard to eat and drink",
+        "Book an early antenatal visit with a gynaecologist"
+      ],
+      [
+        "🔴 Get care promptly",
+        "Heavy bleeding, severe or one-sided tummy pain, fainting, high fever, or vomiting where nothing stays down",
+        "See a doctor or go to hospital today"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'depression-more-than-sadness-guide',
@@ -2125,35 +2225,132 @@ export const articles = [
     readTime: '7 min',
     image: '🌧️',
     content: [
-      { type: 'intro', text: 'Everyone feels low sometimes — after a loss, a setback, or just a hard week. That passes. But there is another experience that does not lift, where a heavy greyness settles over everything for weeks, the things you once loved feel flat, and even getting out of bed takes enormous effort. If people keep telling you to "just think positive" or "be strong," and it only makes you feel more alone — please read on. Depression is real, it is common, and it is very treatable.' },
-      { type: 'heading', text: 'Sadness vs Depression' },
-      { type: 'paragraph', text: 'Ordinary sadness has a reason and it eases with time. Depression is different: it lingers for weeks or more, often without a clear cause, and it dulls your ability to feel pleasure, motivation, or hope. It is not a mood you can simply decide your way out of, any more than you could will away a fever. That distinction matters, because it is exactly why "just cheer up" advice does not work — and never was going to.' },
-      { type: 'heading', text: 'What It Can Actually Look Like' },
-      { type: 'paragraph', text: 'Depression wears many faces, and it is not always tears:' },
-      { type: 'list', items: [
-        'Persistent low mood, emptiness, or hopelessness',
-        'Losing interest or pleasure in things you used to enjoy',
-        'Exhaustion and low energy, even after rest',
-        'Changes in sleep — too little or too much',
-        'Changes in appetite or weight',
-        'Trouble concentrating or making decisions',
-        'Feeling worthless or unreasonably guilty',
-        'Sometimes irritability, or physical aches with no clear cause'
-      ]},
-      { type: 'paragraph', text: 'You do not need every one — a **cluster of these, most of the day, for two weeks or more**, is the signal.' },
-      { type: 'callout', variant: 'success', title: 'It is not weakness, and not your fault', text: 'Depression is not a character flaw or a lack of gratitude. It involves **real changes in the brain and body**, influenced by genetics, stress, illness, and circumstances. Strong, capable, loving people get depressed. And it is one of the **most treatable** conditions there is — with the right support, the large majority of people improve, often a great deal. The greyness can lift.' },
-      { type: 'heading', text: 'Small Things That Help Alongside Care' },
-      { type: 'list', items: [
-        'Keep some routine, even a small one',
-        'A little daily movement and daylight, however modest',
-        'Stay connected to one or two people you trust, even when you want to withdraw',
-        'Be patient and kind with yourself — recovery is rarely a straight line',
-        'Ease off alcohol, which deepens low mood'
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Please reach out — urgently if…', text: 'If low mood has lasted more than two weeks or is affecting your daily life, that is reason enough to talk to a professional. And most of all: if you are having thoughts of harming yourself or that life is not worth living, treat it as **urgent** — reach out right now to a doctor or a helpline (in India, **Tele-MANAS: 14416**). You deserve support this moment, not someday.' },
-      { type: 'heading', text: 'A Gentle First Step' },
-      { type: 'paragraph', text: 'If walking into a clinic feels like too much right now, that is understandable — and it is exactly why mental health consultations work so well online. You can speak to a psychiatrist from the privacy and safety of your own home, at your own pace, with no stigma and no waiting room. Taking that first small step is often the hardest part, and also the one that changes everything.' },
+  {
+    "type": "intro",
+    "text": "Everyone feels low sometimes — after a loss, a setback, or just a hard week. That passes. But there is another experience that does not lift, where a heavy greyness settles over everything for weeks, the things you once loved feel flat, and even getting out of bed takes enormous effort. If people keep telling you to \"just think positive\" or \"be strong,\" and it only makes you feel more alone — please read on. Depression is real, it is common, and it is very treatable."
+  },
+  {
+    "type": "heading",
+    "text": "Sadness vs Depression"
+  },
+  {
+    "type": "paragraph",
+    "text": "Ordinary sadness has a reason and it eases with time. Depression is different: it lingers for weeks or more, often without a clear cause, and it dulls your ability to feel pleasure, motivation, or hope. It is not a mood you can simply decide your way out of, any more than you could will away a fever. That distinction matters, because it is exactly why \"just cheer up\" advice does not work — and never was going to."
+  },
+  {
+    "type": "heading",
+    "text": "What It Can Actually Look Like"
+  },
+  {
+    "type": "paragraph",
+    "text": "Depression wears many faces, and it is not always tears:"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Persistent low mood, emptiness, or hopelessness",
+      "Losing interest or pleasure in things you used to enjoy",
+      "Exhaustion and low energy, even after rest",
+      "Changes in sleep — too little or too much",
+      "Changes in appetite or weight",
+      "Trouble concentrating or making decisions",
+      "Feeling worthless or unreasonably guilty",
+      "Sometimes irritability, or physical aches with no clear cause"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "You do not need every one — a **cluster of these, most of the day, for two weeks or more**, is the signal."
+  },
+  {
+    "type": "callout",
+    "variant": "success",
+    "title": "It is not weakness, and not your fault",
+    "text": "Depression is not a character flaw or a lack of gratitude. It involves **real changes in the brain and body**, influenced by genetics, stress, illness, and circumstances. Strong, capable, loving people get depressed. And it is one of the **most treatable** conditions there is — with the right support, the large majority of people improve, often a great deal. The greyness can lift."
+  },
+  {
+    "type": "heading",
+    "text": "Small Things That Help Alongside Care"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Keep some routine, even a small one",
+      "A little daily movement and daylight, however modest",
+      "Stay connected to one or two people you trust, even when you want to withdraw",
+      "Be patient and kind with yourself — recovery is rarely a straight line",
+      "Ease off alcohol, which deepens low mood"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Please reach out — urgently if…",
+    "text": "If low mood has lasted more than two weeks or is affecting your daily life, that is reason enough to talk to a professional. And most of all: if you are having thoughts of harming yourself or that life is not worth living, treat it as **urgent** — reach out right now to a doctor or a helpline (in India, **Tele-MANAS: 14416**). You deserve support this moment, not someday."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Depression is weakness or a lack of gratitude.\"",
+        "It involves real changes in the brain and body. Strong, capable people get depressed too"
+      ],
+      [
+        "\"Just think positive and snap out of it.\"",
+        "Depression is not a mood you can decide your way out of. It needs care and support"
+      ],
+      [
+        "\"Depression always means crying.\"",
+        "It can look like exhaustion, poor sleep, appetite changes, irritability or aches with no clear cause"
+      ],
+      [
+        "\"A drink helps with low mood.\"",
+        "Alcohol deepens low mood"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "A Gentle First Step"
+  },
+  {
+    "type": "paragraph",
+    "text": "If walking into a clinic feels like too much right now, that is understandable — and it is exactly why mental health consultations work so well online. You can speak to a psychiatrist from the privacy and safety of your own home, at your own pace, with no stigma and no waiting room. Taking that first small step is often the hardest part, and also the one that changes everything."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usual sadness",
+        "Sadness with a clear reason that eases with time",
+        "Keep some routine, move a little each day, and stay connected"
+      ],
+      [
+        "🟡 Talk to a professional",
+        "Low mood, loss of interest or exhaustion most of the day for 2 weeks or more, or it affects daily life",
+        "Book a consultation with a psychiatrist. It can be done privately online"
+      ],
+      [
+        "🔴 Urgent",
+        "Thoughts of harming yourself or that life is not worth living",
+        "Reach out now: a doctor, 112, or Tele-MANAS 14416"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'kidney-stones-causes-relief-prevention-guide',
@@ -2410,36 +2607,97 @@ export const articles = [
     readTime: '7 min',
     image: '🤰',
     content: [
-      { type: 'intro', text: 'Pregnancy comes with a flood of food advice from everyone — eat this, avoid that, "you\'re eating for two now." It is confusing, and a lot of it is myth. The truth is reassuringly simple: you need good nutrition, not double the food. Here is a warm, practical guide to eating well through pregnancy, what to genuinely avoid, and the old sayings you can safely ignore.' },
-      { type: 'callout', variant: 'info', title: '"Eating for two" — the biggest myth', text: 'You are **not** eating for two adults. Early on, calorie needs barely change; they rise only modestly later. What matters far more than quantity is **quality** — the right nutrients from balanced meals, not simply more food.' },
-      { type: 'heading', text: 'The Nutrients That Matter Most' },
-      { type: 'list', items: [
-        '**Folic acid** — crucial early for the baby\'s development (often started even before pregnancy; your doctor advises)',
-        '**Iron** — to prevent anaemia; leafy greens, dals, jaggery, and supplements if prescribed',
-        '**Calcium** — dairy, ragi, sesame — for the baby\'s bones and yours',
-        '**Protein** — dals, eggs, dairy, paneer, chicken, fish',
-        'Plenty of fruits, vegetables, and fibre to ease constipation'
-      ]},
-      { type: 'callout', variant: 'tip', title: 'A simple, balanced plate', text: 'No exotic or expensive foods needed — a homely **thali** (roti/rice, dal, sabzi, curd, salad, fruit) covers most needs. Small frequent meals help with nausea; stay well hydrated. Simple and consistent beats fancy and occasional.' },
-      { type: 'heading', text: 'Foods to Avoid' },
-      { type: 'list', items: [
-        'Raw or undercooked eggs, meat, and fish',
-        'Unpasteurised milk and soft/unripened cheeses',
-        'Excess caffeine — keep tea/coffee modest',
-        'Alcohol — best avoided completely',
-        'Unwashed produce and roadside food where hygiene is uncertain',
-        'Very high-mercury fish'
-      ]},
-      { type: 'heading', text: 'Myths You Can Ignore' },
-      { type: 'list', items: [
-        '**"Papaya will harm the baby"** — ripe papaya in normal amounts is fine; many such fears are cultural, not medical',
-        '**"Eat ghee/sweets for a healthy baby"** — good overall nutrition matters, not force-feeding rich foods',
-        '**"A craving means the baby needs it"** — cravings are normal but not medical instructions'
-      ]},
-      { type: 'callout', variant: 'warning', text: 'When in doubt about a specific food, ask your **doctor** — not a WhatsApp forward. And take supplements only **as prescribed**; more is not better.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'Every pregnancy is different, and your ideal diet and supplements depend on your health, weight, and any conditions like gestational diabetes or anaemia. Please take supplements only as prescribed — more is not better. Your gynaecologist will guide your nutrition at each antenatal visit, and an online consultation is a comfortable way to ask the food questions you are unsure about, without relying on well-meaning but conflicting advice from around you.' },
+  {
+    "type": "intro",
+    "text": "Pregnancy comes with a flood of food advice from everyone — eat this, avoid that, \"you're eating for two now.\" It is confusing, and a lot of it is myth. The truth is reassuringly simple: you need good nutrition, not double the food. Here is a warm, practical guide to eating well through pregnancy, what to genuinely avoid, and the old sayings you can safely ignore."
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "\"Eating for two\" — the biggest myth",
+    "text": "You are **not** eating for two adults. Early on, calorie needs barely change; they rise only modestly later. What matters far more than quantity is **quality** — the right nutrients from balanced meals, not simply more food."
+  },
+  {
+    "type": "heading",
+    "text": "The Nutrients That Matter Most"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Folic acid** — crucial early for the baby's development (often started even before pregnancy; your doctor advises)",
+      "**Iron** — to prevent anaemia; leafy greens, dals, jaggery, and supplements if prescribed",
+      "**Calcium** — dairy, ragi, sesame — for the baby's bones and yours",
+      "**Protein** — dals, eggs, dairy, paneer, chicken, fish",
+      "Plenty of fruits, vegetables, and fibre to ease constipation"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "A simple, balanced plate",
+    "text": "No exotic or expensive foods needed — a homely **thali** (roti/rice, dal, sabzi, curd, salad, fruit) covers most needs. Small frequent meals help with nausea; stay well hydrated. Simple and consistent beats fancy and occasional."
+  },
+  {
+    "type": "heading",
+    "text": "Foods to Avoid"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Raw or undercooked eggs, meat, and fish",
+      "Unpasteurised milk and soft/unripened cheeses",
+      "Excess caffeine — keep tea/coffee modest",
+      "Alcohol — best avoided completely",
+      "Unwashed produce and roadside food where hygiene is uncertain",
+      "Very high-mercury fish"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myths You Can Ignore"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**\"Papaya will harm the baby\"** — ripe papaya in normal amounts is fine; many such fears are cultural, not medical",
+      "**\"Eat ghee/sweets for a healthy baby\"** — good overall nutrition matters, not force-feeding rich foods",
+      "**\"A craving means the baby needs it\"** — cravings are normal but not medical instructions"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "text": "When in doubt about a specific food, ask your **doctor** — not a WhatsApp forward. And take supplements only **as prescribed**; more is not better."
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "Every pregnancy is different, and your ideal diet and supplements depend on your health, weight, and any conditions like gestational diabetes or anaemia. Please take supplements only as prescribed — more is not better. Your gynaecologist will guide your nutrition at each antenatal visit, and an online consultation is a comfortable way to ask the food questions you are unsure about, without relying on well-meaning but conflicting advice from around you."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
     ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Eating a homely thali in small frequent meals, drinking enough, and taking supplements as prescribed",
+        "Keep it simple and consistent"
+      ],
+      [
+        "🟡 Ask your gynaecologist",
+        "Diabetes in pregnancy, anaemia, questions about your weight, or unsure which supplements to take",
+        "Book a consultation. Take supplements only as prescribed; more is not better"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'snoring-sleep-apnea-when-to-worry-guide',
@@ -2612,40 +2870,161 @@ export const articles = [
     readTime: '7 min',
     image: '😷',
     content: [
-      { type: 'intro', text: 'The fever passed, the cold cleared, everyone told you that you were "fine now" — and yet here you are, still coughing two, three, four weeks later. It is dry and tickly, or it rattles in the mornings, or it ambushes you the moment you lie down at night. A lingering cough is one of the most common and most annoying leftovers of an ordinary illness, and usually it is nothing sinister. But it is also your body\'s way of flagging something, so it is worth understanding — calmly — what it might mean.' },
-      { type: 'heading', text: 'Why a Cough Hangs Around' },
-      { type: 'paragraph', text: 'A cough is not the enemy — it is a reflex that clears your airways. After an infection, those airways can stay irritated and twitchy for weeks even though the germs are long gone. That is why "the cold is over but the cough isn\'t" is such a familiar story. The trick is knowing which lingering coughs are just this slow settling-down, and which point to something that needs treating.' },
-      { type: 'heading', text: 'Common Reasons a Cough Lingers' },
-      { type: 'table', headers: ['Type of cough', 'Common cause', 'Typical clue'], rows: [
-        ['Post-viral', 'Airways still irritated after a cold or flu', 'Dry, improving slowly over weeks'],
-        ['Post-nasal drip', 'Mucus trickling down the throat from the sinuses', 'Worse lying down, throat-clearing'],
-        ['Acid reflux', 'Stomach acid irritating the throat', 'Worse at night or after meals, sour taste'],
-        ['Asthma-type', 'Sensitive, tightening airways', 'Worse at night, with cold air or exercise'],
-        ['Smoking-related', 'Ongoing airway irritation', 'Persistent "smoker\'s cough", morning phlegm'],
-      ]},
-      { type: 'callout', variant: 'info', text: 'This is for understanding, not self-diagnosis — several of these can overlap, which is exactly why a doctor is good at untangling a cough that will not settle.' },
-      { type: 'heading', text: 'What Genuinely Soothes a Cough at Home' },
-      { type: 'list', items: [
-        'Sip **warm fluids** — water, soups, or warm water with honey (honey is a well-studied, genuine cough soother for anyone over one year)',
-        '**Steam inhalation** or a warm shower to ease a tight, dry throat',
-        'Keep the room **humidified** and avoid smoke, dust, and strong fumes',
-        'Prop your head up a little at night if the cough is worse lying down',
-        'Stay **hydrated** — it keeps mucus thin and easier to clear',
-        'If you smoke, this is the moment your body is begging you to stop',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'Honey is one of the few home remedies with real evidence behind it — but never give it to a baby **under one year old**.' },
-      { type: 'heading', text: 'Go Easy on Cough Syrups' },
-      { type: 'paragraph', text: 'It is tempting to reach for a bottle of cough syrup, but many over-the-counter syrups do surprisingly little, and some are not suitable for children at all. They are not a substitute for finding out *why* you are coughing. If a cough is bad enough that you feel you need medication regularly, that is a reason to see a doctor, not to keep topping up the syrup.' },
-      { type: 'heading', text: 'When a Cough Needs a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a doctor — sooner rather than later', items: [
-        'A cough lasting more than about **3 weeks**, or steadily getting worse',
-        'Coughing up **blood**, or rusty/discoloured phlegm',
-        '**Breathlessness**, wheezing, or chest pain with the cough',
-        'Unexplained **weight loss**, drenching night sweats, or a lasting fever',
-        'A cough in a smoker, or in someone with known heart or lung disease',
-      ]},
-      { type: 'paragraph', text: 'Short of those red flags, if a cough is simply dragging on and wearing you down, a doctor can work out the cause — reflux, allergy, asthma, or lingering irritation — and treat it properly. Much of this can start with an **online consultation**, and if a chest exam or scan is needed, the doctor will tell you clearly. You do not have to just "wait it out" indefinitely.' },
+  {
+    "type": "intro",
+    "text": "The fever passed, the cold cleared, everyone told you that you were \"fine now\" — and yet here you are, still coughing two, three, four weeks later. It is dry and tickly, or it rattles in the mornings, or it ambushes you the moment you lie down at night. A lingering cough is one of the most common and most annoying leftovers of an ordinary illness, and usually it is nothing sinister. But it is also your body's way of flagging something, so it is worth understanding — calmly — what it might mean."
+  },
+  {
+    "type": "heading",
+    "text": "Why a Cough Hangs Around"
+  },
+  {
+    "type": "paragraph",
+    "text": "A cough is not the enemy — it is a reflex that clears your airways. After an infection, those airways can stay irritated and twitchy for weeks even though the germs are long gone. That is why \"the cold is over but the cough isn't\" is such a familiar story. The trick is knowing which lingering coughs are just this slow settling-down, and which point to something that needs treating."
+  },
+  {
+    "type": "heading",
+    "text": "Common Reasons a Cough Lingers"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Type of cough",
+      "Common cause",
+      "Typical clue"
     ],
+    "rows": [
+      [
+        "Post-viral",
+        "Airways still irritated after a cold or flu",
+        "Dry, improving slowly over weeks"
+      ],
+      [
+        "Post-nasal drip",
+        "Mucus trickling down the throat from the sinuses",
+        "Worse lying down, throat-clearing"
+      ],
+      [
+        "Acid reflux",
+        "Stomach acid irritating the throat",
+        "Worse at night or after meals, sour taste"
+      ],
+      [
+        "Asthma-type",
+        "Sensitive, tightening airways",
+        "Worse at night, with cold air or exercise"
+      ],
+      [
+        "Smoking-related",
+        "Ongoing airway irritation",
+        "Persistent \"smoker's cough\", morning phlegm"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "This is for understanding, not self-diagnosis — several of these can overlap, which is exactly why a doctor is good at untangling a cough that will not settle."
+  },
+  {
+    "type": "heading",
+    "text": "What Genuinely Soothes a Cough at Home"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Sip **warm fluids** — water, soups, or warm water with honey (honey is a well-studied, genuine cough soother for anyone over one year)",
+      "**Steam inhalation** or a warm shower to ease a tight, dry throat",
+      "Keep the room **humidified** and avoid smoke, dust, and strong fumes",
+      "Prop your head up a little at night if the cough is worse lying down",
+      "Stay **hydrated** — it keeps mucus thin and easier to clear",
+      "If you smoke, this is the moment your body is begging you to stop"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "Honey is one of the few home remedies with real evidence behind it — but never give it to a baby **under one year old**."
+  },
+  {
+    "type": "heading",
+    "text": "Go Easy on Cough Syrups"
+  },
+  {
+    "type": "paragraph",
+    "text": "It is tempting to reach for a bottle of cough syrup, but many over-the-counter syrups do surprisingly little, and some are not suitable for children at all. They are not a substitute for finding out *why* you are coughing. If a cough is bad enough that you feel you need medication regularly, that is a reason to see a doctor, not to keep topping up the syrup."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"A cough syrup will cure a long cough.\"",
+        "Many syrups do little. Finding out why you are coughing is what helps"
+      ],
+      [
+        "\"A cough after a cold means the infection is still there.\"",
+        "Airways can stay irritated for weeks after the germs are gone"
+      ],
+      [
+        "\"Honey is safe for babies too.\"",
+        "Honey helps a cough in anyone over 1 year, but never give it to a baby under 1"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When a Cough Needs a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a doctor — sooner rather than later",
+    "items": [
+      "A cough lasting more than about **3 weeks**, or steadily getting worse",
+      "Coughing up **blood**, or rusty/discoloured phlegm",
+      "**Breathlessness**, wheezing, or chest pain with the cough",
+      "Unexplained **weight loss**, drenching night sweats, or a lasting fever",
+      "A cough in a smoker, or in someone with known heart or lung disease"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Short of those red flags, if a cough is simply dragging on and wearing you down, a doctor can work out the cause — reflux, allergy, asthma, or lingering irritation — and treat it properly. Much of this can start with an **online consultation**, and if a chest exam or scan is needed, the doctor will tell you clearly. You do not have to just \"wait it out\" indefinitely."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "A dry cough that is slowly improving over weeks after a cold",
+        "Warm fluids, honey (over 1 year), steam, avoid smoke and dust"
+      ],
+      [
+        "🟡 See a doctor",
+        "A cough lasting more than about 3 weeks or getting worse, or a cough in a smoker or in someone with heart or lung disease",
+        "Book a consultation to find the cause"
+      ],
+      [
+        "🔴 See a doctor soon",
+        "Coughing up blood or rusty phlegm, breathlessness, wheezing or chest pain, weight loss, drenching night sweats or a lasting fever",
+        "See a doctor promptly"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'understanding-blood-test-report-cbc-guide',
@@ -3433,38 +3812,128 @@ export const articles = [
     readTime: '6 min',
     image: '🤧',
     content: [
-      { type: 'intro', text: 'It is a very particular kind of miserable: a heavy, full head, pressure behind your cheeks and eyes, a blocked nose that no amount of blowing seems to clear, and that unmistakable throb when you bend down to tie your shoes. Sinus congestion is extremely common, especially after a cold or during allergy season, and the good news is that most of it settles with simple care. Here is what is going on in those sinuses and how to feel human again.' },
-      { type: 'heading', text: 'What Your Sinuses Do' },
-      { type: 'paragraph', text: 'Your sinuses are air-filled spaces in the bones around your nose and eyes, lined with a thin layer that makes mucus and drains it into the nose. When that lining gets inflamed — usually from a cold, sometimes allergies — the drainage channels swell shut, mucus backs up, and pressure builds. That trapped-pressure feeling is exactly why a sinus problem makes your whole face and head feel heavy.' },
-      { type: 'heading', text: 'Typical Symptoms' },
-      { type: 'list', items: [
-        '**Facial pressure or pain** — cheeks, forehead, around the eyes',
-        'A **blocked or runny** nose, and post-nasal drip',
-        'A **heavy head** that worsens bending forward',
-        'Reduced sense of **smell**, or a headache',
-        'Sometimes a mild fever or tiredness',
-      ]},
-      { type: 'callout', variant: 'info', text: 'Most sinus congestion after a cold is **viral** and clears on its own — antibiotics do nothing for it. It is normal for it to take a week or two to fully settle.' },
-      { type: 'heading', text: 'What Genuinely Helps' },
-      { type: 'list', items: [
-        '**Steam inhalation** or a warm shower to loosen mucus and ease pressure',
-        '**Saline nasal spray or rinse** to clear and soothe the nasal passages',
-        'Stay **hydrated** — it keeps mucus thin and draining',
-        'A **warm compress** over the face for pressure relief',
-        'Prop your head up a little at night; rest',
-        'If allergies are the trigger, reducing dust/pollen exposure helps',
-      ]},
-      { type: 'callout', variant: 'tip', text: 'Decongestant nasal sprays can help short-term, but do **not** use them for more than a few days — overuse causes a rebound stuffiness that is worse than the original. When in doubt, ask a doctor.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See an ENT doctor if you have', items: [
-        'Symptoms lasting more than about **10 days** without improving, or getting worse after seeming to improve',
-        'A **high fever**, or severe facial pain/swelling',
-        'Swelling or redness **around the eye**, or vision changes (needs urgent care)',
-        'Repeated sinus infections that keep coming back',
-        'A severe headache unlike your usual',
-      ]},
-      { type: 'paragraph', text: 'Most sinus congestion settles with simple home care, but the signs above deserve a doctor — particularly anything around the eyes, or a severe headache, which need prompt attention. An **ENT specialist** can treat stubborn or recurring sinus problems at the source and check whether allergies or structural issues are behind them. An **online consultation** is a convenient first step to review your symptoms and decide whether you need to be seen in person.' },
+  {
+    "type": "intro",
+    "text": "It is a very particular kind of miserable: a heavy, full head, pressure behind your cheeks and eyes, a blocked nose that no amount of blowing seems to clear, and that unmistakable throb when you bend down to tie your shoes. Sinus congestion is extremely common, especially after a cold or during allergy season, and the good news is that most of it settles with simple care. Here is what is going on in those sinuses and how to feel human again."
+  },
+  {
+    "type": "heading",
+    "text": "What Your Sinuses Do"
+  },
+  {
+    "type": "paragraph",
+    "text": "Your sinuses are air-filled spaces in the bones around your nose and eyes, lined with a thin layer that makes mucus and drains it into the nose. When that lining gets inflamed — usually from a cold, sometimes allergies — the drainage channels swell shut, mucus backs up, and pressure builds. That trapped-pressure feeling is exactly why a sinus problem makes your whole face and head feel heavy."
+  },
+  {
+    "type": "heading",
+    "text": "Typical Symptoms"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Facial pressure or pain** — cheeks, forehead, around the eyes",
+      "A **blocked or runny** nose, and post-nasal drip",
+      "A **heavy head** that worsens bending forward",
+      "Reduced sense of **smell**, or a headache",
+      "Sometimes a mild fever or tiredness"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "Most sinus congestion after a cold is **viral** and clears on its own — antibiotics do nothing for it. It is normal for it to take a week or two to fully settle."
+  },
+  {
+    "type": "heading",
+    "text": "What Genuinely Helps"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Steam inhalation** or a warm shower to loosen mucus and ease pressure",
+      "**Saline nasal spray or rinse** to clear and soothe the nasal passages",
+      "Stay **hydrated** — it keeps mucus thin and draining",
+      "A **warm compress** over the face for pressure relief",
+      "Prop your head up a little at night; rest",
+      "If allergies are the trigger, reducing dust/pollen exposure helps"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "text": "Decongestant nasal sprays can help short-term, but do **not** use them for more than a few days — overuse causes a rebound stuffiness that is worse than the original. When in doubt, ask a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Sinus congestion needs antibiotics.\"",
+        "Most sinus congestion after a cold is viral, and antibiotics do nothing for it"
+      ],
+      [
+        "\"Use the decongestant spray for as long as it is blocked.\"",
+        "Use it for a few days at most. Overuse causes rebound stuffiness that is worse"
+      ],
+      [
+        "\"It should clear in a day or two.\"",
+        "It is normal for it to take a week or two to fully settle"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See an ENT doctor if you have",
+    "items": [
+      "Symptoms lasting more than about **10 days** without improving, or getting worse after seeming to improve",
+      "A **high fever**, or severe facial pain/swelling",
+      "Swelling or redness **around the eye**, or vision changes (needs urgent care)",
+      "Repeated sinus infections that keep coming back",
+      "A severe headache unlike your usual"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Most sinus congestion settles with simple home care, but the signs above deserve a doctor — particularly anything around the eyes, or a severe headache, which need prompt attention. An **ENT specialist** can treat stubborn or recurring sinus problems at the source and check whether allergies or structural issues are behind them. An **online consultation** is a convenient first step to review your symptoms and decide whether you need to be seen in person."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Congestion and facial pressure after a cold that is slowly improving within 1 to 2 weeks",
+        "Steam, saline spray, fluids and a warm compress"
+      ],
+      [
+        "🟡 See an ENT doctor",
+        "More than about 10 days without improving, worse after seeming better, a high fever or severe facial pain, or sinus infections that keep coming back",
+        "Book a consultation"
+      ],
+      [
+        "🔴 Urgent",
+        "Swelling or redness around the eye, vision changes, or a severe headache unlike your usual",
+        "Get urgent care"
+      ]
+    ]
+  }
+],
   },
   {
     slug: 'gout-sudden-joint-pain-big-toe-guide',
@@ -5807,41 +6276,161 @@ export const articles = [
     readTime: '7 min',
     image: '🍷',
     content: [
-      { type: 'intro', text: 'Alcohol is woven into celebrations, unwinding, and socialising for many people — which can make it hard to look at honestly. This is not a lecture and not about judgement; it is a clear, factual look at what alcohol actually does to your body, what "moderation" really means, and simple, practical ways to cut down if you want to. Whatever your relationship with alcohol, understanding it helps you make choices that are right for you.' },
-      { type: 'heading', text: 'What Alcohol Does in the Body' },
-      { type: 'paragraph', text: 'Alcohol affects nearly every organ. In the short term it slows the brain (which is the "relaxed" feeling, but also impairs judgement, coordination, and sleep quality). Over time and in larger amounts, it particularly affects the **liver** (which processes it), and is linked to **high blood pressure, heart problems, several cancers, weight gain, low mood, and dependence**. The honest, current scientific view is that there is no clearly "risk-free" level — but risk rises with the amount and frequency.' },
-      { type: 'callout', variant: 'info', text: 'You may have heard "a little alcohol is good for the heart" — the more recent evidence has moved away from that idea. It is best not to see drinking as a health habit; if you drink, less is safer.' },
-      { type: 'heading', text: 'Short-Term vs Long-Term Effects' },
-      { type: 'table', headers: ['Timeframe', 'Effects'], rows: [
-        ['Short term', 'Impaired judgement/coordination, poor sleep, dehydration, hangover'],
-        ['Regular / heavy over time', 'Liver damage, high BP, heart issues, weight gain, low mood, dependence'],
-        ['Long term, higher risk', 'Linked to several cancers and lasting organ damage'],
-      ]},
-      { type: 'heading', text: 'What "Moderation" Roughly Means' },
-      { type: 'paragraph', text: 'Guidelines vary by country, but the shared themes are consistent and practical: keep the amount **low**, spread it out (avoid heavy sessions), have several **alcohol-free days** each week, and never drink and drive or drink while pregnant. If you do not currently drink, there is no health reason to start. The general direction of good advice is simple — **less is better**.' },
-      { type: 'heading', text: 'Practical Ways to Cut Down' },
-      { type: 'list', items: [
-        'Set yourself some **alcohol-free days** each week and stick to them',
-        'Alternate alcoholic drinks with **water** or a soft drink',
-        'Avoid keeping large stocks at home; make it a little less automatic',
-        'Notice your **triggers** (stress, boredom, certain company) and plan a different response',
-        'Track what you actually drink for a week — many people are surprised',
-        'Tell a supportive friend or family member your goal',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'A safety note on cutting down', text: 'If you drink **heavily every day**, do not stop abruptly on your own — sudden withdrawal from heavy alcohol use can be dangerous. Talk to a doctor, who can guide a safe reduction.' },
-      { type: 'heading', text: 'When Drinking Is a Problem' },
-      { type: 'list', items: [
-        'Feeling you **cannot cut down** despite wanting to',
-        'Needing alcohol to **feel normal** or to cope',
-        'Drinking affecting your **work, relationships, mood, or health**',
-        'Family or friends expressing **concern**',
-        'Physical signs like withdrawal shakes, or morning drinking',
-      ]},
-      { type: 'callout', variant: 'success', text: 'Struggling with alcohol is common and it is treatable — reaching out is a strength, not a weakness. Effective, confidential support exists, and cutting down brings genuine, often quick improvements to sleep, mood, energy, and health.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'paragraph', text: 'Talk to a doctor if you want help cutting down, if drinking is affecting your health or life, if you have symptoms that worry you, or if you drink heavily and want to stop safely (which may need medical support to do without risk). A **general physician** or a mental-health professional can help without judgement — and mental-health and lifestyle conversations are exactly where a private **online consultation** shines. Being honest with yourself about alcohol is a genuinely powerful step for your long-term health.' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (NHS, WHO, and national health guidance). It does not replace personalised advice from a doctor, especially for cutting down safely from heavy use.' },
+  {
+    "type": "intro",
+    "text": "Alcohol is woven into celebrations, unwinding, and socialising for many people — which can make it hard to look at honestly. This is not a lecture and not about judgement; it is a clear, factual look at what alcohol actually does to your body, what \"moderation\" really means, and simple, practical ways to cut down if you want to. Whatever your relationship with alcohol, understanding it helps you make choices that are right for you."
+  },
+  {
+    "type": "heading",
+    "text": "What Alcohol Does in the Body"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alcohol affects nearly every organ. In the short term it slows the brain (which is the \"relaxed\" feeling, but also impairs judgement, coordination, and sleep quality). Over time and in larger amounts, it particularly affects the **liver** (which processes it), and is linked to **high blood pressure, heart problems, several cancers, weight gain, low mood, and dependence**. The honest, current scientific view is that there is no clearly \"risk-free\" level — but risk rises with the amount and frequency."
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "text": "You may have heard \"a little alcohol is good for the heart\" — the more recent evidence has moved away from that idea. It is best not to see drinking as a health habit; if you drink, less is safer."
+  },
+  {
+    "type": "heading",
+    "text": "Short-Term vs Long-Term Effects"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Timeframe",
+      "Effects"
     ],
+    "rows": [
+      [
+        "Short term",
+        "Impaired judgement/coordination, poor sleep, dehydration, hangover"
+      ],
+      [
+        "Regular / heavy over time",
+        "Liver damage, high BP, heart issues, weight gain, low mood, dependence"
+      ],
+      [
+        "Long term, higher risk",
+        "Linked to several cancers and lasting organ damage"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "What \"Moderation\" Roughly Means"
+  },
+  {
+    "type": "paragraph",
+    "text": "Guidelines vary by country, but the shared themes are consistent and practical: keep the amount **low**, spread it out (avoid heavy sessions), have several **alcohol-free days** each week, and never drink and drive or drink while pregnant. If you do not currently drink, there is no health reason to start. The general direction of good advice is simple — **less is better**."
+  },
+  {
+    "type": "heading",
+    "text": "Practical Ways to Cut Down"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Set yourself some **alcohol-free days** each week and stick to them",
+      "Alternate alcoholic drinks with **water** or a soft drink",
+      "Avoid keeping large stocks at home; make it a little less automatic",
+      "Notice your **triggers** (stress, boredom, certain company) and plan a different response",
+      "Track what you actually drink for a week — many people are surprised",
+      "Tell a supportive friend or family member your goal"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "A safety note on cutting down",
+    "text": "If you drink **heavily every day**, do not stop abruptly on your own — sudden withdrawal from heavy alcohol use can be dangerous. Talk to a doctor, who can guide a safe reduction."
+  },
+  {
+    "type": "heading",
+    "text": "When Drinking Is a Problem"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Feeling you **cannot cut down** despite wanting to",
+      "Needing alcohol to **feel normal** or to cope",
+      "Drinking affecting your **work, relationships, mood, or health**",
+      "Family or friends expressing **concern**",
+      "Physical signs like withdrawal shakes, or morning drinking"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "success",
+    "text": "Struggling with alcohol is common and it is treatable — reaching out is a strength, not a weakness. Effective, confidential support exists, and cutting down brings genuine, often quick improvements to sleep, mood, energy, and health."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"A little alcohol is good for the heart.\"",
+        "Recent evidence has moved away from this. Drinking is not a health habit; if you drink, less is safer"
+      ],
+      [
+        "\"Heavy drinkers can just stop suddenly.\"",
+        "Sudden withdrawal after heavy daily drinking can be dangerous. A doctor can guide a safe reduction"
+      ],
+      [
+        "\"It is only a problem if you drink every day.\"",
+        "Needing alcohol to cope, not being able to cut down, or drinking that affects work, mood or family are signs too"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "paragraph",
+    "text": "Talk to a doctor if you want help cutting down, if drinking is affecting your health or life, if you have symptoms that worry you, or if you drink heavily and want to stop safely (which may need medical support to do without risk). A **general physician** or a mental-health professional can help without judgement — and mental-health and lifestyle conversations are exactly where a private **online consultation** shines. Being honest with yourself about alcohol is a genuinely powerful step for your long-term health."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Lower risk",
+        "You do not drink, or drink little with several alcohol-free days a week",
+        "Keep it low. Never drink and drive, and do not drink in pregnancy"
+      ],
+      [
+        "🟡 See a doctor",
+        "You want help cutting down, cannot cut down, or drinking affects your health, work, relationships or mood",
+        "Book a consultation. Confidential help works"
+      ],
+      [
+        "🔴 Talk to a doctor first",
+        "Heavy daily drinking and you want to stop, withdrawal shakes, or drinking in the morning",
+        "Do not stop suddenly on your own. A doctor can plan a safe reduction"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health sources (NHS, WHO, and national health guidance). It does not replace personalised advice from a doctor, especially for cutting down safely from heavy use."
+  }
+],
   },
   {
     slug: 'arthritis-osteoarthritis-rheumatoid-explained-guide',
@@ -9965,45 +10554,143 @@ export const articles = [
     readTime: '6 min',
     image: '🧤',
     content: [
-      { type: 'intro', text: 'Some people are famous for it — icy hands and feet even when everyone else is comfortable, or feet so cold they can\'t sleep. Most of the time, cold hands and feet are harmless and simply how your body manages temperature. But occasionally they point to something worth checking. This is a practical, plain-language guide to why your extremities get cold, how to warm up, and the signs that mean you should see a doctor.' },
-      { type: 'heading', text: 'Why Hands and Feet Get Cold' },
-      { type: 'paragraph', text: 'Your body prioritises keeping your **core and vital organs** warm. When it senses cold (or stress), it narrows the blood vessels in your hands and feet to keep warm blood centrally — so your extremities cool down first. That is why cold hands and feet are usually a normal, protective response, not a problem. Some people\'s bodies simply do this more readily than others.' },
-      { type: 'heading', text: 'Common, Usually Harmless Reasons' },
-      { type: 'list', items: [
-        'A **cold environment** — the obvious one',
-        '**Stress or anxiety** (adrenaline narrows small blood vessels)',
-        'Naturally **lower body weight** or being less active',
-        '**Poor circulation** to the extremities, or sitting still too long',
-        '**Smoking** and too much caffeine, which tighten blood vessels',
-      ]},
-      { type: 'heading', text: 'Sometimes It Signals Something to Check' },
-      { type: 'list', items: [
-        '**Raynaud\'s** — fingers/toes turn white, then blue, then red with cold or stress (common and usually manageable)',
-        '**Anaemia** — cold extremities with tiredness and paleness',
-        '**Thyroid (underactive)** — feeling the cold generally, with tiredness and weight gain',
-        '**Diabetes** — long-term, can affect circulation and nerves in the feet',
-        '**Circulation problems** — especially in older adults or smokers',
-      ]},
-      { type: 'callout', variant: 'tip', title: 'The Raynaud\'s colour change', text: 'If your fingers or toes go through a clear **colour sequence — white, then blue, then red** — with cold or stress, often with numbness then tingling as they warm, that pattern points to Raynaud\'s. It is common and usually harmless, but worth mentioning to a doctor, who can advise and (rarely) check for related conditions.' },
-      { type: 'heading', text: 'Simple Ways to Stay Warm' },
-      { type: 'list', items: [
-        'Layer up and keep the **core warm** (a warm torso helps the hands and feet)',
-        'Wear **gloves and warm socks**; keep moving to boost circulation',
-        'Warm up cold hands under warm (not hot) water, and do hand/foot exercises',
-        '**Don\'t smoke**, and go easy on caffeine — both narrow blood vessels',
-        'Manage **stress**, which triggers the cold-extremity response',
-      ]},
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a doctor if', items: [
-        'Cold hands/feet come with **tiredness, paleness, weight change, or feeling cold all over** (possible anaemia or thyroid)',
-        'You have the **white-blue-red colour change** of Raynaud\'s, especially if severe',
-        'Skin becomes **painful, discoloured, or develops sores/ulcers** that don\'t heal',
-        'One hand or foot is **suddenly cold, pale, and painful** — seek urgent care (a possible blocked artery)',
-        'You have **diabetes** and notice changes in your feet (see our diabetic foot care guide)',
-      ]},
-      { type: 'paragraph', text: 'Usually, cold hands and feet just need warmth and better circulation habits. But see a **doctor** for the situations above — simple tests can check for anaemia and thyroid problems, and a sudden, painful, cold limb needs urgent attention. An **online consultation** can help sort out whether your cold hands and feet are just your normal, or worth a test. (See our guides on anaemia, thyroid explained, and diabetic foot care.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health sources (NHS, NIH). It does not replace an assessment by a doctor, who can check for underlying causes when needed.' },
+  {
+    "type": "intro",
+    "text": "Some people are famous for it — icy hands and feet even when everyone else is comfortable, or feet so cold they can't sleep. Most of the time, cold hands and feet are harmless and simply how your body manages temperature. But occasionally they point to something worth checking. This is a practical, plain-language guide to why your extremities get cold, how to warm up, and the signs that mean you should see a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "Why Hands and Feet Get Cold"
+  },
+  {
+    "type": "paragraph",
+    "text": "Your body prioritises keeping your **core and vital organs** warm. When it senses cold (or stress), it narrows the blood vessels in your hands and feet to keep warm blood centrally — so your extremities cool down first. That is why cold hands and feet are usually a normal, protective response, not a problem. Some people's bodies simply do this more readily than others."
+  },
+  {
+    "type": "heading",
+    "text": "Common, Usually Harmless Reasons"
+  },
+  {
+    "type": "list",
+    "items": [
+      "A **cold environment** — the obvious one",
+      "**Stress or anxiety** (adrenaline narrows small blood vessels)",
+      "Naturally **lower body weight** or being less active",
+      "**Poor circulation** to the extremities, or sitting still too long",
+      "**Smoking** and too much caffeine, which tighten blood vessels"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Sometimes It Signals Something to Check"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Raynaud's** — fingers/toes turn white, then blue, then red with cold or stress (common and usually manageable)",
+      "**Anaemia** — cold extremities with tiredness and paleness",
+      "**Thyroid (underactive)** — feeling the cold generally, with tiredness and weight gain",
+      "**Diabetes** — long-term, can affect circulation and nerves in the feet",
+      "**Circulation problems** — especially in older adults or smokers"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "The Raynaud's colour change",
+    "text": "If your fingers or toes go through a clear **colour sequence — white, then blue, then red** — with cold or stress, often with numbness then tingling as they warm, that pattern points to Raynaud's. It is common and usually harmless, but worth mentioning to a doctor, who can advise and (rarely) check for related conditions."
+  },
+  {
+    "type": "heading",
+    "text": "Simple Ways to Stay Warm"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Layer up and keep the **core warm** (a warm torso helps the hands and feet)",
+      "Wear **gloves and warm socks**; keep moving to boost circulation",
+      "Warm up cold hands under warm (not hot) water, and do hand/foot exercises",
+      "**Don't smoke**, and go easy on caffeine — both narrow blood vessels",
+      "Manage **stress**, which triggers the cold-extremity response"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Cold hands always mean a heart or circulation disease.\"",
+        "Usually it is the body keeping the core warm in cold or stress, and it is harmless"
+      ],
+      [
+        "\"Hot water warms cold hands best.\"",
+        "Use warm, not hot, water. Very hot water can hurt numb skin"
+      ],
+      [
+        "\"Tea or coffee will warm you up.\"",
+        "Caffeine and smoking narrow blood vessels and can make hands and feet colder"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a doctor if",
+    "items": [
+      "Cold hands/feet come with **tiredness, paleness, weight change, or feeling cold all over** (possible anaemia or thyroid)",
+      "You have the **white-blue-red colour change** of Raynaud's, especially if severe",
+      "Skin becomes **painful, discoloured, or develops sores/ulcers** that don't heal",
+      "One hand or foot is **suddenly cold, pale, and painful** — seek urgent care (a possible blocked artery)",
+      "You have **diabetes** and notice changes in your feet (see our diabetic foot care guide)"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Usually, cold hands and feet just need warmth and better circulation habits. But see a **doctor** for the situations above — simple tests can check for anaemia and thyroid problems, and a sudden, painful, cold limb needs urgent attention. An **online consultation** can help sort out whether your cold hands and feet are just your normal, or worth a test. (See our guides on anaemia, thyroid explained, and diabetic foot care.)"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Cold hands and feet in cold weather or with stress that warm up with layers and movement",
+        "Layers, gloves and socks, keep moving, go easy on caffeine"
+      ],
+      [
+        "🟡 See a doctor",
+        "Cold hands or feet with tiredness, paleness, weight change or feeling cold all over; the white-blue-red colour change; painful skin or sores that do not heal; or diabetes with foot changes",
+        "Book a consultation. Simple tests can check for anaemia and thyroid problems"
+      ],
+      [
+        "🔴 Urgent",
+        "One hand or foot is suddenly cold, pale and painful",
+        "Get urgent care. It can be a blocked artery"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health sources (NHS, NIH). It does not replace an assessment by a doctor, who can check for underlying causes when needed."
+  }
+],
   },
   {
     slug: 'frequent-urination-why-you-pee-often-guide',
@@ -13527,36 +14214,133 @@ export const articles = [
     readTime: '6 min',
     image: '🦴',
     content: [
-      { type: 'intro', text: 'Persistent neck pain and stiffness — especially as we get older, and increasingly earlier thanks to hours on phones and laptops — is often due to **cervical spondylosis**: age-related wear-and-tear of the spine in the neck. It sounds alarming, but it\'s extremely common (a normal part of ageing for most people) and usually manageable. This is a clear, plain-language guide to what it is, how to ease it, and when neck symptoms need a doctor.' },
-      { type: 'heading', text: 'What Is Cervical Spondylosis?' },
-      { type: 'paragraph', text: 'Cervical spondylosis is **wear-and-tear (degeneration)** of the discs and joints in the neck part of the spine (the cervical spine) over time — a bit like "arthritis of the neck". It\'s so common with age that most people would show some changes on a scan by later life, often without much trouble. Modern "tech neck" from long hours looking down at phones and screens is thought to contribute to neck strain and earlier symptoms.' },
-      { type: 'heading', text: 'Symptoms' },
-      { type: 'list', items: [
-        '**Neck pain and stiffness**, often worse with activity or at the end of the day',
-        'Pain sometimes spreading to the **shoulders or base of the skull** (and headaches)',
-        'A **grinding or clicking** feeling on turning the neck',
-        'If a nerve is pressed: **pain, tingling, numbness, or weakness in an arm/hand**',
-      ]},
-      { type: 'callout', variant: 'warning', title: 'Warning signs that need prompt care', text: 'Most neck pain is mechanical and harmless. But see a doctor promptly for **weakness, numbness, or clumsiness in the arms or hands or legs**, problems with **balance or walking**, or **bladder/bowel changes** — these can suggest the spinal cord or nerves are being compressed and need assessment. Also get neck pain after an **injury** checked.' },
-      { type: 'heading', text: 'How to Ease It' },
-      { type: 'list', items: [
-        'Keep the neck **gently moving** — gentle range-of-motion and neck/shoulder exercises help stiffness',
-        'Improve **posture** — screen at eye level, take breaks from looking down (see our posture guide)',
-        '**Heat** for stiffness; pain relief as advised by a doctor/pharmacist',
-        '**Physiotherapy** can be very helpful for persistent symptoms',
-        'A supportive pillow and good sleeping position',
-      ]},
-      { type: 'callout', variant: 'tip', title: 'Fix the "tech neck"', text: 'A huge, controllable contributor to neck strain is hours spent looking **down** at phones and laptops. Raise your screen to eye level, hold your phone higher, take regular breaks to look up and roll the shoulders, and keep the neck moving. Small changes here relieve and prevent a lot of neck pain.' },
-      { type: 'heading', text: 'When to See a Doctor' },
-      { type: 'callout', variant: 'warning', title: 'See a doctor if', items: [
-        'Neck pain is **severe, persistent, or not improving** with self-care',
-        'You have **arm/hand numbness, tingling, weakness, or clumsiness**',
-        'You have **balance, walking, or bladder/bowel** changes (needs prompt assessment)',
-        'Neck pain follows an **injury**, or comes with fever/unexplained weight loss',
-      ]},
-      { type: 'paragraph', text: 'Everyday neck stiffness usually settles with movement, posture fixes, and time. But see a **doctor or orthopedic specialist** for the situations above — especially any nerve symptoms (arm weakness/numbness) or balance/bladder changes, which need proper assessment. An **online consultation** is a convenient way to describe your neck symptoms, get advice, and find out whether you need in-person examination or a scan. Cervical spondylosis is common and very manageable for most. (See our guides on neck/back pain and posture, and physiotherapy.)' },
-      { type: 'callout', variant: 'info', title: 'A note on sources', text: 'General education based on trusted public health and orthopedic sources (NHS, NIH). It does not replace an assessment by a doctor, especially for neck pain with nerve or balance symptoms.' },
+  {
+    "type": "intro",
+    "text": "Persistent neck pain and stiffness — especially as we get older, and increasingly earlier thanks to hours on phones and laptops — is often due to **cervical spondylosis**: age-related wear-and-tear of the spine in the neck. It sounds alarming, but it's extremely common (a normal part of ageing for most people) and usually manageable. This is a clear, plain-language guide to what it is, how to ease it, and when neck symptoms need a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "What Is Cervical Spondylosis?"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cervical spondylosis is **wear-and-tear (degeneration)** of the discs and joints in the neck part of the spine (the cervical spine) over time — a bit like \"arthritis of the neck\". It's so common with age that most people would show some changes on a scan by later life, often without much trouble. Modern \"tech neck\" from long hours looking down at phones and screens is thought to contribute to neck strain and earlier symptoms."
+  },
+  {
+    "type": "heading",
+    "text": "Symptoms"
+  },
+  {
+    "type": "list",
+    "items": [
+      "**Neck pain and stiffness**, often worse with activity or at the end of the day",
+      "Pain sometimes spreading to the **shoulders or base of the skull** (and headaches)",
+      "A **grinding or clicking** feeling on turning the neck",
+      "If a nerve is pressed: **pain, tingling, numbness, or weakness in an arm/hand**"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "Warning signs that need prompt care",
+    "text": "Most neck pain is mechanical and harmless. But see a doctor promptly for **weakness, numbness, or clumsiness in the arms or hands or legs**, problems with **balance or walking**, or **bladder/bowel changes** — these can suggest the spinal cord or nerves are being compressed and need assessment. Also get neck pain after an **injury** checked."
+  },
+  {
+    "type": "heading",
+    "text": "How to Ease It"
+  },
+  {
+    "type": "list",
+    "items": [
+      "Keep the neck **gently moving** — gentle range-of-motion and neck/shoulder exercises help stiffness",
+      "Improve **posture** — screen at eye level, take breaks from looking down (see our posture guide)",
+      "**Heat** for stiffness; pain relief as advised by a doctor/pharmacist",
+      "**Physiotherapy** can be very helpful for persistent symptoms",
+      "A supportive pillow and good sleeping position"
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Fix the \"tech neck\"",
+    "text": "A huge, controllable contributor to neck strain is hours spent looking **down** at phones and laptops. Raise your screen to eye level, hold your phone higher, take regular breaks to look up and roll the shoulders, and keep the neck moving. Small changes here relieve and prevent a lot of neck pain."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
     ],
+    "rows": [
+      [
+        "\"Rest the neck completely until it heals.\"",
+        "Gentle movement and neck and shoulder exercises help stiffness more than keeping it still"
+      ],
+      [
+        "\"It is just age; nothing helps.\"",
+        "Posture fixes, heat, physiotherapy and a good pillow ease symptoms for most people"
+      ],
+      [
+        "\"Phone use does not matter.\"",
+        "Hours of looking down at phones and laptops strain the neck. Raise screens to eye level and take breaks"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "When to See a Doctor"
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "See a doctor if",
+    "items": [
+      "Neck pain is **severe, persistent, or not improving** with self-care",
+      "You have **arm/hand numbness, tingling, weakness, or clumsiness**",
+      "You have **balance, walking, or bladder/bowel** changes (needs prompt assessment)",
+      "Neck pain follows an **injury**, or comes with fever/unexplained weight loss"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Everyday neck stiffness usually settles with movement, posture fixes, and time. But see a **doctor or orthopedic specialist** for the situations above — especially any nerve symptoms (arm weakness/numbness) or balance/bladder changes, which need proper assessment. An **online consultation** is a convenient way to describe your neck symptoms, get advice, and find out whether you need in-person examination or a scan. Cervical spondylosis is common and very manageable for most. (See our guides on neck/back pain and posture, and physiotherapy.)"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "Your situation",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Neck stiffness that eases with movement, posture fixes and time",
+        "Gentle exercises, heat, screen at eye level and regular breaks"
+      ],
+      [
+        "🟡 See a doctor",
+        "Severe or persistent pain not improving with self-care, pain after an injury, or with fever or unexplained weight loss",
+        "Book a consultation with a doctor or orthopedic specialist"
+      ],
+      [
+        "🔴 Get checked promptly",
+        "Numbness, tingling, weakness or clumsiness in the arms or hands, problems with balance or walking, or bladder or bowel changes",
+        "See a doctor promptly. These can mean nerve or spinal cord pressure"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health and orthopedic sources (NHS, NIH). It does not replace an assessment by a doctor, especially for neck pain with nerve or balance symptoms."
+  }
+],
   },
   {
     slug: 'ankylosing-spondylitis-inflammatory-back-pain-guide',
@@ -17300,174 +18084,174 @@ export const articles = [
     "readTime": "7 min",
     "image": "🌸",
     "content": [
-      {
-        "type": "intro",
-        "text": "Seeing blood when you're pregnant is one of the most frightening moments there is. Take a breath: **bleeding in the first 12 weeks is common**. It happens in roughly **1 in 4 pregnancies**, and many of those go on to be completely healthy. Sometimes it is a sign of miscarriage, and sometimes of an ectopic pregnancy that needs urgent care. This guide explains what to do now, what tests to expect, and what is (and isn't) your fault."
-      },
-      {
-        "type": "callout",
-        "variant": "warning",
-        "title": "⚡ Quick answer",
-        "text": "**Contact a doctor the same day** for any bleeding in pregnancy. **Go to an emergency now** if you have heavy bleeding (soaking a pad an hour for 2 hours), severe or one-sided tummy pain, shoulder-tip pain, dizziness or fainting, or fever. Tell the doctor your **blood group**: if you are Rh-negative you may need an injection."
-      },
-      {
-        "type": "heading",
-        "text": "Possible Reasons for Bleeding"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Reason",
-          "What it usually looks like",
-          "How common"
-        ],
-        "rows": [
-          [
-            "Implantation bleeding",
-            "Light pink or brown spotting around the time a period would be due",
-            "Common, harmless"
-          ],
-          [
-            "Sensitive cervix",
-            "Light spotting after sex or an internal examination",
-            "Common, usually harmless"
-          ],
-          [
-            "Subchorionic haematoma",
-            "A small collection of blood near the pregnancy, seen on scan, causing spotting",
-            "Fairly common, often settles"
-          ],
-          [
-            "Miscarriage",
-            "Bleeding that gets heavier, with period-like cramps, sometimes passing clots or tissue",
-            "About 10–20% of known pregnancies"
-          ],
-          [
-            "Ectopic pregnancy",
-            "Pregnancy growing outside the womb, with one-sided pain, light or dark bleeding, shoulder-tip pain, dizziness",
-            "About 1–2 in 100. An emergency"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "What Tests to Expect"
-      },
-      {
-        "type": "list",
-        "items": [
-          "An **ultrasound scan**, often an internal (transvaginal) scan in early weeks, which gives a clearer view",
-          "A **blood hCG test**, sometimes repeated after 48 hours to see how levels change",
-          "**Blood group** check, and an **anti-D injection** if you are Rh-negative",
-          "Sometimes it's too early to be sure. A repeat scan in 7–14 days is common, and the wait is hard but normal"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "How Worried Should I Be?"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "",
-          "What you notice",
-          "What to do"
-        ],
-        "rows": [
-          [
-            "🟡 Same day",
-            "Light spotting, no pain or mild cramps",
-            "Call your doctor or book a consultation today. Rest and use pads, not tampons"
-          ],
-          [
-            "🔴 Emergency",
-            "Heavy bleeding, large clots, cramps worse than a period",
-            "Go to an emergency"
-          ],
-          [
-            "🔴 Emergency",
-            "One-sided or severe pain, shoulder-tip pain, dizziness or fainting, even with little bleeding",
-            "Possible ectopic pregnancy. Go to an emergency now"
-          ],
-          [
-            "🔴 Urgent",
-            "Fever, chills, or bad-smelling discharge after bleeding",
-            "See a doctor urgently (possible infection)"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "If It Is a Miscarriage: It Was Not Your Fault"
-      },
-      {
-        "type": "paragraph",
-        "text": "Most early miscarriages happen because of a **chromosome problem** in the developing pregnancy, something no one could have caused or prevented. Women are often told, or tell themselves, that it happened because of something they did. It almost never is."
-      },
-      {
-        "type": "table",
-        "headers": [
-          "What people blame",
-          "The fact"
-        ],
-        "rows": [
-          [
-            "Lifting things, housework, working, travel",
-            "Normal daily activity does not cause miscarriage"
-          ],
-          [
-            "Sex, exercise",
-            "Does not cause miscarriage in a normal pregnancy"
-          ],
-          [
-            "Eating papaya, pineapple, \"garam\" foods",
-            "Normal amounts of these foods are not a cause"
-          ],
-          [
-            "A fight, stress, a scare",
-            "Everyday stress does not cause miscarriage"
-          ],
-          [
-            "\"Nazar\" or bad luck",
-            "Miscarriage is a medical event, not a curse"
-          ]
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Your doctor will explain the options: letting it complete naturally, medicine, or a small procedure, depending on your situation. Afterwards, **periods usually return in 4–6 weeks**. One miscarriage does not mean you can't have a healthy pregnancy. Most women go on to have one. After **3 or more** miscarriages, doctors usually recommend specific tests."
-      },
-      {
-        "type": "callout",
-        "variant": "tip",
-        "title": "Grief is real",
-        "text": "Feeling sad, numb, angry or guilty is normal, for partners too. You don't need to \"move on\" quickly. Talk to someone you trust. If low mood lasts weeks or you feel hopeless, please tell your doctor. Support helps. In India, you can also call the Tele-MANAS helpline: **14416**."
-      },
-      {
-        "type": "heading",
-        "text": "Before You Consult, Note These"
-      },
-      {
-        "type": "steps",
-        "items": [
-          "**Weeks of pregnancy** (date of last period, or scan date)",
-          "**When bleeding started**, the colour, and how many pads in the last few hours",
-          "Any **pain** (where, how bad), dizziness, or fever",
-          "Your **blood group** if known, and any previous scan report",
-          "Past pregnancies, and whether you have had an ectopic pregnancy"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "For **light spotting without pain**, an **online consultation** can help you understand what's happening and arrange the right scan and blood tests quickly. A gynaecologist will tell you if you need to come in. For any emergency sign above, go to the nearest hospital first. (See our guides on early pregnancy signs, pregnancy scans and antenatal check-ups.)"
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "A note on sources",
-        "text": "General education based on trusted public health guidance (NHS, ACOG, Royal College of Obstetricians and Gynaecologists, Tele-MANAS). It does not replace an assessment by a doctor."
-      }
+  {
+    "type": "intro",
+    "text": "Seeing blood when you're pregnant is one of the most frightening moments there is. Take a breath: **bleeding in the first 12 weeks is common**. It happens in roughly **1 in 4 pregnancies**, and many of those go on to be completely healthy. Sometimes it is a sign of miscarriage, and sometimes of an ectopic pregnancy that needs urgent care. This guide explains what to do now, what tests to expect, and what is (and isn't) your fault."
+  },
+  {
+    "type": "callout",
+    "variant": "warning",
+    "title": "⚡ Quick answer",
+    "text": "**Contact a doctor the same day** for any bleeding in pregnancy. **Go to an emergency now** if you have heavy bleeding (soaking a pad an hour for 2 hours), severe or one-sided tummy pain, shoulder-tip pain, dizziness or fainting, or fever. Tell the doctor your **blood group**: if you are Rh-negative you may need an injection."
+  },
+  {
+    "type": "heading",
+    "text": "Possible Reasons for Bleeding"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Reason",
+      "What it usually looks like",
+      "How common"
     ],
+    "rows": [
+      [
+        "Implantation bleeding",
+        "Light pink or brown spotting around the time a period would be due",
+        "Common, harmless"
+      ],
+      [
+        "Sensitive cervix",
+        "Light spotting after sex or an internal examination",
+        "Common, usually harmless"
+      ],
+      [
+        "Subchorionic haematoma",
+        "A small collection of blood near the pregnancy, seen on scan, causing spotting",
+        "Fairly common, often settles"
+      ],
+      [
+        "Miscarriage",
+        "Bleeding that gets heavier, with period-like cramps, sometimes passing clots or tissue",
+        "About 10–20% of known pregnancies"
+      ],
+      [
+        "Ectopic pregnancy",
+        "Pregnancy growing outside the womb, with one-sided pain, light or dark bleeding, shoulder-tip pain, dizziness",
+        "About 1–2 in 100. An emergency"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "What Tests to Expect"
+  },
+  {
+    "type": "list",
+    "items": [
+      "An **ultrasound scan**, often an internal (transvaginal) scan in early weeks, which gives a clearer view",
+      "A **blood hCG test**, sometimes repeated after 48 hours to see how levels change",
+      "**Blood group** check, and an **anti-D injection** if you are Rh-negative",
+      "Sometimes it's too early to be sure. A repeat scan in 7–14 days is common, and the wait is hard but normal"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "How Worried Should I Be?"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "What you notice",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟡 Same day",
+        "Light spotting, no pain or mild cramps",
+        "Call your doctor or book a consultation today. Rest and use pads, not tampons"
+      ],
+      [
+        "🔴 Emergency",
+        "Heavy bleeding, large clots, cramps worse than a period",
+        "Go to an emergency"
+      ],
+      [
+        "🔴 Emergency",
+        "One-sided or severe pain, shoulder-tip pain, dizziness or fainting, even with little bleeding",
+        "Possible ectopic pregnancy. Go to an emergency now"
+      ],
+      [
+        "🔴 Urgent",
+        "Fever, chills, or bad-smelling discharge after bleeding",
+        "See a doctor urgently (possible infection)"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "If It Is a Miscarriage: It Was Not Your Fault"
+  },
+  {
+    "type": "paragraph",
+    "text": "Most early miscarriages happen because of a **chromosome problem** in the developing pregnancy, something no one could have caused or prevented. Women are often told, or tell themselves, that it happened because of something they did. It almost never is."
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "Lifting things, housework, working, travel",
+        "Normal daily activity does not cause miscarriage"
+      ],
+      [
+        "Sex, exercise",
+        "Does not cause miscarriage in a normal pregnancy"
+      ],
+      [
+        "Eating papaya, pineapple, \"garam\" foods",
+        "Normal amounts of these foods are not a cause"
+      ],
+      [
+        "A fight, stress, a scare",
+        "Everyday stress does not cause miscarriage"
+      ],
+      [
+        "\"Nazar\" or bad luck",
+        "Miscarriage is a medical event, not a curse"
+      ]
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Your doctor will explain the options: letting it complete naturally, medicine, or a small procedure, depending on your situation. Afterwards, **periods usually return in 4–6 weeks**. One miscarriage does not mean you can't have a healthy pregnancy. Most women go on to have one. After **3 or more** miscarriages, doctors usually recommend specific tests."
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Grief is real",
+    "text": "Feeling sad, numb, angry or guilty is normal, for partners too. You don't need to \"move on\" quickly. Talk to someone you trust. If low mood lasts weeks or you feel hopeless, please tell your doctor. Support helps. In India, you can also call the Tele-MANAS helpline: **14416**."
+  },
+  {
+    "type": "heading",
+    "text": "Before You Consult, Note These"
+  },
+  {
+    "type": "steps",
+    "items": [
+      "**Weeks of pregnancy** (date of last period, or scan date)",
+      "**When bleeding started**, the colour, and how many pads in the last few hours",
+      "Any **pain** (where, how bad), dizziness, or fever",
+      "Your **blood group** if known, and any previous scan report",
+      "Past pregnancies, and whether you have had an ectopic pregnancy"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "For **light spotting without pain**, an **online consultation** can help you understand what's happening and arrange the right scan and blood tests quickly. A gynaecologist will tell you if you need to come in. For any emergency sign above, go to the nearest hospital first. (See our guides on early pregnancy signs, pregnancy scans and antenatal check-ups.)"
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health guidance (NHS, ACOG, Royal College of Obstetricians and Gynaecologists, Tele-MANAS). It does not replace an assessment by a doctor."
+  }
+],
   },
   {
     "slug": "colic-baby-crying-a-lot-why-how-to-soothe-guide",
@@ -17626,161 +18410,190 @@ export const articles = [
     "readTime": "6 min",
     "image": "🧷",
     "content": [
-      {
-        "type": "intro",
-        "text": "Almost every baby gets diaper rash at some point: red, sore, sometimes shiny skin under the nappy that makes changes painful. It isn't a sign of poor care. It's simply what happens when delicate skin stays in contact with wetness and stool. The good news is that most rashes improve within **2–3 days** with the right routine. Here's exactly what to do, and which popular creams to keep away from."
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "⚡ Quick answer",
-        "text": "**Change often, clean gently with water, let the skin air-dry, and apply a thick barrier cream** (zinc oxide or petroleum jelly) at every change. If it hasn't improved in **3 days**, has bright red spots spreading into the folds, blisters or pus, or comes with fever, see a doctor."
-      },
-      {
-        "type": "heading",
-        "text": "The 4-Step Routine That Heals Most Rashes"
-      },
-      {
-        "type": "steps",
-        "items": [
-          "**Change more often**, as soon as the nappy is wet or dirty, including once at night if the rash is bad",
-          "**Clean gently** with lukewarm water and soft cotton or cloth. Avoid scented wipes and soap on the sore area. Pat, don't rub",
-          "**Air time**: leave the nappy off for 10–15 minutes a few times a day on a washable sheet",
-          "**Thick barrier cream** (zinc oxide or petroleum jelly) like icing on a cake, at every change. You don't need to wipe all of it off each time"
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "What Kind of Rash Is It?"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Type",
-          "How it looks",
-          "What helps"
-        ],
-        "rows": [
-          [
-            "Irritant rash (most common)",
-            "Red, sore skin on the bum, thighs and genitals, but the **skin folds are often spared**",
-            "The 4-step routine"
-          ],
-          [
-            "Yeast (candida) rash",
-            "Bright red, **in the folds too**, with small red dots spreading at the edges. Often after antibiotics or a rash lasting over 3 days",
-            "Anti-fungal cream from a doctor"
-          ],
-          [
-            "Allergy or reaction",
-            "Starts after a new wipe, nappy brand, detergent or cream",
-            "Stop the new product"
-          ],
-          [
-            "Infected rash",
-            "Yellow crusts, pus spots, blisters, open sores",
-            "Needs a doctor"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Creams and Habits to Avoid"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Avoid",
-          "Why"
-        ],
-        "rows": [
-          [
-            "**Combination creams with steroids** (often sold as all-in-one \"skin creams\" with an antifungal, an antibiotic and a steroid together)",
-            "Steroids can thin a baby's skin and worsen fungal rashes. Use only if a doctor prescribes them, for a short time"
-          ],
-          [
-            "**Talc or powder**",
-            "It can be breathed in, and it clumps in the folds when wet"
-          ],
-          [
-            "**Scented wipes, soaps, bubble bath**",
-            "Fragrance irritates sore skin"
-          ],
-          [
-            "Tight nappies and plastic pants",
-            "They trap moisture and heat"
-          ],
-          [
-            "Home remedies like turmeric paste or toothpaste",
-            "They can sting or irritate. Plain barrier cream works better"
-          ]
-        ]
-      },
-      {
-        "type": "callout",
-        "variant": "tip",
-        "title": "Cloth nappies?",
-        "text": "They're fine. Change them often, wash with a mild, unscented detergent, rinse well, and dry in the sun if you can. Avoid fabric softener."
-      },
-      {
-        "type": "heading",
-        "text": "How Worried Should I Be?"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "",
-          "What you notice",
-          "What to do"
-        ],
-        "rows": [
-          [
-            "🟢 Usually fine",
-            "Mild redness, the baby is otherwise well",
-            "The 4-step routine for 2–3 days"
-          ],
-          [
-            "🟡 See a doctor",
-            "No better after 3 days, red dots in the folds, or the rash keeps coming back",
-            "Book a consultation. It may be yeast"
-          ],
-          [
-            "🔴 See a doctor today",
-            "Blisters, pus, open or bleeding sores, or the rash spreading beyond the nappy area",
-            "See a doctor the same day"
-          ],
-          [
-            "🔴 Urgent",
-            "Rash with fever, the baby is unusually sleepy or not feeding, or very young (under 6 weeks) and unwell",
-            "Go to a doctor urgently"
-          ]
-        ]
-      },
-      {
-        "type": "heading",
-        "text": "Before You Consult, Note These"
-      },
-      {
-        "type": "steps",
-        "items": [
-          "**Clear photos** of the rash in good light (including the folds)",
-          "When it started, and what you've tried (creams, by name)",
-          "Any recent **antibiotics**, diarrhoea or new products",
-          "Nappy type (disposable or cloth) and how often it's changed",
-          "Whether the baby has a fever or is feeding normally"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Diaper rash is ideal for an **online consultation**: a pediatrician can usually tell the type from clear photos and suggest the right cream, saving a trip with a sore, unhappy baby. (See our guides on newborn concerns and your baby's first year.)"
-      },
-      {
-        "type": "callout",
-        "variant": "info",
-        "title": "A note on sources",
-        "text": "General education based on trusted public health guidance (NHS, American Academy of Pediatrics, American Academy of Dermatology). It does not replace an assessment by a doctor."
-      }
+  {
+    "type": "intro",
+    "text": "Almost every baby gets diaper rash at some point: red, sore, sometimes shiny skin under the nappy that makes changes painful. It isn't a sign of poor care. It's simply what happens when delicate skin stays in contact with wetness and stool. The good news is that most rashes improve within **2–3 days** with the right routine. Here's exactly what to do, and which popular creams to keep away from."
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "⚡ Quick answer",
+    "text": "**Change often, clean gently with water, let the skin air-dry, and apply a thick barrier cream** (zinc oxide or petroleum jelly) at every change. If it hasn't improved in **3 days**, has bright red spots spreading into the folds, blisters or pus, or comes with fever, see a doctor."
+  },
+  {
+    "type": "heading",
+    "text": "The 4-Step Routine That Heals Most Rashes"
+  },
+  {
+    "type": "steps",
+    "items": [
+      "**Change more often**, as soon as the nappy is wet or dirty, including once at night if the rash is bad",
+      "**Clean gently** with lukewarm water and soft cotton or cloth. Avoid scented wipes and soap on the sore area. Pat, don't rub",
+      "**Air time**: leave the nappy off for 10–15 minutes a few times a day on a washable sheet",
+      "**Thick barrier cream** (zinc oxide or petroleum jelly) like icing on a cake, at every change. You don't need to wipe all of it off each time"
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "What Kind of Rash Is It?"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Type",
+      "How it looks",
+      "What helps"
     ],
+    "rows": [
+      [
+        "Irritant rash (most common)",
+        "Red, sore skin on the bum, thighs and genitals, but the **skin folds are often spared**",
+        "The 4-step routine"
+      ],
+      [
+        "Yeast (candida) rash",
+        "Bright red, **in the folds too**, with small red dots spreading at the edges. Often after antibiotics or a rash lasting over 3 days",
+        "Anti-fungal cream from a doctor"
+      ],
+      [
+        "Allergy or reaction",
+        "Starts after a new wipe, nappy brand, detergent or cream",
+        "Stop the new product"
+      ],
+      [
+        "Infected rash",
+        "Yellow crusts, pus spots, blisters, open sores",
+        "Needs a doctor"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Creams and Habits to Avoid"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Avoid",
+      "Why"
+    ],
+    "rows": [
+      [
+        "**Combination creams with steroids** (often sold as all-in-one \"skin creams\" with an antifungal, an antibiotic and a steroid together)",
+        "Steroids can thin a baby's skin and worsen fungal rashes. Use only if a doctor prescribes them, for a short time"
+      ],
+      [
+        "**Talc or powder**",
+        "It can be breathed in, and it clumps in the folds when wet"
+      ],
+      [
+        "**Scented wipes, soaps, bubble bath**",
+        "Fragrance irritates sore skin"
+      ],
+      [
+        "Tight nappies and plastic pants",
+        "They trap moisture and heat"
+      ],
+      [
+        "Home remedies like turmeric paste or toothpaste",
+        "They can sting or irritate. Plain barrier cream works better"
+      ]
+    ]
+  },
+  {
+    "type": "callout",
+    "variant": "tip",
+    "title": "Cloth nappies?",
+    "text": "They're fine. Change them often, wash with a mild, unscented detergent, rinse well, and dry in the sun if you can. Avoid fabric softener."
+  },
+  {
+    "type": "heading",
+    "text": "Myth vs Fact"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "Myth",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "\"Talcum powder keeps the area dry.\"",
+        "Powder can be breathed in and clumps in the folds when wet. Use a thick barrier cream instead"
+      ],
+      [
+        "\"Wipe off all the cream at every change.\"",
+        "Not needed. Clean gently and add more barrier cream on top"
+      ],
+      [
+        "\"Any all-in-one skin cream will clear it.\"",
+        "Combination creams with steroids can thin a baby’s skin and make fungal rashes worse. Use them only if a doctor prescribes"
+      ],
+      [
+        "\"Cloth nappies cause rash.\"",
+        "Cloth nappies are fine if changed often and washed with a mild, unscented detergent"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "How Worried Should I Be?"
+  },
+  {
+    "type": "table",
+    "headers": [
+      "",
+      "What you notice",
+      "What to do"
+    ],
+    "rows": [
+      [
+        "🟢 Usually fine",
+        "Mild redness, the baby is otherwise well",
+        "The 4-step routine for 2–3 days"
+      ],
+      [
+        "🟡 See a doctor",
+        "No better after 3 days, red dots in the folds, or the rash keeps coming back",
+        "Book a consultation. It may be yeast"
+      ],
+      [
+        "🔴 See a doctor today",
+        "Blisters, pus, open or bleeding sores, or the rash spreading beyond the nappy area",
+        "See a doctor the same day"
+      ],
+      [
+        "🔴 Urgent",
+        "Rash with fever, the baby is unusually sleepy or not feeding, or very young (under 6 weeks) and unwell",
+        "Go to a doctor urgently"
+      ]
+    ]
+  },
+  {
+    "type": "heading",
+    "text": "Before You Consult, Note These"
+  },
+  {
+    "type": "steps",
+    "items": [
+      "**Clear photos** of the rash in good light (including the folds)",
+      "When it started, and what you've tried (creams, by name)",
+      "Any recent **antibiotics**, diarrhoea or new products",
+      "Nappy type (disposable or cloth) and how often it's changed",
+      "Whether the baby has a fever or is feeding normally"
+    ]
+  },
+  {
+    "type": "paragraph",
+    "text": "Diaper rash is ideal for an **online consultation**: a pediatrician can usually tell the type from clear photos and suggest the right cream, saving a trip with a sore, unhappy baby. (See our guides on newborn concerns and your baby's first year.)"
+  },
+  {
+    "type": "callout",
+    "variant": "info",
+    "title": "A note on sources",
+    "text": "General education based on trusted public health guidance (NHS, American Academy of Pediatrics, American Academy of Dermatology). It does not replace an assessment by a doctor."
+  }
+],
   },
   {
     "slug": "starting-solid-foods-baby-6-months-first-foods-guide",
