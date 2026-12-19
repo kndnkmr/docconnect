@@ -560,5 +560,9 @@ export const titlesHi = {
   "fruits-at-night-evening-banana-guava-grapes-best-time-to-eat-fruit-myths-guide": "Raat Ko Fal Khana Chahiye Ya Nahi? Raat Ko Kela, Amrood, Angoor Aur Fal Khane Ka Sahi Samay",
   "garam-thandi-taaseer-hot-cold-foods-mango-pimples-eggs-summer-papaya-myths-guide": "Garam Aur Thandi Taaseer: Kya Aam Se Daane Hote Hain? Garmi Mein Ande, Papita Aur Dusre Myth",
   "rice-at-night-weight-gain-rice-vs-roti-diabetes-reheated-rice-myths-guide": "Kya Raat Ko Chawal Khane Se Mota Hote Hain? Chawal Ya Roti, Sugar Aur Bache Chawal",
+  "does-ghee-make-you-fat-desi-ghee-heart-cholesterol-pregnancy-normal-delivery-myths-guide": "Kya Ghee Khane Se Mota Hote Hain? Desi Ghee, Cholesterol, Pregnancy Aur Roz Kitna Ghee Khayein",
+  "eating-sweets-after-meals-meetha-digestion-diabetes-saunf-mishri-paan-supari-myths-guide": "Khane Ke Baad Meetha Khana Chahiye? Meetha Aur Pachan, Sugar, Saunf, Mishri Aur Paan",
+  "onion-in-pocket-heat-stroke-loo-myth-raw-onion-summer-what-really-protects-guide": "Kya Jeb Mein Pyaz Rakhne Se Loo Nahi Lagti? Garmi Ke Myth Aur Loo Se Bachne Ke Sahi Tarike",
+  "food-combinations-myths-egg-and-fish-egg-milk-honey-ghee-radish-milk-viruddh-ahaar-guide": "Anda Aur Machhli Saath Mein, Doodh Aur Nimbu, Shahad Aur Ghee: Viruddh Aahar Ke Myth Aur Sach",
   "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide": "Teenagers Mein Akelapan: Sanket, Karan, Social Media, Mata-Pita Kaise Madad Karein Aur Madad Kab Lein",
 };

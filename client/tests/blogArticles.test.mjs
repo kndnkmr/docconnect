@@ -20,6 +20,11 @@ test('slugs are unique and URL-safe', () => {
   }
 });
 
+test('no article is dated in the future (readers would see a date that has not come yet)', () => {
+  // Tomorrow in India, so an article written late at night is never flagged by time zones.
+  const limit = new Date(Date.now() + (5.5 + 24) * 3600 * 1000).toISOString().slice(0, 10);
+  for (const a of articles) assert.ok(a.publishedDate <= limit, `${a.slug} publishedDate ${a.publishedDate} is in the future`);
+});
 test('every article has its fields, English body and a Hindi (Devanagari) translation', async () => {
   for (const a of articles) {
     for (const f of ['title', 'description', 'specialization', 'publishedDate', 'readTime', 'image']) assert.ok(a[f], `${a.slug} missing ${f}`);

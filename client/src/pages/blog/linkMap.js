@@ -632,4 +632,13 @@ export const INTERNAL_LINKS = {
   'heating foods': 'garam-thandi-taaseer-hot-cold-foods-mango-pimples-eggs-summer-papaya-myths-guide',
   'rice at night': 'rice-at-night-weight-gain-rice-vs-roti-diabetes-reheated-rice-myths-guide',
   'leftover rice': 'rice-at-night-weight-gain-rice-vs-roti-diabetes-reheated-rice-myths-guide',
+  'oral cancer warning signs': 'oral-cancer-mouth-early-warning-signs-screening-guide',
+  'tea after meals': 'tea-or-coffee-on-empty-stomach-after-meals-acidity-iron-absorption-guide',
+  'garam-thandi taaseer': 'garam-thandi-taaseer-hot-cold-foods-mango-pimples-eggs-summer-papaya-myths-guide',
+  'desi ghee': 'does-ghee-make-you-fat-desi-ghee-heart-cholesterol-pregnancy-normal-delivery-myths-guide',
+  'sweets after meals': 'eating-sweets-after-meals-meetha-digestion-diabetes-saunf-mishri-paan-supari-myths-guide',
+  'supari': 'eating-sweets-after-meals-meetha-digestion-diabetes-saunf-mishri-paan-supari-myths-guide',
+  'loo': 'onion-in-pocket-heat-stroke-loo-myth-raw-onion-summer-what-really-protects-guide',
+  'viruddh ahaar': 'food-combinations-myths-egg-and-fish-egg-milk-honey-ghee-radish-milk-viruddh-ahaar-guide',
+  'food combinations': 'food-combinations-myths-egg-and-fish-egg-milk-honey-ghee-radish-milk-viruddh-ahaar-guide',
 };

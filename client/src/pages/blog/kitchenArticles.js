@@ -32,4 +32,8 @@ export const KITCHEN_SLUGS = [
   'fruits-at-night-evening-banana-guava-grapes-best-time-to-eat-fruit-myths-guide',
   'garam-thandi-taaseer-hot-cold-foods-mango-pimples-eggs-summer-papaya-myths-guide',
   'rice-at-night-weight-gain-rice-vs-roti-diabetes-reheated-rice-myths-guide',
+  'does-ghee-make-you-fat-desi-ghee-heart-cholesterol-pregnancy-normal-delivery-myths-guide',
+  'eating-sweets-after-meals-meetha-digestion-diabetes-saunf-mishri-paan-supari-myths-guide',
+  'onion-in-pocket-heat-stroke-loo-myth-raw-onion-summer-what-really-protects-guide',
+  'food-combinations-myths-egg-and-fish-egg-milk-honey-ghee-radish-milk-viruddh-ahaar-guide',
 ];

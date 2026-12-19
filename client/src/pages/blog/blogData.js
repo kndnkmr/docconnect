@@ -50407,7 +50407,7 @@ export const articles = [
     "title": "How Long After Eating Should You Go to Bed? The Right Gap Between Dinner and Sleep",
     "description": "How many hours should you wait between dinner and bed? Why lying down soon after food causes acidity, how a short walk helps, what to do if you are hungry at night, and when to see a doctor.",
     "specialization": "Gastroenterologist",
-    "publishedDate": "2026-12-20",
+    "publishedDate": "2026-12-17",
     "readTime": "6 min",
     "image": "🌙",
     "content": [
@@ -50586,7 +50586,7 @@ export const articles = [
     "title": "Should You Drink Water With Meals? Before, During or After Eating: Myths and Facts",
     "description": "Does drinking water with food harm digestion? Cold vs warm water, drinking before meals for weight, and what to do if water gives you acidity or bloating.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-20",
+    "publishedDate": "2026-12-17",
     "readTime": "5 min",
     "image": "💧",
     "content": [
@@ -50751,7 +50751,7 @@ export const articles = [
     "title": "Tea or Coffee on an Empty Stomach or After Meals: Acidity, Iron and When to Drink It",
     "description": "Is bed tea bad for you? What early-morning chai does to acidity, why tea with meals lowers iron, and the best time to drink tea or coffee.",
     "specialization": "Gastroenterologist",
-    "publishedDate": "2026-12-21",
+    "publishedDate": "2026-12-17",
     "readTime": "6 min",
     "image": "☕",
     "content": [
@@ -50951,7 +50951,7 @@ export const articles = [
     "title": "Is Curd (Dahi) at Night Bad? Cold, Cough, Mucus and Acidity: Myth vs Fact",
     "description": "Many Indian homes say never eat curd at night. What does the evidence say about curd, colds and mucus? Who may feel worse, and how to enjoy dahi or chaas safely.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-21",
+    "publishedDate": "2026-12-17",
     "readTime": "5 min",
     "image": "🥣",
     "content": [
@@ -51132,7 +51132,7 @@ export const articles = [
     "title": "Mouth Ulcers or Swelling After Eating From Someone Else's Plate? What Really Spreads and What Is a Myth",
     "description": "Can eating jootha give you mouth ulcers or a swollen mouth? What really spreads through shared plates and glasses, what is a myth, and when to see a doctor.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-22",
+    "publishedDate": "2026-12-18",
     "readTime": "7 min",
     "image": "👄",
     "content": [
@@ -51341,7 +51341,7 @@ export const articles = [
     "title": "How to Reduce Breast Fat: What Really Works for Women and Men (Chest Fat vs Gynecomastia)",
     "description": "Can you reduce breast fat with exercise, diet or creams? What really works for women and men, chest fat vs gynecomastia, common myths, and when to see a doctor.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-23",
+    "publishedDate": "2026-12-18",
     "readTime": "8 min",
     "image": "🏋️",
     "content": [
@@ -51562,7 +51562,7 @@ export const articles = [
     "title": "Fatty Liver Grade 1, 2 or 3 in Your Ultrasound: What It Means, Diet and How to Reverse It",
     "description": "Fatty liver grade 1, 2 or 3 in your ultrasound report? What it means, is it serious, which tests to do next, an Indian diet plan and how to reverse it.",
     "specialization": "Gastroenterologist",
-    "publishedDate": "2026-12-24",
+    "publishedDate": "2026-12-18",
     "readTime": "8 min",
     "image": "🫀",
     "content": [
@@ -51832,7 +51832,7 @@ export const articles = [
     "title": "Normal Blood Pressure by Age: Chart for Children, Adults and Older People (and the 100 + Age Myth)",
     "description": "What is normal BP for your age? A simple chart for children, adults, over-60s and pregnancy, when BP is high or low, the 100 + age myth, and when to see a doctor.",
     "specialization": "Cardiologist",
-    "publishedDate": "2026-12-25",
+    "publishedDate": "2026-12-18",
     "readTime": "7 min",
     "image": "🩺",
     "content": [
@@ -52084,7 +52084,7 @@ export const articles = [
     "title": "Nightfall (Swapndosh) and Masturbation: Do They Cause Weakness? Facts, Myths and When to See a Doctor",
     "description": "Is nightfall (swapndosh) or masturbation harmful? Do they cause weakness, hair fall or infertility? Medical facts, common myths, and when to see a doctor.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-26",
+    "publishedDate": "2026-12-18",
     "readTime": "7 min",
     "image": "🌙",
     "content": [
@@ -52244,7 +52244,7 @@ export const articles = [
     "title": "How to Increase Height: What Really Works, Can You Grow After 18, and Height Myths",
     "description": "Can you increase height after 18? When growth stops, what really helps children and teens grow, why height pills and hanging do not work, and when to see a doctor.",
     "specialization": "Pediatrician",
-    "publishedDate": "2026-12-27",
+    "publishedDate": "2026-12-18",
     "readTime": "7 min",
     "image": "📏",
     "content": [
@@ -52455,7 +52455,7 @@ export const articles = [
     "title": "Itching in the Private Parts or Groin (Men and Women): Common Causes and What to Do",
     "description": "Itching in the groin or private parts? Common causes in men and women (fungus, yeast, sweat rash, scabies, lice, STIs, soaps), safe care and when to see a doctor.",
     "specialization": "Dermatologist",
-    "publishedDate": "2026-12-28",
+    "publishedDate": "2026-12-19",
     "readTime": "7 min",
     "image": "🩲",
     "content": [
@@ -52643,7 +52643,7 @@ export const articles = [
     "title": "Is Eating Fruit at Night Bad? Banana, Guava, Grapes and the Best Time to Eat Fruit (Myths vs Facts)",
     "description": "Should fruit be eaten only in the morning? Banana or guava at night, fruit after meals, water after watermelon, fruit with milk: what is myth and what is true.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-29",
+    "publishedDate": "2026-12-19",
     "readTime": "7 min",
     "image": "🍇",
     "content": [
@@ -52843,7 +52843,7 @@ export const articles = [
     "title": "Garam and Thandi Taaseer: Do Foods Heat or Cool the Body? Mango, Eggs, Papaya and Other Myths",
     "description": "Does mango cause pimples? Are eggs bad in summer? Is papaya unsafe in pregnancy? What \"garam\" and \"thandi\" foods really do, the myths, and the few real risks.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-30",
+    "publishedDate": "2026-12-19",
     "readTime": "7 min",
     "image": "🥭",
     "content": [
@@ -53028,7 +53028,7 @@ export const articles = [
     "title": "Does Eating Rice at Night Cause Weight Gain? Rice vs Roti, Diabetes and Leftover Rice Safety",
     "description": "Does rice at night make you fat? Rice vs roti, white vs brown rice, rice and diabetes, draining the starch, and how to store leftover rice safely. Myths vs facts.",
     "specialization": "General Physician",
-    "publishedDate": "2026-12-31",
+    "publishedDate": "2026-12-19",
     "readTime": "7 min",
     "image": "🍚",
     "content": [
@@ -53202,6 +53202,806 @@ export const articles = [
         "variant": "tip",
         "title": "Talk to a doctor from home",
         "text": "Want a meal plan with rice that suits your sugar or weight? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "does-ghee-make-you-fat-desi-ghee-heart-cholesterol-pregnancy-normal-delivery-myths-guide",
+    "title": "Does Ghee Make You Fat? Desi Ghee, Heart, Cholesterol, Pregnancy and How Much Is Safe",
+    "description": "Is desi ghee healthy or fattening? How much ghee a day is safe, ghee and cholesterol, ghee in the 9th month for normal delivery, ghee vs vanaspati: myths vs facts.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "🧈",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Ghee is part of almost every Indian kitchen, from the tadka in dal to the spoon on a hot roti. Some people say desi ghee is pure and good for the heart, joints and brain. Others say it causes weight gain and heart attacks. Pregnant women are often told to eat extra ghee in the last month for an easy delivery. This guide explains what ghee really contains, how much is fine, who should be careful, and which beliefs are myths."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Ghee does not make you fat by itself, but it is pure fat: one teaspoon has about 45 calories. Extra ghee adds weight like any extra calories.** **1 to 2 teaspoons of ghee a day is fine for most healthy adults, as part of a total of about 5 to 6 teaspoons of all oil, ghee and butter together.** **Ghee is high in saturated fat. People with high cholesterol, heart disease or diabetes should keep it small.** **Eating extra ghee in the 9th month does not make delivery easier. It only adds weight.** **Vanaspati (dalda) is worse than ghee because of trans fat.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is in Ghee?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ghee is butter with the water and milk solids removed. It is almost **100 percent fat**, and about 60 percent of that is **saturated fat**. It has small amounts of vitamin A. It does not contain protein, fibre or calcium. One teaspoon (5 g) has about 45 calories, and one tablespoon about 135 calories."
+      },
+      {
+        "type": "paragraph",
+        "text": "Saturated fat can raise LDL (\"bad\") cholesterol in many people. This is why heart guidelines advise keeping saturated fat low, not because ghee is a poison. In small amounts, as part of a diet with plenty of vegetables, dal and whole grains, ghee is not harmful for most people."
+      },
+      {
+        "type": "heading",
+        "text": "How Much Ghee Is Fine?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Who",
+          "Suggested amount",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Healthy adult",
+            "1 to 2 teaspoons a day",
+            "Count it within about 25 to 30 g (5 to 6 teaspoons) of all fats a day, including cooking oil"
+          ],
+          [
+            "High cholesterol, heart disease, diabetes, overweight",
+            "About 1 teaspoon a day or less",
+            "Use oils like mustard or groundnut for most cooking"
+          ],
+          [
+            "Children with normal weight",
+            "A little in food, as the family eats",
+            "Not needed in large amounts"
+          ],
+          [
+            "Underweight children or adults",
+            "A doctor may suggest a little extra",
+            "Ghee is an easy way to add calories, along with protein foods"
+          ],
+          [
+            "Pregnancy",
+            "Same as a healthy adult",
+            "Extra ghee in the last month only adds weight"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ghee vs Oil vs Vanaspati"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ghee:** high in saturated fat. Fine in small amounts. Has a high smoke point, so it suits tadka and roasting",
+          "**Mustard, groundnut, rice bran, til oils:** more unsaturated fat. Better for most daily cooking. Using two oils in rotation is a good habit (see our guide on cooking oil)",
+          "**Vanaspati (dalda) and many bakery fats:** made by hardening vegetable oil, and can contain **trans fat**, which is the worst fat for the heart. Avoid where you can",
+          "**Reused oil or ghee:** repeatedly heating the same fat for frying forms harmful compounds. Do not reuse frying oil again and again"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Beliefs About Ghee"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Belief",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "\"Desi ghee is good for the heart.\"",
+            "No good evidence. Its saturated fat can raise cholesterol. Small amounts are fine; large amounts are not heart-healthy"
+          ],
+          [
+            "\"Ghee lubricates the joints.\"",
+            "Eating ghee does not reach or oil the joints. Joint pain needs weight control, exercise and a doctor’s advice"
+          ],
+          [
+            "\"Ghee in the 9th month helps normal delivery.\"",
+            "There is no evidence. Delivery depends on the baby’s position, the pelvis, labour and medical care. Extra ghee adds weight and can raise sugar"
+          ],
+          [
+            "\"Ghee cures constipation.\"",
+            "A little fat may ease stools slightly, but water, fibre (vegetables, fruit, dal) and walking help far more"
+          ],
+          [
+            "\"Ghee coffee or ghee on an empty stomach burns fat.\"",
+            "No. It adds calories. There is no proven fat-burning effect"
+          ],
+          [
+            "\"Ghee makes children intelligent and strong.\"",
+            "Children need varied food, protein, iron and sleep. Ghee alone does not boost brains or strength"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Simple ways to enjoy ghee sensibly",
+        "text": "Measure with a teaspoon instead of pouring from the jar. Use ghee for flavour at the end (on dal or a roti), not for deep frying. Cook the rest of the meal in oil. Check the label or buy from a trusted source, since ghee can be adulterated (see our guide on food adulteration)."
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Healthy weight, normal cholesterol, 1 to 2 teaspoons of ghee a day",
+            "Carry on, and keep total oil and ghee to 5 to 6 teaspoons a day"
+          ],
+          [
+            "🟡 Consultation",
+            "High cholesterol, diabetes, heart disease, weight going up, or pregnant and confused about what to eat",
+            "Book a consultation. Bring your lipid profile and sugar reports if you have them"
+          ],
+          [
+            "🔴 Urgent",
+            "Chest pain or pressure, breathlessness, or pain spreading to the arm or jaw",
+            "This can be a heart attack. Call 112 or 108 now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can look at your cholesterol and sugar reports and tell you how much ghee and oil suits you. (See our guides on cooking oil, lipid profile, belly fat and pregnancy diet.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, FSSAI, WHO guidance on saturated and trans fat, American College of Obstetricians and Gynecologists). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure how much ghee suits your cholesterol or weight? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "eating-sweets-after-meals-meetha-digestion-diabetes-saunf-mishri-paan-supari-myths-guide",
+    "title": "Should You Eat Something Sweet After Meals? Meetha, Digestion, Diabetes, Saunf and Paan Myths",
+    "description": "Does meetha after a meal help digestion? Sweets and diabetes, how much sugar a day is safe, saunf-mishri, sugar-free sweets, and why supari and paan are risky.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "🍬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Khane ke baad thoda meetha zaroori hai, khana pachta hai.\" In many homes, a meal is not complete without a sweet, a spoon of sugar, gur, saunf-mishri or a paan. Is there any health reason for this, or is it just a habit? This guide explains what sweets after a meal really do, how much sugar is safe, what people with diabetes should know, and one real risk often hidden in the after-meal paan."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Sweets do not help digestion. The stomach and intestines digest food without any sugar.** **The craving for something sweet after a meal is mostly habit.** **If you do eat a sweet, a small piece right after a meal raises blood sugar less than the same sweet eaten alone on an empty stomach.** **Keep added sugar to less than about 6 teaspoons (25 g) a day. One gulab jamun or two pieces of barfi can use up most of that.** **Plain saunf is fine. Supari (areca nut), in paan or mouth fresheners, can cause mouth cancer.**"
+      },
+      {
+        "type": "heading",
+        "text": "Does Meetha Help Digestion?"
+      },
+      {
+        "type": "paragraph",
+        "text": "No. Digestion is done by stomach acid, enzymes from the pancreas and bile from the liver. **Sugar does not speed it up.** Some people feel that the meal \"settles\" after a sweet, but that is because a sweet taste signals the end of a meal and gives a feeling of satisfaction. Habits from childhood play a big part: if sweets always ended dinner at home, the body learns to expect them."
+      },
+      {
+        "type": "heading",
+        "text": "Sweet After a Meal vs Sweet on Its Own"
+      },
+      {
+        "type": "paragraph",
+        "text": "There is one helpful point here, especially for people with diabetes. When a sweet is eaten **at the end of a meal** that had fibre (vegetables, dal, salad) and protein, sugar enters the blood more slowly than when the same sweet is eaten **alone** between meals. So if you are going to eat a sweet, a **small piece right after a meal** is a better choice than a sweet snack in the evening. The total amount still matters most."
+      },
+      {
+        "type": "heading",
+        "text": "How Much Sugar Is Too Much?"
+      },
+      {
+        "type": "paragraph",
+        "text": "WHO advises keeping added sugar below 10 percent of daily calories, and ideally below 5 percent, which is about **25 g or 6 level teaspoons a day** for an adult. This includes sugar in tea, sweets, biscuits, cold drinks and packaged foods. Approximate sugar and calories in common sweets:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sweet (1 piece or serving)",
+          "Approximate calories",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Gulab jamun (1 medium, with syrup)",
+            "150 to 175",
+            "Fried and soaked in sugar syrup"
+          ],
+          [
+            "Rasgulla (1 medium)",
+            "100 to 125",
+            "Squeezing out the syrup cuts some sugar"
+          ],
+          [
+            "Jalebi (2 small pieces)",
+            "150 to 200",
+            "Fried and soaked in syrup"
+          ],
+          [
+            "Barfi or peda (1 piece)",
+            "100 to 150",
+            "Rich in sugar and milk fat"
+          ],
+          [
+            "Kheer (1 small katori)",
+            "150 to 200",
+            "Less sugar if you make it at home"
+          ],
+          [
+            "1 teaspoon of sugar, gur or mishri",
+            "About 20",
+            "Gur and mishri are sugar too"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Diabetes and Sweets"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**You do not have to give up sweets for life**, but they must be small, occasional and counted (see our guide on diabetes diet)",
+          "**Eat a sweet only after a meal**, not alone, and choose a small piece",
+          "**On a day you have a sweet**, cut down on rice, roti or other sweet things",
+          "**\"Sugar-free\" sweets** still have calories from khoya, ghee and flour, and some sweeteners (sorbitol, maltitol) cause loose motions in larger amounts",
+          "**Check your sugar 2 hours after** the meal on days you eat sweets, to see how your body responds",
+          "**Gur, honey and mishri** raise sugar like white sugar does (see our guide on jaggery and honey)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Saunf, Mishri and Paan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "After-meal habit",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "Plain saunf (fennel seeds)",
+            "Fine. It freshens the mouth and some people find it eases gas. A small spoon is enough"
+          ],
+          [
+            "Mishri, sugar-coated saunf",
+            "This is sugar. Count it if you have diabetes or want to lose weight"
+          ],
+          [
+            "Plain paan (betel leaf) without supari or tobacco",
+            "Generally harmless in small amounts"
+          ],
+          [
+            "Paan with supari, or supari / pan masala mouth fresheners",
+            "Areca nut (supari) is a known cause of mouth cancer and oral submucous fibrosis (stiff mouth that cannot open fully), even without tobacco"
+          ],
+          [
+            "Paan with tobacco, gutka, zarda",
+            "Greatly increases the risk of mouth cancer. Avoid completely"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Supari is not a harmless mouth freshener",
+        "text": "Many people chew supari or sweet \"mukhwas\" with supari daily, and give it to children. Areca nut is classed by the WHO cancer agency as a cause of cancer. Signs to watch: **a white or red patch in the mouth, a sore that does not heal in 3 weeks, or the mouth slowly opening less**. These need a doctor or dentist (see our guide on oral cancer warning signs)."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Meetha after food helps digestion.\"",
+            "Sweets do not help digestion. The craving is mostly habit"
+          ],
+          [
+            "\"Gur after meals is healthy, unlike sugar.\"",
+            "Gur is mostly sugar and raises blood sugar the same way"
+          ],
+          [
+            "\"Sugar-free sweets are safe to eat freely.\"",
+            "They still have calories and fat, and some cause loose motions"
+          ],
+          [
+            "\"People with diabetes can never eat sweets.\"",
+            "A small piece occasionally, right after a meal and counted, is possible for many. Ask your doctor"
+          ],
+          [
+            "\"Supari is just a mouth freshener.\"",
+            "Supari can cause mouth cancer and stiffening of the mouth"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "An occasional small sweet after meals, healthy weight and normal sugar",
+            "Keep added sugar under about 6 teaspoons a day"
+          ],
+          [
+            "🟡 Consultation",
+            "Strong sugar cravings, weight gain, high sugar readings, a family history of diabetes, or you chew supari or pan masala and want to stop",
+            "Book a consultation. A sugar test (HbA1c) may be useful"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "A mouth sore that has not healed in 3 weeks, a white or red patch in the mouth, or difficulty opening the mouth",
+            "See a doctor or dentist within a few days"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can help you plan how to enjoy sweets safely with diabetes, or help you stop supari and pan masala. (See our guides on diabetes diet, jaggery and honey, HbA1c and oral cancer warning signs.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO guideline on sugars intake, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024, International Agency for Research on Cancer (IARC) on areca nut). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Craving sweets with diabetes, or want to quit supari? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "onion-in-pocket-heat-stroke-loo-myth-raw-onion-summer-what-really-protects-guide",
+    "title": "Does Keeping an Onion in Your Pocket Prevent Heat Stroke (Loo)? Summer Myths and What Really Protects",
+    "description": "Does onion in the pocket stop loo? Raw onion, onion juice on feet, aam panna and cold water in summer: what is myth, what really prevents heat stroke, and first aid.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-19",
+    "readTime": "6 min",
+    "image": "🧅",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Every summer, many people in India keep an onion in their pocket before going out, rub onion juice on the soles of the feet, or eat raw onion with every meal to \"protect from loo\". Heat stroke is a real danger in Indian summers and kills people every year, so it matters that we rely on things that actually work. This guide explains what onion can and cannot do, other common summer beliefs, what really prevents heat stroke, and what to do if someone collapses in the heat."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**An onion in the pocket does not prevent heat stroke. It cannot absorb heat from the body or the air.** **Raw onion is a healthy food and fine to eat in summer, but it does not protect against loo.** **What really prevents heat stroke: drinking enough water and ORS, staying in shade from 12 to 4 pm, light loose clothes, rest breaks for outdoor workers, and checking on children and older people.** **Heat stroke is an emergency: hot skin, confusion, fainting or fits in the heat. Cool the person with water and a fan and call 112 or 108.**"
+      },
+      {
+        "type": "heading",
+        "text": "Can Onion Protect From Loo?"
+      },
+      {
+        "type": "paragraph",
+        "text": "There is **no study showing that carrying an onion, or rubbing onion juice on the feet or forehead, lowers body temperature or prevents heat stroke**. The body loses heat mainly through sweating and blood flow to the skin. An onion in a pocket cannot take heat out of the body. Onion juice on the skin may feel cool for a moment as it dries, like any water, but it has no lasting effect."
+      },
+      {
+        "type": "paragraph",
+        "text": "Eating raw onion is fine. It adds flavour, some fibre and a little water to the meal. But it does not replace water, shade and rest. The danger is when people feel \"protected\" by an onion and go out in the hottest hours without water."
+      },
+      {
+        "type": "heading",
+        "text": "Other Summer Beliefs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Belief",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "\"Aam panna, sattu, buttermilk and nimbu paani prevent loo.\"",
+            "They are good drinks because they give water and some salt. They help as part of drinking enough fluids. Go easy on sugar in aam panna"
+          ],
+          [
+            "\"Drinking cold water when you come in from the heat causes a shock.\"",
+            "Cool or cold water is safe and helps the body cool down. Very icy drinks gulped fast may cause a brief headache or cramps, nothing more"
+          ],
+          [
+            "\"Bathing right after coming in from the sun causes illness.\"",
+            "A cool bath or shower helps lower body temperature. It is not harmful"
+          ],
+          [
+            "\"Only old people get heat stroke.\"",
+            "Outdoor workers, athletes, children and people on some medicines are also at high risk"
+          ],
+          [
+            "\"If you are not sweating, you are fine.\"",
+            "Hot, dry skin with confusion can be a sign of heat stroke. It is an emergency"
+          ],
+          [
+            "\"Tea or alcohol cools you down.\"",
+            "Alcohol dehydrates the body. Tea in normal amounts is fine, but water is better"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Really Protects You in Heat"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Drink water regularly**, before you feel thirsty. Outdoor workers may need a glass every 20 to 30 minutes. Add ORS, buttermilk or nimbu paani with salt when sweating a lot",
+          "**Avoid the sun from 12 to 4 pm.** Plan errands, travel and exercise for early morning or evening",
+          "**Cover your head** with a cap, gamchha, dupatta or umbrella, and wear loose, light-coloured cotton clothes",
+          "**Take rest breaks in shade** if you work outside, and never work alone in extreme heat",
+          "**Never leave a child or pet in a parked car**, even for a few minutes",
+          "**Check on older people** living alone, and people with heart, kidney or mental health conditions",
+          "**Ask your doctor** if you take water tablets (diuretics), BP or mental health medicines, which can raise heat risk"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Heat Exhaustion or Heat Stroke?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Heat exhaustion",
+          "Heat stroke (emergency)"
+        ],
+        "rows": [
+          [
+            "Signs",
+            "Heavy sweating, tiredness, headache, dizziness, nausea, muscle cramps",
+            "Very hot skin, confusion, slurred speech, fainting, fits, sometimes no sweating"
+          ],
+          [
+            "What to do",
+            "Move to shade, lie down, loosen clothes, sip water or ORS, cool with wet cloth and fan",
+            "Call 112 or 108. Move to shade, pour cool water over the body and fan, put ice packs on neck, armpits and groin"
+          ],
+          [
+            "Fluids",
+            "Small sips if awake",
+            "Do not give anything by mouth if the person is confused or unconscious"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Paracetamol does not treat heat stroke",
+        "text": "Fever medicines like paracetamol do not lower the body temperature in heat stroke, because the cause is not an infection. **Cooling with water and air, and getting to hospital fast, is what saves lives** (see our guide on heat stroke)."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"An onion in the pocket stops loo.\"",
+            "An onion cannot absorb heat. Water, shade and rest prevent heat stroke"
+          ],
+          [
+            "\"Onion juice on the feet brings down fever.\"",
+            "It has no lasting cooling effect. Treat fever as advised by a doctor"
+          ],
+          [
+            "\"Cold water after the sun is dangerous.\"",
+            "Cool water helps the body cool down"
+          ],
+          [
+            "\"Heat stroke only happens to old people.\"",
+            "Workers, athletes and children are also at risk"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Feeling hot and tired after being out, better within 30 minutes of rest, water and shade",
+            "Rest, drink fluids, and avoid the sun for the rest of the day"
+          ],
+          [
+            "🟡 See a doctor",
+            "Heat exhaustion that does not improve in an hour, repeated vomiting, very little urine, or you are on medicines that may raise heat risk",
+            "See a doctor the same day"
+          ],
+          [
+            "🔴 Emergency",
+            "Confusion, fainting, fits, very hot skin, or a child or older person who is unusually drowsy in the heat",
+            "Call 112 or 108. Start cooling with water and a fan right away"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** before summer can help if you have heart, kidney or BP problems and want to know how to stay safe in the heat. (See our guides on heat stroke, prickly heat and garam-thandi taaseer.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (National Disaster Management Authority (NDMA) and Ministry of Health heat-wave guidance, WHO heat and health guidance, NHS). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Have a health condition and worried about the summer heat? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "food-combinations-myths-egg-and-fish-egg-milk-honey-ghee-radish-milk-viruddh-ahaar-guide",
+    "title": "Egg and Fish Together, Milk With Lemon, Honey With Ghee: Food Combination Myths vs Facts",
+    "description": "Is it harmful to eat egg and fish together, milk with lemon, radish with milk or honey with ghee? Viruddh ahaar myths, and food-medicine mixes that really matter.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-19",
+    "readTime": "7 min",
+    "image": "🍳",
+    "content": [
+      {
+        "type": "intro",
+        "text": "\"Do not eat egg and fish together.\" \"Milk after lemon will curdle in your stomach.\" \"Honey and ghee in equal amounts is poison.\" \"Never drink milk after radish.\" Many Indian families follow lists of foods that should not be eaten together, called viruddh ahaar in Ayurveda. These traditions are part of our culture. But do these combinations cause harm? This guide goes through common beliefs, what science shows, and the few combinations that really do matter, mostly involving medicines."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Eating egg and fish together, or egg with milk, is safe. Both are good protein foods.** **Milk does curdle in the stomach, but it does this with or without lemon. Stomach acid curdles all milk, and it is harmless.** **No study has shown that honey and ghee together, or radish with milk, are harmful. If a combination makes you feel unwell, simply avoid it.** **The combinations that really matter: honey for babies under 1 year, raw egg in drinks, tea with iron tablets, and milk or calcium with some antibiotics and thyroid tablets.**"
+      },
+      {
+        "type": "heading",
+        "text": "Common Combinations, One by One"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Combination",
+          "What people say",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "Egg and fish",
+            "\"Too much protein, causes skin problems or indigestion.\"",
+            "Safe. Many cuisines eat them together. Eating a very large meal of anything can cause heaviness"
+          ],
+          [
+            "Egg and milk",
+            "\"Bad combination.\"",
+            "Safe when the egg is cooked. Raw egg in milk shakes can carry Salmonella, so avoid raw egg drinks"
+          ],
+          [
+            "Fish and milk or curd",
+            "\"Causes white patches (vitiligo).\"",
+            "No link. Vitiligo is an immune condition, not caused by food (see our guide on fish and milk)"
+          ],
+          [
+            "Milk after lemon, orange or other citrus",
+            "\"Milk curdles in the stomach and causes poisoning.\"",
+            "Stomach acid is stronger than lemon and curdles all milk. This is the normal first step of digesting milk"
+          ],
+          [
+            "Radish (mooli) with milk",
+            "\"Causes skin disease.\"",
+            "No evidence. Some people get gas from radish, which is a reason to avoid it, not a danger"
+          ],
+          [
+            "Honey and ghee in equal amounts",
+            "\"Becomes poison.\"",
+            "No study has shown this. Both are high in calories, so use small amounts"
+          ],
+          [
+            "Honey in hot water or tea",
+            "\"Heated honey becomes toxic.\"",
+            "Normal hot tea or warm water does not make honey toxic. Very long boiling changes its taste and some nutrients"
+          ],
+          [
+            "Banana with milk",
+            "\"Heavy, viruddh.\"",
+            "Safe for most people. If you feel bloated after it, avoid it (see our guide on fruit at night)"
+          ],
+          [
+            "Curd and onion, curd and fish",
+            "\"Causes skin problems.\"",
+            "No evidence of harm"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Some People Feel Unwell After Certain Combinations"
+      },
+      {
+        "type": "paragraph",
+        "text": "If a particular meal makes you feel bloated, gassy or heavy, the cause is usually **the amount of food, a very rich or oily meal, or a food you do not digest well**, such as milk in people with lactose intolerance, or beans, cabbage and radish in people who get gas easily. Food allergies (nuts, eggs, fish, shellfish, milk) are real and can be serious, but they are about one food, not a combination. It is always fine to avoid something that does not suit you."
+      },
+      {
+        "type": "heading",
+        "text": "Combinations That Really Matter"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Combination",
+          "Why it matters",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "Honey for babies under 1 year",
+            "Honey can carry spores that cause infant botulism, a serious illness",
+            "No honey at all, not even a lick, until 1 year. This includes the tradition of honey at birth"
+          ],
+          [
+            "Raw or undercooked egg in drinks, mayonnaise",
+            "Can carry Salmonella, which causes food poisoning",
+            "Cook eggs until firm, especially for children, pregnant women and older people"
+          ],
+          [
+            "Tea or coffee with meals or iron tablets",
+            "Reduces iron absorption",
+            "Keep a gap of about 1 hour (see our guide on tea after meals)"
+          ],
+          [
+            "Iron tablets with calcium tablets or milk",
+            "Calcium reduces iron absorption",
+            "Take them at different times of day"
+          ],
+          [
+            "Some antibiotics with milk, curd or calcium",
+            "Milk and calcium block the absorption of antibiotics like doxycycline and ciprofloxacin",
+            "Take these with water, 2 hours away from dairy. Ask your pharmacist"
+          ],
+          [
+            "Thyroid tablet with breakfast, tea or milk",
+            "Food and calcium reduce its effect",
+            "Take it on an empty stomach with water, 30 to 60 minutes before food"
+          ],
+          [
+            "Alcohol with many medicines",
+            "Can cause drowsiness, liver strain or dangerous reactions",
+            "Ask your doctor before drinking on any medicine"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Egg and fish together are harmful.\"",
+            "They are safe together"
+          ],
+          [
+            "\"Lemon and milk together curdle in the stomach and cause poisoning.\"",
+            "Stomach acid curdles all milk. This is normal digestion"
+          ],
+          [
+            "\"Honey and ghee in equal amounts are poison.\"",
+            "No study has shown this"
+          ],
+          [
+            "\"Fish and milk cause white patches.\"",
+            "Vitiligo is not caused by food"
+          ],
+          [
+            "\"A little honey is fine for a newborn.\"",
+            "Honey before 1 year can cause infant botulism. Avoid it completely"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You eat mixed meals and feel well",
+            "No need to avoid combinations unless one does not suit you"
+          ],
+          [
+            "🟡 Consultation",
+            "Bloating or loose motions after many meals, suspected food allergy, or you take regular medicines and are unsure about food timing",
+            "Book a consultation. Bring a list of your medicines"
+          ],
+          [
+            "🔴 Urgent",
+            "Swelling of lips, tongue or throat, breathing trouble or hives after a food, or a baby who is weak, constipated and not feeding well after honey",
+            "Call 112 or 108, or go to hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A short **online consultation** can check your medicines and tell you which foods and drinks to keep apart from them. (See our guides on fish and milk, tea after meals, fruit at night and thyroid tablet.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO food safety guidance, American Academy of Pediatrics on honey and infant botulism, NHS medicines guidance, ICMR-National Institute of Nutrition Dietary Guidelines for Indians 2024). Traditional food beliefs are part of Indian culture and are respected here; this guide explains what current medical evidence shows. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "On regular medicines and unsure what to eat with them? Ask a doctor online."
       }
     ]
   }
