@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo, useRef } from 'react';
+import { Fragment, useState, useEffect, useMemo, useRef } from 'react';
 import { useParams, Link, useLocation, useNavigate } from 'react-router-dom';
 import { pageHasPrerenderedLd } from '../../utils/prerenderLd';
 import SEO from '../../components/SEO';
@@ -41,6 +41,8 @@ import useSpecialtyCounts from '../../utils/useSpecialtyCounts';
 import { fallbackFor } from '../../utils/specialtyAvailability';
 import ArticleDoctorBox from '../../components/ArticleDoctorBox';
 import { withBrandNote, englishSpeakable } from './brandNote';
+import { isTriageTable, TriageCards, isMythTable, MythCards, Figure } from '../../components/ArticleVisuals';
+import { VISUALS } from './visuals';
 import { hasArticle, loadArticleBody, readyArticle, prefetchArticle, articleFailed, whenArticleSettles } from './articleBodies';
 import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
@@ -317,7 +319,16 @@ function BlogArticle({ defaultLang = 'en' }) {
   const renderedBody = useMemo(() => {
     if (!activeContent) return null;
     const linkCtx = { currentSlug: slug, used: new Set() };
-    return activeContent.map((block, idx) => renderBlock(block, idx, linkCtx));
+    const inl = (t) => renderInline(t, linkCtx);
+    const url = `https://www.promedicoz.in/blog/${slug}`;
+    return activeContent.map((block, idx) => (
+      <Fragment key={idx}>
+        {isTriageTable(block) ? <TriageCards b={block} inline={inl} />
+          : isMythTable(block) ? <MythCards b={block} inline={inl} lang="en" slug={slug} pageUrl={url} />
+          : renderBlock(block, idx, linkCtx)}
+        {(VISUALS[slug] || []).filter((v) => v.after === idx).map((v, k) => <Figure key={k} v={v} lang="en" />)}
+      </Fragment>
+    ));
   }, [activeContent, slug]);
 
   // "In this article" chips (only worth it with 3+ sections) and the first
