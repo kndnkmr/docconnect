@@ -1,3 +1,4 @@
+import { MORE } from './visualsMore.js';
 // Pictures placed inside chosen articles (see components/ArticleVisuals.jsx).
 // key = article slug; `after` = index of the content block the picture follows (same index in English
 // and Hindi, because the Hindi file mirrors the English block structure).
@@ -40,4 +41,5 @@ export const VISUALS = {
           { badge: '12', title: 'परिवार का खाना 🍽️', text: 'कम नमक-मिर्च वाला घर का खाना। हर बार पौन से 1 कटोरी' },
         ] } },
   ],
+  ...MORE,
 };

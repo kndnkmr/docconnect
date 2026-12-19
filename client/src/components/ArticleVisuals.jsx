@@ -202,8 +202,8 @@ function Timeline({ d }) {
     <ol className="m-0 list-none p-0" aria-label={d.alt}>
       {d.steps.map((s, i) => (
         <li key={i} className="flex items-stretch gap-3">
-          <div className="flex w-12 flex-none flex-col items-center">
-            <span className="flex h-11 w-11 items-center justify-center rounded-full text-[12px] font-bold text-white" style={{ background: colors[i % colors.length] }}>{s.badge}</span>
+          <div className="flex w-[4.5rem] flex-none flex-col items-center">
+            <span className="flex h-11 min-w-[2.75rem] max-w-full items-center justify-center whitespace-nowrap rounded-full px-2 text-[11.5px] font-bold leading-none text-white" style={{ background: colors[i % colors.length] }}>{s.badge}</span>
             {i < d.steps.length - 1 && <span className="w-[3px] flex-1 bg-gray-200" />}
           </div>
           <div className="pb-4 pt-1 text-sm leading-relaxed text-gray-700">
@@ -214,7 +214,67 @@ function Timeline({ d }) {
     </ol>
   );
 }
-const KINDS = { plate: Plate, bars: Bars, timeline: Timeline };
+// Colour bands for test ranges (sugar, BP, Hb, cholesterol, waist). tone: g = normal, y = borderline,
+// o = high, r = very high / urgent.
+const BAND = { g: 'bg-emerald-100 text-emerald-900', y: 'bg-amber-100 text-amber-900', o: 'bg-orange-200 text-orange-900', r: 'bg-red-200 text-red-900' };
+function Zones({ d }) {
+  return (
+    <div className="space-y-3" aria-label={d.alt} role="img">
+      {d.measures.map((m, i) => (
+        <div key={i}>
+          <p className="mb-1 text-[13px] font-bold text-gray-800">{m.name}{m.unit ? <span className="font-normal text-gray-500"> ({m.unit})</span> : null}</p>
+          <div className="flex overflow-hidden rounded-lg">
+            {m.zones.map((z, k) => (
+              <div key={k} className={`min-w-0 flex-1 px-1.5 py-1.5 text-center ${BAND[z.tone]}`} style={z.grow ? { flexGrow: z.grow } : undefined}>
+                <span className="block text-[12px] font-bold leading-tight">{z.range}</span>
+                <span className="block text-[11px] leading-tight">{z.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+// Colour swatches (baby poop colours).
+function Swatches({ d }) {
+  return (
+    <ul className="m-0 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2" aria-label={d.alt}>
+      {d.items.map((s, i) => (
+        <li key={i} className="flex items-center gap-3 rounded-lg border border-gray-100 p-2">
+          <span className="h-9 w-9 flex-none rounded-full border border-black/10" style={{ background: s.color }} aria-hidden="true" />
+          <span className="min-w-0 flex-1 text-[13px] leading-snug text-gray-800">{s.label}</span>
+          <span className={`flex-none rounded-full px-2 py-0.5 text-[11px] font-bold ${s.ok ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-800'}`}>{s.ok ? d.okLabel : d.badLabel}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+// A cycle strip of day boxes (ovulation, fertile days).
+function Cycle({ d }) {
+  const days = Array.from({ length: d.days }, (_, i) => i + 1);
+  const inR = (n, r) => r && n >= r[0] && n <= r[1];
+  return (
+    <div aria-label={d.alt} role="img">
+      <div className="grid grid-cols-7 gap-1">
+        {days.map((n) => {
+          const cls = n === d.ovulation ? 'bg-emerald-600 text-white ring-2 ring-emerald-300'
+            : inR(n, d.best) ? 'bg-emerald-400 text-white'
+              : inR(n, d.fertile) ? 'bg-emerald-200 text-emerald-900'
+                : inR(n, d.period) ? 'bg-rose-300 text-rose-900' : 'bg-gray-100 text-gray-500';
+          return <span key={n} className={`flex h-9 items-center justify-center rounded-md text-[12px] font-semibold ${cls}`}>{n === d.ovulation ? '⭐' : n}</span>;
+        })}
+      </div>
+      <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] text-gray-700">
+        <span><span className="mr-1 inline-block h-3 w-3 rounded-sm bg-rose-300 align-middle" />{d.l.period}</span>
+        <span><span className="mr-1 inline-block h-3 w-3 rounded-sm bg-emerald-200 align-middle" />{d.l.fertile}</span>
+        <span><span className="mr-1 inline-block h-3 w-3 rounded-sm bg-emerald-400 align-middle" />{d.l.best}</span>
+        <span>⭐ {d.l.ovulation}</span>
+      </div>
+    </div>
+  );
+}
+const KINDS = { plate: Plate, bars: Bars, timeline: Timeline, zones: Zones, swatches: Swatches, cycle: Cycle };
 
 export function Figure({ v, lang = 'en' }) {
   const Kind = KINDS[v.kind];
