@@ -40,6 +40,7 @@ function speechChunks(blocks) {
 import useSpecialtyCounts from '../../utils/useSpecialtyCounts';
 import { fallbackFor } from '../../utils/specialtyAvailability';
 import ArticleDoctorBox from '../../components/ArticleDoctorBox';
+import { withBrandNote, englishSpeakable } from './brandNote';
 import { hasArticle, loadArticleBody, readyArticle, prefetchArticle, articleFailed, whenArticleSettles } from './articleBodies';
 import { blogViewAPI } from '../../services/api';
 import { hasTelugu } from './teAvailable';
@@ -299,7 +300,8 @@ function BlogArticle({ defaultLang = 'en' }) {
   // exists. Its canonical must point at itself (not the English page), or
   // Google would treat it as a duplicate and drop it.
   const isHindiPage = defaultLang === 'hi' && hasHindi;
-  const activeContent = (lang === 'hi' && hasHindi) ? article.contentHi : article?.content;
+  // ProMedicoz note appended at the end (see brandNote.js); also read aloud by Listen.
+  const activeContent = useMemo(() => withBrandNote((lang === 'hi' && hasHindi) ? article?.contentHi : article?.content, 'en'), [article, lang, hasHindi]);
   const hiUi = lang === 'hi' && hasHindi;
   // Real Hindi (Devanagari) exists for some articles (/blog/:slug/hindi). A reader whose app
   // language is हिंदी is sent there instead of the Hinglish text. The explicit /hi route is
@@ -400,7 +402,7 @@ function BlogArticle({ defaultLang = 'en' }) {
   const [speech, setSpeech] = useState('idle'); // idle | playing | paused
   const speakAt = useRef(0);
   const speakToken = useRef(0);
-  const chunks = useMemo(() => speechChunks(activeContent), [activeContent]);
+  const chunks = useMemo(() => speechChunks(activeContent).map(englishSpeakable), [activeContent]);
   const stopSpeech = (reset = true) => {
     speakToken.current += 1;
     try { window.speechSynthesis.cancel(); } catch { /* ignore */ }

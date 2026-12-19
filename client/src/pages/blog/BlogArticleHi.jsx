@@ -24,6 +24,7 @@ import { hasTelugu } from './teAvailable';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { ShortCard, SubscribeCard } from '../../components/YouTubeCards';
 import ArticleDoctorBox from '../../components/ArticleDoctorBox';
+import { withBrandNote, hindiSpeakable } from './brandNote';
 import { SHORTS } from './shortsMap';
 // Each article's generated body file also carries its 3 related articles (with Devanagari titles).
 const bodyFiles = import.meta.glob('./articles/*.js');
@@ -186,7 +187,9 @@ export default function BlogArticleHi() {
   const [speech, setSpeech] = useState('idle'); // idle | playing | paused
   const speakAt = useRef(0);
   const speakToken = useRef(0);
-  const chunks = useMemo(() => speechChunks(hi ? hi.content : []), [hi]);
+  // Article blocks + the ProMedicoz note at the end (brandNote.js), shown and read aloud.
+  const content = useMemo(() => withBrandNote(hi ? hi.content : [], 'hi'), [hi]);
+  const chunks = useMemo(() => speechChunks(content).map(hindiSpeakable), [content]);
   const stopSpeech = (reset = true) => {
     speakToken.current += 1;
     try { window.speechSynthesis.cancel(); } catch { /* ignore */ }
@@ -393,7 +396,7 @@ export default function BlogArticleHi() {
         </div>
         <p className="mb-6 text-xs text-gray-500">यह अंग्रेज़ी लेख का हिंदी अनुवाद है। कुछ चिकित्सा शब्द (जैसे ORS, BP) अंग्रेज़ी में ही रखे गए हैं। कोई अंतर हो तो अंग्रेज़ी लेख ही मान्य है।</p>
         <div className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
-          {hi.content.map((b, i) => block(b, i))}
+          {content.map((b, i) => block(b, i))}
         </div>
         <ShortCard slug={slug} video={SHORTS[slug]} />
         <ArticleDoctorBox slug={slug} specialization={meta.specialization} />
