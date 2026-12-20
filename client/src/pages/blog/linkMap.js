@@ -683,4 +683,5 @@ export const INTERNAL_LINKS = {
   'diet chart': 'indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide',
   'fever for more than a week': 'fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide',
   'recurring fever': 'fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide',
+  'thyroid diet': 'thyroid-diet-what-to-eat-and-avoid-hypothyroidism-cabbage-soy-millets-iodine-myths-thyroid-me-kya-khaye-guide',
 };

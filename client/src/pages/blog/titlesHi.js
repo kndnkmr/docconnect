@@ -584,4 +584,5 @@ export const titlesHi = {
   "periods-coming-early-twice-a-month-short-cycle-causes-when-to-worry-guide": "Periods Jaldi Aana Ya Mahine Mein Do Baar Aana: Karan Aur Kab Chinta Karein",
   "indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide": "Weight Loss Diet Plan (Vajan Ghatane Ka Diet Chart): Veg Aur Non-Veg, Kitna Khayein",
   "fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide": "Ek Hafte Se Zyada Bukhar Ya Baar-Baar Bukhar Aana: Karan Aur Jaanch",
+  "thyroid-diet-what-to-eat-and-avoid-hypothyroidism-cabbage-soy-millets-iodine-myths-thyroid-me-kya-khaye-guide": "Thyroid Mein Kya Khayein Aur Kya Na Khayein: Thyroid Diet Aur Khane Ke Myth",
 };

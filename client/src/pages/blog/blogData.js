@@ -61386,5 +61386,259 @@ export const articles = [
         "text": "Fever not going away? Ask a doctor online which tests to do."
       }
     ]
+  },
+  {
+    "slug": "thyroid-diet-what-to-eat-and-avoid-hypothyroidism-cabbage-soy-millets-iodine-myths-thyroid-me-kya-khaye-guide",
+    "title": "Thyroid Diet: What to Eat and Avoid in Hypothyroidism, and Common Food Myths",
+    "description": "What to eat with thyroid problems: iodised salt, cabbage, soy and millets myths, tea, coffee and calcium timing with the tablet, weight, a sample Indian day, and when to see a doctor.",
+    "specialization": "Endocrinologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🦋",
+    "content": [
+      {
+        "type": "intro",
+        "text": "People with thyroid problems are often given long lists of foods to avoid: no cabbage, no cauliflower, no soybean, no millets, no rice. Many give up healthy foods out of fear. The truth is simpler. No food can cure hypothyroidism, and very few foods need to be avoided. What matters most is taking the thyroid tablet the right way and eating a normal, balanced diet. This guide explains what to eat, which food fears are myths, how to time food with your tablet, and how diet helps with weight."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**No diet can cure an underactive thyroid (hypothyroidism). The treatment is the thyroid tablet (levothyroxine), taken daily.** **Eat a normal balanced diet and use iodised salt. Do not take extra iodine or kelp tablets unless your doctor advises.** **Cabbage, cauliflower, broccoli, soy and millets are safe in normal cooked amounts.** **Take the tablet on an empty stomach, 30 to 60 minutes before breakfast, tea, coffee or milk. Keep calcium, iron and antacids about 4 hours away.** **Hypothyroidism adds a few kilos at most. Most extra weight comes from diet and activity, and is lost the usual way.**"
+      },
+      {
+        "type": "heading",
+        "text": "How Diet and Thyroid Are Linked"
+      },
+      {
+        "type": "paragraph",
+        "text": "The thyroid gland in the neck makes hormones that control how fast the body uses energy. In India, the most common cause of an underactive thyroid in adults is an **autoimmune** condition (Hashimoto’s thyroiditis), where the body’s defence system slowly damages the gland. Diet does not cause or cure this. The thyroid also needs **iodine**. Since India made iodised salt the rule, iodine deficiency has become much less common."
+      },
+      {
+        "type": "paragraph",
+        "text": "So food mainly matters in three ways: getting enough (but not too much) iodine, not letting food block the tablet, and keeping a healthy weight."
+      },
+      {
+        "type": "heading",
+        "text": "What to Eat"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Iodised salt** for cooking, within the usual limit of about 5 g a day in total. Rock salt (sendha namak) and many “natural” salts usually have no added iodine",
+          "**A normal Indian plate:** half vegetables, a quarter dal, paneer, egg, fish or chicken, a quarter roti or rice",
+          "**Protein at each meal:** dal, chana, rajma, curd, paneer, eggs, fish, chicken",
+          "**Fibre:** vegetables, fruit, whole grains and dal help with constipation, which is common in hypothyroidism",
+          "**Iron and B12 foods:** low iron and B12 are common in women with thyroid problems and add to tiredness. Green leaves, dal, eggs, meat, milk and curd help",
+          "**Milk, curd and fish** also give some iodine"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Foods People Fear: What Is True"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "What is true"
+        ],
+        "rows": [
+          [
+            "Cabbage, cauliflower, broccoli, mustard greens",
+            "They contain substances that can affect the thyroid only in very large raw amounts, mainly in people short of iodine. Normal cooked servings are safe"
+          ],
+          [
+            "Soybean, tofu, soy milk",
+            "Safe in normal amounts. Soy can reduce how much tablet is absorbed if eaten at the same time, so keep a gap of about 4 hours"
+          ],
+          [
+            "Millets (bajra, jowar, ragi)",
+            "Safe as part of a varied diet. The worry comes from studies in iodine-deficient areas where millet was the main food every day"
+          ],
+          [
+            "Rice, wheat, gluten",
+            "Safe. Gluten-free food helps only people who also have coeliac disease, which is a little more common with autoimmune thyroid. Get tested if you have symptoms"
+          ],
+          [
+            "Tea and coffee",
+            "Fine, but wait 30 to 60 minutes after the tablet, because they reduce absorption"
+          ],
+          [
+            "Seaweed, kelp and iodine tablets",
+            "Too much iodine can make thyroid problems worse. Avoid unless a doctor advises"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Timing Food With Your Thyroid Tablet"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Take the tablet with plain water,** on an empty stomach, 30 to 60 minutes before breakfast, tea, coffee or milk. Or take it at bedtime, at least 3 hours after dinner. Pick one routine and keep it",
+          "**Keep about 4 hours** between the tablet and calcium tablets, iron tablets, antacids, soy, and high-fibre supplements like isabgol",
+          "**Same routine every day matters more than perfect timing.** If your habits change, the doctor may need to adjust the dose"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on how to take the thyroid tablet: timing and common mistakes.)"
+      },
+      {
+        "type": "heading",
+        "text": "Thyroid and Weight"
+      },
+      {
+        "type": "paragraph",
+        "text": "An underactive thyroid slows the body a little and causes some water retention. It usually adds a few kilos, not 15 or 20. Once the tablet brings TSH to normal, this extra weight often goes, but the rest of the weight comes from food and activity and is lost the usual way: smaller portions of rice and roti, less sugar and fried food, more vegetables and protein, and a daily walk. Taking extra thyroid tablets to lose weight is dangerous and can harm the heart and bones. (See our Indian diet plan for weight loss.)"
+      },
+      {
+        "type": "heading",
+        "text": "A Sample Day"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Time",
+          "Food"
+        ],
+        "rows": [
+          [
+            "On waking",
+            "Thyroid tablet with plain water. Wait 30 to 60 minutes"
+          ],
+          [
+            "Breakfast",
+            "Tea or coffee, and vegetable poha, upma, idli-sambar, besan chilla, or eggs with a roti"
+          ],
+          [
+            "Mid-morning",
+            "A fruit or buttermilk"
+          ],
+          [
+            "Lunch",
+            "2 rotis or 1 katori rice, dal or rajma, sabzi (cabbage or cauliflower is fine), salad, curd"
+          ],
+          [
+            "Evening",
+            "Tea, roasted chana or sprouts"
+          ],
+          [
+            "Dinner",
+            "1 to 2 rotis, dal, paneer, fish or chicken, and sabzi"
+          ],
+          [
+            "Night",
+            "Calcium or iron tablet, if prescribed, about 4 hours away from the thyroid tablet"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If You Have an Overactive Thyroid (Hyperthyroidism)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Medicine, radioiodine or surgery** treat it. Diet does not",
+          "**Avoid extra iodine:** kelp, seaweed and iodine supplements. Normal iodised salt is fine unless your doctor says otherwise",
+          "**Limit tea, coffee and energy drinks** if you have a fast heartbeat, shaking or anxiety",
+          "**Eat enough:** many people lose weight and need more calories and protein until the thyroid is controlled",
+          "**Calcium and vitamin D** help protect bones, which can weaken with long-standing overactive thyroid"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pregnancy"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pregnancy needs more iodine and often a higher dose of thyroid tablet. If you have thyroid disease and are planning a pregnancy or are pregnant, see your doctor early to check TSH and adjust the dose. Use iodised salt and take the prenatal supplements your doctor advises."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thyroid patients must never eat cabbage or cauliflower.\"",
+            "Normal cooked servings are safe"
+          ],
+          [
+            "\"Soybean is banned in thyroid.\"",
+            "Soy is safe in normal amounts. Just keep a gap from the tablet"
+          ],
+          [
+            "\"A special diet can cure thyroid and I can stop the tablet.\"",
+            "No diet cures hypothyroidism. Stopping the tablet brings symptoms back"
+          ],
+          [
+            "\"Coriander water, ashwagandha or other remedies fix the thyroid.\"",
+            "There is no good evidence. Ashwagandha can raise thyroid hormone levels and is risky in an overactive thyroid"
+          ],
+          [
+            "\"Iodised salt causes thyroid problems.\"",
+            "Iodised salt prevents goitre and iodine deficiency. Very high iodine from supplements is the risk"
+          ],
+          [
+            "\"Thyroid is why I can’t lose any weight.\"",
+            "Hypothyroidism adds a few kilos at most. With treatment and diet, weight loss works the same way"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "On a steady tablet dose, TSH normal at the last check, feeling well",
+            "Keep the routine. Check TSH once or twice a year, or as advised"
+          ],
+          [
+            "🟡 Consultation",
+            "Tiredness, weight gain, hair fall or constipation despite the tablet, a new pregnancy or plan to get pregnant, starting calcium or iron tablets, or you want to try a supplement",
+            "Book a consultation. The doctor may check TSH and adjust the dose"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Very fast or irregular heartbeat, chest pain, severe shaking or fever with confusion in overactive thyroid. Or extreme drowsiness, feeling very cold, swelling and confusion in someone with untreated underactive thyroid",
+            "Go to the nearest hospital or call 112. These are rare but serious"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your TSH report, tablet routine and diet in an **online consultation**. Keep your recent reports ready to share. (See our guides on the thyroid test report, the thyroid tablet, and millets.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Thyroid Association, Indian Thyroid Society, British Thyroid Foundation, ICMR-NIN Dietary Guidelines for Indians 2024, National Iodine Deficiency Disorders Control Programme, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Thyroid report or tablet doubts? Ask a doctor online."
+      }
+    ]
   }
 ];
