@@ -62907,5 +62907,218 @@ export const articles = [
         "text": "Not sure how much caffeine is right for you? Ask a doctor online."
       }
     ]
+  },
+  {
+    "slug": "eating-too-fast-weight-gain-acidity-bloating-diabetes-risk-how-to-eat-slowly-chew-guide",
+    "title": "Eating Too Fast: Weight Gain, Acidity, Diabetes Risk and How to Eat Slowly",
+    "description": "Does eating fast make you gain weight or cause acidity and bloating? What studies show about eating speed and diabetes, signs you eat too fast, and simple steps to eat slowly.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "6 min",
+    "image": "🍽️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many of us finish a plate in five minutes: at a desk, in front of the TV, or with the phone in one hand. Eating fast is an easy habit to ignore, but studies link it with extra weight, bloating, acidity and a higher risk of type 2 diabetes. This guide explains why eating speed matters, what the research does and does not show, and simple ways to slow down without turning every meal into a chore."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Eating fast does not directly cause disease, but studies link it with weight gain, bloating, acidity and a higher risk of type 2 diabetes. A meal should take about **15 to 20 minutes**. Chew well, rest the spoon between bites, and keep the phone and TV away. See a doctor if food gets stuck, swallowing hurts, or you are losing weight without trying."
+      },
+      {
+        "type": "heading",
+        "text": "Why Does Eating Speed Matter?"
+      },
+      {
+        "type": "paragraph",
+        "text": "When food reaches your stomach and gut, hormones and nerve signals tell the brain that you are getting full. This takes time. The usual figure quoted is about 15 to 20 minutes, though it varies from person to person. If you finish a meal in 5 minutes, you may eat more than you need before the “full” signal arrives."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chewing also matters. Digestion starts in the mouth, where saliva begins to break down starch. Gulping large pieces also swallows extra air, which causes burping and bloating."
+      },
+      {
+        "type": "heading",
+        "text": "What Studies Show"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Weight:** several reviews found that people who eat fast are more likely to be overweight or obese. This is a link, not proof. Hunger, stress, large portions and food choices also play a part",
+          "**Diabetes and metabolic health:** studies from Japan and Korea link fast eating with a higher risk of type 2 diabetes and metabolic syndrome (a cluster of high sugar, high BP, extra belly fat and abnormal cholesterol). They cannot prove that speed is the cause",
+          "**How much you eat:** in controlled trials, people who ate slowly usually ate somewhat less at that meal and felt fuller afterwards. The long-term effect on body weight is less clear",
+          "**Distraction:** eating in front of a screen is linked with eating more, and sometimes with eating more at the next meal too"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs You Eat Too Fast"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Your plate is empty in under 10 minutes",
+          "You finish well before everyone else at the table",
+          "You barely remember the taste of the meal",
+          "You feel uncomfortably full or bloated 20 to 30 minutes later",
+          "You swallow big pieces with little chewing",
+          "You get frequent burping, hiccups or a feeling of food “sitting” in the chest"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Fast Eating Can Do"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Problem",
+          "Why it happens"
+        ],
+        "rows": [
+          [
+            "Bloating and burping",
+            "Extra air is swallowed along with food"
+          ],
+          [
+            "Acidity or heartburn",
+            "A large meal arrives in the stomach quickly and stretches it, which can push acid up in some people"
+          ],
+          [
+            "Overeating",
+            "The feeling of fullness arrives after you have already eaten too much"
+          ],
+          [
+            "Poor digestion",
+            "Less chewing means less saliva and larger pieces to break down"
+          ],
+          [
+            "Choking",
+            "Big pieces, talking or laughing while eating, especially in children and in older people with dentures"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Eat More Slowly"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Sit down and switch off screens.** Eat at a table, without the phone or TV",
+          "**Take smaller bites.** Fill the spoon halfway, not to the top",
+          "**Chew until the food is soft.** There is no magic number. Firm foods like roti with sabzi or salad need more chewing than dal rice",
+          "**Rest the spoon or your hand between bites.** Do not load the next bite until you have swallowed",
+          "**Take a few sips of water** between bites if you like. It slows you down",
+          "**Start with salad, dal or sabzi,** then roti or rice. Small studies in people with diabetes suggest that eating vegetables and protein first leads to a smaller sugar rise after the meal",
+          "**Aim for 15 to 20 minutes** for a main meal. Wait 10 minutes before taking a second helping",
+          "**Do not wait until you are ravenous.** Long gaps between meals make people gulp their food, so plan regular meals and a small snack if needed"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Children and Older Adults"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Children copy adults.** Eat together at the table and let them see you eating slowly",
+          "**Choking is a real risk in young children.** Cut grapes and similar round foods lengthwise, and avoid whole nuts and hard sweets for children under 5. Always have them sit while eating",
+          "**Older adults:** soft foods, small bites and well-fitting dentures help. If a person often coughs or chokes while eating or drinking, they need a medical check, because the swallowing muscles may be weak"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Do Some People Eat Fast?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Common reasons are long gaps between meals, a short lunch break, stress, eating alone in a hurry, or a habit from a crowded household or hostel where food ran out quickly. Rarely, very fast eating of large amounts with a feeling of losing control, followed by guilt, can be a sign of binge eating. That is a medical condition that can be treated, and it is worth speaking to a doctor about."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Eating fast saves time and does no harm.\"",
+            "It saves a few minutes, but studies link it with weight gain, bloating and acidity"
+          ],
+          [
+            "\"You must chew every bite 32 times.\"",
+            "There is no magic number. Chew until the food is soft and easy to swallow"
+          ],
+          [
+            "\"If I eat slowly I will lose weight.\"",
+            "It can help you eat a little less, but food choices, portions and activity matter far more"
+          ],
+          [
+            "\"Drinking water between bites is harmful.\"",
+            "A few sips are fine and can help you slow down"
+          ],
+          [
+            "\"Only children choke.\"",
+            "Adults choke too, especially on big pieces of meat, when talking while eating, or with loose dentures"
+          ],
+          [
+            "\"I am still hungry right after eating, so I need more.\"",
+            "If you ate in 5 minutes, fullness may not have registered yet. Wait 15 to 20 minutes before a second helping"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You often eat quickly, with no pain, no vomiting and steady weight",
+            "Try the slow-eating steps above for 2 to 3 weeks"
+          ],
+          [
+            "🟡 Consultation",
+            "Frequent bloating, burping or acidity, steady weight gain or high sugar, food sometimes feels stuck, weight loss without trying, or you eat huge amounts fast and cannot stop",
+            "Book a consultation to look for the cause and plan simple changes"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Food stuck in the throat or chest that will not go down, pain or growing difficulty swallowing, vomiting blood, black stools, or choking with trouble breathing",
+            "Go to a hospital the same day. If someone cannot cough, speak or breathe while choking, call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can check for acidity, weight and sugar problems and help you build an eating routine in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on published reviews on eating speed, food intake and obesity (2014 onward), observational studies from Japan and Korea on eating speed and diabetes, ICMR-NIN Dietary Guidelines for Indians 2024, and NHS guidance on healthy eating and choking. It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Bloated or acidic after every meal? Ask a doctor online."
+      }
+    ]
   }
 ];

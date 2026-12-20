@@ -590,4 +590,5 @@ export const titlesHi = {
   "ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide": "Ozempic, Wegovy, Mounjaro Aur Rybelsus Ke Side Effects Aur Surakshit Istemal",
   "chest-pain-gas-or-heart-attack-acidity-muscle-pain-anxiety-how-to-tell-when-to-go-to-hospital-guide": "Seene Mein Dard: Gas Hai Ya Heart Attack? Kaise Pehchanein Aur Kab Hospital Jayein",
   "matcha-vs-coffee-vs-chai-caffeine-health-benefits-side-effects-hojicha-ube-matcha-protein-myths-guide": "Matcha Vs Coffee Vs Chai: Caffeine, Fayde Aur Side Effects",
+  "eating-too-fast-weight-gain-acidity-bloating-diabetes-risk-how-to-eat-slowly-chew-guide": "Tez Khana Khana: Wazan, Acidity, Sugar Ka Khatra Aur Dheere Khane Ke Tarike",
 };
