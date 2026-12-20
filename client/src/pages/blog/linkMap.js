@@ -675,4 +675,8 @@ export const INTERNAL_LINKS = {
   'diabetes symptoms': 'diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide',
   'sugar ke lakshan': 'diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide',
   'prediabetes': 'prediabetes-warning-stage-reverse-guide',
+  'calcium deficiency': 'calcium-deficiency-symptoms-causes-calcium-rich-indian-foods-tablets-how-much-calcium-ki-kami-guide',
+  'stomach ulcer': 'stomach-ulcer-h-pylori-infection-symptoms-test-treatment-painkillers-diet-peptic-ulcer-guide',
+  'h. pylori': 'stomach-ulcer-h-pylori-infection-symptoms-test-treatment-painkillers-diet-peptic-ulcer-guide',
+  'periods early': 'periods-coming-early-twice-a-month-short-cycle-causes-when-to-worry-guide',
 };

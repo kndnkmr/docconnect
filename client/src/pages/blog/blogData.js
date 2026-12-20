@@ -59987,5 +59987,804 @@ export const articles = [
         "text": "Worried about your sugar or have a report to show? Ask a doctor online."
       }
     ]
+  },
+  {
+    "slug": "calcium-deficiency-symptoms-causes-calcium-rich-indian-foods-tablets-how-much-calcium-ki-kami-guide",
+    "title": "Calcium Deficiency: Real Symptoms, Causes, Indian Foods and When Tablets Help",
+    "description": "Signs of low calcium, which symptoms are wrongly blamed on it, how much calcium you need, calcium-rich Indian foods, tests, safe use of calcium tablets, and myths.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🦴",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Joint pain, back pain, tiredness, hair fall or leg cramps are often blamed on “calcium ki kami”, and many people start calcium tablets on their own. Calcium is important, and many Indians do eat less than they need. But the signs people look for are often wrong. The body keeps the calcium in the blood steady by taking it from the bones, so low intake usually causes no symptoms for years, only slowly weaker bones. This guide explains the real signs of low calcium, who is at risk, how much you need, which Indian foods give it, and when tablets help."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Low calcium intake usually causes no symptoms. Over years it weakens the bones, and the first sign may be a fracture.** **Low calcium in the blood is different and less common. Its signs are tingling around the mouth and in the fingers, muscle cramps and spasms, and in severe cases fits. It is usually caused by low vitamin D, kidney disease or a problem after thyroid surgery, not by diet alone.** **Most adults need about 1,000 mg of calcium a day, and women over 50 about 1,200 mg.** **Milk, curd, paneer, ragi, til, rajma, chana and green leafy vegetables are good sources.** **Joint pain and tiredness are rarely due to calcium. See a doctor before taking tablets for months.**"
+      },
+      {
+        "type": "heading",
+        "text": "Two Different Problems"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Low calcium intake (in food)",
+          "Low calcium in the blood (hypocalcaemia)"
+        ],
+        "rows": [
+          [
+            "How common",
+            "Common in India",
+            "Less common"
+          ],
+          [
+            "What happens",
+            "The body takes calcium from the bones to keep blood calcium normal. Bones become weaker over years",
+            "Nerves and muscles become over-active"
+          ],
+          [
+            "Symptoms",
+            "Usually none. Later, a fracture after a small fall, loss of height, or a bent back",
+            "Tingling around the mouth, fingers and toes, muscle cramps, spasms of the hands and feet, and in severe cases fits or an irregular heartbeat"
+          ],
+          [
+            "Common causes",
+            "Little dairy, ragi or other calcium foods, low vitamin D, older age, menopause",
+            "Very low vitamin D, kidney disease, low parathyroid hormone (for example after thyroid surgery), low magnesium, some medicines"
+          ],
+          [
+            "Blood test",
+            "Blood calcium is usually normal",
+            "Blood calcium is low"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "This is why a normal blood calcium report does not mean your bones are strong, and why low blood calcium needs a doctor to find the cause."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms Often Blamed on Calcium"
+      },
+      {
+        "type": "paragraph",
+        "text": "These are common, but low calcium is rarely the reason. Looking for the real cause helps more than calcium tablets:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Symptom",
+          "More common causes"
+        ],
+        "rows": [
+          [
+            "Knee and joint pain",
+            "Osteoarthritis, extra weight, weak thigh muscles, injury, uric acid, arthritis"
+          ],
+          [
+            "Back pain",
+            "Posture, long sitting, muscle strain, disc problems. In older women, a spine fracture from weak bones"
+          ],
+          [
+            "Tiredness and weakness",
+            "Anaemia, thyroid, poor sleep, diabetes, low vitamin B12 or D, stress"
+          ],
+          [
+            "Hair fall and weak nails",
+            "Low iron, thyroid, stress, after illness or delivery, PCOS"
+          ],
+          [
+            "Leg cramps at night",
+            "Dehydration, tired muscles, pregnancy, some medicines, nerve problems. Sometimes low calcium or magnesium"
+          ],
+          [
+            "Teeth problems",
+            "Tooth decay, gum disease. Calcium tablets do not fix cavities"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is at Higher Risk"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Women after menopause:** bone loss speeds up when oestrogen falls",
+          "**Older adults** over 60, men and women",
+          "**Pregnant and breastfeeding women,** especially if the diet has little dairy",
+          "**Teenagers,** who are building most of their bone mass",
+          "**People who eat little dairy** or are lactose intolerant, and vegans, unless they eat ragi, til and other sources",
+          "**People with low vitamin D,** which is very common in India even with lots of sun. Without vitamin D the body absorbs little calcium",
+          "**People on long-term steroids,** some epilepsy medicines, or acidity tablets for years, and people with kidney disease, coeliac disease or past thyroid surgery"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Much Calcium Do You Need"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Calcium a day"
+        ],
+        "rows": [
+          [
+            "Adults",
+            "About 1,000 mg"
+          ],
+          [
+            "Women over 50",
+            "About 1,200 mg"
+          ],
+          [
+            "Pregnant and breastfeeding women",
+            "About 1,000 mg"
+          ],
+          [
+            "Teenagers (13 to 18 years)",
+            "About 1,000 mg"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures are from ICMR-NIN guidance for Indians. Most people can meet them from food. Do not take more than 2,500 mg a day in total from food and tablets."
+      },
+      {
+        "type": "heading",
+        "text": "Calcium-Rich Indian Foods"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "Calcium (approximate)"
+        ],
+        "rows": [
+          [
+            "1 glass of milk (200 ml)",
+            "About 240 mg"
+          ],
+          [
+            "1 katori of curd (100 g)",
+            "About 120 to 150 mg"
+          ],
+          [
+            "Ragi flour (100 g, about 3 rotis or a bowl of porridge)",
+            "About 350 mg"
+          ],
+          [
+            "Paneer, til (sesame seeds), rajma, chana, soybean, tofu",
+            "Good sources"
+          ],
+          [
+            "Green leafy vegetables like methi, amaranth (chaulai), drumstick leaves, and bathua",
+            "Good sources"
+          ],
+          [
+            "Small fish eaten with bones, like sardines",
+            "Good sources"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A simple day:** a glass of milk, a katori of curd, a ragi roti or porridge, and a serving of green leaves or dal gives about 600 to 800 mg, and the rest comes from other foods",
+          "**Spinach (palak) has calcium, but the body absorbs little of it** because of oxalate. Eat it for other benefits, not as your main calcium source",
+          "**Vitamin D:** 15 to 30 minutes of sun on the arms and face on most days helps, though many Indians still have low levels. Your doctor may advise a test or a supplement",
+          "**Exercise strengthens bones:** brisk walking, climbing stairs, and muscle exercises 2 days a week",
+          "**Less helps too:** tobacco, too much alcohol, too many cold drinks, and very high salt all harm bones"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tests"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Blood calcium** (often corrected for albumin), if you have tingling, cramps or spasms",
+          "**Vitamin D, phosphorus, magnesium, kidney tests and parathyroid hormone (PTH),** to find the cause of low blood calcium",
+          "**Bone density (DEXA) scan** for women over 65, men over 70, and younger people with risk factors or a fracture after a small fall. It shows bone strength, which a blood test cannot"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on osteoporosis and the DEXA test, and on vitamin D deficiency.)"
+      },
+      {
+        "type": "heading",
+        "text": "Calcium Tablets: When and How"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**They help if your diet is short** and you cannot increase it, or your doctor advises them for osteoporosis, pregnancy, or with vitamin D treatment",
+          "**Take only the gap.** If food gives you 600 mg, a 500 mg tablet is usually enough. More is not better",
+          "**Calcium carbonate** is cheap and should be taken with food. **Calcium citrate** can be taken any time and suits people on acidity tablets",
+          "**Take no more than 500 mg at a time.** The body absorbs it better in smaller doses",
+          "**Keep a gap of about 4 hours** from thyroid tablets, iron tablets and some antibiotics, because calcium blocks their absorption",
+          "**Too much from tablets** can cause constipation and kidney stones. Calcium from food does not raise the risk of stones and may lower it"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on vitamin D, calcium and iron tablets: dose and timing.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Joint pain means calcium deficiency.\"",
+            "Joint pain is usually from arthritis, weight or muscle weakness. Calcium tablets do not fix it"
+          ],
+          [
+            "\"My calcium test is normal, so my bones are fine.\"",
+            "Blood calcium stays normal even when bones are getting weaker. Only a DEXA scan shows bone strength"
+          ],
+          [
+            "\"Chuna (lime) in paan gives calcium.\"",
+            "Chuna can burn the mouth, and paan with tobacco or supari causes mouth cancer. Get calcium from food"
+          ],
+          [
+            "\"Milk causes kidney stones, so avoid dairy.\"",
+            "Calcium from food lowers the risk of the common type of kidney stone. Too many tablets can raise it"
+          ],
+          [
+            "\"More calcium tablets make bones stronger.\"",
+            "Above your need, extra calcium does not help bones and can cause stones and constipation"
+          ],
+          [
+            "\"Only milk gives calcium.\"",
+            "Ragi, til, rajma, chana, green leaves and small fish also give calcium"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "You eat dairy or other calcium foods daily, are active, and have no symptoms",
+            "Keep the habits. Discuss a bone check after menopause or after 65"
+          ],
+          [
+            "🟡 Consultation",
+            "Little calcium in your diet, you have been taking calcium tablets for months on your own, you are past menopause, on long-term steroids, or had a fracture after a small fall",
+            "Book a consultation to check your diet, vitamin D and whether you need a DEXA scan"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Tingling around the mouth with muscle spasms or cramps of the hands and feet, especially after thyroid or neck surgery or with kidney disease. Fits or a racing, irregular heartbeat need emergency care",
+            "See a doctor today. For fits, call 112 or go to hospital"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your diet, symptoms and reports in an **online consultation** and tell you whether you need tests or tablets."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (ICMR-NIN Nutrient Requirements for Indians 2020 and Dietary Guidelines for Indians 2024, Indian Food Composition Tables 2017, NIH Office of Dietary Supplements, National Osteoporosis Guideline Group, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure if you need calcium tablets? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "stomach-ulcer-h-pylori-infection-symptoms-test-treatment-painkillers-diet-peptic-ulcer-guide",
+    "title": "Stomach Ulcer and H. pylori: Symptoms, Tests, Treatment and What to Eat",
+    "description": "Stomach (peptic) ulcer and H. pylori infection: symptoms, warning signs, causes like painkillers, breath and stool tests, the 14-day treatment, diet and myths.",
+    "specialization": "Gastroenterologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🫃",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A burning pain in the upper stomach, especially when hungry or at night, makes many people worry about an ulcer. A peptic ulcer is a sore in the lining of the stomach or the first part of the small intestine (duodenum). Most ulcers are caused by one of two things: a germ called **Helicobacter pylori (H. pylori)**, or painkillers like ibuprofen and diclofenac. Both can be treated, and most ulcers heal fully. This guide explains the symptoms, the warning signs, the tests, the treatment, and what to eat."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Common symptoms are burning or gnawing pain in the upper middle stomach, often when hungry or at night, bloating, nausea and feeling full quickly.** **Most ulcers are caused by H. pylori infection or by painkillers (NSAIDs) like ibuprofen, diclofenac and aspirin.** **H. pylori is found with a breath test, stool test or biopsy, and treated with about 14 days of acid tablets and antibiotics together. Finish the full course.** **Spicy food and stress do not cause ulcers, but they can make the pain worse.** **Black, tar-like stool, vomiting blood or coffee-coloured material, or sudden severe stomach pain is an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Burning or gnawing pain** in the upper middle part of the stomach, between the navel and the breastbone",
+          "**Pain when hungry or at night,** sometimes better for a while after eating (more common with duodenal ulcers), or worse after eating (more common with stomach ulcers)",
+          "**Bloating, burping, nausea,** and feeling full after a small meal",
+          "**Many people have no pain,** especially older adults and people taking painkillers. The first sign can be bleeding"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These symptoms are also common in acidity, gastritis and indigestion, which are more common than ulcers. A doctor decides which tests you need."
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sign",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Black, sticky, tar-like stool",
+            "Bleeding from the stomach or duodenum"
+          ],
+          [
+            "Vomiting blood, or material that looks like coffee grounds",
+            "Bleeding"
+          ],
+          [
+            "Sudden, severe stomach pain, with a hard belly",
+            "The ulcer may have made a hole (perforation)"
+          ],
+          [
+            "Feeling dizzy or faint, pale skin, fast heartbeat",
+            "Blood loss"
+          ],
+          [
+            "Repeated vomiting, unable to keep food down",
+            "The ulcer may be blocking the stomach outlet"
+          ],
+          [
+            "Losing weight without trying, difficulty swallowing, or new symptoms after age 60",
+            "Needs an endoscopy to rule out other causes, including cancer"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Causes Ulcers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**H. pylori infection:** a germ that lives in the stomach lining. More than half of Indian adults carry it, usually picked up in childhood through food, water or close contact. Most people who have it never get an ulcer",
+          "**Painkillers (NSAIDs):** ibuprofen, diclofenac, naproxen, aceclofenac, and aspirin, even low-dose aspirin for the heart. The risk is higher with daily use, older age, a past ulcer, or with steroids or blood thinners",
+          "**Smoking and alcohol** slow healing and raise the risk",
+          "**Rare causes:** severe illness in hospital, and some hormone conditions"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you need painkillers often, paracetamol is gentler on the stomach. If you must take NSAIDs or aspirin, ask your doctor whether you also need an acid tablet to protect the stomach."
+      },
+      {
+        "type": "heading",
+        "text": "Tests for H. pylori and Ulcers"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "What it shows",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Urea breath test",
+            "Current H. pylori infection",
+            "Accurate, simple. You breathe into a bag"
+          ],
+          [
+            "Stool antigen test",
+            "Current H. pylori infection",
+            "Accurate, cheap, widely available"
+          ],
+          [
+            "Endoscopy with biopsy",
+            "The ulcer itself, H. pylori, and other causes",
+            "Needed for warning signs, age over 60 with new symptoms, or if treatment does not work"
+          ],
+          [
+            "Blood antibody test",
+            "Only that you had the germ at some time",
+            "Not useful to show current infection or cure. Avoid it"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Stop acid tablets (like pantoprazole, omeprazole) for 2 weeks before** a breath or stool test, and do not take antibiotics for 4 weeks before. Otherwise the test can be falsely negative. Ask your doctor what to take for pain meanwhile"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**For H. pylori:** usually 14 days of an acid tablet plus two or three other medicines (antibiotics, sometimes with bismuth). Your doctor chooses the combination",
+          "**Finish the whole course,** even if you feel better in a few days. Stopping early makes the germ resistant to antibiotics",
+          "**Side effects** like a metallic taste, nausea, loose motions or dark stool (with bismuth) are common and usually mild. Avoid alcohol during treatment",
+          "**Get tested again** at least 4 weeks after finishing treatment, to confirm the germ is gone",
+          "**For the ulcer itself:** acid tablets for usually 4 to 8 weeks let it heal. Stop NSAIDs if possible",
+          "**Family members** do not need routine testing unless they have symptoms. Ask your doctor"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on acidity tablets like pantoprazole, gastritis, and endoscopy.)"
+      },
+      {
+        "type": "heading",
+        "text": "What to Eat"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**No special ulcer diet is needed.** Eat regular, balanced meals",
+          "**Avoid foods that make your pain worse.** For some people this is very spicy or oily food, coffee, or late heavy dinners",
+          "**Do not drink milk to treat pain.** It soothes for a short time but can increase acid later",
+          "**Stop smoking and alcohol,** which slow healing"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Spicy food causes ulcers.\"",
+            "Most ulcers are from H. pylori or painkillers. Spicy food can make the pain worse but does not cause the ulcer"
+          ],
+          [
+            "\"Stress causes ulcers.\"",
+            "Everyday stress does not cause ulcers. It can make symptoms feel worse"
+          ],
+          [
+            "\"Cold milk heals an ulcer.\"",
+            "Milk gives short relief but can increase acid. Medicines heal ulcers"
+          ],
+          [
+            "\"Once you have an ulcer, it keeps coming back for life.\"",
+            "When H. pylori is cured and painkillers are stopped, most ulcers do not come back"
+          ],
+          [
+            "\"Acid tablets alone cure H. pylori.\"",
+            "Acid tablets heal the ulcer, but the germ needs antibiotics too, or the ulcer often returns"
+          ],
+          [
+            "\"A positive blood antibody test means I need treatment now.\"",
+            "The blood test stays positive after the germ is gone. A breath or stool test shows current infection"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Occasional mild acidity after a heavy or spicy meal that settles quickly",
+            "Smaller meals, less late-night eating. See a doctor if it keeps coming back"
+          ],
+          [
+            "🟡 Consultation",
+            "Upper stomach pain or burning for more than 2 weeks, pain at night or when hungry, regular painkiller use with stomach pain, or acid tablets needed for weeks",
+            "Book a consultation. The doctor may advise an H. pylori test or an endoscopy"
+          ],
+          [
+            "🔴 Emergency",
+            "Black, tar-like stool, vomiting blood or coffee-ground material, sudden severe stomach pain, or fainting",
+            "Go to the nearest hospital now or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your symptoms and medicines in an **online consultation**, and advise which test to do and how to stop painkillers safely."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American College of Gastroenterology guideline on H. pylori 2024, Maastricht VI/Florence consensus 2022, Indian consensus on H. pylori, NICE dyspepsia guidance, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Stomach burning that keeps coming back? Ask a gastroenterologist online."
+      }
+    ]
+  },
+  {
+    "slug": "periods-coming-early-twice-a-month-short-cycle-causes-when-to-worry-guide",
+    "title": "Periods Coming Early or Twice a Month: Causes and When to Worry",
+    "description": "Why periods come early or twice in one month: normal cycle length, common causes like stress, i-pill, thyroid and perimenopause, spotting vs a period, and warning signs.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "📅",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Getting your period a week early, or twice in the same month, can be worrying. Often it is harmless. A normal cycle can vary by several days from month to month, and a cycle that starts on the 1st and the 28th of the same month is still a normal 27-day cycle. Sometimes, though, early or extra bleeding is a sign of a hormone problem, an infection, a growth in the womb, or pregnancy. This guide explains what counts as normal, the common causes, how to tell spotting from a period, and when to see a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A normal cycle is 21 to 35 days in adults, counted from the first day of one period to the first day of the next. Teens can have cycles of 21 to 45 days.** **Two periods in one calendar month can be normal if the cycle is still 21 days or more.** **Common causes of early periods are stress, weight change, travel, heavy exercise, the emergency pill (i-pill), missed or new birth control pills, thyroid problems, and the years before menopause.** **See a doctor if cycles are shorter than 21 days again and again, or you bleed between periods, after sex, or after menopause, or bleeding is very heavy.** **If you could be pregnant and have bleeding with one-sided pain or dizziness, it is an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is a Normal Cycle"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Normal for most adults"
+        ],
+        "rows": [
+          [
+            "Cycle length (day 1 of one period to day 1 of the next)",
+            "21 to 35 days"
+          ],
+          [
+            "Change from month to month",
+            "Up to about 7 days is common"
+          ],
+          [
+            "Bleeding days",
+            "Up to 7 days"
+          ],
+          [
+            "Teens (first 2 to 3 years after the first period)",
+            "Cycles of 21 to 45 days, often irregular"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Count from the first day of bleeding, not the last. Note your dates for 3 months in a calendar or a period app. This shows whether your cycle is really short, or just changed once."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes of Early Periods"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Stress, poor sleep, travel, illness",
+            "Can shift ovulation and bring the period early or late for a month or two"
+          ],
+          [
+            "Big weight loss or gain, heavy exercise",
+            "Changes hormone levels"
+          ],
+          [
+            "Emergency pill (i-pill, Unwanted-72)",
+            "Often brings bleeding early or late in that cycle. Take a pregnancy test if your next period is more than 7 days late"
+          ],
+          [
+            "Starting, stopping or missing birth control pills",
+            "Can cause bleeding between periods, often in the first 3 months"
+          ],
+          [
+            "Copper-T or hormonal IUD, injections, implants",
+            "Spotting and irregular bleeding are common at first"
+          ],
+          [
+            "Thyroid problems",
+            "Both overactive and underactive thyroid can change the cycle"
+          ],
+          [
+            "The years before menopause (perimenopause, usually in the 40s)",
+            "Cycles often become shorter first, then longer and irregular"
+          ],
+          [
+            "PCOS",
+            "Usually causes late periods, but bleeding can also be irregular and unpredictable"
+          ],
+          [
+            "Some medicines",
+            "Blood thinners, some antidepressants, steroids and hormone medicines"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Spotting or a Second Period?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not every bleed is a period. Some bleeding between periods looks like an early period:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ovulation spotting:** light pink or brown spotting for a day or two around the middle of the cycle. Usually harmless",
+          "**Implantation bleeding:** light spotting around the time the period is due, in early pregnancy. Much lighter than a period. Take a pregnancy test if you could be pregnant",
+          "**Bleeding after sex:** can come from the cervix, for example an infection, a polyp, or rarely cervical cancer. Always get it checked",
+          "**Bleeding from a growth in the womb:** fibroids and polyps can cause bleeding between periods and heavy periods",
+          "**Infection:** chlamydia or pelvic infection can cause spotting, with lower stomach pain, fever or unusual discharge"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Other Causes That Need a Check"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pregnancy-related bleeding,** including miscarriage or ectopic pregnancy (pregnancy outside the womb)",
+          "**Fibroids, polyps and adenomyosis,** which are common in women in their 30s and 40s",
+          "**Endometrial hyperplasia or cancer** (thickening of the womb lining), more likely after 45, with obesity, diabetes or PCOS",
+          "**Bleeding disorders,** if periods have always been very heavy or you bruise easily"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What the Doctor May Check"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A pregnancy test,** if there is any chance of pregnancy",
+          "**Haemoglobin,** because frequent bleeding can cause anaemia",
+          "**Thyroid (TSH) and sometimes other hormone tests**",
+          "**A pelvic ultrasound** to look for fibroids, polyps or a thick lining",
+          "**A Pap smear or HPV test** and tests for infection, if there is bleeding after sex or discharge",
+          "**A sample of the womb lining (biopsy),** sometimes, for women over 45 or with risk factors"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Treatment depends on the cause: managing stress and weight, adjusting birth control, thyroid treatment, iron for anaemia, or treating fibroids, polyps or infection. Hormone tablets or a hormonal IUD can regulate cycles and reduce bleeding when needed."
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on period late but pregnancy test negative, heavy periods, PCOS, thyroid, and bleeding in early pregnancy.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Two periods in one month is always a problem.\"",
+            "If the cycle is 21 days or more, it can be normal. A 27-day cycle can start on the 1st and the 28th"
+          ],
+          [
+            "\"Early periods mean weakness or too much garmi in the body.\"",
+            "Early periods come from changes in hormones, such as stress, thyroid or age. Food taaseer does not cause them"
+          ],
+          [
+            "\"Papaya or til can bring periods early.\"",
+            "There is no good evidence that these foods change the cycle"
+          ],
+          [
+            "\"Bleeding twice a month means you can’t get pregnant.\"",
+            "Many women with short cycles get pregnant. If you are trying for a year (6 months if over 35) without success, see a doctor"
+          ],
+          [
+            "\"Spotting in my 40s is just menopause, nothing to check.\"",
+            "Short cycles are common before menopause, but bleeding between periods or after sex should be checked"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "One early period after stress, travel, illness or an i-pill, with normal flow, and the next cycle returns to normal",
+            "Note your dates. See a doctor if it happens again"
+          ],
+          [
+            "🟡 Consultation",
+            "Cycles shorter than 21 days for 3 months, bleeding between periods or after sex, bleeding for more than 7 days, tiredness or breathlessness from blood loss, or you are over 45 with a change in your cycle",
+            "Book a consultation with a gynaecologist in the next 1 to 2 weeks"
+          ],
+          [
+            "🔴 Emergency",
+            "Bleeding with a chance of pregnancy and one-sided lower stomach pain, shoulder pain, dizziness or fainting. Or soaking a pad every hour for 2 hours or more. Or any bleeding after menopause (see a doctor within days)",
+            "For pain, dizziness or very heavy bleeding, go to hospital now or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** with a gynaecologist is a good first step: share your period dates for the last 3 months, and the doctor will advise which tests you need."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (FIGO 2018 system for abnormal uterine bleeding, ACOG guidance on menstruation and abnormal bleeding, NICE heavy menstrual bleeding guidance, Federation of Obstetric and Gynaecological Societies of India (FOGSI), NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Periods coming too often? Ask a gynaecologist online."
+      }
+    ]
   }
 ];

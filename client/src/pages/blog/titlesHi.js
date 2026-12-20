@@ -579,4 +579,7 @@ export const titlesHi = {
   "how-to-control-high-bp-diet-salt-exercise-medicines-heart-care-bp-kaise-kam-kare-guide": "High BP Kaise Control Karein: Khana, Namak, Exercise, Dawai Aur Dil Ki Dekhbhal",
   "cousin-marriage-same-family-marriage-risks-to-children-genetic-problems-testing-before-pregnancy-guide": "Rishtedari Mein Shaadi (Cousin Marriage): Bachchon Ko Kya Khatra Hai Aur Kaunsi Jaanch Karayein",
   "diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide": "Sugar Ke Lakshan (Diabetes Symptoms): Purush Aur Mahila Mein Shuruati Sanket, Kaunsi Jaanch Karayein",
+  "calcium-deficiency-symptoms-causes-calcium-rich-indian-foods-tablets-how-much-calcium-ki-kami-guide": "Calcium Ki Kami Ke Lakshan: Asli Sanket, Karan, Calcium Wala Khana Aur Goliyan Kab Lein",
+  "stomach-ulcer-h-pylori-infection-symptoms-test-treatment-painkillers-diet-peptic-ulcer-guide": "Pet Ka Ulcer Aur H. Pylori: Lakshan, Jaanch, Ilaj Aur Kya Khayein",
+  "periods-coming-early-twice-a-month-short-cycle-causes-when-to-worry-guide": "Periods Jaldi Aana Ya Mahine Mein Do Baar Aana: Karan Aur Kab Chinta Karein",
 };
