@@ -690,4 +690,5 @@ export const INTERNAL_LINKS = {
   'ozempic': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
   'mounjaro': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
   'rybelsus': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
+  'chest pain': 'chest-pain-gas-or-heart-attack-acidity-muscle-pain-anxiety-how-to-tell-when-to-go-to-hospital-guide',
 };

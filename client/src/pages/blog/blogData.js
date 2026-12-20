@@ -62408,5 +62408,241 @@ export const articles = [
         "text": "Thinking about a weight-loss injection? Ask a doctor online if it suits you."
       }
     ]
+  },
+  {
+    "slug": "chest-pain-gas-or-heart-attack-acidity-muscle-pain-anxiety-how-to-tell-when-to-go-to-hospital-guide",
+    "title": "Chest Pain: Is It Gas, Acidity or a Heart Attack? How to Tell and When to Go to Hospital",
+    "description": "Chest pain from gas, acidity, muscle strain or anxiety vs a heart attack: the signs, why gas is the most common wrong guess, what to do in the first minutes, and myths.",
+    "specialization": "Cardiologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "💔",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Chest pain was one of the symptoms Indians searched most on Google in 2025, and the most common question behind it is: “Is this just gas, or is it my heart?” Most chest pain is not a heart attack. It often comes from acidity, a pulled muscle, a cough or anxiety. But in India, many heart attacks are first treated at home as “gas” with an antacid, and precious hours are lost. This guide explains the signs that point to the heart, the common harmless causes, other dangerous causes, what to do in the first minutes, and why you should never wait for the pain to settle when in doubt."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Chest pressure, heaviness, tightness or burning that lasts more than a few minutes, or spreads to the arm, jaw, neck, back or upper stomach, with sweating, breathlessness, nausea or dizziness, can be a heart attack. Call 112 or 108 at once.** **You cannot reliably tell gas from a heart attack at home. Only an ECG and blood test can. Getting an antacid to work does not rule out the heart.** **People with diabetes, older adults and women often have unusual heart attack symptoms, like only breathlessness, tiredness or “acidity”.** **If you are not allergic and have no bleeding problem, chewing one 300 mg aspirin while waiting for help is advised. Do not drive yourself.** **Sharp pain that gets worse when you press the spot or twist, after exercise or a cough, is more likely muscle pain. If in doubt, get checked.**"
+      },
+      {
+        "type": "heading",
+        "text": "Signs That Point to the Heart"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pressure, squeezing, heaviness or tightness** in the centre or left of the chest. People often say “like an elephant sitting on my chest”",
+          "**Pain that spreads** to one or both arms, the jaw, neck, back or upper stomach",
+          "**With sweating, breathlessness, nausea, vomiting, dizziness or a feeling of doom**",
+          "**Lasting more than a few minutes,** or coming and going",
+          "**Brought on by walking, climbing stairs or stress,** and easing with rest. If this is new or getting worse, it can be unstable angina, a warning of a heart attack",
+          "**Higher risk** if you have diabetes, high BP, high cholesterol, smoke, are over 40 (men) or 50 (women), or have a family history of early heart disease. Young people can also have heart attacks"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "**Unusual symptoms are common in people with diabetes, women and older adults:** only breathlessness, sudden tiredness, upper stomach discomfort that feels like acidity, nausea, or pain in the jaw or back without chest pain."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes That Are Usually Not the Heart"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Typical clues"
+        ],
+        "rows": [
+          [
+            "Acidity and reflux (GERD)",
+            "Burning behind the breastbone, sour taste, worse after heavy or spicy meals and when lying down, often at night. Eases with antacids"
+          ],
+          [
+            "Gas and indigestion",
+            "Bloating, burping, upper stomach fullness after meals"
+          ],
+          [
+            "Muscle or rib pain",
+            "Sharp or aching pain in one spot, worse when you press it, twist, lift or take a deep breath. Often after exercise, lifting or heavy coughing"
+          ],
+          [
+            "Costochondritis",
+            "Pain and tenderness where the ribs join the breastbone"
+          ],
+          [
+            "Anxiety or panic attack",
+            "Sudden fear, fast heartbeat, fast breathing, tingling in hands or around the mouth, usually settling within 20 to 30 minutes"
+          ],
+          [
+            "Chest infection",
+            "Cough, fever, phlegm, pain on deep breathing"
+          ],
+          [
+            "Shingles (herpes zoster)",
+            "Burning pain on one side, followed in a few days by a band of blisters"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These clues help, but they are not a guarantee. Acidity and a heart attack can feel the same, and anxiety and heart trouble can happen together. A first episode of chest pain, or one that feels different from your usual acidity, should be checked."
+      },
+      {
+        "type": "heading",
+        "text": "Other Dangerous Causes of Chest Pain"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "Warning clues"
+        ],
+        "rows": [
+          [
+            "Blood clot in the lung (pulmonary embolism)",
+            "Sudden breathlessness, sharp pain on breathing, fast heartbeat, sometimes coughing blood. Higher risk after long travel, surgery, delivery, or with a swollen painful calf"
+          ],
+          [
+            "Tear in the main artery (aortic dissection)",
+            "Sudden, severe, tearing pain going to the back, often in people with high BP"
+          ],
+          [
+            "Collapsed lung (pneumothorax)",
+            "Sudden one-sided sharp pain and breathlessness, often in tall, thin young men or smokers"
+          ],
+          [
+            "Inflammation around the heart (pericarditis)",
+            "Sharp pain that is worse lying flat and better sitting forward, often after a viral illness"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "All of these need emergency care."
+      },
+      {
+        "type": "heading",
+        "text": "What to Do in the First Minutes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Call 112 or 108,** or get someone to take you to the nearest hospital with an emergency department. Do not drive yourself",
+          "**Stop all activity.** Sit down and rest in a comfortable position, loosen tight clothing",
+          "**Chew one 300 mg aspirin** (not swallow whole) if you are not allergic to it, do not have a bleeding problem, and have not been told to avoid it. Tell the doctor you took it",
+          "**Do not take someone else’s sorbitrate or other heart tablets** unless they were prescribed for you. They can drop BP dangerously",
+          "**Do not wait** to see if an antacid, ENO, soda or burping helps. Do not wait till morning",
+          "**If the person collapses and is not breathing normally,** start chest compressions (CPR): push hard and fast in the centre of the chest, about 100 to 120 times a minute, until help arrives"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Heart attack treatment works best in the first 1 to 2 hours. At the hospital, an **ECG** should be done within about 10 minutes, and a **troponin** blood test shows heart damage. A normal first ECG does not always rule out a heart attack, so doctors may repeat both."
+      },
+      {
+        "type": "heading",
+        "text": "If You Often Get Chest Pain"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**See a doctor** to find the cause. An ECG, and sometimes an echo, TMT (treadmill test) or other tests, can check the heart",
+          "**If it is acidity,** treat it properly: smaller meals, no late dinners, less tea, coffee, spicy and fried food, and stop smoking and alcohol. (See our guides on acidity and GERD.)",
+          "**If it comes on with walking or stairs,** see a doctor soon even if it settles with rest. This is the typical pattern of angina",
+          "**Control your risk factors:** BP, sugar, cholesterol, weight and tobacco"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on heart attack warning signs, angina, heart tests like ECG, echo and TMT, and panic attacks.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"If an antacid or ENO helps, it was only gas.\"",
+            "Heart pain can ease on its own for a while. Relief after an antacid does not rule out the heart"
+          ],
+          [
+            "\"Heart attack pain is always on the left side.\"",
+            "It is often in the centre of the chest, and can be felt in the arm, jaw, back or upper stomach"
+          ],
+          [
+            "\"Young people don’t get heart attacks.\"",
+            "Heart attacks are happening at younger ages in India, especially with smoking, diabetes and family history"
+          ],
+          [
+            "\"If I can walk and talk, it is not a heart attack.\"",
+            "Many people with a heart attack can walk and talk. Do not wait for collapse"
+          ],
+          [
+            "\"No chest pain means no heart attack.\"",
+            "People with diabetes, women and older adults may have only breathlessness, sweating or tiredness"
+          ],
+          [
+            "\"A normal ECG means my heart is fine.\"",
+            "An early ECG can be normal in a heart attack. Doctors repeat the ECG and blood tests"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Brief sharp pain in one spot that is worse when pressed or on twisting, after exercise or a cough, with no other symptoms",
+            "Rest and a warm compress. See a doctor if it does not settle in a few days"
+          ],
+          [
+            "🟡 Consultation",
+            "Frequent acidity or burning, chest pain that comes on with walking and settles with rest, repeated panic attacks, or you have risk factors and have never had a heart check",
+            "Book a consultation in the next few days. The doctor may advise an ECG or other tests"
+          ],
+          [
+            "🔴 Emergency",
+            "Chest pressure or pain for more than a few minutes, pain spreading to the arm, jaw or back, sweating, breathlessness, fainting, sudden tearing pain to the back, or sudden breathlessness after travel or surgery",
+            "Call 112 or 108 now, or go to the nearest emergency department. Do not drive yourself"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For chest pain that comes and goes, an **online consultation** can help you decide which tests you need. It is **not** the right choice for chest pain happening now: go to a hospital."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Heart Association, European Society of Cardiology, Cardiological Society of India, NHS, NICE chest pain guidance). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Chest pain that keeps coming back? Ask a doctor online which tests you need. For pain happening now, call 112."
+      }
+    ]
   }
 ];
