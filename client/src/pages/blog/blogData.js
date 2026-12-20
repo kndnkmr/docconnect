@@ -62644,5 +62644,268 @@ export const articles = [
         "text": "Chest pain that keeps coming back? Ask a doctor online which tests you need. For pain happening now, call 112."
       }
     ]
+  },
+  {
+    "slug": "matcha-vs-coffee-vs-chai-caffeine-health-benefits-side-effects-hojicha-ube-matcha-protein-myths-guide",
+    "title": "Matcha vs Coffee vs Chai: Caffeine, Health Benefits and Side Effects (and Hojicha, Ube)",
+    "description": "Is matcha healthier than coffee or chai? Caffeine per cup, real benefits, iron and sleep effects, sugar in matcha lattes, the matcha protein myth, hojicha and ube, and who should limit it.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "🍵",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Matcha has moved from cafés into Indian kitchens. Google India reported in 2026 that searches for “how to make matcha” rose 1300% in a year, “matcha health” rose 1000%, and “matcha vs coffee” became a breakout search. Roasted Japanese tea (hojicha) and purple yam (ube) drinks also reached record searches. Many people now ask: is matcha healthier than coffee or our daily chai? How much caffeine does it have? This guide compares matcha, coffee and chai honestly: caffeine, real benefits, side effects, the sugar in café drinks, and who should be careful."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Matcha is powdered green tea. A usual cup (about 2 g of powder) has roughly 40 to 90 mg of caffeine, between a cup of chai (40 to 70 mg) and a cup of brewed coffee (80 to 120 mg).** **It has more antioxidants than regular green tea because you drink the whole leaf, but its health benefits are modest, not magic. It does not melt fat.** **A café matcha latte can have 4 to 8 teaspoons of sugar. Plain matcha with little or no sugar is the healthy version.** **Like chai, matcha reduces iron absorption. Drink it between meals, not with food, especially if you have low haemoglobin.** **Most adults can have up to about 400 mg of caffeine a day. In pregnancy, keep it under 200 mg. Children should avoid caffeinated drinks.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Are Matcha, Hojicha and Ube?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Drink",
+          "What it is"
+        ],
+        "rows": [
+          [
+            "Matcha",
+            "Green tea leaves grown in shade, steamed, dried and ground into a fine powder. You whisk the powder into water or milk and drink the whole leaf"
+          ],
+          [
+            "Hojicha",
+            "Japanese green tea that is roasted, which makes it brown, smoky and usually lower in caffeine than green tea"
+          ],
+          [
+            "Ube",
+            "A purple yam, a starchy vegetable like sweet potato. Ube drinks are flavoured and coloured with it, and are usually high in sugar"
+          ],
+          [
+            "Chai",
+            "Black tea boiled with milk, sugar and often spices like ginger and elaichi"
+          ],
+          [
+            "Coffee",
+            "Roasted coffee beans, brewed or as instant powder"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Caffeine per Cup"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Drink (one usual cup)",
+          "Caffeine (approximate)"
+        ],
+        "rows": [
+          [
+            "Brewed or filter coffee (240 ml)",
+            "80 to 120 mg"
+          ],
+          [
+            "Matcha (about 2 g powder, 1 teaspoon)",
+            "40 to 90 mg"
+          ],
+          [
+            "Instant coffee (1 teaspoon)",
+            "About 60 mg"
+          ],
+          [
+            "Chai (1 cup)",
+            "40 to 70 mg"
+          ],
+          [
+            "Green tea (1 cup, tea bag)",
+            "20 to 45 mg"
+          ],
+          [
+            "Hojicha (1 cup)",
+            "Usually lower than green tea"
+          ],
+          [
+            "Ube latte without coffee or tea",
+            "None, unless mixed with matcha or coffee"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Amounts vary with the brand and how strong you make it. Matcha also contains **L-theanine**, which may give a calmer, steadier alertness than coffee for some people. The evidence for this is limited."
+      },
+      {
+        "type": "heading",
+        "text": "What Matcha Can and Cannot Do"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Antioxidants:** matcha is rich in catechins like EGCG. Studies of green tea drinkers suggest a link with better heart and metabolic health, but these studies cannot prove cause",
+          "**Weight loss:** green tea may increase calorie burning very slightly. The effect is too small to matter without diet and exercise. (See our guide on green tea.)",
+          "**Focus:** the mix of caffeine and L-theanine may help alertness. So does any caffeinated drink",
+          "**It does not detox the body,** cure diabetes, or replace medicines",
+          "**“Matcha protein” is a myth:** matcha has almost no protein. “Matcha protein” products are protein powders with matcha flavour"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Side Effects and Who Should Be Careful"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Iron:** tea, including matcha and chai, reduces iron absorption from food. Many Indian women and children have low iron. Drink tea at least 1 hour away from meals and iron tablets",
+          "**Sleep:** caffeine can disturb sleep for 6 hours or more. Avoid matcha and coffee in the evening",
+          "**Acidity:** caffeinated drinks on an empty stomach can worsen acidity in some people",
+          "**Heavy metals:** because you consume the whole leaf, matcha can carry more of any lead or other contaminants in the soil. Buy brands that state they test for heavy metals",
+          "**Green tea extract tablets:** high-dose EGCG supplements have been linked to liver damage. Drinking normal amounts of matcha is different, but do not take extract tablets without a doctor’s advice",
+          "**Pregnancy and breastfeeding:** keep total caffeine under 200 mg a day from all sources",
+          "**Children and teenagers:** avoid caffeinated drinks",
+          "**People with palpitations, anxiety, high BP or on some medicines:** caffeine can make symptoms worse. Ask your doctor"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on tea or coffee on an empty stomach.)"
+      },
+      {
+        "type": "heading",
+        "text": "The Sugar Problem in Café Drinks"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Drink",
+          "What to watch"
+        ],
+        "rows": [
+          [
+            "Café matcha latte or iced matcha",
+            "Often sweetened with syrup or sweetened powder: about 4 to 8 teaspoons of sugar in a large cup"
+          ],
+          [
+            "Ube latte",
+            "Mostly milk, sugar and flavouring. Treat it as a dessert"
+          ],
+          [
+            "“Matcha premix” sachets",
+            "Many list sugar as the first ingredient. Read the label"
+          ],
+          [
+            "Chai with 2 teaspoons of sugar, 3 times a day",
+            "6 teaspoons of sugar a day, more than the healthy limit for many people"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A good rule: plain matcha, coffee or chai with little or no sugar is fine for most adults. The health problem usually comes from the sugar and cream added, not the tea or coffee."
+      },
+      {
+        "type": "heading",
+        "text": "How to Have Matcha the Healthy Way"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Use about 1 teaspoon (2 g)** of plain, unsweetened matcha in hot (not boiling) water or milk",
+          "**Add little or no sugar.** If needed, start with half a teaspoon",
+          "**Have it in the morning or early afternoon,** between meals",
+          "**Keep total caffeine for the day in mind,** counting chai, coffee, cold drinks and energy drinks",
+          "**Pick a known brand** with clear origin and testing information"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Matcha has no caffeine because it is tea.\"",
+            "A cup of matcha can have nearly as much caffeine as a cup of coffee"
+          ],
+          [
+            "\"Matcha burns belly fat.\"",
+            "Any effect on weight is very small. Diet and activity matter far more"
+          ],
+          [
+            "\"Matcha protein builds muscle.\"",
+            "Matcha has almost no protein. The protein comes from the added powder"
+          ],
+          [
+            "\"Ube latte is a healthy superfood drink.\"",
+            "It is mostly milk and sugar. Have it as an occasional treat"
+          ],
+          [
+            "\"Matcha is always healthier than chai.\"",
+            "Both are fine without much sugar. Both reduce iron absorption with meals"
+          ],
+          [
+            "\"More matcha means more benefit.\"",
+            "Too much brings more caffeine, poorer sleep and more contaminants. One or two cups is plenty"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "One or two cups of matcha, coffee or chai a day, little sugar, sleeping well",
+            "Enjoy it. Keep it away from meals if your iron is low"
+          ],
+          [
+            "🟡 Consultation",
+            "Palpitations, anxiety, poor sleep or acidity after caffeine, low haemoglobin, pregnancy, or you take medicines for heart, BP or anxiety",
+            "Book a consultation to check how much caffeine is safe for you"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Very fast or irregular heartbeat, chest pain, fainting or severe shaking after caffeine or energy drinks. Or yellow eyes or dark urine while taking green tea extract tablets",
+            "Go to a hospital or call 112 for chest pain or fainting. Stop the tablets and see a doctor the same day for yellow eyes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor or dietitian can help you plan drinks that fit your health in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (Google India Trends report, September 2026; European Food Safety Authority opinions on caffeine (2015) and green tea catechins (2018); US FDA; ICMR-NIN Dietary Guidelines for Indians 2024; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Not sure how much caffeine is right for you? Ask a doctor online."
+      }
+    ]
   }
 ];

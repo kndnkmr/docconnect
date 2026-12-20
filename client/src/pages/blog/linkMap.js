@@ -691,4 +691,5 @@ export const INTERNAL_LINKS = {
   'mounjaro': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
   'rybelsus': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
   'chest pain': 'chest-pain-gas-or-heart-attack-acidity-muscle-pain-anxiety-how-to-tell-when-to-go-to-hospital-guide',
+  'matcha': 'matcha-vs-coffee-vs-chai-caffeine-health-benefits-side-effects-hojicha-ube-matcha-protein-myths-guide',
 };
