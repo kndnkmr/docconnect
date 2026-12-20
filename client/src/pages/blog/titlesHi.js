@@ -582,4 +582,6 @@ export const titlesHi = {
   "calcium-deficiency-symptoms-causes-calcium-rich-indian-foods-tablets-how-much-calcium-ki-kami-guide": "Calcium Ki Kami Ke Lakshan: Asli Sanket, Karan, Calcium Wala Khana Aur Goliyan Kab Lein",
   "stomach-ulcer-h-pylori-infection-symptoms-test-treatment-painkillers-diet-peptic-ulcer-guide": "Pet Ka Ulcer Aur H. Pylori: Lakshan, Jaanch, Ilaj Aur Kya Khayein",
   "periods-coming-early-twice-a-month-short-cycle-causes-when-to-worry-guide": "Periods Jaldi Aana Ya Mahine Mein Do Baar Aana: Karan Aur Kab Chinta Karein",
+  "indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide": "Weight Loss Diet Plan (Vajan Ghatane Ka Diet Chart): Veg Aur Non-Veg, Kitna Khayein",
+  "fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide": "Ek Hafte Se Zyada Bukhar Ya Baar-Baar Bukhar Aana: Karan Aur Jaanch",
 };

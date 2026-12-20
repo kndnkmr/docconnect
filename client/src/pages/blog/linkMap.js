@@ -679,4 +679,8 @@ export const INTERNAL_LINKS = {
   'stomach ulcer': 'stomach-ulcer-h-pylori-infection-symptoms-test-treatment-painkillers-diet-peptic-ulcer-guide',
   'h. pylori': 'stomach-ulcer-h-pylori-infection-symptoms-test-treatment-painkillers-diet-peptic-ulcer-guide',
   'periods early': 'periods-coming-early-twice-a-month-short-cycle-causes-when-to-worry-guide',
+  'weight loss diet plan': 'indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide',
+  'diet chart': 'indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide',
+  'fever for more than a week': 'fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide',
+  'recurring fever': 'fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide',
 };

@@ -7,6 +7,11 @@ const PLATE_EN = { l1: 'Half: vegetables', l2: 'Quarter: protein', l3: 'Quarter:
 const PLATE_HI = { l1: 'आधी थाली सब्ज़ी', l2: 'चौथाई प्रोटीन', l3: 'चौथाई अनाज', veg: 'सब्ज़ी, सलाद', protein: 'दाल, पनीर, अंडा', grain: 'रोटी या चावल', extra: ['+ दही या छाछ', '+ एक फल'] };
 
 export const VISUALS = {
+  'indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide': [
+    { after: 5, kind: 'plate',
+      en: { ...PLATE_EN, title: 'A plate for weight loss', alt: 'Plate: half vegetables and salad, a quarter dal or protein, a quarter roti or rice', caption: 'Eat the vegetables and dal first and the roti or rice last.' },
+      hi: { ...PLATE_HI, title: 'वज़न घटाने के लिए थाली', alt: 'थाली: आधी सब्ज़ी और सलाद, चौथाई दाल या प्रोटीन, चौथाई रोटी या चावल', caption: 'पहले सब्ज़ी और दाल खाएँ, और रोटी या चावल आख़िर में।' } },
+  ],
   'fatty-liver-grade-1-2-3-ultrasound-report-meaning-diet-how-to-reverse-guide': [
     { after: 16, kind: 'plate',
       en: { ...PLATE_EN, title: 'A plate for a fatty liver', alt: 'Plate: half vegetables and salad, a quarter dal or protein, a quarter roti or rice', caption: 'Cook with less oil, and keep sweets and fried snacks occasional.' },

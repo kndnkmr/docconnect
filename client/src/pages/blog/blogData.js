@@ -60786,5 +60786,605 @@ export const articles = [
         "text": "Periods coming too often? Ask a gynaecologist online."
       }
     ]
+  },
+  {
+    "slug": "indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide",
+    "title": "Indian Diet Plan for Weight Loss: Veg and Non-Veg Meal Chart and Portion Sizes",
+    "description": "A simple Indian diet chart for weight loss: sample veg and non-veg days, portion sizes in katori and roti, healthy snacks, how fast to lose, who needs a doctor first, and myths.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "9 min",
+    "image": "🥗",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Most people who want to lose weight do not need a special diet, costly foods or supplements. They need ordinary Indian food in the right amounts, eaten in a way they can keep up for months. Crash diets, skipping meals and “only soup” plans work for a few weeks, and then the weight comes back. This guide gives a simple Indian diet chart for weight loss, with veg and non-veg sample days, portion sizes you can measure with a katori and a roti, healthy snacks, and how fast it is safe to lose weight."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Aim to lose about half a kilo a week. Losing 5 to 10% of your weight improves blood sugar, BP, cholesterol and fatty liver.** **Fill half your plate with vegetables and salad, a quarter with dal, paneer, egg, chicken or fish, and a quarter with roti or rice.** **For most women about 2 rotis or 1 katori of rice per meal, and for most men about 3 rotis or 1.5 katori, is a good start.** **Cut sugar, sweets, fried snacks, sugary drinks, biscuits and namkeen first. These give the most calories with the least filling.** **If you have diabetes, kidney disease, are pregnant, or take medicines for sugar or BP, ask your doctor before changing your diet.**"
+      },
+      {
+        "type": "heading",
+        "text": "Who Needs to Lose Weight"
+      },
+      {
+        "type": "paragraph",
+        "text": "For Indian adults, a BMI of 23 or more is overweight, and 25 or more is obese. These cut-offs are lower than the ones used in many other countries, because Indians get diabetes and heart disease at a lower weight. A waist of more than 90 cm in men or 80 cm in women also means extra risk, even with a normal BMI. (See our guides on obesity and BMI, and on belly fat.)"
+      },
+      {
+        "type": "heading",
+        "text": "The Plate Method"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Part of the plate",
+          "What to put",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "Half",
+            "Vegetables and salad",
+            "Any sabzi cooked with little oil, salad, raita with cucumber, palak, lauki, tinda, bhindi, cabbage, beans, carrots"
+          ],
+          [
+            "A quarter",
+            "Protein",
+            "Dal, rajma, chana, sprouts, paneer, curd, tofu, egg, chicken, fish"
+          ],
+          [
+            "A quarter",
+            "Grains",
+            "Roti (wheat, bajra, jowar, ragi), rice, brown rice, poha, daliya, millets"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Eat the vegetables and dal first and the roti or rice last. You will feel full on less. A katori of curd or buttermilk and a fruit can be added during the day."
+      },
+      {
+        "type": "heading",
+        "text": "Portion Guide"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Food",
+          "Women (most)",
+          "Men (most)"
+        ],
+        "rows": [
+          [
+            "Roti (medium, about 30 g of atta each), per meal",
+            "2",
+            "3"
+          ],
+          [
+            "Or cooked rice, per meal",
+            "1 katori (about 150 g)",
+            "1.5 katori"
+          ],
+          [
+            "Dal or protein, per meal",
+            "1 katori",
+            "1 to 1.5 katori"
+          ],
+          [
+            "Sabzi and salad, per meal",
+            "1 to 2 katori, more is fine",
+            "1 to 2 katori, more is fine"
+          ],
+          [
+            "Oil and ghee, whole day",
+            "3 to 4 teaspoons",
+            "4 to 5 teaspoons"
+          ],
+          [
+            "Fruit, whole day",
+            "1 to 2 pieces",
+            "2 pieces"
+          ],
+          [
+            "Milk or curd, whole day",
+            "1 to 2 cups",
+            "1 to 2 cups"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These are starting amounts for adults with light to moderate activity. Taller people, people with physical jobs, and people who exercise a lot need more. If you are not losing weight after 3 to 4 weeks, reduce the grain portion a little. If you feel very hungry or weak, add more vegetables, dal or a fruit."
+      },
+      {
+        "type": "heading",
+        "text": "Sample Vegetarian Day"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Time",
+          "Food"
+        ],
+        "rows": [
+          [
+            "Morning",
+            "Tea or coffee with less sugar or none, and a few soaked almonds or walnuts"
+          ],
+          [
+            "Breakfast",
+            "Vegetable poha, upma, daliya, besan chilla, or 2 idlis with sambar, or 1 stuffed roti with curd"
+          ],
+          [
+            "Mid-morning",
+            "A fruit (apple, guava, orange, papaya) or buttermilk"
+          ],
+          [
+            "Lunch",
+            "2 rotis or 1 katori rice, 1 katori dal or rajma, 1 to 2 katori sabzi, salad, and curd"
+          ],
+          [
+            "Evening",
+            "Tea, and roasted chana, sprouts chaat, or a handful of makhana or peanuts"
+          ],
+          [
+            "Dinner",
+            "1 to 2 rotis or a katori of khichdi, 1 katori dal or paneer bhurji, and sabzi"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sample Non-Vegetarian Day"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Time",
+          "Food"
+        ],
+        "rows": [
+          [
+            "Breakfast",
+            "2 boiled eggs or an egg omelette with vegetables, with 1 roti or 2 slices of whole wheat bread"
+          ],
+          [
+            "Mid-morning",
+            "A fruit or buttermilk"
+          ],
+          [
+            "Lunch",
+            "1 katori rice or 2 rotis, chicken or fish curry (2 to 3 pieces, less oil), sabzi, salad"
+          ],
+          [
+            "Evening",
+            "Tea, and roasted chana or sprouts"
+          ],
+          [
+            "Dinner",
+            "1 to 2 rotis, dal or grilled chicken or fish, and sabzi or salad"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Choose grilled, roasted, steamed or curry dishes over fried ones. Remove the chicken skin, and limit red meat and processed meat like sausages."
+      },
+      {
+        "type": "heading",
+        "text": "What to Cut First"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sugar in tea and coffee,** sweets, mithai, biscuits, cakes and chocolates",
+          "**Sugary drinks:** cold drinks, packaged juice, sweet lassi, energy drinks. One 300 ml cold drink has about 7 to 8 teaspoons of sugar",
+          "**Fried snacks:** samosa, pakoda, bhujia, chips, namkeen, puri",
+          "**Maida foods:** white bread, pizza, noodles, bakery items",
+          "**Extra oil and ghee** in cooking, and butter or ghee on top of roti and dal",
+          "**Alcohol,** which adds many calories and increases appetite"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Habits That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat at regular times,** and do not skip breakfast if it makes you overeat later",
+          "**Eat slowly,** without the phone or TV, and stop when you are about 80% full",
+          "**Drink water** through the day. A glass before meals can help you eat less",
+          "**Walk 30 to 45 minutes a day,** and add muscle exercises 2 days a week. Exercise alone does not lose much weight, but it helps keep it off",
+          "**Sleep 7 to 8 hours.** Short sleep makes you hungrier",
+          "**Weigh yourself once a week,** at the same time, and write it down",
+          "**Plan for festivals and weddings:** eat a small portion of sweets you really like, and skip the rest"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Ask a Doctor First"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**People with diabetes on insulin or tablets like glimepiride or gliclazide.** Eating less can drop sugar too low. The doctor may need to reduce the dose",
+          "**People on BP medicines,** because BP may fall as you lose weight",
+          "**People with kidney disease,** who may need to limit protein, potassium or salt",
+          "**Pregnant or breastfeeding women,** who should not diet to lose weight",
+          "**Teenagers and children,** who need enough food to grow. Focus on habits, not weighing",
+          "**Anyone with an eating disorder** or a history of one"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A very low-calorie diet (under about 800 to 1,000 calories a day) should only be done under a doctor’s care."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Skipping dinner is the fastest way to lose weight.\"",
+            "Skipping meals often leads to overeating later. A smaller, early dinner works better"
+          ],
+          [
+            "\"Warm water with lemon and honey burns fat.\"",
+            "No drink burns fat. Honey adds sugar and calories"
+          ],
+          [
+            "\"Give up rice completely to lose weight.\"",
+            "The amount matters more than the type. A katori of rice in a balanced plate is fine"
+          ],
+          [
+            "\"Eating fruit at night makes you fat.\"",
+            "Total calories matter, not the time you eat fruit. Whole fruit is a good snack"
+          ],
+          [
+            "\"Green tea or apple cider vinegar will melt fat.\"",
+            "Their effect on weight is very small. Diet and activity matter far more"
+          ],
+          [
+            "\"Diet namkeen and diet biscuits are healthy.\"",
+            "Many still have a lot of oil, salt and calories. Read the label"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "BMI between 23 and 27, no illness, and you are losing slowly with diet and exercise",
+            "Keep going. Check your weight and waist every week"
+          ],
+          [
+            "🟡 Consultation",
+            "BMI 27 or more, or weight with diabetes, high BP, PCOS, thyroid or fatty liver, or no loss after 3 months of real effort, or you want to try a special diet or weight-loss medicine",
+            "Book a consultation with a doctor. The doctor can check for causes and plan treatment"
+          ],
+          [
+            "🔴 See a doctor today",
+            "On diabetes medicine with sugar below 70 mg/dL, shaking, sweating or confusion; fainting or chest pain during exercise; or very fast weight loss with vomiting or weakness",
+            "Treat low sugar at once with glucose or sugar. Chest pain or fainting needs emergency care: call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can plan a diet that fits your health and medicines in an **online consultation**. Keep your weight, waist and recent reports ready. (See our guides on healthy weight loss without crash diets, protein, and rice at night.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (ICMR-NIN Dietary Guidelines for Indians 2024, Consensus guidelines for obesity in Asian Indians (Misra et al., 2009), WHO, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want a diet plan that fits your health? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide",
+    "title": "Fever for More Than a Week or Fever That Keeps Coming Back: Causes and Tests",
+    "description": "Why fever can last more than a week or keep returning: typhoid, malaria, TB, urine infection, scrub typhus and more, the tests doctors use, and warning signs.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🌡️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Most fevers from a cold or viral infection settle in 3 to 5 days. When a fever lasts more than a week, or goes away and keeps coming back, it usually means something else is going on, such as typhoid, malaria, a urine infection or tuberculosis. Many people in India take antibiotics from the chemist at this stage, which can hide the cause and make it harder to find. This guide explains the common causes of a long or repeated fever, the tests doctors use, and when it is urgent."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**A fever that lasts more than 5 to 7 days, or keeps coming back, needs a doctor and tests, even if you feel not too unwell.** **Common causes in India are typhoid, malaria, urine or kidney infection, tuberculosis (TB), scrub typhus, dengue and other viral fevers.** **Usual first tests are a blood count (CBC), a malaria test, blood culture, urine tests and liver tests. A chest X-ray may be needed.** **Do not start antibiotics on your own. They can make the blood culture negative and hide typhoid.** **Fever with confusion, breathlessness, a stiff neck, fits, bleeding, very little urine, or a very unwell child needs emergency care.**"
+      },
+      {
+        "type": "heading",
+        "text": "How Long Is Too Long"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Fever pattern",
+          "What it often means"
+        ],
+        "rows": [
+          [
+            "1 to 5 days, with cold, cough or body ache",
+            "Usually a viral fever. Home care and paracetamol are often enough"
+          ],
+          [
+            "More than 5 to 7 days",
+            "Needs a doctor and tests"
+          ],
+          [
+            "Comes back every few days with chills and shivering",
+            "Malaria is possible. Get tested"
+          ],
+          [
+            "Low fever in the evening for weeks, with weight loss or cough",
+            "TB is possible. Get checked"
+          ],
+          [
+            "More than 3 weeks with no cause found after basic tests",
+            "Needs a detailed check-up, sometimes in hospital"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Measure the fever with a thermometer and write down the readings, times and medicines. A fever is 100.4 °F (38 °C) or higher. (See our guide on using a digital thermometer.)"
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Clues"
+        ],
+        "rows": [
+          [
+            "Typhoid",
+            "Fever that rises step by step over days, headache, stomach pain, constipation or loose motions, loss of appetite. Spread through unsafe food and water"
+          ],
+          [
+            "Malaria",
+            "Fever with chills and shivering, then sweating, often coming in bouts. More common in and after the monsoon, and in some states all year"
+          ],
+          [
+            "Urine or kidney infection",
+            "Burning while passing urine, passing urine often, lower stomach or back pain. In older adults it can cause only fever or confusion"
+          ],
+          [
+            "Tuberculosis (TB)",
+            "Fever often in the evening, night sweats, weight loss, cough for more than 2 weeks, sometimes swollen glands in the neck"
+          ],
+          [
+            "Scrub typhus",
+            "Fever, headache and body ache after farm, field or bush exposure. A small black scab (eschar) may be found in the armpit, groin or waist. Common from monsoon to winter"
+          ],
+          [
+            "Dengue and chikungunya",
+            "Dengue fever usually lasts 2 to 7 days. The dangerous phase can start when the fever comes down. Chikungunya causes severe joint pain"
+          ],
+          [
+            "Leptospirosis",
+            "Fever, severe calf muscle pain and red eyes after walking in flood or dirty water"
+          ],
+          [
+            "Abscess (pus collection)",
+            "For example in the liver, with fever and pain under the right ribs"
+          ],
+          [
+            "Repeated viral infections",
+            "Very common in young children starting school or daycare. Each fever is separate and the child is well in between"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Less common causes include HIV, autoimmune diseases like lupus, some blood cancers like lymphoma, and fever caused by medicines. Doctors look for these if the common causes are ruled out."
+      },
+      {
+        "type": "heading",
+        "text": "Why a Fever Keeps Coming Back"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**The first infection was not fully treated:** for example, typhoid antibiotics stopped after 2 or 3 days",
+          "**The wrong treatment:** antibiotics do not help viral fevers, and many germs in India are now resistant to common antibiotics",
+          "**Malaria relapse:** one type of malaria (vivax) can come back weeks later if the full course, including primaquine, is not taken",
+          "**A hidden infection:** such as TB, a urine infection or an abscess",
+          "**A new infection each time,** as in young children"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tests Doctors Commonly Use"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "What it helps find"
+        ],
+        "rows": [
+          [
+            "Complete blood count (CBC)",
+            "Infection, anaemia, low platelets in dengue"
+          ],
+          [
+            "Malaria test (rapid test or blood smear)",
+            "Malaria"
+          ],
+          [
+            "Blood culture, before any antibiotic",
+            "Typhoid and other blood infections. The best test for typhoid"
+          ],
+          [
+            "Urine routine and urine culture",
+            "Urine or kidney infection"
+          ],
+          [
+            "Liver tests (LFT), kidney tests",
+            "Liver involvement, typhoid, leptospirosis, how sick the body is"
+          ],
+          [
+            "Dengue NS1 (first 5 days) or IgM (after day 5)",
+            "Dengue"
+          ],
+          [
+            "Scrub typhus IgM test",
+            "Scrub typhus"
+          ],
+          [
+            "Chest X-ray, sputum test for TB",
+            "Chest infection, TB"
+          ],
+          [
+            "CRP or ESR",
+            "How much inflammation there is"
+          ],
+          [
+            "Ultrasound of the abdomen",
+            "Liver abscess and other hidden infections"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The **Widal test** for typhoid is often wrong. A positive result does not prove typhoid, and a negative one does not rule it out. Blood culture is better. (See our guides on the Widal test, typhoid, dengue, malaria and urine infection.)"
+      },
+      {
+        "type": "heading",
+        "text": "What to Do at Home Meanwhile"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Drink plenty of fluids:** water, ORS, soups, coconut water, dal water",
+          "**Take paracetamol for fever and pain** if needed, no more than 4 g in 24 hours for adults, and less if you weigh under 50 kg, drink alcohol or have liver disease",
+          "**Avoid ibuprofen, diclofenac and aspirin** until dengue is ruled out. They can increase bleeding",
+          "**Do not start antibiotics on your own,** and do not stop a course early once a doctor starts it",
+          "**Rest, and eat light, home-cooked food** you can manage",
+          "**Keep a fever diary:** readings, times, symptoms and medicines. It helps the doctor"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on paracetamol: safe dose and common mistakes.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A long fever needs an antibiotic injection to bring it down.\"",
+            "Antibiotics treat certain infections, not fever itself. Taking them before tests can hide the cause"
+          ],
+          [
+            "\"Widal positive means typhoid.\"",
+            "Widal is often falsely positive. Blood culture is the better test"
+          ],
+          [
+            "\"If the fever goes down, the illness is over.\"",
+            "In dengue, danger signs can start when the fever falls. In typhoid, stopping medicine early brings the fever back"
+          ],
+          [
+            "\"Fever every evening is just weakness.\"",
+            "An evening fever for weeks, with weight loss or cough, can be TB. Get checked"
+          ],
+          [
+            "\"Bathing during fever makes it worse.\"",
+            "A lukewarm bath or sponging is safe and can make you more comfortable"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Fever for 1 to 3 days with a cold or body ache, eating and drinking well",
+            "Rest, fluids, paracetamol if needed. See a doctor if it lasts more than 3 days"
+          ],
+          [
+            "🟡 Consultation",
+            "Fever for more than 5 to 7 days, fever that keeps coming back, evening fever with weight loss or cough, or burning urine with fever",
+            "See a doctor within a day or two for an examination and tests"
+          ],
+          [
+            "🔴 Emergency",
+            "Confusion or drowsiness, breathlessness, stiff neck, fits, bleeding from the gums or nose, black stool, severe stomach pain, very little urine, or a baby under 3 months with any fever",
+            "Go to the nearest hospital now or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your fever diary and reports in an **online consultation** and advise which tests to do first. Keep your readings and any lab reports ready to share."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (ICMR guidance on acute febrile illness, National Centre for Vector Borne Diseases Control (NCVBDC) malaria guidelines, ICMR typhoid and scrub typhus guidance, National TB Elimination Programme, WHO, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Fever not going away? Ask a doctor online which tests to do."
+      }
+    ]
   }
 ];
