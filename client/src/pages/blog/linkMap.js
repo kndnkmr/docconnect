@@ -672,4 +672,7 @@ export const INTERNAL_LINKS = {
   'sickle cell disease': 'sickle-cell-disease-awareness-india-guide',
   'cousin marriage': 'cousin-marriage-same-family-marriage-risks-to-children-genetic-problems-testing-before-pregnancy-guide',
   'understanding bp numbers': 'understanding-blood-pressure-readings-numbers-guide',
+  'diabetes symptoms': 'diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide',
+  'sugar ke lakshan': 'diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide',
+  'prediabetes': 'prediabetes-warning-stage-reverse-guide',
 };

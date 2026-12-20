@@ -578,4 +578,5 @@ export const titlesHi = {
   "loneliness-in-teenagers-signs-causes-social-media-how-parents-can-help-when-to-get-help-guide": "Teenagers Mein Akelapan: Sanket, Karan, Social Media, Mata-Pita Kaise Madad Karein Aur Madad Kab Lein",
   "how-to-control-high-bp-diet-salt-exercise-medicines-heart-care-bp-kaise-kam-kare-guide": "High BP Kaise Control Karein: Khana, Namak, Exercise, Dawai Aur Dil Ki Dekhbhal",
   "cousin-marriage-same-family-marriage-risks-to-children-genetic-problems-testing-before-pregnancy-guide": "Rishtedari Mein Shaadi (Cousin Marriage): Bachchon Ko Kya Khatra Hai Aur Kaunsi Jaanch Karayein",
+  "diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide": "Sugar Ke Lakshan (Diabetes Symptoms): Purush Aur Mahila Mein Shuruati Sanket, Kaunsi Jaanch Karayein",
 };

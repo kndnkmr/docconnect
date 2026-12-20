@@ -59681,5 +59681,311 @@ export const articles = [
         "text": "Planning a marriage or pregnancy within the family? Ask a doctor online which tests you need."
       }
     ]
+  },
+  {
+    "slug": "diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide",
+    "title": "Diabetes Symptoms: Early Signs of High Sugar in Men and Women, and Which Test to Do",
+    "description": "Early signs of diabetes and high blood sugar: thirst, frequent urination, tiredness, weight loss, infections, signs in men and women, who should test, and which test to do.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🩸",
+    "content": [
+      {
+        "type": "intro",
+        "text": "India has more than 10 crore adults with diabetes, and about 13 crore more with prediabetes, according to the ICMR-INDIAB study published in 2023. Many of them do not know it. Type 2 diabetes, the common type in adults, grows slowly and often causes mild or no symptoms for years. By the time it is found, some people already have damage to the eyes, kidneys, nerves or heart. This guide explains the early signs of high sugar, signs that are different in men, women and children, who should get tested even without symptoms, and which test to do."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**The common signs of high sugar are: feeling very thirsty, passing urine often (especially at night), feeling tired, losing weight without trying, feeling hungry often, blurred vision, wounds that heal slowly, and repeated infections of the skin, gums, urine or private parts.** **Many people with type 2 diabetes have no symptoms at all, so feeling fine does not mean your sugar is normal.** **Everyone aged 30 and above should get a sugar test, earlier if overweight or diabetes runs in the family.** **A fasting sugar of 126 mg/dL or higher, or an HbA1c of 6.5% or higher, on repeat testing means diabetes.** **Vomiting, heavy breathing, drowsiness or confusion with very high sugar is an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "Common Early Signs of High Sugar"
+      },
+      {
+        "type": "paragraph",
+        "text": "When there is too much sugar in the blood, the kidneys pass the extra sugar out in the urine, and it takes water with it. The body’s cells also cannot use sugar for energy properly. This explains most of the signs:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sign",
+          "Why it happens"
+        ],
+        "rows": [
+          [
+            "Passing urine often, waking up at night to pass urine",
+            "The kidneys remove extra sugar through the urine, with a lot of water"
+          ],
+          [
+            "Feeling very thirsty, dry mouth",
+            "The body is losing water through urine"
+          ],
+          [
+            "Feeling tired and weak",
+            "The cells cannot use sugar for energy properly"
+          ],
+          [
+            "Losing weight without trying",
+            "The body burns fat and muscle for energy, and loses calories in the urine. More common in type 1 and in very high sugar"
+          ],
+          [
+            "Feeling hungry often",
+            "The cells are short of energy even when there is sugar in the blood"
+          ],
+          [
+            "Blurred vision that comes and goes",
+            "High sugar changes the fluid in the lens of the eye"
+          ],
+          [
+            "Cuts and wounds that heal slowly",
+            "High sugar affects blood flow and the body’s defence against germs"
+          ],
+          [
+            "Repeated infections: boils, gum infections, urine infections, fungal infections in the groin or private parts",
+            "Germs and fungus grow more easily when sugar is high"
+          ],
+          [
+            "Tingling, burning or numbness in the feet or hands",
+            "Long-standing high sugar damages the nerves. It is often a sign that diabetes has been present for some time"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs You Might Not Link to Sugar"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dark, velvety skin on the back of the neck, armpits or groin** (acanthosis nigricans). It is a sign of insulin resistance and is common in Indians who are overweight or have PCOS",
+          "**Many small skin tags** on the neck or armpits",
+          "**Itching in the private parts,** often from a fungal infection",
+          "**Gum problems:** swollen, bleeding gums or loose teeth",
+          "**Feeling sleepy or heavy after meals** more than usual",
+          "**A foot wound or blister** that does not hurt as much as expected, or does not heal"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These signs do not prove you have diabetes, but they are good reasons to get a sugar test."
+      },
+      {
+        "type": "heading",
+        "text": "Signs in Men, Women and Children"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Signs to know"
+        ],
+        "rows": [
+          [
+            "Men",
+            "Problems getting or keeping an erection, lower sex drive, and repeated fungal infection or itching of the penis tip and foreskin"
+          ],
+          [
+            "Women",
+            "Repeated vaginal yeast (fungal) infections with itching and white discharge, repeated urine infections, and irregular periods or PCOS. Women with PCOS or diabetes in an earlier pregnancy have a higher risk"
+          ],
+          [
+            "Pregnancy",
+            "Diabetes in pregnancy (gestational diabetes) usually causes no symptoms. Every pregnant woman in India should have a sugar test, as advised by the government guideline"
+          ],
+          [
+            "Children and young adults",
+            "Type 1 diabetes can start quickly over a few weeks: heavy thirst, passing urine often, bedwetting in a child who was dry before, weight loss, and tiredness. It needs a doctor the same day"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Many People Have No Symptoms"
+      },
+      {
+        "type": "paragraph",
+        "text": "Type 2 diabetes and prediabetes often cause no symptoms for years. In India, many people find out only during a routine check, a pregnancy, a surgery, or after a heart attack. This is why testing matters more than waiting for symptoms."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Get a sugar test even if you feel fine if:**"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**You are 30 or older.** The government screening programme checks everyone aged 30 and above",
+          "**You are overweight,** or your waist is above 90 cm (men) or 80 cm (women). Indians get diabetes at a lower weight than many other groups",
+          "**A parent, brother or sister has diabetes**",
+          "**You have high BP, high cholesterol, fatty liver or heart disease**",
+          "**You had diabetes in pregnancy,** gave birth to a baby weighing 4 kg or more, or have PCOS",
+          "**You have the skin signs above,** or repeated infections"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If the test is normal, repeat it every 1 to 3 years, or every year if you have prediabetes."
+      },
+      {
+        "type": "heading",
+        "text": "Which Test to Do"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "How it is done",
+          "Normal",
+          "Prediabetes",
+          "Diabetes"
+        ],
+        "rows": [
+          [
+            "Fasting blood sugar",
+            "After 8 to 10 hours with no food (water is fine)",
+            "Below 100 mg/dL",
+            "100 to 125",
+            "126 or higher"
+          ],
+          [
+            "HbA1c",
+            "Any time, no fasting. Shows average sugar of about 3 months",
+            "Below 5.7%",
+            "5.7 to 6.4%",
+            "6.5% or higher"
+          ],
+          [
+            "Sugar 2 hours after 75 g glucose (OGTT)",
+            "Fasting test, then a glucose drink, then a test after 2 hours",
+            "Below 140 mg/dL",
+            "140 to 199",
+            "200 or higher"
+          ],
+          [
+            "Random blood sugar",
+            "Any time",
+            "Not used to rule out diabetes",
+            "Not used",
+            "200 or higher with symptoms"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A single high result is usually confirmed** with a second test, unless you have clear symptoms and very high sugar",
+          "**A lab blood test from a vein is used for diagnosis.** A home glucometer is good for checking, but not for diagnosing",
+          "**A urine sugar test is not enough.** Sugar shows up in urine only when blood sugar is already quite high",
+          "**HbA1c can be wrong** in anaemia, thalassemia trait, kidney disease or pregnancy. Your doctor may use fasting sugar or OGTT instead"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on the normal blood sugar chart and on HbA1c and fasting sugar tests.)"
+      },
+      {
+        "type": "heading",
+        "text": "If Your Sugar Is High"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do not panic.** Diabetes found early is easier to control, and prediabetes can often be turned back to normal",
+          "**See a doctor** to confirm the result and plan treatment. Your doctor will also check BP, cholesterol, kidneys and eyes",
+          "**Small changes help a lot:** less sugar and refined flour (maida), smaller portions of rice and roti, more vegetables and dal, a daily brisk walk, and losing even 5 to 7% of body weight",
+          "**Take medicines if advised.** Metformin and other common medicines are safe for long-term use. Do not stop them on your own",
+          "**Check your feet daily** for cuts and blisters, and get your eyes checked once a year"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on prediabetes, the diabetes diet, and exercise with diabetes.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"I have no symptoms, so I don’t have diabetes.\"",
+            "Many people with type 2 diabetes have no symptoms for years. Only a blood test can tell"
+          ],
+          [
+            "\"Eating sweets causes diabetes.\"",
+            "Type 2 diabetes comes from many things together: family history, extra weight, belly fat, inactivity and diet. Too much sugar adds weight and raises risk, but it is not the only cause"
+          ],
+          [
+            "\"Thin people don’t get diabetes.\"",
+            "Many Indians with a normal weight get diabetes, often because of belly fat and family history"
+          ],
+          [
+            "\"Ants around the urine show diabetes.\"",
+            "This is an old sign and is not reliable. Get a blood test"
+          ],
+          [
+            "\"Karela juice, methi or jamun can cure diabetes.\"",
+            "Some foods help sugar a little, but none cure diabetes or replace medicine"
+          ],
+          [
+            "\"Diabetes medicine damages the kidneys.\"",
+            "Uncontrolled sugar damages the kidneys. Medicines that control sugar protect them"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "No symptoms and a normal sugar test in the last 1 to 3 years",
+            "Keep healthy habits and repeat the test as advised"
+          ],
+          [
+            "🟡 Consultation",
+            "Any of the signs above, a high reading on a home glucometer, a result in the prediabetes or diabetes range, or you are 30 or older and never tested",
+            "Book a consultation with a doctor in the next few days to weeks"
+          ],
+          [
+            "🔴 Emergency",
+            "Vomiting, stomach pain, fast or deep breathing, fruity smell on the breath, drowsiness or confusion, especially with very high sugar. Or a child with heavy thirst, weight loss and vomiting",
+            "Go to the nearest hospital now or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your symptoms and reports in an **online consultation** and tell you which tests to do next. Keep your lab reports ready to share."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (ICMR-INDIAB study, Lancet Diabetes and Endocrinology 2023; ICMR guidelines for type 2 diabetes 2018; American Diabetes Association Standards of Care 2024; WHO; National Programme for Prevention and Control of NCDs, India). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about your sugar or have a report to show? Ask a doctor online."
+      }
+    ]
   }
 ];
