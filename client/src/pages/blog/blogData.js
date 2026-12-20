@@ -65287,5 +65287,2129 @@ export const articles = [
         "text": "Dark spots, tan or a sunscreen that does not suit you? Ask a doctor online."
       }
     ]
+  },
+  {
+    "slug": "acne-scars-pimple-marks-dark-spots-how-to-remove-treatment-microneedling-laser-peel-home-remedy-myths-guide",
+    "title": "Acne Scars and Pimple Marks: Why They Stay and What Really Removes Them",
+    "description": "Dark pimple marks, red marks or pitted scars? How to tell them apart, what fades them (sunscreen, azelaic acid, retinoids, peels), what treats true scars (microneedling, laser, subcision), and home-remedy myths.",
+    "specialization": "Dermatologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🔍",
+    "content": [
+      {
+        "type": "intro",
+        "text": "The pimple is gone, but the mark stays. Many people with acne are more bothered by the dark spots and pits left behind than by the pimples themselves. The first thing to know is that **not all marks are scars.** Flat dark or red marks usually fade with time and the right care, while true pitted scars need a procedure. This guide explains how to tell them apart, what really works, and which home remedies can make things worse."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Flat brown or dark marks** (post-inflammatory hyperpigmentation) are common in Indian skin and fade over **3 to 12 months or longer.** **Flat red or pink marks** fade too. **Pits, dents or raised scars** are true scars and do not fade by themselves. Daily **sunscreen** is the most important step, because sun keeps dark marks dark. Do not pick pimples, and do not rub lemon, toothpaste or baking soda on the skin. See a dermatologist for pitted scars, and treat active acne first."
+      },
+      {
+        "type": "heading",
+        "text": "Marks vs Scars: How to Tell"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "How it looks",
+          "Will it fade?"
+        ],
+        "rows": [
+          [
+            "Dark mark (PIH)",
+            "Flat brown, grey or black patch where a pimple was. Smooth to touch",
+            "Yes, slowly, over months. Faster with treatment and sunscreen"
+          ],
+          [
+            "Red or pink mark (PIE)",
+            "Flat red or pink patch. Fades when pressed, then returns",
+            "Yes, usually in 3 to 6 months or more"
+          ],
+          [
+            "Pitted (atrophic) scar",
+            "Ice-pick (narrow, deep), boxcar (wide, sharp edges) or rolling (wavy) dents",
+            "No. Needs a procedure to improve"
+          ],
+          [
+            "Raised (hypertrophic or keloid) scar",
+            "Firm, raised, sometimes itchy or tender, mostly on the jaw, chest and back",
+            "No. Needs a dermatologist, and keloids can grow back"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A simple test: stretch the skin gently. A scar that flattens when stretched is usually a rolling or boxcar scar, and one that stays deep is often ice-pick type. A dermatologist can tell you exactly."
+      },
+      {
+        "type": "heading",
+        "text": "What Helps Dark and Red Marks"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sunscreen every day (SPF 30 or more, PA+++),** and reapply outdoors. Without it, nothing else works well. (See our guide on sunscreen.)",
+          "**Azelaic acid (10 to 20%):** reduces dark marks and calms acne. Safe for most skin types, and considered safe in pregnancy",
+          "**Retinoids (adapalene, tretinoin):** speed up skin renewal and fade marks. Start slowly, use at night, and expect some dryness. Not in pregnancy or breastfeeding",
+          "**Niacinamide and vitamin C:** gentle options that may lighten marks over months",
+          "**Chemical peels** (salicylic, mandelic or glycolic acid) given by a dermatologist: help dark marks, but the strength must be chosen carefully for brown skin to avoid burns",
+          "**Hydroquinone or kojic acid** only for a short time and only if a doctor prescribes them. Long use can darken the skin. Not in pregnancy",
+          "**Control the acne.** New pimples keep making new marks. Treating acne early is the best way to prevent marks",
+          "**Be patient:** 3 months is the minimum to judge any treatment"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Treats True Scars"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Treatment",
+          "Best for",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Microneedling (with or without radiofrequency)",
+            "Rolling and shallow boxcar scars",
+            "Several sessions, 4 to 6 weeks apart. Generally safer for darker skin than strong lasers"
+          ],
+          [
+            "Fractional laser",
+            "Boxcar and rolling scars",
+            "Needs care in brown skin, which can get dark patches afterwards. Use an experienced dermatologist"
+          ],
+          [
+            "Subcision",
+            "Rolling scars tethered down",
+            "A needle releases the bands that pull the scar down. Often combined with other treatments"
+          ],
+          [
+            "TCA CROSS",
+            "Ice-pick scars",
+            "A strong acid is placed inside each narrow scar to rebuild the skin. Done by a dermatologist only"
+          ],
+          [
+            "Punch excision or elevation",
+            "Deep ice-pick and boxcar scars",
+            "A tiny cut-out or lift of a scar, then stitches"
+          ],
+          [
+            "Fillers",
+            "Some soft rolling scars",
+            "Temporary. Needs repeat sessions"
+          ],
+          [
+            "Steroid injection, silicone gel, laser",
+            "Raised and keloid scars",
+            "Flatten and soften them. Keloids may come back"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Scar treatments give a partial improvement in how the skin looks, and rarely make it perfectly smooth. Do them when acne is under control. If you have taken isotretinoin, ask your dermatologist how long to wait before a procedure."
+      },
+      {
+        "type": "heading",
+        "text": "How to Avoid Making Marks Worse"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do not pick, squeeze or pop pimples.** This is the commonest cause of marks and scars",
+          "**Do not use lemon, toothpaste, baking soda, raw garlic, ice-rubbing or harsh scrubs.** They burn the skin and can leave darker marks",
+          "**Do not use strong “fairness” or “spot-removing” creams** without a prescription. Many contain steroids or mercury that damage the skin",
+          "**Use a gentle face wash twice a day** and a non-comedogenic moisturiser",
+          "**Treat acne early,** within weeks and not years, especially if it is painful, deep or leaving marks"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Lemon juice or toothpaste lightens pimple marks.\"",
+            "They irritate and burn the skin and can make marks darker. Lemon on skin in the sun can cause painful burns and dark patches"
+          ],
+          [
+            "\"All acne marks are scars and are permanent.\"",
+            "Most flat marks fade in months. Only pits and raised scars are permanent without treatment"
+          ],
+          [
+            "\"One laser session will remove my scars.\"",
+            "Scar treatment needs several sessions and gives partial improvement"
+          ],
+          [
+            "\"Sunscreen is not needed for marks.\"",
+            "Sun makes dark marks darker and slower to fade. Sunscreen is the most important part of treatment"
+          ],
+          [
+            "\"Squeezing a pimple properly helps it go away faster.\"",
+            "Squeezing pushes infection deeper and is the main reason pimples scar"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Flat marks after a few mild pimples, getting lighter over time",
+            "Use sunscreen, gentle care and give it 3 to 6 months"
+          ],
+          [
+            "🟡 Consultation",
+            "Marks not fading after 3 to 6 months, new pimples that keep coming, painful or deep acne, pitted scars, or raised scars",
+            "Book a consultation. Treat the acne first, then plan marks and scars"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Large painful cysts or nodules, acne with fever, rapidly forming scars, or skin burns after home remedies or creams",
+            "See a dermatologist soon. Early treatment prevents permanent scarring"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A dermatologist can tell marks from scars, treat the acne and plan safe treatment for your skin tone in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Academy of Dermatology; British Association of Dermatologists; NHS; reviews of acne scar and post-inflammatory hyperpigmentation treatment in skin of colour). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Pimple marks that will not fade? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "excessive-belching-burping-causes-swallowing-air-acid-reflux-how-to-stop-when-to-worry-guide",
+    "title": "Too Much Belching (Burping): Causes, How to Stop It and When to Worry",
+    "description": "Why do you burp so much? Swallowed air, fizzy drinks, eating fast, acid reflux and H. pylori. How to reduce belching, what the “stomach gas” myth gets wrong, and warning signs that need a check.",
+    "specialization": "Gastroenterologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "6 min",
+    "image": "😮‍💨",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Everyone burps a few times a day, especially after a meal. It is how the body lets out swallowed air. But when belching is loud, frequent and happens all day, it can be embarrassing and tiring, and many people worry that something is wrong with the stomach. In most cases the air is **swallowed, not made in the stomach,** and simple habit changes help. This guide explains the causes, what helps, and the signs that need a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Belching is usually caused by **swallowing air:** eating or drinking fast, fizzy drinks, chewing gum, drinking through a straw, talking while eating, or anxiety. **Acid reflux** can also make people belch more. Eat slowly, skip fizzy drinks and gum, and avoid lying down right after food. See a doctor if belching comes with **weight loss, trouble swallowing, repeated vomiting, black stools, or pain that spreads from the chest to the arm or jaw.**"
+      },
+      {
+        "type": "heading",
+        "text": "Where Does the Air Come From?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most belches are air that was swallowed and then pushed back up. Research on people who belch a lot shows that, in many, the air never even reaches the stomach. It is sucked into the food pipe and expelled right away, often without the person noticing. This is called **supragastric belching.** It is a habit, and it is often worse when a person is anxious, or when they pay attention to it."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Why it causes belching"
+        ],
+        "rows": [
+          [
+            "Eating or drinking fast",
+            "Air is gulped with each bite and sip. (See our guide on eating too fast.)"
+          ],
+          [
+            "Fizzy drinks and soda",
+            "The gas in the drink is released in the stomach"
+          ],
+          [
+            "Chewing gum, hard sweets, sucking on a straw, loose dentures",
+            "All make you swallow extra air"
+          ],
+          [
+            "Anxiety and stress",
+            "Fast, shallow breathing and nervous swallowing"
+          ],
+          [
+            "Acid reflux (GERD) and gastritis",
+            "Reflux makes you swallow more often, and the stomach lining irritation increases belching. (See our guide on chronic acid reflux.)"
+          ],
+          [
+            "H. pylori infection or a stomach ulcer",
+            "Can cause upper belly discomfort, bloating and belching"
+          ],
+          [
+            "Foods that ferment: beans, lentils, onion, some vegetables, and lactose in dairy for some people",
+            "More gas in the gut, with bloating and belching"
+          ],
+          [
+            "Medicines",
+            "Some pain tablets (NSAIDs), iron, metformin and others can upset the stomach"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Reduce Belching"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Eat and drink slowly.** Sit down, chew well, and do not talk with food in your mouth",
+          "**Stop fizzy drinks, soda and beer,** and drink without a straw",
+          "**Skip chewing gum and hard sweets**",
+          "**Have smaller meals** and avoid heavy meals late at night. Do not lie down for 2 to 3 hours after eating",
+          "**Notice your food triggers** (beans, onion, dairy, fried food) and reduce those that make it worse",
+          "**Check your dentures** if they are loose",
+          "**Breathe slowly from your belly** when you notice the urge to belch, with your mouth slightly open and your tongue relaxed. Breathing exercises or speech therapy are the main treatment for supragastric belching",
+          "**Take a short walk after meals,** which helps the stomach empty",
+          "**Treat reflux or infection** if your doctor finds it. Medicines for acidity, or antibiotics for H. pylori, are taken as prescribed"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Careful with fizzy “digestive” powders and antacids",
+        "text": "Fruit-salt and soda-type powders release gas and contain a lot of sodium. Using them every day is not a cure and can raise your sodium intake. Antacids are fine for occasional use, but if you need them most days, see a doctor to find out why."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Burping means gas is being made in the stomach.\"",
+            "Most belching is swallowed air. The stomach does not make much gas of its own"
+          ],
+          [
+            "\"Holding in a belch is harmful.\"",
+            "It is not dangerous, but it may cause discomfort. Letting it out quietly is fine"
+          ],
+          [
+            "\"Fizzy drinks help digestion.\"",
+            "They add gas and increase belching and bloating. Water or jeera water is better"
+          ],
+          [
+            "\"Belching after meals means weak digestion.\"",
+            "It is normal after meals. Frequent, loud belching usually comes from swallowing air"
+          ],
+          [
+            "\"Chest pain with belching is always gas.\"",
+            "Heart attack can feel like gas, especially in women, older adults and people with diabetes. Do not assume"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Belching after meals or fizzy drinks that improves when you eat slowly and cut back on soda and gum",
+            "Use the tips above for 2 to 3 weeks"
+          ],
+          [
+            "🟡 Consultation",
+            "Belching for more than a few weeks, along with heartburn, a sour taste, bloating, nausea, or acidity most days. Also new belching after age 50, or belching that disturbs your life",
+            "Book a consultation. You may need treatment for reflux, a test for H. pylori, or an endoscopy"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Weight loss without trying, trouble or pain swallowing, food getting stuck, repeated vomiting, vomiting blood, black stools, or looking pale and tired. Call 112 for chest pain with sweating, breathlessness or pain spreading to the arm or jaw",
+            "See a doctor as soon as you can. Call 112 for a possible heart attack"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can look for reflux, H. pylori or other causes and advise on treatment in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (NHS; American College of Gastroenterology; Rome Foundation criteria for belching disorders; reviews of supragastric belching). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Belching all day with acidity? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "braces-vs-clear-aligners-age-duration-pain-cost-retainers-care-orthodontist-guide",
+    "title": "Braces vs Clear Aligners: Best Age, How Long, Pain, Cost Factors and Retainers",
+    "description": "Thinking of braces or clear aligners? Who needs them, best age, how long treatment takes, pain, metal vs ceramic vs aligners, why retainers matter, food and cleaning tips, and the risk of do-it-yourself aligners.",
+    "specialization": "Dentist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "😁",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Crooked, crowded or protruding teeth are among the commonest reasons people visit a dentist, and braces or clear aligners are the main solutions. Questions come thick and fast. What age is best? Do braces hurt? How long do they take? Are aligners better? This guide answers them honestly, explains the choices, and shows why the retainer after treatment matters as much as the braces themselves."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Braces and aligners straighten teeth by moving them slowly. Treatment usually takes **12 to 30 months** (often about 18 to 24). The best time for children is when most of the permanent teeth are in, about **11 to 14 years,** but adults can have treatment at any age if teeth and gums are healthy. Expect soreness for a few days after each adjustment. **Wear the retainer as advised,** or teeth drift back. Choose an **orthodontist** (a dentist with specialist training), and avoid mail-order “do-it-yourself” aligners."
+      },
+      {
+        "type": "heading",
+        "text": "Who Needs Braces?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Crowded or crooked teeth** that overlap and are hard to clean",
+          "**Gaps** between teeth",
+          "**Protruding upper front teeth** (more at risk of injury) or a receding lower jaw",
+          "**Overbite, underbite, crossbite or open bite,** where the upper and lower teeth do not meet well",
+          "**Difficulty chewing or speaking,** or mouth breathing that is linked to the bite",
+          "**Cosmetic reasons:** a perfectly valid reason, as straight teeth are also easier to brush and floss"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is the Best Age?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Age",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "7 years",
+            "A check-up with an orthodontist is useful to spot jaw problems early. Most children do not need braces yet"
+          ],
+          [
+            "8 to 10 years",
+            "Some children need early treatment, such as a palatal expander, for a narrow jaw or a crossbite"
+          ],
+          [
+            "11 to 14 years",
+            "Usual time for full braces, when most permanent teeth have come in and the jaw is still growing"
+          ],
+          [
+            "Adults, any age",
+            "Works well if teeth and gums are healthy. Gum disease must be treated first. Treatment may take a little longer"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Types: Metal, Ceramic, Lingual and Clear Aligners"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "Pros",
+          "Cons"
+        ],
+        "rows": [
+          [
+            "Metal braces",
+            "Strong, work for almost all problems, usually the most affordable",
+            "Most visible. Can irritate cheeks and lips"
+          ],
+          [
+            "Ceramic (tooth-coloured) braces",
+            "Less visible",
+            "Costlier, can stain, a little more fragile"
+          ],
+          [
+            "Lingual braces (behind the teeth)",
+            "Hidden",
+            "Costly, can affect the tongue and speech at first, harder to clean"
+          ],
+          [
+            "Clear aligners (removable trays)",
+            "Almost invisible, removable for eating and brushing, easier to keep clean",
+            "Must be worn **20 to 22 hours a day.** Best for mild to moderate problems. Not every case can be done. Costlier in many cases"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Cost depends on the type, the difficulty of the case, the city and the clinic. Ask for the full cost in writing, what it includes (adjustments, retainers, repairs) and the expected time. Cheaper is not always better, and treatment planned by a qualified orthodontist matters more than the brand."
+      },
+      {
+        "type": "heading",
+        "text": "Does It Hurt?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Putting braces on does not hurt, but the teeth feel tender and sore for **3 to 5 days** after fitting and after each tightening or new aligner. Soft food, a warm salt-water rinse and a paracetamol tablet help. Wax on a wire that rubs the cheek gives relief. Pain that is severe or lasts more than a week needs a visit to your orthodontist."
+      },
+      {
+        "type": "heading",
+        "text": "Living With Braces"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Brush after every meal and before bed,** with fluoride toothpaste, around each bracket and along the gumline. Use an interdental brush or a water flosser to clean between teeth",
+          "**Avoid hard, sticky and chewy food:** nuts, hard candies, toffees, chewing gum, ice, popcorn kernels and biting directly into apples or sugarcane. Cut hard fruit into pieces",
+          "**Limit sugary drinks and snacks.** Plaque around brackets leaves white marks and cavities if you are not careful",
+          "**Do not play with the wires or brackets.** If a bracket or wire breaks or pokes, cover it with wax and call your orthodontist",
+          "**Wear a mouth guard** for contact sports",
+          "**Keep all appointments,** usually every 4 to 8 weeks. Missing visits makes treatment longer",
+          "**Aligners:** remove them to eat and drink anything except plain water, brush before putting them back, clean them daily, and keep them in their case so they do not get lost or thrown away with a tissue"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Retainer: Do Not Skip It"
+      },
+      {
+        "type": "paragraph",
+        "text": "After braces come off, teeth have a memory and tend to drift back to their old positions. A **retainer** holds them in place. It can be a thin wire bonded behind the teeth, a removable clear plastic tray, or both. Your orthodontist will tell you how long to wear it, often full time at first, then at night, and sometimes for years. Skipping the retainer is the commonest reason that straight teeth become crooked again."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Be careful with mail-order and “do-it-yourself” aligners",
+        "text": "Moving teeth without an in-person examination, X-rays and a check of your gums can cause gum recession, loose teeth, a bad bite and permanent damage. Treatment should be planned and supervised by a qualified orthodontist, and a dental check, X-rays and gum health come first."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Braces are only for children and teenagers.\"",
+            "Adults can have braces or aligners at any age if their teeth and gums are healthy"
+          ],
+          [
+            "\"Braces weaken or damage the teeth.\"",
+            "Well-planned treatment does not weaken teeth. Damage comes from poor cleaning, which causes cavities and white marks"
+          ],
+          [
+            "\"Teeth need to be removed for braces.\"",
+            "Many cases do not need extractions. It depends on how crowded the teeth are and your jaw"
+          ],
+          [
+            "\"Clear aligners are faster and painless.\"",
+            "They are not necessarily faster, they can cause soreness too, and only work if worn nearly all day"
+          ],
+          [
+            "\"Once the braces are off, I am done.\"",
+            "Without a retainer, teeth drift back. Retainers are part of the treatment"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Dentist or Orthodontist"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild soreness for a few days after an adjustment, or a small amount of cheek irritation",
+            "Soft food, salt-water rinses, and orthodontic wax on the wire"
+          ],
+          [
+            "🟡 Consultation",
+            "Crooked, crowded or protruding teeth, a bite that does not meet, a broken bracket or wire, a loose or lost retainer, or white marks or sore gums during treatment",
+            "Book a visit with your orthodontist soon. Repairs and a retainer check should not wait"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Swollen face or gums with fever, severe tooth pain that does not settle, a wire or bracket that has been swallowed or inhaled, or an injury to the mouth with bleeding that does not stop",
+            "See a dentist or go to a hospital the same day. Call 112 if there is trouble breathing"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A dentist or doctor can advise on pain, infection and whether you need to see an orthodontist in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Association of Orthodontists; British Orthodontic Society; NHS; Indian Orthodontic Society; World Health Organization oral health guidance). It does not replace an assessment by an orthodontist or dentist."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Pain, a broken bracket or a question about braces? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "liver-cirrhosis-symptoms-causes-stages-diet-treatment-alcohol-fatty-liver-hepatitis-guide",
+    "title": "Liver Cirrhosis: Symptoms, Causes, Stages, Diet and Treatment",
+    "description": "What cirrhosis of the liver is, early and late symptoms, causes in India (alcohol, hepatitis B and C, fatty liver), tests, diet and salt, what to avoid, treatment, and warning signs like vomiting blood or confusion.",
+    "specialization": "Gastroenterologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "9 min",
+    "image": "🧪",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Cirrhosis is the late stage of long-term liver damage, when healthy liver tissue is slowly replaced by scar tissue and the liver cannot do its work well. It is often silent for years, and many people learn about it only when they vomit blood or their belly swells. The good news is that if it is found early and the cause is controlled, it can often be stopped from getting worse. This guide explains the causes, symptoms, tests, diet, what to avoid and the warning signs."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Cirrhosis means a **scarred, shrunken or hard liver.** Early on it may cause **no symptoms.** Later: tiredness, poor appetite, weight and muscle loss, yellow eyes, itching, **swollen belly and legs, easy bruising, and confusion or sleepiness.** The commonest causes in India are **alcohol, hepatitis B and C and fatty liver.** Scarring cannot be fully undone, but treating the cause can stop it from worsening. **Vomiting blood, black stools or confusion needs a hospital at once.**"
+      },
+      {
+        "type": "heading",
+        "text": "Causes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Alcohol:** years of heavy drinking. The risk rises with the amount and the years",
+          "**Hepatitis B and C infection,** which can be silent for decades. Hepatitis C is curable and hepatitis B can be controlled",
+          "**Fatty liver (MASLD, earlier called NAFLD),** linked to obesity, diabetes, high cholesterol and a big waist. It is a fast-growing cause in India. (See our guide on fatty liver.)",
+          "**Autoimmune liver disease,** bile duct diseases, and inherited conditions such as Wilson’s disease and iron overload",
+          "**Some medicines and herbal products** taken for a long time or in high doses, and long-standing heart failure"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What you may notice"
+        ],
+        "rows": [
+          [
+            "Early (compensated)",
+            "Often nothing. Maybe tiredness, poor appetite or mild weight loss. Found on a scan or a blood test done for another reason"
+          ],
+          [
+            "Later (decompensated)",
+            "Yellow eyes and skin, dark urine, itching, swollen belly (ascites) and legs, muscle wasting, easy bruising or bleeding, spider-like veins on the skin, red palms, breast enlargement in men"
+          ],
+          [
+            "Complications",
+            "Vomiting blood or black stools (from swollen veins in the food pipe), confusion, sleepiness or day-night reversal (hepatic encephalopathy), fever with belly pain, reduced urine"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tests"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Liver function tests, blood count and clotting tests:** liver tests can be normal even in cirrhosis. A low platelet count is a clue",
+          "**Ultrasound:** shows a shrunken or uneven liver, fluid in the belly and an enlarged spleen",
+          "**FibroScan (elastography):** a painless test that measures liver stiffness",
+          "**Upper GI endoscopy:** looks for swollen veins (varices) in the food pipe that can bleed",
+          "**Tests for the cause:** hepatitis B and C, autoimmune markers, iron, copper and others",
+          "**Liver cancer screening:** an ultrasound, often with a blood test (AFP), about every 6 months, because cirrhosis raises the risk of liver cancer"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Treat the cause.** Stop alcohol completely, with help if needed. Hepatitis C is treated with a short course of tablets that cures it in most people. Hepatitis B is controlled with antiviral tablets. For fatty liver, lose weight and control diabetes, BP and cholesterol",
+          "**Swollen belly or legs:** less salt and water tablets (diuretics), and sometimes draining the fluid",
+          "**Swollen veins in the food pipe:** beta-blocker tablets or a procedure called banding, to stop bleeding",
+          "**Confusion:** medicines such as lactulose, which clear toxins through the bowels",
+          "**Vaccines:** hepatitis A and B, flu and pneumonia vaccines, to prevent infections that are dangerous with cirrhosis",
+          "**Regular follow-up** with blood tests, scans and cancer screening",
+          "**Liver transplant** for advanced disease. Early referral to a transplant centre helps"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Diet and What to Avoid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**No alcohol at all,** even small amounts",
+          "**Eat enough.** People with cirrhosis lose muscle easily, so they need enough calories and **protein** (egg, dal, milk, curd, paneer, chicken, fish). Do not cut protein. Eat 4 to 6 small meals and a bedtime snack so you do not go many hours without food",
+          "**Less salt** if you have fluid in the belly or legs: roughly 5 g of salt (about one level teaspoon) a day from all sources, and avoid pickles, papad, chips and packaged food. Your doctor will tell you the limit",
+          "**Avoid painkillers like diclofenac, ibuprofen and aspirin** unless your doctor says so, since they can cause bleeding and kidney damage. Paracetamol is the safer painkiller but in a lower daily dose, as your doctor advises",
+          "**Avoid herbal, ayurvedic and “liver tonic” products** that are not prescribed by a doctor, since some harm the liver",
+          "**Avoid raw or undercooked shellfish and unsafe water,** because infections are more dangerous with cirrhosis",
+          "**Stay active** as far as you can, with light exercise like walking"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Only heavy drinkers get cirrhosis.\"",
+            "Hepatitis B and C and fatty liver cause many cases in people who drink little or nothing"
+          ],
+          [
+            "\"My liver tests are normal, so my liver is fine.\"",
+            "Liver tests can stay normal even with cirrhosis. Ultrasound, platelet count and FibroScan help"
+          ],
+          [
+            "\"Protein is bad for a damaged liver.\"",
+            "People with cirrhosis need enough protein to keep muscle. Cutting protein makes them weaker"
+          ],
+          [
+            "\"Herbal liver tonics can reverse cirrhosis.\"",
+            "No herbal product has been shown to reverse cirrhosis, and some damage the liver. Treat the cause"
+          ],
+          [
+            "\"Once you have cirrhosis, nothing can be done.\"",
+            "Controlling the cause and following treatment can keep many people stable for years"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "No symptoms, normal liver tests and no risk factors, or a mild fatty liver on ultrasound that you are working on",
+            "Cut alcohol, lose weight if needed, and recheck as your doctor advises"
+          ],
+          [
+            "🟡 Consultation",
+            "Years of heavy drinking, hepatitis B or C, diabetes with a fatty liver, long-lasting tiredness, itching, swelling of the legs or belly, low platelets, or a liver scan that shows a coarse or small liver",
+            "Book a consultation soon for a liver check, FibroScan and a plan"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Vomiting blood, black or bloody stools, confusion, extreme sleepiness, a fever with belly pain or tenderness, a fast-growing swollen belly, or passing very little urine",
+            "Go to a hospital at once or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can order the right liver tests, explain your scan and plan treatment and follow-up in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (Indian National Association for the Study of the Liver; American Association for the Study of Liver Diseases; European Association for the Study of the Liver; NHS; World Health Organization). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about your liver? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "lung-cancer-symptoms-early-signs-non-smokers-causes-tests-ct-scan-screening-treatment-guide",
+    "title": "Lung Cancer: Early Signs, Causes in Non-Smokers, Tests and Treatment",
+    "description": "Persistent cough, coughing blood or breathlessness? Early signs of lung cancer, causes beyond smoking (pollution, chulha smoke), how it differs from TB, CT scan and biopsy, who needs screening, and treatment options.",
+    "specialization": "Pulmonologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "9 min",
+    "image": "🫁",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A cough that will not go away is the symptom most people ignore, and it is also the commonest early sign of lung cancer. In India it is often mistaken for tuberculosis, asthma or “just smoking cough,” and many cases are found late. Lung cancer is not only a disease of smokers. Non-smokers, women and younger people get it too, and air pollution is one reason. This guide explains the signs to watch for, causes, how it is diagnosed, treatment, and who may need screening."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "See a doctor for a **cough lasting more than 2 to 3 weeks,** a change in a long-standing cough, **coughing up blood,** chest pain, breathlessness, wheezing, a hoarse voice, repeated chest infections or **weight loss without trying.** In India these also point to TB, so both TB and cancer should be checked. **Smoking is the biggest cause,** but pollution, smoke from chulhas and second-hand smoke cause it in non-smokers. Found early, lung cancer can be treated much more effectively. **Quitting smoking helps at any age.**"
+      },
+      {
+        "type": "heading",
+        "text": "Early Signs and Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A cough that lasts more than 2 to 3 weeks,** or a long-time cough that changes: more frequent, deeper, painful or with a different sound",
+          "**Coughing up blood** or rust-coloured phlegm, even a small amount",
+          "**Chest pain** that is dull, sharp or worse with deep breathing, coughing or laughing",
+          "**Breathlessness or wheezing** that is new",
+          "**Hoarseness** that lasts more than 2 to 3 weeks",
+          "**Repeated infections** such as bronchitis or pneumonia in the same area of the lung",
+          "**Tiredness, loss of appetite and weight loss** without trying",
+          "**Later signs:** bone pain, headaches, swelling of the face or neck, difficulty swallowing, or fingertips that become rounded (clubbing)",
+          "**No symptoms at all** in the earliest stage, when it is often found by chance on a scan"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lung Cancer vs TB"
+      },
+      {
+        "type": "paragraph",
+        "text": "Both cause a long cough, weight loss, tiredness and sometimes blood in the phlegm, and both can look alike on a chest X-ray. Fever and night sweats are more typical of TB, and a TB patient who does not improve on treatment needs a cancer check. A person can also have both. That is why a cough of more than 2 weeks should be evaluated for both, with a chest X-ray, phlegm tests and, if needed, a CT scan."
+      },
+      {
+        "type": "heading",
+        "text": "Causes and Risk Factors"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Smoking** cigarettes, bidis, hookah or chewed and smoked tobacco is the biggest cause, and risk rises with the number of years and amount. Bidis are not safer, and e-cigarettes are not safe either",
+          "**Second-hand smoke** at home or work",
+          "**Air pollution** and smoke from wood, dung or coal cooking fires indoors, which are important causes of lung cancer in non-smoking women in India",
+          "**Workplace exposures:** asbestos, silica, diesel fumes, radon gas and some chemicals",
+          "**Old lung scars** from TB or other diseases, and a family history of lung cancer",
+          "**Age:** most cases are over 50, but younger people can be affected, particularly non-smokers with certain gene changes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How It Is Diagnosed"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step",
+          "What it does"
+        ],
+        "rows": [
+          [
+            "Chest X-ray",
+            "A first picture of the lungs. It can miss small cancers"
+          ],
+          [
+            "CT scan of the chest",
+            "A detailed picture that shows the size and position of a growth"
+          ],
+          [
+            "Biopsy",
+            "A small sample of the growth, taken by a needle through the skin, or through a bronchoscopy (a thin tube into the airways). It is the only way to confirm cancer"
+          ],
+          [
+            "Molecular (gene) tests on the sample",
+            "Look for changes such as EGFR or ALK. These decide whether targeted tablets can be used. They are especially common in non-smokers in India"
+          ],
+          [
+            "PET-CT, MRI, blood tests",
+            "Check whether it has spread (staging)"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Surgery** to remove the growth, for early stages",
+          "**Radiotherapy,** including focused types for small growths, used alone or with other treatment",
+          "**Chemotherapy,** often combined with radiotherapy or immunotherapy",
+          "**Targeted therapy tablets** for cancers with certain gene changes, often with fewer side effects and good control",
+          "**Immunotherapy,** which helps the body’s defence system attack the cancer, for suitable patients",
+          "**Supportive and palliative care** at any stage, for breathlessness, pain, nutrition and emotional support",
+          "**The plan depends on the type (small cell or non-small cell), stage, gene tests and your general health.** Treatment is best decided by a team of a chest physician, a surgeon and an oncologist"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Screened?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A chest X-ray is not a good screening test. **Low-dose CT (LDCT) scans** can find lung cancer early in people at high risk, and international guidelines suggest a yearly scan for adults aged about 50 to 80 who have a heavy smoking history (about 20 pack-years or more) and who smoke now or quit in the last 15 years. Screening is not yet a routine government programme in India, and it needs a centre with good quality CT and follow-up. Ask a doctor if you are at high risk."
+      },
+      {
+        "type": "heading",
+        "text": "Reduce Your Risk"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Quit all tobacco.** Risk begins to fall within a few years of quitting. Ask a doctor about nicotine replacement or medicines, and about quit-lines",
+          "**Avoid second-hand smoke,** and keep your home smoke-free",
+          "**Cook on cleaner fuel** such as LPG, and use a chimney or good ventilation if you must use wood",
+          "**On bad air days,** limit outdoor exercise, use a well-fitted N95 mask outdoors, and an air purifier indoors if you can",
+          "**Use protective gear** if you work with dust, fumes or asbestos",
+          "**Get a doctor’s check for a long-lasting cough,** and complete any TB treatment"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Lung cancer only happens to smokers.\"",
+            "Many people with lung cancer in India have never smoked. Pollution, smoke from cooking fires and second-hand smoke are causes"
+          ],
+          [
+            "\"A long cough in India must be TB.\"",
+            "It can be TB, but it can also be cancer, asthma, COPD or reflux. It needs a proper check"
+          ],
+          [
+            "\"Bidi, hookah or e-cigarettes are safer than cigarettes.\"",
+            "All of them harm the lungs. Bidi smoke has more tar and nicotine than many cigarettes"
+          ],
+          [
+            "\"A normal chest X-ray rules out lung cancer.\"",
+            "Small cancers can be hidden on an X-ray. A CT scan is more sensitive"
+          ],
+          [
+            "\"Lung cancer always means a short life.\"",
+            "Outcomes depend on the stage and type. Surgery, targeted tablets and immunotherapy have improved survival, especially when found early"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A cough of a few days with a cold, getting better, no blood and no weight loss",
+            "Rest, fluids, and see a doctor if it lasts more than 2 weeks"
+          ],
+          [
+            "🟡 Consultation",
+            "A cough for more than 2 to 3 weeks, a changed smoker’s cough, hoarseness, repeated chest infections, unexplained weight loss, or you are a long-term smoker or exposed to heavy smoke or dust",
+            "Book a consultation soon for a chest X-ray, TB and cancer check, and a CT scan if needed"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Coughing up blood, severe breathlessness, sudden chest pain, swelling of the face and neck, or severe headache or weakness with a known lung problem",
+            "Go to a hospital the same day. Call 112 if breathing is very hard"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can order a chest X-ray or CT, check for TB and cancer, and guide your next steps in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (World Health Organization; Indian Council of Medical Research cancer registry reports; US Preventive Services Task Force lung cancer screening recommendation; National Comprehensive Cancer Network; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Cough that will not go away? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "breast-cancer-symptoms-lump-self-exam-mammogram-age-screening-risk-factors-myths-guide",
+    "title": "Breast Cancer: Early Signs, Self-Exam, Mammogram and Who Needs Screening",
+    "description": "How to spot early breast cancer signs, how to check your breasts, when to get a mammogram or ultrasound, risk factors, what happens if a lump is found, treatment, and myths about bras, deodorants and pain.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "9 min",
+    "image": "🎀",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Breast cancer is the commonest cancer in women in India, and a large number are found late. The good news is that when it is found early, most breast cancers can be treated successfully. Most breast lumps are not cancer, but every new lump should be checked. This guide explains the early signs, how to know your breasts, when to have a mammogram, what happens next if something is found, and the myths that cause needless fear or false comfort."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "See a doctor for a **new lump** in the breast or armpit, **skin dimpling or an orange-peel look, a nipple that turns inward, bloody nipple discharge, redness or a change in breast size or shape.** A painless lump is more worrying than a painful one, but pain does not rule out cancer. Most lumps are harmless, but only a **clinical exam, ultrasound or mammogram, and sometimes a needle biopsy** can tell. Many guidelines suggest regular mammograms from about **40 to 45 years,** or earlier with a family history. Ask your doctor what is right for you."
+      },
+      {
+        "type": "heading",
+        "text": "Warning Signs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A new lump or thickening** in the breast or armpit, usually hard, with uneven edges, and often painless",
+          "**Change in size or shape** of one breast",
+          "**Skin changes:** dimpling or puckering, redness, scaling, or thick “orange-peel” skin",
+          "**Nipple changes:** turning inward, a new rash or scaling, or discharge, especially bloody discharge from one nipple",
+          "**A swollen lump in the armpit** or near the collarbone",
+          "**Persistent pain** in one spot that does not follow your periods",
+          "**Men can get breast cancer too,** rarely. A lump behind the nipple in a man needs a check"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Know Your Breasts: Breast Self-Awareness"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Do it once a month,** a few days after your period ends. After menopause, pick a fixed date each month",
+          "**Look in a mirror** with your arms by your sides, then raised. Check for changes in size, shape, skin and nipples",
+          "**Feel with the flat of your fingers,** not the tips, in small circles. Cover the whole breast, from the collarbone to the bra line and from the armpit to the breastbone, using light, medium and firm pressure",
+          "**Check the armpits** and nipples, and lie down to feel as well as stand, for example in the shower",
+          "**Know what is normal for you.** Many breasts are naturally lumpy. The point is to notice a change",
+          "**Do not panic and do not ignore.** If you find something new that stays after your next period, get it checked"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Screening: Mammogram, Ultrasound and MRI"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "What it is",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Clinical breast exam",
+            "A doctor feels the breasts and armpits",
+            "Can be done at any age and at a check-up"
+          ],
+          [
+            "Mammogram (X-ray of the breast)",
+            "The best screening test for most women over 40. It can find cancers too small to feel",
+            "About 15 to 20 minutes. The breast is pressed briefly, which can be uncomfortable. Best a week after your period. The radiation dose is low"
+          ],
+          [
+            "Breast ultrasound",
+            "Uses sound waves. Often used for women under 40 or with dense breasts, and to look at a lump found on exam or mammogram",
+            "No radiation. It is not a substitute for a mammogram in screening"
+          ],
+          [
+            "MRI",
+            "A detailed scan for women at very high risk, such as those with BRCA gene changes",
+            "Used alongside a mammogram, as advised by a specialist"
+          ],
+          [
+            "Biopsy",
+            "A needle takes a small sample of a lump to confirm whether it is cancer",
+            "Needed for a suspicious finding. Done under local anaesthetic"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Guidelines differ. Many suggest a mammogram every 1 to 2 years from the age of about 40 to 45, up to about 74. Women with a mother, sister or daughter who had breast or ovarian cancer, or a known BRCA change, may need to start earlier and add MRI. Ask your doctor to set the plan for you."
+      },
+      {
+        "type": "heading",
+        "text": "Risk Factors"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Age:** risk rises with age. In India, many women are diagnosed in their 40s and 50s, younger than in some countries",
+          "**Family history,** especially a mother, sister or daughter, or a known BRCA1 or BRCA2 gene change",
+          "**Hormonal factors:** early first period, late menopause, no children or a first child after about 30, and long use of combined hormone therapy after menopause",
+          "**Weight and lifestyle:** being overweight after menopause, little exercise and alcohol",
+          "**Breastfeeding** lowers the risk a little, so it benefits you as well as your baby",
+          "**Most women who get breast cancer have no family history or obvious risk factor,** so screening matters for everyone"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "If a Lump Is Found"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do not panic.** Around 8 out of 10 breast lumps that are biopsied turn out not to be cancer, for example a fibroadenoma (a firm, smooth, moving lump, common in young women), a cyst, or fibrocystic changes",
+          "**Get it assessed quickly** with an exam, an ultrasound or mammogram, and a needle biopsy if needed",
+          "**If it is cancer,** treatment depends on the stage, the tumour type (hormone receptor and HER2 status) and your health. It can include surgery (removing the lump or the breast), radiotherapy, chemotherapy, hormone tablets and targeted treatment. Many women can have breast-conserving surgery",
+          "**Early-stage breast cancer is highly treatable,** and many women are cured"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A lump that does not hurt is nothing, and a painful one is cancer.\"",
+            "It is the opposite more often. Cancer lumps are often painless, but pain does not rule it out. Every new lump needs a check"
+          ],
+          [
+            "\"Wearing a tight or underwire bra causes breast cancer.\"",
+            "There is no good evidence that any type of bra causes breast cancer"
+          ],
+          [
+            "\"Deodorants or antiperspirants cause breast cancer.\"",
+            "Studies have not shown a link"
+          ],
+          [
+            "\"A mammogram radiation can cause cancer.\"",
+            "The dose is very low, and the benefit of finding cancer early is far greater than the tiny risk"
+          ],
+          [
+            "\"No one in my family had it, so I cannot get it.\"",
+            "Most women with breast cancer have no family history. Screening matters for all women"
+          ],
+          [
+            "\"A biopsy or a needle test spreads the cancer.\"",
+            "A needle biopsy does not spread cancer. It is the safe and necessary way to confirm a diagnosis"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Breast tenderness or lumpiness that comes and goes with your periods and affects both breasts",
+            "Note it, and recheck after your next period. Keep to your screening plan"
+          ],
+          [
+            "🟡 Consultation",
+            "A new lump or thickening, a change in shape or size, skin dimpling or redness, nipple discharge or turning inward, an armpit lump, a family history of breast or ovarian cancer, or you are due for a first mammogram",
+            "Book a consultation soon. Do not wait for it to hurt or grow"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "A fast-growing lump, a breast that is red, hot, swollen and painful (can be infection or an aggressive cancer), bloody nipple discharge, an open sore, or a lump that came up after a known cancer",
+            "See a doctor within a day or two, and do not take a course of antibiotics without a check if the lump does not clear"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can examine you, advise on the right breast tests for your age and risk, and guide you on next steps in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (Indian Council of Medical Research; World Health Organization breast cancer fact sheet; American Cancer Society screening guideline; US Preventive Services Task Force; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Found a lump or due for a mammogram? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "phimosis-tight-foreskin-boys-men-when-normal-treatment-steroid-cream-circumcision-paraphimosis-guide",
+    "title": "Tight Foreskin (Phimosis): When It Is Normal, Treatment, Circumcision and Paraphimosis",
+    "description": "Foreskin will not pull back? When a tight foreskin is normal in boys, signs of a real problem, steroid cream treatment, when circumcision is needed, hygiene tips, and the emergency called paraphimosis.",
+    "specialization": "Urologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "🩺",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Parents often panic when a baby boy’s foreskin will not pull back, and many men feel embarrassed to ask about a tight foreskin. In young boys a tight foreskin is normal and usually sorts itself out. In older boys and men it can cause pain, infections and trouble with erections or sex, and it usually has simple treatment. This guide explains what is normal at each age, when it is a problem, what treatment works without surgery, and the one emergency to know about."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "In **babies and young boys** the foreskin is naturally attached and tight. It loosens slowly, and **most boys can pull it back by the early teens.** **Never force it back.** In older boys and men, a foreskin that stays tight, or one that is scarred or keeps getting infected, is a problem. A **steroid cream with gentle stretching** works for most, and circumcision is needed only for some. **If the foreskin is pulled back and stuck behind the head of the penis with swelling and pain (paraphimosis), go to a hospital at once.**"
+      },
+      {
+        "type": "heading",
+        "text": "What Is Normal at Each Age?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Age",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Babies and toddlers",
+            "The foreskin is stuck to the head of the penis and cannot be pulled back. This is normal (physiological phimosis). White lumps under the skin (smegma) are normal"
+          ],
+          [
+            "Around 3 to 6 years",
+            "Many boys can start to pull it back partly. Ballooning of the foreskin when passing urine can be seen, and it is usually harmless"
+          ],
+          [
+            "Teenage years",
+            "Most boys can pull it back fully. A small number still cannot, and need advice"
+          ],
+          [
+            "Adults",
+            "The foreskin should retract fully and easily. If it does not, or it tears, hurts or has white scarred bands, see a doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When Is It a Problem?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pain, redness or swelling** of the foreskin or the head of the penis, or discharge (this can be balanitis or balanoposthitis, an infection or inflammation)",
+          "**Repeated infections** of the foreskin, or urine infections in a boy",
+          "**A thick, white, scarred ring** at the tip of the foreskin, which is typical of **balanitis xerotica obliterans (lichen sclerosus).** This will not improve by itself",
+          "**Pain or tearing of the skin with erections or sex,** or a foreskin that cannot be pulled back in a teenager or adult",
+          "**Difficulty passing urine,** a weak stream or a lot of ballooning with straining",
+          "**In an adult with repeated infections,** high blood sugar (diabetes) should be checked, since it is a common cause"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hygiene Tips"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Babies and young boys:** wash the outside with warm water at bath time. **Do not pull the foreskin back** to clean under it, and do not use soap, cotton buds or antiseptics inside",
+          "**Older boys and men:** once the foreskin retracts easily, gently pull it back while bathing, rinse with water (mild soap is fine on the outside), dry, and **return it to its place** afterwards",
+          "**Change nappies and underwear regularly,** and use cotton underwear",
+          "**Avoid harsh soaps, talcum powder and creams** on the area unless prescribed"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "How it works",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Steroid cream (such as betamethasone) with gentle stretching",
+            "Applied to the tight ring of skin once or twice a day for 4 to 8 weeks as the doctor advises, with gentle pulling back only as far as is comfortable",
+            "Works for most boys and men with a tight foreskin and avoids surgery. Not for scarred (lichen sclerosus) skin without a doctor’s review"
+          ],
+          [
+            "Treat infection",
+            "Antibiotic or antifungal cream or tablets as the doctor decides, and check for diabetes",
+            "Do not stretch the foreskin while it is inflamed and painful"
+          ],
+          [
+            "Circumcision (surgical removal of the foreskin)",
+            "Done under local or general anaesthetic",
+            "Advised for scarring (lichen sclerosus), repeated infections, a foreskin that does not respond to cream, paraphimosis, or a personal or religious choice. Risks include bleeding, infection and, rarely, other complications"
+          ],
+          [
+            "Preputioplasty",
+            "A small cut that widens the tight ring without removing the whole foreskin",
+            "An option for some who want to keep the foreskin"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Circumcision is not needed for every boy. It can lower the risk of urine infections in infants, and in some countries with high HIV rates it lowers the risk of HIV, but this is not a reason to do it routinely in a healthy child. The decision should be made with a doctor, based on health, family and cultural reasons."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Paraphimosis: an emergency",
+        "text": "If a tight foreskin is pulled back over the head of the penis and **cannot be brought forward again,** the head swells and the blood supply can be cut off. The area becomes painful, swollen and dark. **Go to a hospital at once.** Doctors can reduce it with ice, pressure or a small procedure. Do not wait until morning."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A baby’s foreskin must be pulled back and cleaned every day.\"",
+            "Do not pull it back. It is attached for a reason and separates by itself. Forcing it causes pain, tears and scarring"
+          ],
+          [
+            "\"Every tight foreskin needs an operation.\"",
+            "Most respond to steroid cream and gentle stretching. Surgery is for those who do not, or who have scarring"
+          ],
+          [
+            "\"White lumps under the foreskin mean infection.\"",
+            "These are usually smegma, made of dead skin cells, and are harmless. Redness, pain, swelling or pus mean infection"
+          ],
+          [
+            "\"A tight foreskin causes infertility or weakness.\"",
+            "It does not affect fertility. It can cause pain and infections, and a few problems with sex"
+          ],
+          [
+            "\"Circumcised men never get infections or cancers.\"",
+            "It lowers some risks, but it does not remove the need for hygiene, safe sex and check-ups"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A boy under about 10 whose foreskin does not pull back, with no pain, no infection and a good urine stream",
+            "Keep it clean on the outside and do not force it. Review at the next check-up"
+          ],
+          [
+            "🟡 Consultation",
+            "A teenager or adult with a foreskin that will not pull back, pain or tearing with erections, repeated redness or infections, a white scarred ring, difficulty passing urine, or a boy with urine infections",
+            "Book a consultation. Steroid cream, a diabetes check or a referral to a urologist or paediatric surgeon may be advised"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Foreskin stuck behind the head of the penis with swelling and pain, a boy who cannot pass urine, a very swollen or dark head of the penis, or fever with a red, swollen, painful penis",
+            "Go to a hospital the same day, or at once for a stuck foreskin or inability to pass urine"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can examine the area, advise on creams and tell you whether you need a urologist in an **online consultation**. For a stuck foreskin, go to a hospital."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (NHS; American Academy of Pediatrics; European Association of Urology guidelines on paediatric urology; British Association of Urological Surgeons; World Health Organization). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Foreskin problem and shy to ask? Talk to a doctor privately online."
+      }
+    ]
+  },
+  {
+    "slug": "nose-block-deviated-septum-vs-nasal-polyps-symptoms-spray-septoplasty-surgery-decongestant-addiction-guide",
+    "title": "Blocked Nose: Deviated Septum vs Nasal Polyps, Sprays, Surgery and the Nasal Drop Habit",
+    "description": "Nose blocked all the time? Deviated septum and nasal polyps explained: symptoms, tests, steroid sprays, when surgery (septoplasty, FESS) helps, and why nasal decongestant drops can become a habit.",
+    "specialization": "ENT Specialist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "👃",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A nose that is blocked all the time makes everything harder: sleep, exercise, taste and concentration. Two very common causes are a crooked nasal wall (a deviated septum) and soft growths in the lining of the nose (nasal polyps). They are often confused with each other and with sinus infection, and many people spend years using nasal drops that make things worse. This guide explains the difference, the tests, what treatment helps, and when surgery is worth it."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A **deviated septum** is a crooked wall between the two nostrils, causing **one-sided blockage.** **Nasal polyps** are soft, painless, non-cancerous swellings from long-term inflammation, causing **blockage on both sides, loss of smell and a runny nose.** Both can be diagnosed with a nose endoscopy. A daily **steroid nasal spray** helps inflammation and polyps. Surgery fixes a crooked septum or removes polyps if medicines fail. **Do not use decongestant nose drops for more than 3 to 5 days,** since they cause rebound blockage."
+      },
+      {
+        "type": "heading",
+        "text": "Deviated Septum vs Nasal Polyps"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Deviated septum",
+          "Nasal polyps"
+        ],
+        "rows": [
+          [
+            "What it is",
+            "The cartilage and bone wall between the nostrils is bent to one side. Often from birth or an old injury",
+            "Soft, jelly-like, painless growths in the lining of the nose and sinuses, from long-term inflammation"
+          ],
+          [
+            "Blockage",
+            "Usually one side, worse on the side of the bend. May alternate with the nasal cycle",
+            "Usually both sides, constant"
+          ],
+          [
+            "Smell",
+            "Usually normal",
+            "Often reduced or lost, and taste is dull"
+          ],
+          [
+            "Other signs",
+            "Nosebleeds, snoring, facial pressure, repeated sinus infections, noisy breathing",
+            "Runny nose or drip down the throat, facial pressure, snoring, headaches"
+          ],
+          [
+            "Linked conditions",
+            "Injury to the nose, often a normal variation",
+            "Allergy, asthma, chronic sinusitis, aspirin or painkiller sensitivity, and in children, cystic fibrosis"
+          ],
+          [
+            "Is it cancer?",
+            "No",
+            "Almost never. But a polyp on one side only, or one that bleeds, should be checked by an ENT specialist"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Many people have a mild deviation and no symptoms, and it needs no treatment. Treatment is needed only when it causes problems. A person can also have both together."
+      },
+      {
+        "type": "heading",
+        "text": "How It Is Diagnosed"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Nasal endoscopy:** a thin camera is passed into the nose in the clinic. It shows the septum, polyps, swollen lining and pus. It takes a few minutes",
+          "**CT scan of the nose and sinuses:** shows the extent of polyps and sinus disease, and is done before surgery. It is not needed for every blocked nose",
+          "**Allergy tests,** a smell test and an asthma check in some people"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "Used for",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Saline rinse or spray",
+            "Everyone with a blocked nose",
+            "Safe and cheap. Use boiled or distilled water that has cooled, or sterile saline, never plain tap water"
+          ],
+          [
+            "Steroid nasal spray (such as fluticasone, mometasone)",
+            "Polyps, allergy and inflammation. Also helps a crooked septum that is made worse by swelling",
+            "Use daily for weeks to months, with the nozzle pointing away from the middle wall. It is **not addictive.** Full benefit takes 1 to 2 weeks or more"
+          ],
+          [
+            "Antihistamine tablets",
+            "Allergy with sneezing and itching",
+            "Less useful for blockage from polyps or a crooked septum"
+          ],
+          [
+            "Short course of steroid tablets",
+            "Large polyps",
+            "Used under a doctor, for a week or two. Not for long-term use"
+          ],
+          [
+            "Biologic injections",
+            "Severe polyps that return after surgery",
+            "A newer option for selected patients under a specialist"
+          ],
+          [
+            "Septoplasty",
+            "A crooked septum causing real symptoms despite medicines",
+            "Straightens the septum through the nostril, with no outside cut. It fixes the bend but not the inflammation, allergy or sinus infection"
+          ],
+          [
+            "FESS (functional endoscopic sinus surgery)",
+            "Polyps and chronic sinusitis that do not respond to medicines",
+            "Removes polyps and opens the sinuses with a camera. Polyps can come back, so the spray continues afterwards"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "The nasal drop habit",
+        "text": "Decongestant drops and sprays (xylometazoline, oxymetazoline, such as Otrivin, Nasivion and similar) open the nose quickly, but **after 3 to 5 days the lining swells back worse than before (rebound).** People then use them more and more, sometimes for years, and develop **rhinitis medicamentosa.** Use them for a few days at most. If you are already hooked, see an ENT doctor: stopping them and using a steroid spray usually fixes it."
+      },
+      {
+        "type": "heading",
+        "text": "Simple Home Measures"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Rinse the nose with saline** once or twice a day",
+          "**Use a humidifier or steam** (a hot shower is enough) for comfort. Do not put your face over very hot water",
+          "**Raise the head of the bed** a little for sleep",
+          "**Avoid triggers:** smoke, dust, strong smells and, if you are allergic, your known allergens",
+          "**Avoid blowing your nose hard,** which can push mucus into the sinuses",
+          "**Stay hydrated**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Nasal polyps are cancer.\"",
+            "They are almost always non-cancerous. But a polyp on only one side, or one that bleeds, needs a specialist check"
+          ],
+          [
+            "\"Steroid nasal sprays are addictive and harmful.\"",
+            "They are not addictive. At normal doses very little reaches the blood. The addictive ones are the decongestant drops"
+          ],
+          [
+            "\"Straightening the septum will cure my sinus infections and allergy.\"",
+            "Surgery fixes the blockage from the bend. It does not cure allergy or the inflammation that causes polyps and sinus problems"
+          ],
+          [
+            "\"Polyps never come back after surgery.\"",
+            "They often return, especially with allergy or asthma. A daily steroid spray after surgery helps keep them away"
+          ],
+          [
+            "\"A blocked nose in a child is always adenoids or allergy.\"",
+            "Often so, but a one-sided block with a foul smell or discharge can mean something stuck in the nose. See a doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A blocked nose with a cold, easing in a week, or mild blockage with allergy that saline and a spray control",
+            "Saline rinse, rest, and avoid decongestant drops for more than 3 to 5 days"
+          ],
+          [
+            "🟡 Consultation",
+            "A blocked nose for more than 3 months, one-sided blockage, loss of smell, nosebleeds, snoring or poor sleep, repeated sinus infections, years of using nasal drops, or no relief from sprays",
+            "Book a consultation with an ENT specialist for a nasal endoscopy and a plan"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Swelling or redness around the eye, double vision or reduced vision, a stiff neck, a severe headache with high fever, confusion, clear fluid dripping from one nostril after a head injury, or heavy nosebleeds that do not stop",
+            "Go to a hospital the same day. Call 112 for confusion or sudden vision loss"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An ENT specialist or doctor can review your symptoms and sprays, advise on the nasal drop habit and tell you whether you need an endoscopy in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (European Position Paper on Rhinosinusitis and Nasal Polyps (EPOS 2020); American Academy of Otolaryngology; NHS; Association of Otolaryngologists of India). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Nose blocked for months? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "iron-deficiency-anaemia-in-children-signs-iron-rich-foods-iron-syrup-pica-mud-eating-guide",
+    "title": "Iron Deficiency and Anaemia in Children: Signs, Iron-Rich Foods, Iron Syrup and Mud Eating",
+    "description": "Pale, tired or fussy child? Signs of low iron and anaemia in babies and children, why it is so common in India, iron-rich foods, how to give iron syrup safely, why some children eat mud, and when to test.",
+    "specialization": "Pediatrician",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🧒",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A child who looks pale, tires quickly, is not growing well, does not want to eat, or does badly in school may be short of iron. Low iron is the commonest nutrition problem of childhood in India: according to the National Family Health Survey 5 (2019 to 2021), about two in three children aged 6 to 59 months have anaemia. Most of it can be prevented and treated with food, iron syrup and deworming, but it is often missed. This guide explains the signs, foods, safe use of iron, and when to test."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Signs of iron deficiency are **pale skin, inner eyelids and nails, tiredness, irritability, poor appetite, slow weight gain, frequent infections, poor concentration and craving non-food things such as mud, chalk or ice (pica).** A **blood test (haemoglobin and ferritin)** confirms it. Treatment is **iron-rich foods with vitamin C, iron syrup as your doctor advises, and deworming.** Keep iron medicine **out of children’s reach,** because an overdose is dangerous. Do not give more than 500 ml of milk a day to toddlers, and no cow’s milk as a main drink before 1 year."
+      },
+      {
+        "type": "heading",
+        "text": "Why Do Children Become Iron Deficient?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fast growth:** babies and teenagers need a lot of iron to grow and make blood",
+          "**Low-iron diet:** mostly milk and plain rice or roti with few iron-rich foods, and little vitamin C. Vegetarian diets give iron that is harder to absorb",
+          "**Too much milk:** milk is low in iron and fills the child up, so they eat less food. Cow’s milk before 1 year can also irritate the gut and cause tiny blood loss",
+          "**Tea, coffee and some foods** with meals, which block iron absorption",
+          "**Worm infections** (hookworm) from walking barefoot and unwashed hands, which cause blood loss in the gut",
+          "**Premature or low-birth-weight babies** and babies born to anaemic mothers have lower iron stores",
+          "**Heavy periods in teenage girls,** and frequent infections or long illnesses",
+          "**Late start of solid food:** after 6 months, breast milk alone is not enough iron"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Signs to Look For"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Sign",
+          "What to look for"
+        ],
+        "rows": [
+          [
+            "Pallor",
+            "Pale skin, pale inner lower eyelid (should be pink or red), pale palms and nail beds"
+          ],
+          [
+            "Energy and mood",
+            "Tires easily, sleepy, irritable, does not want to play, breathless on running"
+          ],
+          [
+            "Appetite and growth",
+            "Poor appetite, slow weight and height gain"
+          ],
+          [
+            "Learning and behaviour",
+            "Poor attention, poor school performance, delays in speech or learning in young children"
+          ],
+          [
+            "Infections",
+            "Frequent colds, coughs or tummy bugs"
+          ],
+          [
+            "Pica",
+            "Eating mud, chalk, clay, ice, paper or raw rice. It often stops when iron is corrected"
+          ],
+          [
+            "Other",
+            "Hair fall, brittle or spoon-shaped nails, sore tongue or cracks at the corners of the mouth, breath-holding spells in toddlers"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Many children with low iron look fairly normal. Iron stores can be low before anaemia shows up, so a blood test is the only sure way to know."
+      },
+      {
+        "type": "heading",
+        "text": "Tests"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Haemoglobin (Hb) and complete blood count:** shows anaemia and the size and look of red cells",
+          "**Serum ferritin:** shows how much iron is stored. It can be falsely high during infection, so the doctor reads it with other tests",
+          "**Stool test or advice on deworming** if worms are suspected",
+          "**Other tests** if the child does not improve on iron: thalassaemia trait, vitamin B12 or folate deficiency, or other causes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Iron-Rich Foods"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group",
+          "Examples",
+          "Tip"
+        ],
+        "rows": [
+          [
+            "Animal foods (best absorbed)",
+            "Egg, chicken, fish, mutton, liver",
+            "Even a small portion helps. Offer 2 to 3 times a week if the family eats non-vegetarian food"
+          ],
+          [
+            "Plant foods",
+            "Dals, rajma, chana, soya, ragi, bajra, sesame, flaxseed, green leafy vegetables, beetroot, dates, raisins, dry fruits, fortified cereals",
+            "Plant iron is absorbed less, so pair it with vitamin C"
+          ],
+          [
+            "Vitamin C (boosts absorption)",
+            "Lemon, amla, orange, guava, tomato, capsicum",
+            "Add lemon to dal, or give fruit with the meal"
+          ],
+          [
+            "Limit with meals",
+            "Tea, coffee, large amounts of milk, and calcium tablets",
+            "Keep tea and coffee away from children. Give milk between meals, and not more than 500 ml a day for toddlers"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**From 6 months,** start iron-rich foods: mashed dal, egg yolk or egg, mashed chicken or fish, ragi porridge, iron-fortified cereal, and mashed vegetables. Keep breastfeeding",
+          "**Cooking in an iron kadhai or tawa** adds a small amount of iron, especially with acidic food like tomato. It is a small help, not a cure",
+          "**Jaggery** has some iron but also a lot of sugar, so do not rely on it to treat anaemia"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Iron Syrup: How to Give It Safely"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Give it only as your doctor advises,** with the dose worked out by the child’s weight. Do not guess the dose or use an adult’s tablet",
+          "**Give it once a day,** often between meals or with a little vitamin C-rich juice, as advised. If it upsets the stomach, ask the doctor about giving it with food or a lower starting dose",
+          "**Keep it away from milk, tea and calcium** for an hour or two before and after",
+          "**Expect dark or green stools and sometimes constipation or dark stains on teeth.** Stools turning dark is normal. Clean the teeth, or give the syrup with a straw or a syringe towards the back of the mouth",
+          "**Continue for as long as the doctor says,** usually about 3 months, and often 2 to 3 months after the haemoglobin becomes normal, to refill the stores",
+          "**Recheck haemoglobin** after about 4 weeks. It should rise by about 1 g/dL in 2 to 4 weeks. If it does not, the doctor will look for another cause",
+          "**Store it safely.** Iron overdose is a leading cause of poisoning in young children and needs emergency care. Keep all iron syrups and tablets locked up and out of reach"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Government programmes under Anemia Mukt Bharat give iron-folic acid syrup to children aged 6 to 59 months, and tablets to school children, along with deworming. Ask at your anganwadi or school, and follow your doctor’s advice if your child is already anaemic."
+      },
+      {
+        "type": "heading",
+        "text": "Prevent Worms and Infections"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Deworming** as advised, usually every 6 months from 1 year, with the health worker or doctor",
+          "**Wash hands** with soap before eating and after the toilet. Keep nails short",
+          "**Footwear:** do not let children walk barefoot on soil that may be contaminated",
+          "**Safe drinking water and washed fruit and vegetables**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Milk is the complete food, so more milk makes more blood.\"",
+            "Milk is low in iron. Too much milk replaces iron-rich foods and can cause anaemia in toddlers"
+          ],
+          [
+            "\"Spinach is the best source of iron.\"",
+            "Spinach has iron, but little is absorbed. Pair greens with vitamin C, and add eggs, dal, meat or fish"
+          ],
+          [
+            "\"Jaggery and dates are enough to cure anaemia.\"",
+            "They help a little, but a child with proven anaemia needs iron medicine and a plan from a doctor"
+          ],
+          [
+            "\"A child who eats mud has worms, so only deworm.\"",
+            "Worms can be a cause, but low iron is a common reason for pica. Check for both"
+          ],
+          [
+            "\"A multivitamin tonic will fix it.\"",
+            "Most tonics have too little iron to treat anaemia. A doctor decides the right iron medicine and dose"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A well-grown, active child with a healthy diet, pink inner eyelids and no tiredness",
+            "Keep up iron-rich foods and vitamin C, follow the deworming schedule, and keep milk to 500 ml a day for toddlers"
+          ],
+          [
+            "🟡 Consultation",
+            "A pale, tired or irritable child, poor appetite or growth, frequent infections, eating mud, a vegetarian or picky eater, preterm birth, or a haemoglobin report that is low",
+            "Book a consultation for a blood test, an iron plan and deworming advice"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Very pale, breathless or fast breathing at rest, fast heartbeat, fainting, swelling of the feet, drowsiness, or any child who has swallowed iron tablets or syrup",
+            "Go to a hospital the same day. For swallowed iron, go to emergency at once and carry the bottle"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A paediatrician can check your child’s growth and blood report, plan the right iron treatment and diet, and guide deworming in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (National Family Health Survey 5, 2019 to 2021; Ministry of Health and Family Welfare, Anemia Mukt Bharat guidelines; Indian Academy of Pediatrics; World Health Organization; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Is your child pale or tired all the time? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "lasik-eye-surgery-who-is-eligible-risks-recovery-smile-prk-icl-spectacle-power-myths-guide",
+    "title": "LASIK and Glasses Removal Surgery: Who Is Eligible, Risks, Recovery and Alternatives",
+    "description": "Thinking of LASIK to remove your glasses? Who can have it, tests before surgery, how it is done, recovery, risks like dry eye and night glare, alternatives (SMILE, PRK, ICL), and myths about eye power.",
+    "specialization": "Ophthalmologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "👓",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Wearing glasses or lenses every day gets tiring, and many people ask whether LASIK can set them free. Laser vision correction works very well for the right person, but it is surgery, it is not suitable for everyone, and it does not stop ageing of the eyes. A good result starts with proper tests and honest advice, not a quick “zero power” promise. This guide explains who is eligible, how it is done, what recovery is like, the risks, and the alternatives."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "LASIK reshapes the clear front layer of the eye (cornea) with a laser to correct **short-sightedness, long-sightedness and astigmatism.** It suits adults aged **18 or older (usually 21+) whose power has been stable for about a year,** with healthy, thick enough corneas. Most people see well the next day. Common effects are **dry eyes and night glare for weeks to months.** Serious problems are rare. It does **not** prevent reading glasses after about 40, cataract or glaucoma. Get a thorough check by an eye surgeon, and do not accept a deal without tests."
+      },
+      {
+        "type": "heading",
+        "text": "Who Is Eligible?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Usually suitable",
+          "Usually not suitable or needs caution"
+        ],
+        "rows": [
+          [
+            "Age 18 or older (often 21 or more), with a stable power for at least 12 months",
+            "Under 18, or a power that is still changing"
+          ],
+          [
+            "Healthy eyes with a normal, thick enough cornea",
+            "Thin cornea, or keratoconus (a bulging, weak cornea) or signs of it"
+          ],
+          [
+            "Power within the range the laser can safely treat",
+            "Very high power, or a pupil that is very large in the dark"
+          ],
+          [
+            "No active eye disease and realistic expectations",
+            "Active eye infection or inflammation, severe dry eye, uncontrolled glaucoma or cataract, or very unrealistic expectations"
+          ],
+          [
+            "Good general health",
+            "Pregnancy and breastfeeding, uncontrolled diabetes, autoimmune diseases, or some medicines. Wait or ask your doctor"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tests Before Surgery"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**A full eye examination with dilated pupils,** to check the retina and the eye’s health",
+          "**Corneal topography or tomography and thickness (pachymetry):** these map the cornea to rule out keratoconus and decide which procedure is safe. This is the most important test",
+          "**Measurement of your power and its stability,** often from previous prescriptions",
+          "**Dry eye assessment** and pupil size check",
+          "**Contact lens break:** stop soft lenses for about 1 to 2 weeks, and hard lenses for longer, before the tests, as advised, because lenses change the shape of the cornea"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How LASIK Is Done"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Numbing drops** are put in. You are awake. The procedure takes about 10 to 15 minutes for both eyes",
+          "**A thin flap** is made on the cornea, with a femtosecond laser (bladeless) or a small blade, and lifted",
+          "**An excimer laser** reshapes the cornea under the flap in seconds, based on your measurements",
+          "**The flap is put back** and sticks down by itself without stitches",
+          "**You go home the same day** with eye drops and a protective shield or glasses"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Recovery"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**First day:** gritty, watery or burning eyes and blurry vision, which settle in hours. Many people see well by the next morning",
+          "**First week:** do not rub your eyes. Use the drops as prescribed. Avoid swimming, dusty places, eye make-up and rubbing for about 1 to 2 weeks, and contact sports for longer, as your surgeon advises",
+          "**Screens and work:** often possible in 1 to 3 days, with frequent breaks and lubricating drops",
+          "**Dry eyes** are the commonest effect and can last weeks to months. Lubricating drops help",
+          "**Vision may fluctuate** for a few weeks, and glare or halos at night can last a few months. Follow-up visits at 1 day, 1 week, 1 month and 3 to 6 months are important"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Risks and Limits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Dry eye,** glare, halos and starbursts around lights at night",
+          "**Under- or over-correction,** which may need a touch-up or glasses for some tasks",
+          "**Regression:** the power can slowly come back in some people, especially with a high starting power",
+          "**Flap complications, infection, inflammation** and, very rarely, loss of best-corrected vision or corneal ectasia (a bulging, weakened cornea). Careful screening lowers this risk",
+          "**It will not stop presbyopia.** After about 40 to 45, almost everyone needs reading glasses, with or without LASIK",
+          "**It does not prevent other eye diseases** such as cataract, glaucoma or retinal problems, so regular eye check-ups continue",
+          "**Cost and claims:** be wary of “zero power guaranteed” or “cheap package” offers. Ask for the tests, the technology used, the surgeon’s experience, what is included for follow-up, and what happens if a touch-up is needed"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Alternatives to LASIK"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "How it differs",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "PRK / surface laser",
+            "No flap. The surface layer is removed and the laser works on the cornea. Heals over a few days with more discomfort",
+            "Thin corneas, contact sport or military jobs, people at risk from a flap"
+          ],
+          [
+            "SMILE (keyhole lenticule extraction)",
+            "A tiny cut, with no big flap. A small disc of tissue is removed",
+            "Short-sightedness with or without mild astigmatism. May cause less dry eye"
+          ],
+          [
+            "ICL (implantable collamer lens)",
+            "A tiny lens is placed inside the eye, with no cornea tissue removed. Reversible",
+            "Very high power, or thin corneas not suited to laser"
+          ],
+          [
+            "Glasses or contact lenses",
+            "No surgery risk. Power can be updated any time",
+            "Anyone who is not eligible or does not want surgery. Good lens care is a must"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"After LASIK, I will never need glasses again.\"",
+            "Most people see well without glasses, but reading glasses are needed after about 40, and a small number need glasses for some tasks"
+          ],
+          [
+            "\"The laser burns the eye or the surgery causes blindness.\"",
+            "The laser reshapes tissue in seconds, and the eye is protected. Blindness is extremely rare when patients are screened well"
+          ],
+          [
+            "\"It is very painful.\"",
+            "You feel pressure for a short time. Most people have mild burning or grittiness for a few hours afterwards"
+          ],
+          [
+            "\"Eye exercises, carrots or eye drops can remove glasses.\"",
+            "Short-sight and similar power errors come from the shape of the eye. Exercises and food do not correct them"
+          ],
+          [
+            "\"Anyone can have LASIK if they pay.\"",
+            "Eligibility depends on tests. A thin or abnormal cornea makes LASIK unsafe, and a good surgeon will say no"
+          ],
+          [
+            "\"LASIK treats every eye problem.\"",
+            "LASIK corrects power (short-sight, long-sight, astigmatism). It does not treat cataract, glaucoma, retina problems or a lazy eye"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Dryness, mild glare, or a feeling of grit in the first days after LASIK, easing steadily with drops",
+            "Use your drops, rest your eyes, do not rub, and attend your follow-up"
+          ],
+          [
+            "🟡 Consultation",
+            "Thinking about LASIK, a power that keeps changing, frequent headaches or eye strain, or after surgery: fluctuating vision, worsening dryness or night glare",
+            "Book a consultation with an ophthalmologist for a full eye check and advice"
+          ],
+          [
+            "🔴 See a doctor today",
+            "After eye surgery: increasing pain, redness, discharge or swelling, sudden worsening or loss of vision, or an injury to the eye. Also sudden flashes, a curtain over the vision or many new floaters",
+            "Go to your eye surgeon or an eye emergency the same day"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "An eye doctor can explain whether you are likely to be eligible, what tests you need and what to ask a surgeon in an **online consultation**. The final decision needs a full in-person eye examination."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Academy of Ophthalmology; US FDA information on LASIK; Royal College of Ophthalmologists; All India Ophthalmological Society; NHS). It does not replace an assessment by an eye doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Thinking about LASIK or tired of glasses? Ask an eye doctor online."
+      }
+    ]
   }
 ];
