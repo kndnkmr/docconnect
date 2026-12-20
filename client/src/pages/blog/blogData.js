@@ -63120,5 +63120,2172 @@ export const articles = [
         "text": "Bloated or acidic after every meal? Ask a doctor online."
       }
     ]
+  },
+  {
+    "slug": "low-blood-sugar-hypoglycemia-symptoms-what-to-do-15-15-rule-diabetes-causes-guide",
+    "title": "Low Blood Sugar (Hypoglycemia): Symptoms, What to Do Right Now and the 15-15 Rule",
+    "description": "Shaky, sweaty, dizzy or confused? Symptoms of low blood sugar, the 15-15 rule, what to eat, causes in people with and without diabetes, and when it is an emergency.",
+    "specialization": "Endocrinologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "🍬",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A sudden shake in the hands, cold sweat, a pounding heart and a wave of hunger can all mean one thing: your blood sugar has dropped too low. It is common in people with diabetes who take insulin or certain tablets, and it can be dangerous if it is not treated quickly. This guide explains the symptoms, exactly what to do in the first 15 minutes, why it happens and when it becomes an emergency."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Low blood sugar usually means a reading **below 70 mg/dL**. If you are awake and can swallow, take **15 g of fast sugar** (3 to 4 glucose tablets, or half a glass of fruit juice or a regular soft drink, or 1 tablespoon of sugar or honey in water), recheck after **15 minutes**, and repeat if still low. Then eat a proper snack or meal. If the person is confused, cannot swallow or is unconscious, call **112**. Do not put food or drink in their mouth."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms of Low Blood Sugar"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "What you may notice"
+        ],
+        "rows": [
+          [
+            "Mild to moderate",
+            "Shaking, sweating, fast heartbeat, hunger, dizziness, headache, tiredness, pale face, tingling lips, irritability or anxiety, blurred vision"
+          ],
+          [
+            "Severe",
+            "Confusion, slurred speech, unusual behaviour, being unable to eat or drink, seizure (fit), unconsciousness. The person needs another person to help"
+          ],
+          [
+            "At night",
+            "Nightmares, sweaty sheets, waking with a headache, or feeling very tired in the morning"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Some people who have had diabetes for many years stop feeling the early warning signs. This is called hypoglycaemia unawareness and it makes checking your sugar even more important."
+      },
+      {
+        "type": "heading",
+        "text": "What to Do: the 15-15 Rule"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check your sugar** if you have a meter. If you do not, and you have symptoms and diabetes, treat it anyway",
+          "**Take 15 g of fast-acting sugar:** 3 to 4 glucose tablets, or half a glass (about 120 to 150 ml) of fruit juice or regular soft drink, or 1 tablespoon of sugar or honey mixed in water",
+          "**Wait 15 minutes** and check again. Sit down and rest meanwhile",
+          "**If still below 70 mg/dL, repeat** with another 15 g of sugar",
+          "**Once it is back to normal, eat a snack or meal** with starch and protein, such as a sandwich, roti with dal, or biscuits with milk, so that it does not drop again",
+          "**Tell your doctor** about every low reading, even if you felt fine afterwards. The medicine dose may need to change"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Chocolate, ice cream and biscuits are poor first choices because the fat slows down how fast sugar gets into the blood. Use them only for the snack after you have recovered."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "If the person is not fully awake",
+        "text": "If someone with diabetes is confused, cannot swallow, is having a fit or is unconscious, **call 112 right away**. Do not give food, drink or sugar by mouth because they can choke. Turn them on their side. If a glucagon injection or nasal spray has been prescribed and you know how to use it, give it."
+      },
+      {
+        "type": "heading",
+        "text": "Why Does It Happen?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Insulin or tablets that force the body to release insulin** (such as glimepiride, glipizide or gliclazide) when the dose is too high for what you ate",
+          "**A delayed or skipped meal,** or eating much less carbohydrate than usual",
+          "**Extra exercise or a long walk** without eating or reducing the dose",
+          "**Alcohol,** especially on an empty stomach, which stops the liver from releasing sugar",
+          "**Illness with vomiting or diarrhoea,** and kidney or liver disease",
+          "**In people without diabetes,** it is much less common. It can follow long gaps without food, heavy drinking, some medicines, some hormone problems, or rarely a tumour that makes insulin. Shakiness a few hours after a big sugary meal also happens, and a doctor can check it",
+          "**Metformin on its own** rarely causes low sugar"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Prevent Lows"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eat at regular times** and do not skip meals after taking insulin or sulfonylurea tablets",
+          "**Carry fast sugar** (glucose tablets, sugar sachets or a small juice) in your bag and by the bedside",
+          "**Check your sugar** before driving, before exercise and at bedtime if you are on insulin",
+          "**Do not drink alcohol on an empty stomach,** and eat something when you do drink",
+          "**Tell family and colleagues** what a low looks like and what to do. Wear a diabetes ID card",
+          "**Do not stop or change doses on your own.** Ask your doctor if lows are frequent"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Only people with diabetes get low sugar.\"",
+            "It is most common in diabetes, but it can happen in others after long gaps without food, alcohol, some medicines or some illnesses"
+          ],
+          [
+            "\"Chocolate is the best fix.\"",
+            "Fat slows absorption. Glucose tablets, juice, a soft drink or sugar in water work faster"
+          ],
+          [
+            "\"Low sugar is less serious than high sugar.\"",
+            "A severe low can cause a fit or unconsciousness within minutes. It needs quick treatment"
+          ],
+          [
+            "\"If I feel shaky, I must have low sugar.\"",
+            "Anxiety, caffeine and other conditions cause the same feelings. If you can, check with a meter before treating"
+          ],
+          [
+            "\"Skipping meals helps control sugar when on tablets or insulin.\"",
+            "Skipping a meal while on insulin or sulfonylurea tablets is one of the commonest causes of a dangerous low"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "One mild low that you treated, you felt better in 15 to 30 minutes, and you know the reason (for example a skipped meal)",
+            "Follow the 15-15 rule, eat a snack, and mention it at your next visit"
+          ],
+          [
+            "🟡 Consultation",
+            "Lows more than once a week, lows at night, lows with no clear reason, not feeling the warning signs, or shakiness and sweating in a person without diabetes",
+            "Book a consultation. The doctor may adjust medicines or look for another cause"
+          ],
+          [
+            "🔴 Emergency",
+            "Confusion, cannot swallow, a fit, unconsciousness, or no improvement after two rounds of 15 g sugar",
+            "Call 112 or go to a hospital at once. Do not give anything by mouth if the person is not fully awake"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your diabetes medicines and plan meals and doses to prevent lows in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Diabetes Association Standards of Care on hypoglycaemia; NHS; ICMR guidelines for management of type 2 diabetes). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Having lows on your diabetes medicines? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "pneumonia-symptoms-causes-treatment-vaccine-who-is-at-risk-when-to-go-to-hospital-guide",
+    "title": "Pneumonia: Symptoms, Treatment, Vaccine and When to Go to Hospital",
+    "description": "Cough, fever and fast breathing: how to tell pneumonia from a chest cold, who is at risk, how it is treated, how long recovery takes, the pneumonia vaccine, and warning signs in children and older adults.",
+    "specialization": "Pulmonologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🫁",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Pneumonia is an infection of the lungs that fills the tiny air sacs with fluid or pus. Most cases get better with the right treatment, but it can become serious very fast in babies, older adults and people with other illnesses. Many people also wonder whether a bad cough with fever is “just a chest cold” or pneumonia. This guide explains the symptoms, how doctors confirm it, what treatment and recovery look like, how to prevent it, and the warning signs that mean you should not wait."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Pneumonia usually brings **cough, fever, chills, chest pain when breathing in, and fast or difficult breathing**. Older adults may have little fever and just feel confused or very weak. Treatment depends on the cause: bacterial pneumonia needs antibiotics from a doctor. Go to a hospital the same day for breathlessness, blue lips, oxygen level below 94%, confusion, or a child who breathes fast or cannot feed."
+      },
+      {
+        "type": "heading",
+        "text": "Pneumonia vs a Chest Cold"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Chest cold (bronchitis)",
+          "Pneumonia"
+        ],
+        "rows": [
+          [
+            "Fever",
+            "Mild or none",
+            "Often high, with chills and sweats"
+          ],
+          [
+            "Breathing",
+            "Usually normal at rest",
+            "Fast, shallow or breathless, even sitting still"
+          ],
+          [
+            "Chest pain",
+            "Soreness from coughing",
+            "Sharp pain when breathing in or coughing"
+          ],
+          [
+            "Feeling",
+            "Tired, but you can go about the day",
+            "Very unwell, weak, may be unable to do normal tasks"
+          ],
+          [
+            "How it ends",
+            "Usually improves within 1 to 2 weeks",
+            "Does not improve or gets worse after 3 to 5 days without treatment"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Only a doctor can tell them apart with certainty, using an examination and often a chest X-ray."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Cough** that brings up yellow, green or rust-coloured phlegm, or a dry cough",
+          "**Fever, chills and sweating**",
+          "**Fast breathing or shortness of breath,** worse on walking",
+          "**Chest pain** that is sharper when you breathe in deeply or cough",
+          "**Tiredness, loss of appetite, headache and body ache**",
+          "**In older adults:** sudden confusion, drowsiness, falls, or low body temperature instead of fever",
+          "**In babies and children:** fast breathing, the chest or ribs pulling in with each breath, grunting, poor feeding, unusual sleepiness, or a fever that will not settle"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Fast breathing in children",
+        "text": "The World Health Organization uses these breathing rates (per minute, counted while the child is calm) as warning signs of pneumonia: **60 or more in babies under 2 months, 50 or more at 2 to 11 months, and 40 or more at 1 to 5 years.** A child with fast breathing and fever needs to see a doctor the same day."
+      },
+      {
+        "type": "heading",
+        "text": "Who Is at Higher Risk?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Babies and children under 5, and adults over 65",
+          "People who smoke or are exposed to smoke from chulhas, biomass or heavy air pollution",
+          "People with diabetes, asthma, COPD, heart, kidney or liver disease, or low immunity",
+          "People recovering from flu, measles, COVID or surgery, and those who are bedridden or have swallowing trouble (food or saliva can go into the lungs)",
+          "Malnourished children and people who drink heavily"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Doctors Confirm It"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Examination:** listening to the lungs, counting breathing rate, checking the oxygen level with a pulse oximeter",
+          "**Chest X-ray:** shows the patch of infection in the lung",
+          "**Blood tests:** to judge how serious the infection is",
+          "**Phlegm tests or other swabs:** in more serious cases to find the germ"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment and Recovery"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Bacterial pneumonia:** antibiotics prescribed by a doctor. Take the full course even if you feel better after 2 or 3 days. Do not start antibiotics on your own",
+          "**Viral pneumonia:** usually rest, fluids and fever control. Some viruses, like flu, have specific medicines that work best if started early",
+          "**Fever and pain:** paracetamol in the correct dose",
+          "**Rest and fluids:** drink enough water, eat light, and sleep with your head slightly raised if it helps cough and breathing",
+          "**Hospital care:** oxygen, drips and injectable antibiotics are needed if the oxygen level is low, breathing is hard, or you cannot drink or eat",
+          "**Recovery:** fever often settles in 2 to 4 days of proper treatment. A cough and tiredness can last for 2 to 6 weeks, and sometimes longer in older adults",
+          "**Follow-up:** a doctor may repeat a chest X-ray after several weeks in older adults and smokers, to make sure the lung has cleared"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Prevent Pneumonia"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vaccines:** the pneumococcal vaccine (PCV) is part of the childhood schedule. Adults over 65, and people with diabetes, lung, heart, kidney or liver disease or low immunity, should ask a doctor about pneumococcal vaccination. A yearly flu vaccine also lowers the risk of pneumonia after flu. Children also get the Hib vaccine",
+          "**Do not smoke** and avoid second-hand smoke. Use a cleaner cooking fuel or a chimney where you can",
+          "**Wash hands** often, and cover your mouth when you cough",
+          "**Treat colds and flu early,** and see a doctor if a cold gets worse after the 5th day",
+          "**Breastfeed babies,** and keep children well fed. Good nutrition lowers the risk",
+          "**Control diabetes, asthma and other long-term illnesses** with regular medicines"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Pneumonia comes from getting wet in the rain or drinking cold water.\"",
+            "Pneumonia is caused by germs. Cold weather and cold drinks do not cause it, though viral infections are more common in the cold season"
+          ],
+          [
+            "\"Every cough with fever needs antibiotics.\"",
+            "Most coughs are viral and antibiotics do not help. A doctor decides after examination, and often an X-ray"
+          ],
+          [
+            "\"I can stop the antibiotic once the fever is gone.\"",
+            "Stopping early lets the infection come back. Finish the course your doctor prescribed"
+          ],
+          [
+            "\"Pneumonia only affects old people and babies.\"",
+            "They are at higher risk, but healthy young adults can get it too, including “walking pneumonia” that feels mild at first"
+          ],
+          [
+            "\"A vaccine means I cannot get pneumonia.\"",
+            "Vaccines lower the risk and make it milder, but they do not cover every germ"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "A cold or cough that is slowly getting better, no breathlessness, and fever settles within 2 to 3 days",
+            "Rest, drink fluids, and watch for any worsening"
+          ],
+          [
+            "🟡 Consultation",
+            "Fever for more than 3 days with cough, yellow-green or rusty phlegm, chest pain when breathing in, or a cough that gets worse after the first week",
+            "Book a consultation soon. You may need an examination, X-ray and antibiotics"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Breathlessness at rest, blue or grey lips, oxygen level below 94%, confusion or drowsiness, coughing blood, or a child with fast breathing, chest pulling in, or unable to drink or feed",
+            "Go to a hospital the same day. Call 112 if breathing is very difficult or the person is hard to wake"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can examine you, advise on tests and treatment, and help you decide if you need to go to a hospital in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (World Health Organization fact sheet on pneumonia and its guidance on childhood pneumonia; NHS; Indian Academy of Pediatrics immunisation schedule; Ministry of Health and Family Welfare). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Cough and fever not getting better? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "dehydration-signs-symptoms-dark-urine-ors-how-much-water-adults-children-elderly-guide",
+    "title": "Dehydration: Signs, Dark Urine, How to Make ORS and How Much Water You Need",
+    "description": "How to tell if you are dehydrated: dark urine, dry mouth, dizziness and headache. Home ORS recipe, how much to drink, signs in children and older adults, and when dehydration is an emergency.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "💧",
+    "content": [
+      {
+        "type": "intro",
+        "text": "You lose water all day through urine, sweat, breathing and stools. Dehydration happens when you lose more than you take in. In an Indian summer, during a stomach bug, with a fever, or when an older person simply forgets to drink, it can build up quickly. This guide shows the signs to look for, how to rehydrate safely at home, how to make ORS, and when dehydration needs a hospital."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Thirst, a dry mouth, headache, tiredness and **dark yellow urine** are the commonest early signs. Sip fluids often. For diarrhoea, vomiting or heavy sweating, use **ORS**. Go to a doctor for very little urine, sunken eyes, fast heartbeat, dizziness on standing, confusion, or a baby who has had no wet nappy for 3 hours or more."
+      },
+      {
+        "type": "heading",
+        "text": "Signs of Dehydration"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "What you may notice"
+        ],
+        "rows": [
+          [
+            "Mild",
+            "Thirst, dry mouth and lips, darker yellow urine, passing urine less often, headache, tiredness, muscle cramps"
+          ],
+          [
+            "Moderate",
+            "Very dry mouth, dizziness when you stand, fast heartbeat, very dark urine, little urine, irritability, dry skin that stays “tented” when pinched"
+          ],
+          [
+            "Severe",
+            "No urine for 8 hours or more, sunken eyes, very low energy, confusion, fainting, cold hands and feet, very fast heartbeat. This is an emergency"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Urine Colour: A Simple Check"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Colour",
+          "Usually means"
+        ],
+        "rows": [
+          [
+            "Pale straw or light yellow",
+            "Well hydrated"
+          ],
+          [
+            "Dark yellow or honey",
+            "Drink more water"
+          ],
+          [
+            "Amber or brown",
+            "Quite dehydrated. If it stays dark after drinking, see a doctor, since it can also point to a liver problem"
+          ],
+          [
+            "Bright neon yellow",
+            "Often from vitamin B tablets, not a problem"
+          ],
+          [
+            "Red or pink",
+            "Can be beetroot or some medicines, but blood in urine needs a doctor’s check"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Do People Get Dehydrated?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Diarrhoea and vomiting,** the commonest cause in India, especially in children",
+          "**Heat and sweating:** summer, hot workplaces, sun exposure, hard exercise",
+          "**Fever,** which makes you lose more water through the skin and breath",
+          "**Not drinking enough:** busy days, travel, not wanting to use a toilet, or in older adults a weaker sense of thirst",
+          "**High blood sugar in diabetes,** which makes the body pass more urine",
+          "**Medicines:** water tablets (diuretics) and some BP medicines can raise fluid loss",
+          "**Alcohol and lots of tea or coffee** in large amounts"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Rehydrate at Home"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Start early.** Do not wait for severe thirst",
+          "**Sip small amounts often.** A few sips every few minutes works better than a large glass that may come back up",
+          "**Use ORS for diarrhoea, vomiting, fever or heavy sweating.** Packet ORS (WHO low-osmolarity formula) is best. Mix it exactly as written on the packet, with clean boiled and cooled water",
+          "**Home ORS if you have no packet:** mix **6 level teaspoons of sugar and half a level teaspoon of salt in 1 litre of clean water.** Taste it. It should be no saltier than tears. Make fresh each day",
+          "**Add other fluids too:** plain water, nimbu pani with a little salt and sugar, buttermilk, dal water, coconut water, rice water (kanji)",
+          "**Keep eating** if you can. Light food like khichdi, banana and curd rice is fine",
+          "**Rest in a cool place.** Take off extra layers and use a wet cloth on the forehead if there is fever"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Be careful with",
+        "text": "Plain sugary drinks like cola, packaged juice and most sports drinks have too much sugar and too little salt for diarrhoea. They can make it worse. Use ORS. Also, **do not force huge amounts of water.** Drinking many litres in a short time can dangerously dilute the body’s salts. If you have heart, kidney or liver disease, or your doctor has limited your fluids, follow their advice."
+      },
+      {
+        "type": "heading",
+        "text": "How Much Water Do You Need?"
+      },
+      {
+        "type": "paragraph",
+        "text": "There is no single number for everyone. Most adults need about **2 to 3 litres of fluid a day** in total from water, tea, buttermilk, dal, fruit and other drinks, and more in summer, with fever or when exercising. The best guide is your body: drink when thirsty and aim for **pale yellow urine** through the day. In older adults, thirst can be weak, so offer a drink at set times."
+      },
+      {
+        "type": "heading",
+        "text": "Children, Babies and Older Adults"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Babies and young children** become dehydrated faster. Warning signs are no tears when crying, a sunken soft spot on the head, sunken eyes, dry mouth, unusual sleepiness or irritability, and **no wet nappy for 3 hours or more**",
+          "**Keep breastfeeding** a baby with diarrhoea and give ORS in small, frequent spoonfuls between feeds. See a doctor early for babies",
+          "**Older adults:** confusion, falls, dizziness on standing, constipation and urine infections can all be linked to not drinking enough. Offer drinks regularly and watch for these signs"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"If I am not thirsty, I am not dehydrated.\"",
+            "Thirst comes after you have already lost some water, and it is weak in older adults. Check urine colour too"
+          ],
+          [
+            "\"Cola or packaged juice is good for loose motions.\"",
+            "They have too much sugar and too little salt. Use ORS"
+          ],
+          [
+            "\"Tea and coffee dry you out.\"",
+            "In usual amounts they count toward your fluids. Very large amounts can make you pass more urine"
+          ],
+          [
+            "\"Everyone must drink 8 glasses, or 4 litres, every day.\"",
+            "Needs vary with weather, activity, body size and health. Thirst and urine colour are good guides"
+          ],
+          [
+            "\"ORS is only for children.\"",
+            "ORS is for all ages with diarrhoea, vomiting or heavy sweating"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild thirst, slightly dark urine, you can drink and are passing urine normally",
+            "Drink more fluids, rest in a cool place, and use ORS if you are losing fluid"
+          ],
+          [
+            "🟡 Consultation",
+            "Diarrhoea or vomiting for more than 2 days, fever, constant thirst or passing a lot of urine (possible high sugar), or dehydration that keeps coming back",
+            "Book a consultation. You may need tests or a change in medicines"
+          ],
+          [
+            "🔴 See a doctor today",
+            "No urine for 8 hours or more, cannot keep any fluid down, dizziness or fainting, confusion, very fast heartbeat, sunken eyes, or a baby with no wet nappy for 3 hours, a sunken soft spot or unusual sleepiness",
+            "Go to a hospital the same day. Drips (IV fluids) may be needed"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can advise on fluids, ORS and any medicines that may be causing fluid loss in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (World Health Organization and UNICEF guidance on oral rehydration salts; Ministry of Health and Family Welfare, India, on diarrhoea management; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Dizzy, dry mouth and dark urine? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "hyperthyroidism-overactive-thyroid-symptoms-weight-loss-palpitations-graves-disease-treatment-guide",
+    "title": "Hyperthyroidism (Overactive Thyroid): Symptoms, Weight Loss, Graves’ Disease and Treatment",
+    "description": "Weight loss with a fast heartbeat, sweating, shaky hands and anxiety? Symptoms and causes of an overactive thyroid, tests (TSH, T3, T4), treatment options, and warning signs.",
+    "specialization": "Endocrinologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🦋",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Most people know about the thyroid problem that makes you tired and gain weight (hypothyroidism). Far fewer know about the opposite one, hyperthyroidism, where the thyroid gland makes too much hormone and the whole body speeds up. It can cause weight loss in spite of a good appetite, a racing heart, sweating and anxiety, and it is often mistaken for stress. This guide explains the symptoms, causes, tests and treatment, and what to watch for."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "An overactive thyroid usually causes **weight loss despite eating well, a fast or pounding heartbeat, sweating, heat intolerance, shaky hands, anxiety and poor sleep.** A blood test (low TSH with high T3 or T4) confirms it. It is very treatable with tablets, radioactive iodine or surgery. Do not start iodine or kelp supplements for it. See a doctor soon for these symptoms, and go to a hospital for chest pain, fainting, a very high fever with a racing heart, or confusion."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Weight loss** even though your appetite is normal or increased",
+          "**Fast, pounding or irregular heartbeat** (palpitations)",
+          "**Sweating and not tolerating heat,** warm moist skin",
+          "**Shaky hands (tremor),** restlessness, nervousness, irritability or anxiety",
+          "**Trouble sleeping** and tiredness with muscle weakness, especially in the thighs and upper arms",
+          "**Loose or more frequent stools**",
+          "**Thinning, fine hair** and brittle nails",
+          "**Lighter or less frequent periods** in women, and fertility problems",
+          "**A swelling at the front of the neck (goitre)**",
+          "**Eye signs in Graves’ disease:** gritty, red or watery eyes, puffy eyelids, bulging eyes, double vision"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These symptoms overlap with anxiety, anaemia, diabetes and menopause. The only way to be sure is a blood test."
+      },
+      {
+        "type": "heading",
+        "text": "Hyperthyroidism vs Hypothyroidism"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Overactive (hyper)",
+          "Underactive (hypo)"
+        ],
+        "rows": [
+          [
+            "Thyroid hormone",
+            "Too much",
+            "Too little"
+          ],
+          [
+            "TSH on a blood test",
+            "Low",
+            "High"
+          ],
+          [
+            "Weight",
+            "Falls",
+            "Rises"
+          ],
+          [
+            "Heartbeat",
+            "Fast",
+            "Slow"
+          ],
+          [
+            "Temperature",
+            "Feels hot, sweats",
+            "Feels cold"
+          ],
+          [
+            "Bowels",
+            "Loose",
+            "Constipation"
+          ],
+          [
+            "Mood",
+            "Anxious, restless",
+            "Low, slow"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Causes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Graves’ disease:** the commonest cause. The immune system makes antibodies that stimulate the thyroid. It runs in families and is more common in women",
+          "**Toxic nodular goitre or a toxic nodule:** one or more lumps in the thyroid make hormone on their own, more often in older adults",
+          "**Thyroiditis:** inflammation of the thyroid, for example after a viral infection or after pregnancy, which releases stored hormone for a few weeks or months",
+          "**Too much thyroid medicine:** taking more levothyroxine than needed",
+          "**Too much iodine:** from some supplements, kelp products or contrast dye used in scans"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tests"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**TSH, free T3 and free T4:** low TSH with high T3 or T4 confirms it. (See our guide to reading a thyroid report.)",
+          "**TRAb or TSI antibodies:** to look for Graves’ disease",
+          "**Thyroid scan and uptake, or ultrasound:** to find the cause and check for nodules",
+          "**ECG and other tests:** to check the heart if the heartbeat is fast or irregular",
+          "**Biotin warning:** high-dose biotin (hair and nail supplements) can make thyroid results look wrong. Tell your doctor and stop it as advised before the test"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "How it works",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Anti-thyroid tablets (carbimazole, methimazole, propylthiouracil)",
+            "Slow down hormone making",
+            "Taken for 12 to 18 months or longer. Regular blood tests are needed. Report a sore throat with fever, or yellow eyes, right away"
+          ],
+          [
+            "Beta-blockers (such as propranolol)",
+            "Calm the heartbeat and tremor",
+            "Relieve symptoms while other treatment starts working. Not safe for everyone, for example some people with asthma"
+          ],
+          [
+            "Radioactive iodine",
+            "Shrinks the overactive thyroid tissue",
+            "Often leads to an underactive thyroid later, which is treated with a daily tablet. Not used in pregnancy"
+          ],
+          [
+            "Surgery (thyroidectomy)",
+            "Removes all or part of the thyroid",
+            "Used for large goitres, suspicious nodules, or when other options are not suitable. Lifelong thyroid tablet is needed afterwards"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not stop or skip anti-thyroid tablets on your own. If you are planning a pregnancy or are pregnant, tell your doctor early, because the choice of medicine and its dose change."
+      },
+      {
+        "type": "heading",
+        "text": "Why Treating It Matters"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Heart:** an irregular heartbeat (atrial fibrillation), heart failure and a higher stroke risk if untreated",
+          "**Bones:** long-term overactivity can thin bones (osteoporosis)",
+          "**Thyroid storm:** a rare, life-threatening flare with very high fever, very fast heartbeat, vomiting and confusion. It needs emergency care",
+          "**Pregnancy:** uncontrolled hyperthyroidism raises the risk of miscarriage, early delivery and problems for the baby",
+          "**Eyes:** Graves’ eye disease needs an eye specialist. Smoking makes it worse"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thyroid problem always means weight gain.\"",
+            "An underactive thyroid often raises weight, but an overactive one lowers it, sometimes sharply"
+          ],
+          [
+            "\"Losing weight without trying is always good news.\"",
+            "Unexplained weight loss needs a check. Thyroid, diabetes and other illnesses can cause it"
+          ],
+          [
+            "\"More iodine or kelp supplements will fix the thyroid.\"",
+            "Extra iodine can make an overactive thyroid worse. Take iodine or kelp supplements only if a doctor advises"
+          ],
+          [
+            "\"It is just anxiety or stress.\"",
+            "Anxiety and an overactive thyroid feel alike. A simple blood test tells them apart"
+          ],
+          [
+            "\"Once the tablets start working, I can stop them.\"",
+            "Stopping too early can bring it back. Follow your doctor’s plan and tests"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Occasional fast heartbeat after tea, coffee or stress, with steady weight and normal sleep",
+            "Cut back on caffeine, sleep well, and recheck if it continues"
+          ],
+          [
+            "🟡 Consultation",
+            "Weight loss without trying, ongoing palpitations, sweating, tremor, anxiety, a neck swelling, eye changes, or periods that become light or irregular",
+            "Book a consultation and ask about a thyroid blood test (TSH, T3, T4)"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Chest pain, fainting, a very fast or irregular heartbeat with breathlessness, or a high fever with confusion and vomiting in someone with a thyroid problem",
+            "Go to a hospital the same day or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can order the right thyroid tests, explain your report and plan treatment in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Thyroid Association guidelines on hyperthyroidism; NHS; Endocrine Society; US FDA safety communication on biotin and lab tests). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Weight loss, racing heart and shaky hands? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "tooth-decay-cavities-causes-signs-treatment-prevention-tooth-worm-myth-fluoride-toothpaste-guide",
+    "title": "Tooth Decay and Cavities: Signs, Treatment, Prevention and the “Tooth Worm” Myth",
+    "description": "Black spots, sensitivity or toothache? What causes cavities, the stages of tooth decay, fillings and root canal, how to prevent it with fluoride toothpaste, and why there is no tooth worm.",
+    "specialization": "Dentist",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "🦷",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A small black spot on a tooth, a twinge with something sweet, or a hole that food keeps getting stuck in: these are the signs of a cavity. Tooth decay is one of the commonest health problems in the world, in children and adults alike, and it is almost entirely preventable. Many families still believe that a “worm” eats the tooth, and that belief delays treatment. This guide explains what really happens, how dentists treat it, and how to prevent it."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "A cavity is a hole made by **acid from bacteria in plaque that feed on sugar and starch.** There is **no tooth worm.** Early decay (a chalky white spot) can be reversed with fluoride. Once there is a hole, it needs a **filling** and it will not heal on its own. Brush **twice a day with fluoride toothpaste,** cut down how **often** you have sugary snacks and drinks, and see a dentist every 6 to 12 months. Facial swelling with fever, or trouble opening the mouth, swallowing or breathing, is an emergency."
+      },
+      {
+        "type": "heading",
+        "text": "How a Cavity Forms"
+      },
+      {
+        "type": "paragraph",
+        "text": "Your teeth are covered with a sticky film called plaque, full of bacteria. When you eat or drink sugar or refined starch, the bacteria turn it into acid. Each acid attack dissolves a little mineral from the hard outer layer of the tooth (enamel). Saliva and fluoride put minerals back. If acid attacks are frequent, or plaque is not cleaned off, the loss wins and a hole forms."
+      },
+      {
+        "type": "paragraph",
+        "text": "What matters most is **how often** you have sugar, not only how much. Sipping a sweet chai through the day, or snacking on biscuits and toffees all afternoon, keeps the mouth acidic for hours."
+      },
+      {
+        "type": "heading",
+        "text": "Stages and Signs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What you may see or feel",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "1. White spot (early decay)",
+            "Chalky white patch near the gum, no pain",
+            "Fluoride toothpaste and varnish, less sugar. It can heal"
+          ],
+          [
+            "2. Enamel cavity",
+            "Brown or black spot or a small hole, food catching, maybe no pain",
+            "A simple filling"
+          ],
+          [
+            "3. Into the dentine",
+            "Sensitivity to cold, hot and sweet, pain that fades quickly",
+            "A larger filling or an inlay"
+          ],
+          [
+            "4. Into the pulp (nerve)",
+            "Throbbing pain that lingers, pain at night, pain when biting",
+            "Root canal treatment and a crown, or extraction"
+          ],
+          [
+            "5. Abscess",
+            "Swelling of the gum or face, pus, bad taste, fever",
+            "Urgent dental treatment, sometimes antibiotics"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Cavities often cause no pain until they are deep, which is why a regular check-up finds them early, when treatment is quick and cheaper."
+      },
+      {
+        "type": "heading",
+        "text": "Treatment"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Fluoride treatment** for early white spots",
+          "**Filling** (tooth-coloured composite, glass ionomer or silver amalgam) after the decayed part is cleaned out",
+          "**Inlay, onlay or crown** when a large part of the tooth is lost",
+          "**Root canal treatment** when the nerve is infected, which saves the tooth and ends the pain. (See our guide on root canal vs extraction.)",
+          "**Extraction** when a tooth cannot be saved. Ask about replacing it so that the neighbouring teeth do not drift",
+          "**Children:** fillings or steel crowns for milk teeth that have decay, because untreated decay causes pain, infection and problems for the adult teeth"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Prevent Cavities"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Brush twice a day for 2 minutes with fluoride toothpaste,** once at night before bed. Adults use a pea-sized amount",
+          "**Spit, do not rinse** with lots of water after brushing, so the fluoride stays on the teeth for longer",
+          "**Clean between the teeth once a day** with floss or interdental brushes, where the brush cannot reach",
+          "**Cut how often you have sugar.** Keep sweets and sweet drinks to mealtimes, and avoid sipping or snacking all day. Water is the best drink between meals",
+          "**Do not give a baby a bottle of milk or juice to sleep with.** Wipe a baby’s gums, and start brushing as soon as the first tooth shows",
+          "**For children:** use a rice-grain smear of fluoride toothpaste under 3 years and a pea-sized amount from 3 to 6. Help them brush until about age 7 or 8. Ask a dentist about fluoride varnish and sealants on the back teeth",
+          "**See a dentist every 6 to 12 months** for a check-up and cleaning"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"A worm eats the tooth and makes the hole.\"",
+            "There is no tooth worm. The hole is made by acid from bacteria. The black dots people show as “worms” are decayed tooth or food debris"
+          ],
+          [
+            "\"Clove oil or home remedies cure a cavity.\"",
+            "They may ease pain for a while, but they do not remove decay. The tooth still needs a dentist"
+          ],
+          [
+            "\"Milk teeth fall out anyway, so cavities in them do not matter.\"",
+            "Decay in milk teeth causes pain and infection, and can harm the adult teeth coming below. Treat it"
+          ],
+          [
+            "\"Brushing harder cleans better.\"",
+            "Hard scrubbing wears the enamel and gums. Use a soft brush and gentle strokes for 2 minutes"
+          ],
+          [
+            "\"Fluoride toothpaste is harmful.\"",
+            "In the right small amount, fluoride toothpaste is safe and is the single most effective step against decay"
+          ],
+          [
+            "\"If it does not hurt, there is no cavity.\"",
+            "Cavities are often painless until deep. Regular check-ups find them early"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Dentist"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "No spots or pain, gums are healthy, and you brush twice a day with fluoride toothpaste",
+            "Keep it up and have a routine check-up every 6 to 12 months"
+          ],
+          [
+            "🟡 Consultation",
+            "A white, brown or black spot, a hole, food catching, sensitivity to cold or sweet, or pain that comes and goes",
+            "Book a dental visit soon. Early treatment is simpler and cheaper"
+          ],
+          [
+            "🔴 See a doctor today",
+            "A swollen face or jaw with fever, a swelling under the tongue or chin, trouble opening the mouth, swallowing or breathing, or severe pain that does not settle",
+            "Go to a dentist or a hospital the same day. Call 112 if breathing is difficult"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A dentist or doctor can advise you on pain, antibiotics and whether you need to be seen in person in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (World Health Organization oral health fact sheet; NHS; American Dental Association; Indian Dental Association; FDI World Dental Federation). It does not replace an assessment by a dentist or doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Toothache or a black spot on a tooth? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "stretch-marks-causes-pregnancy-weight-gain-do-creams-work-treatment-laser-prevention-myths-guide",
+    "title": "Stretch Marks: Causes, Do Creams Work, Treatment and Prevention",
+    "description": "Why stretch marks appear in pregnancy, puberty and weight change, whether oils and creams really prevent them, what treatments help (tretinoin, laser, microneedling), and when they point to a health problem.",
+    "specialization": "Dermatologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "🩹",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Stretch marks are the thin lines or streaks that appear on the belly, thighs, hips, breasts, upper arms or lower back after pregnancy, a growth spurt, or a change in weight. Almost everyone has some, and they are harmless. But many people spend a lot of money on creams and oils that promise to remove them. This guide explains why they form, what the evidence says about creams, what treatments can really help, and when stretch marks signal something else."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Stretch marks are **small tears in the middle layer of the skin** caused by fast stretching, along with hormones and family tendency. They start pink, red or purple and slowly fade to **pale, silvery lines**. They are harmless. No cream or oil has been proven to prevent them, and none removes them completely. Treatments such as **tretinoin on new marks, laser and microneedling** can improve the look. See a doctor if they appear without weight change or pregnancy, along with a rounded face, high BP or easy bruising, or after using steroid creams."
+      },
+      {
+        "type": "heading",
+        "text": "Why Do They Form?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pregnancy:** a large share of women get them, usually in the second half, on the belly, breasts and thighs",
+          "**Puberty and growth spurts:** common on the thighs, hips and lower back in teenage girls and on the back and shoulders in teenage boys",
+          "**Weight gain or fast weight loss,** and weight training with quick muscle gain",
+          "**Family tendency:** if your mother had them, you are more likely to",
+          "**Steroids:** long use of steroid creams, steroid tablets or injections, and bodybuilding steroids make the skin thin and break easily",
+          "**Medical conditions:** Cushing’s syndrome (too much cortisol), Marfan syndrome and some other conditions"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Steroid creams and “fairness” creams",
+        "text": "Some skin-lightening and “quick-fix” creams sold without a prescription contain strong steroids. Used on the face, thighs, groin or underarms, they can cause **thin skin, new stretch marks, acne and permanent damage.** Never use a cream for weeks without a doctor’s advice, and check the label."
+      },
+      {
+        "type": "heading",
+        "text": "How They Change Over Time"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "Look",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "New (striae rubrae)",
+            "Pink, red or purple, sometimes raised or itchy",
+            "Easiest to improve with treatment"
+          ],
+          [
+            "Old (striae albae)",
+            "White or silvery, slightly sunken, smooth",
+            "Permanent. Treatment can soften them but not erase them"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Most stretch marks fade a lot in the first year or two on their own, and the red colour is the part that improves most."
+      },
+      {
+        "type": "heading",
+        "text": "Do Creams and Oils Work?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Prevention:** studies on cocoa butter, olive oil, almond oil and many branded creams have not shown a clear benefit in preventing stretch marks. Some small studies suggest that **massaging** a cream in may help a little, and it keeps the skin comfortable and less itchy",
+          "**Moisturising is still fine:** it soothes itching and costs little. Just do not expect it to stop marks from forming",
+          "**Removal:** no home cream or oil removes old stretch marks",
+          "**Safe in pregnancy:** plain moisturisers are fine. Avoid retinoid creams and strong acid peels in pregnancy and breastfeeding"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatments That Can Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Treatment",
+          "Best for",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "Tretinoin (prescription cream)",
+            "New red or pink marks",
+            "Can improve them when started early. Not for use in pregnancy or while breastfeeding. Can irritate the skin"
+          ],
+          [
+            "Pulsed dye laser",
+            "Red or purple marks",
+            "Reduces the colour. Several sessions are needed"
+          ],
+          [
+            "Fractional laser, microneedling, radiofrequency",
+            "White, older marks",
+            "Stimulate new collagen to improve texture. Results are partial. Care is needed with darker skin, which can get dark patches"
+          ],
+          [
+            "Chemical peels",
+            "Mild marks",
+            "Modest benefit. Should be done by a trained dermatologist"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Results vary and are rarely complete. Wait until after pregnancy and breastfeeding for most procedures, and choose a qualified dermatologist. Be wary of anyone who promises that marks will disappear."
+      },
+      {
+        "type": "heading",
+        "text": "Simple Steps That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Gain and lose weight gradually,** especially in pregnancy and in teenage years",
+          "**Eat enough protein and drink enough water** so that the skin stays healthy",
+          "**Moisturise daily and massage gently** if it makes the skin comfortable",
+          "**Do not scratch** itchy stretching skin",
+          "**Do not use steroid creams** on the skin unless a doctor prescribes them"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Oils like ghee, coconut or almond oil prevent stretch marks.\"",
+            "No oil has been proven to prevent them. They may help with itching and comfort"
+          ],
+          [
+            "\"Stretch marks mean you are overweight or unhealthy.\"",
+            "Thin, athletic and normal-weight people get them too. They are a skin change, not a sign of poor health"
+          ],
+          [
+            "\"Only women get them.\"",
+            "Men get them too, from growth spurts, gym work and weight changes"
+          ],
+          [
+            "\"A good cream will make them vanish.\"",
+            "No cream removes them completely. Early treatment by a dermatologist can improve the look"
+          ],
+          [
+            "\"Scrubbing or using strong peels at home helps.\"",
+            "It can irritate and damage the skin. Avoid harsh scrubbing"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Fine pink or silvery lines after pregnancy, growth or weight change, with no other symptoms",
+            "No treatment is needed. Moisturise if it itches. Treatment is optional for the look"
+          ],
+          [
+            "🟡 Consultation",
+            "Wide, deep purple marks, marks without pregnancy or weight change, a round red face, a fatty hump at the back of the neck, high BP or sugar, easy bruising, marks after using steroid creams or tablets, or marks that bother you and you want treatment",
+            "Book a consultation. The doctor may check hormone levels or advise a dermatology treatment plan"
+          ],
+          [
+            "🔴 See a doctor today",
+            "The skin over the marks is broken, oozing, very painful or red and hot with fever, or a widespread itchy rash on the belly late in pregnancy",
+            "See a doctor the same day. In pregnancy, speak to your obstetrician"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A dermatologist can check whether your marks are common ones, review any creams you use, and plan safe treatment in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Academy of Dermatology; NHS; British Association of Dermatologists; reviews of stretch mark prevention and treatment studies). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Worried about stretch marks or a steroid cream? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "heart-attack-vs-cardiac-arrest-vs-heart-failure-difference-symptoms-cpr-what-to-do-guide",
+    "title": "Heart Attack vs Cardiac Arrest vs Heart Failure: The Difference, Symptoms and What to Do",
+    "description": "Heart attack and cardiac arrest are not the same. Symptoms of each, how heart failure differs, what to do in the first minutes, hands-only CPR, aspirin, and common myths.",
+    "specialization": "Cardiologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "❤️‍🩹",
+    "content": [
+      {
+        "type": "intro",
+        "text": "The news often says that someone “died of a heart attack” when the correct term was cardiac arrest, and many people use the two words as if they mean the same thing. They do not. A heart attack is a plumbing problem: a blocked artery. A cardiac arrest is an electrical problem: the heart suddenly stops pumping. Heart failure is a third thing altogether. Knowing the difference tells you what to do in the first minutes, and that can decide whether someone lives."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Heart attack:** a blocked artery starves part of the heart muscle. The person is usually **awake**, with chest pressure, sweating and breathlessness. **Call 112 now.** **Cardiac arrest:** the heart stops pumping. The person **collapses, does not respond and is not breathing normally.** **Call 112 and start hands-only CPR at once.** **Heart failure:** the heart is a weak pump over time, causing breathlessness and swollen legs. It is a long-term condition, not a sudden event."
+      },
+      {
+        "type": "heading",
+        "text": "The Three Conditions Side by Side"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Heart attack",
+          "Cardiac arrest",
+          "Heart failure"
+        ],
+        "rows": [
+          [
+            "What goes wrong",
+            "A coronary artery is blocked and part of the heart muscle is starved of blood",
+            "An electrical fault makes the heart quiver or stop, so no blood is pumped",
+            "The heart muscle is weak or stiff and cannot pump enough over time"
+          ],
+          [
+            "Speed",
+            "Builds over minutes to hours",
+            "Sudden, in seconds",
+            "Slow, over weeks to years (can flare suddenly)"
+          ],
+          [
+            "Is the person awake?",
+            "Usually yes",
+            "No. Collapsed, unresponsive",
+            "Yes"
+          ],
+          [
+            "Is the heart still beating?",
+            "Yes",
+            "No effective beat",
+            "Yes, but weakly"
+          ],
+          [
+            "First action",
+            "Call 112, rest, go to hospital",
+            "Call 112, hands-only CPR, use an AED if available",
+            "See a doctor. Emergency care if severe breathlessness"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A heart attack can trigger a cardiac arrest, and long-standing heart failure can too. But most cardiac arrests do not start with a heart attack, and most heart attacks do not lead to cardiac arrest."
+      },
+      {
+        "type": "heading",
+        "text": "Heart Attack: Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chest pressure, tightness, squeezing or heaviness** lasting more than a few minutes, or coming and going",
+          "**Pain spreading** to the left arm or both arms, shoulder, neck, jaw or back",
+          "**Cold sweat, breathlessness, nausea or vomiting, light-headedness**",
+          "**A feeling of doom** or sudden weakness",
+          "**Women, older adults and people with diabetes** may have less typical signs: unusual tiredness, breathlessness, pain in the upper back or jaw, or discomfort like indigestion, with little or no chest pain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Do for a Heart Attack"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Call 112 immediately.** Do not wait to see if it passes. Do not drive yourself",
+          "**Sit or lie in a comfortable position** and stay calm. Loosen tight clothes",
+          "**Aspirin:** if you are not allergic to aspirin, have no known bleeding problem, and the emergency operator or your doctor advises it, **chew one 300 mg tablet slowly.** Do not take it if you are unsure",
+          "**Take your own prescribed chest-pain tablet** (such as one under the tongue) only as your doctor has told you",
+          "**Unlock the door** and have someone wait for the ambulance. Keep your medicine list ready",
+          "**If the person collapses and stops breathing normally,** start CPR (see below)"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cardiac Arrest: Signs and What to Do"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cardiac arrest comes without warning in most people. The person suddenly **collapses, does not respond when you shake their shoulders and shout, and is not breathing normally** (no breathing, or only slow gasping). Every minute without CPR and a shock lowers the chance of survival, so act at once."
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Check for response and breathing** for no more than 10 seconds",
+          "**Call 112** (or ask someone to, and to bring an AED if there is one nearby)",
+          "**Start hands-only CPR:** place the heel of one hand on the centre of the chest, the other hand on top. **Push hard and fast,** about 5 to 6 cm deep, at a rate of **100 to 120 compressions a minute** (the beat of a fast song). Let the chest come back up fully each time",
+          "**Do not stop** until the ambulance arrives, an AED tells you what to do, the person starts to move or breathe normally, or you are too exhausted. Take turns if someone else is there",
+          "**Use an AED as soon as it arrives.** Switch it on and follow the voice prompts. It is safe for anyone to use"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not worry about doing harm. Ribs may crack during good CPR, and that can be treated later. Doing nothing is far more harmful. Starting CPR at once can double or even triple the chance of survival. (See our guide on hands-only CPR.)"
+      },
+      {
+        "type": "heading",
+        "text": "Heart Failure: What It Is"
+      },
+      {
+        "type": "paragraph",
+        "text": "Heart failure does not mean the heart has stopped. It means the heart cannot pump as well as the body needs, so fluid backs up. Common causes are a past heart attack, long-standing high BP, diabetes, heart valve disease, a weakened heart muscle (cardiomyopathy), and heavy alcohol use."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Breathlessness** on walking or climbing stairs, then at rest or when lying flat. Needing extra pillows to sleep, or waking at night breathless",
+          "**Swelling** of the feet, ankles and legs, or the belly",
+          "**Tiredness and weakness,** a persistent cough or wheeze, and weight gain over days from fluid",
+          "**Treatment:** medicines (diuretics, and medicines that protect the heart), less salt, fluid advice as given by the doctor, daily weight checks, and treating the cause. Many people live well for years with the right care"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Heart attack and cardiac arrest are the same.\"",
+            "A heart attack is a blocked artery and the person is usually awake. A cardiac arrest is the heart stopping, and the person collapses"
+          ],
+          [
+            "\"Coughing hard can stop a heart attack (cough CPR).\"",
+            "There is no good evidence for this, and it should not delay calling 112"
+          ],
+          [
+            "\"Young and fit people cannot have a cardiac arrest.\"",
+            "It is less common, but it happens, sometimes from an inherited heart rhythm or muscle problem. Any collapse needs 112 and CPR"
+          ],
+          [
+            "\"Only trained people can do CPR.\"",
+            "Anyone can do hands-only CPR. Dispatchers on 112 can talk you through it"
+          ],
+          [
+            "\"Heart attack always starts with severe chest pain.\"",
+            "Many people, especially women and people with diabetes, have only breathlessness, tiredness, jaw or back pain or indigestion-like discomfort"
+          ],
+          [
+            "\"Heart failure means the heart has stopped.\"",
+            "It means the heart is a weak pump. With treatment many people live for years"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Brief, sharp chest pain that changes with position or pressing on the chest, in a young healthy person, with no breathlessness or sweating",
+            "Rest, and see a doctor if it returns. Do not ignore a pain you are unsure about"
+          ],
+          [
+            "🟡 Consultation",
+            "Chest discomfort or breathlessness on exertion that eases with rest, new swelling of the feet, breathlessness when lying flat, fainting spells, palpitations, or a family history of sudden death",
+            "Book a consultation soon. You may need an ECG, echo or stress test"
+          ],
+          [
+            "🔴 Call 112 now",
+            "Chest pressure or pain for more than a few minutes, with sweating, breathlessness, pain spreading to the arm or jaw, or fainting. Or anyone who collapses and is not breathing normally",
+            "Call 112 and do not drive yourself. If the person is not breathing normally, start hands-only CPR"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For risk checks, BP, sugar and cholesterol control, and follow-up after a heart event, a doctor can help in an **online consultation**. In an emergency, always call 112 first."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Heart Association CPR and emergency cardiovascular care guidelines; European Resuscitation Council; NHS; Cardiological Society of India; Indian Resuscitation Council). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want a heart risk check or have swelling and breathlessness? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "heart-blockage-coronary-artery-disease-symptoms-tests-tmt-angiography-angioplasty-vs-bypass-guide",
+    "title": "Heart Blockage: Symptoms, Tests (TMT, Angiography), and Angioplasty vs Bypass",
+    "description": "What heart blockage means, symptoms and who is at risk, tests (ECG, echo, TMT, CT and angiography), stent vs bypass surgery, medicines, and myths about garlic, lemon and “dissolving” blockages.",
+    "specialization": "Cardiologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "9 min",
+    "image": "🫀",
+    "content": [
+      {
+        "type": "intro",
+        "text": "“Doctor, is there a blockage?” is one of the commonest worries after a chest pain, an abnormal ECG or a high cholesterol report. Heart blockage means that fatty deposits (plaque) have narrowed the arteries that feed the heart. Indians develop this disease at a younger age than many other populations, so it is worth understanding. This guide explains the symptoms, who is at risk, how it is diagnosed, how stents differ from bypass surgery, and which popular beliefs are false."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Heart blockage is **coronary artery disease**: plaque narrows the heart’s arteries. The typical symptom is **chest pressure or breathlessness on effort that eases within minutes of rest (angina).** A **stress test (TMT), CT coronary scan or angiography** shows the blockage. Treatment is **medicines and lifestyle for most people**, a **stent (angioplasty)** or **bypass surgery** for some. No food, juice or herbal “cleanser” dissolves a blockage. A sudden severe pain with sweating needs **112**."
+      },
+      {
+        "type": "heading",
+        "text": "What Is a Heart Blockage?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The heart muscle gets its own blood through the coronary arteries. Over the years, cholesterol, inflammation and calcium build up as plaque in the artery wall. The artery narrows, and less blood reaches the heart when it works harder, for example on stairs. If a plaque cracks, a clot can form and block the artery suddenly. That is a heart attack."
+      },
+      {
+        "type": "heading",
+        "text": "Symptoms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Angina:** pressure, tightness or heaviness in the centre of the chest on walking fast, climbing stairs or under stress, which settles within a few minutes of rest. It can spread to the arm, jaw, neck or back",
+          "**Breathlessness or unusual tiredness** on effort, which may be the only symptom",
+          "**Sweating, nausea or a burning feeling** that is sometimes mistaken for acidity. If it comes on with effort and goes with rest, think of the heart",
+          "**No symptoms at all** in some people, particularly those with diabetes, until a heart attack happens",
+          "**Unstable angina:** pain at rest, pain that is new, worse or longer than before. It is an emergency"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is at Risk?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**High BP, diabetes and high LDL (“bad”) cholesterol**",
+          "**Smoking and chewing tobacco**",
+          "**Family history** of heart disease in a father or brother before 55, or a mother or sister before 65",
+          "**Belly fat, inactivity, an unhealthy diet,** poor sleep and long-term stress",
+          "**South Asian ancestry,** which is linked with heart disease at a younger age",
+          "**Age:** risk rises in men from the 40s and in women after menopause"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Tests for Heart Blockage"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "What it shows",
+          "Points to know"
+        ],
+        "rows": [
+          [
+            "ECG",
+            "The heart’s electrical tracing at rest",
+            "Can be normal even when there is a blockage"
+          ],
+          [
+            "Echo (echocardiogram)",
+            "Ultrasound of heart size, pumping strength and valves",
+            "Shows damage from past heart attacks"
+          ],
+          [
+            "TMT (treadmill stress test)",
+            "ECG and symptoms while walking on a treadmill",
+            "A positive test suggests a blockage. A normal one makes a major blockage less likely but does not rule it out"
+          ],
+          [
+            "CT calcium score and CT coronary angiography",
+            "CT pictures of calcium and arteries",
+            "Useful for people with a low or medium risk and unclear symptoms. Needs contrast dye and a steady heart rate"
+          ],
+          [
+            "Coronary angiography",
+            "Dye is injected through a thin tube from the wrist or groin, and X-rays show the arteries",
+            "The most accurate test. It is done when a blockage is strongly suspected, and a stent can be placed in the same sitting if needed"
+          ],
+          [
+            "Blood tests",
+            "Lipid profile, sugar and HbA1c, kidney function, troponin in an emergency",
+            "Troponin rises in a heart attack"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment: Medicines, Stent or Bypass"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "What it is",
+          "When it is used"
+        ],
+        "rows": [
+          [
+            "Medicines and lifestyle",
+            "Aspirin or similar, statins, BP and sugar medicines, beta-blockers or nitrates for angina, quitting smoking, diet, exercise",
+            "For almost everyone, and often as the first treatment in stable angina. Many people do well on this alone"
+          ],
+          [
+            "Angioplasty with a stent (PCI)",
+            "A balloon opens the narrowed artery and a small mesh tube (stent) keeps it open. Done through the wrist or groin, with a short hospital stay",
+            "Heart attack (urgent), unstable angina, or stable angina that is not controlled by medicines, with a suitable blockage"
+          ],
+          [
+            "Bypass surgery (CABG)",
+            "The surgeon uses a vein from the leg or an artery from the chest or arm to make a new route around the blockage",
+            "Blockages in several arteries, a blockage in the left main artery, especially with diabetes or a weak pump, or when a stent is not suitable"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The best option depends on your symptoms, the location of the blockages, diabetes, the pumping strength of your heart and your wishes. Ask for a clear explanation, and a second opinion for a planned procedure if you are unsure."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "After a stent or bypass",
+        "text": "A stent or bypass treats the narrowed spot, **not the disease.** Take the antiplatelet tablets exactly as advised and never stop them on your own, especially in the first months after a stent, because the stent can clot. Keep taking the statin, BP and sugar medicines, stop tobacco, exercise as advised, and go for follow-up."
+      },
+      {
+        "type": "heading",
+        "text": "How to Lower Your Risk"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Quit all tobacco.** This is the single biggest step",
+          "**Keep BP, sugar and LDL cholesterol in the target range** your doctor sets, with regular checks",
+          "**Walk or do other moderate exercise** for about 150 minutes a week, as your doctor permits",
+          "**Eat more vegetables, fruit, dal, nuts and whole grains,** and less fried food, sweets, processed meat and salt. Use less oil in cooking",
+          "**Keep a healthy waist size,** sleep 7 to 8 hours, and manage stress",
+          "**Get a check-up** from the age of 30 to 40 if you have risk factors or a family history"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Garlic, lemon, ginger or an ayurvedic “cleanser” can dissolve heart blockages.\"",
+            "No food or herbal mixture has been shown to remove plaque. Healthy food helps prevent it from growing. Do not delay treatment for such remedies"
+          ],
+          [
+            "\"A normal ECG or TMT means my heart is fine.\"",
+            "Both can be normal with a blockage. A doctor decides which test you need by your symptoms and risk"
+          ],
+          [
+            "\"Every blockage needs a stent.\"",
+            "Many stable blockages are managed well with medicines. A stent is advised when it is likely to help, for example in a heart attack or when symptoms are not controlled"
+          ],
+          [
+            "\"After a stent I am cured and can stop my tablets.\"",
+            "The disease continues. Medicines and lifestyle protect the other arteries and the stent"
+          ],
+          [
+            "\"Angiography is very risky.\"",
+            "It is a common test with a small risk, and the benefit of knowing the answer is usually far larger. Ask your doctor about your own risk"
+          ],
+          [
+            "\"Heart disease only affects the old and overweight.\"",
+            "South Asians, smokers, people with diabetes and those with a family history can have it in their 30s and 40s, even at a normal weight"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "No symptoms and normal checks. You want to lower your risk",
+            "Follow the steps above and get BP, sugar and cholesterol checked regularly"
+          ],
+          [
+            "🟡 Consultation",
+            "Chest tightness or breathlessness on effort that eases with rest, unusual tiredness on walking, high cholesterol, diabetes or BP with a family history of heart disease, or an abnormal ECG or TMT report",
+            "Book a consultation soon. You may need an ECG, echo, stress test or CT scan"
+          ],
+          [
+            "🔴 Call 112 now",
+            "Chest pain or pressure at rest or lasting more than 10 to 15 minutes, with sweating, breathlessness, pain spreading to the arm or jaw, or fainting. Pain that is new, worse or more frequent than before",
+            "Call 112 and do not drive yourself. Chew aspirin only if advised and not allergic"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can assess your risk, explain which heart tests you need and help you plan treatment in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (European Society of Cardiology and American College of Cardiology/AHA guidelines on chronic coronary disease; the ISCHEMIA trial; NHS; Cardiological Society of India). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Chest tightness on effort or a worrying report? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "hair-loss-in-women-causes-iron-ferritin-thyroid-pcos-postpartum-hair-fall-treatment-guide",
+    "title": "Hair Loss in Women: Causes (Iron, Thyroid, PCOS, After Delivery) and What Works",
+    "description": "Why women lose hair: low iron or ferritin, thyroid, PCOS, stress, childbirth and crash diets. How much hair fall is normal, tests to ask for, treatments that work (minoxidil, treating the cause), and myths.",
+    "specialization": "Dermatologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "💇‍♀️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "A bun that feels thinner, a wider parting, or a clump of hair in the shower drain can be very upsetting. Hair loss in women is common, it has many causes, and in most cases the cause can be found and treated. Many women are told it is “just stress” or are sold oils and supplements that do not help. This guide explains how much shedding is normal, the common causes (including low iron, thyroid problems, PCOS and childbirth), which tests to ask for, and what treatments really work."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Losing **50 to 100 hairs a day** is normal. More than that for **2 to 3 months,** or visible thinning, needs a check. Common causes are **low iron (ferritin), thyroid problems, PCOS, stress or illness, childbirth, crash dieting and female pattern hair loss.** A doctor can find the cause with simple blood tests. Treat the cause first. **Minoxidil** is the best-proven hair-growth treatment for female pattern loss, but it is not for use in pregnancy or breastfeeding. Hair loss in patches, with scarring, pain or a rash needs a dermatologist soon."
+      },
+      {
+        "type": "heading",
+        "text": "How Much Hair Fall Is Normal?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hair grows in cycles, and about 10 percent of your hair is resting and ready to fall at any time. Losing 50 to 100 strands a day is normal, and it looks like more when you have long hair. A simple check: gently pull a small bunch of about 50 to 60 hairs. If more than 5 or 6 come out easily, shedding may be increased. A doctor can do a proper test."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes in Women"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "What it looks like",
+          "Clues"
+        ],
+        "rows": [
+          [
+            "Telogen effluvium (sudden heavy shedding)",
+            "All-over thinning that starts 2 to 3 months after a trigger",
+            "High fever or illness, surgery, childbirth, crash diet, severe stress, some medicines. Usually recovers in 6 to 9 months"
+          ],
+          [
+            "Low iron or low ferritin",
+            "Slow, steady shedding and thinner hair",
+            "Tiredness, pale skin, heavy periods, vegetarian diet, breathlessness, brittle nails"
+          ],
+          [
+            "Thyroid problems",
+            "Thin, dry, brittle hair or diffuse shedding",
+            "Weight change, tiredness or palpitations, feeling cold or hot, period changes"
+          ],
+          [
+            "PCOS or high male hormones",
+            "Thinning at the crown and parting (female pattern loss)",
+            "Irregular periods, acne, excess facial or body hair, weight gain"
+          ],
+          [
+            "Female pattern hair loss",
+            "Wider parting with the hairline kept in front, slow thinning from the 20s to 50s",
+            "Runs in the family. Hair becomes finer"
+          ],
+          [
+            "After childbirth",
+            "Heavy shedding 2 to 4 months after delivery",
+            "Pregnancy hormones had kept hair in the growing phase. It usually settles in 6 to 12 months"
+          ],
+          [
+            "Tight hairstyles (traction)",
+            "Thinning along the hairline or at the temples",
+            "Tight ponytails, braids, buns or hair extensions worn for years"
+          ],
+          [
+            "Alopecia areata",
+            "Round bald patches, sudden",
+            "An autoimmune condition. Needs a dermatologist"
+          ],
+          [
+            "Scalp conditions",
+            "Itching, scaling, redness, pus or pain with hair loss",
+            "Dandruff, fungal infection, psoriasis, or scarring conditions that can destroy follicles"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Other causes include crash diets and very low protein, vitamin B12 deficiency, some medicines (for example some for blood thinning, epilepsy, or cancer treatment), and rarely other illnesses. Low vitamin D is often tested, but the link with hair loss is not well proven."
+      },
+      {
+        "type": "heading",
+        "text": "Which Tests to Ask For"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Haemoglobin and complete blood count,** for anaemia",
+          "**Serum ferritin:** the iron store. Many dermatologists like it to be at least around 30 to 40 ng/mL for hair health, but the cut-off varies, so let your doctor interpret it. A normal haemoglobin does not rule out low ferritin",
+          "**TSH,** for thyroid",
+          "**Vitamin B12,** especially if you are vegetarian",
+          "**Hormone tests and a pelvic ultrasound** if you have irregular periods, acne or excess body hair (possible PCOS)",
+          "**Scalp examination, dermoscopy or a small biopsy** if the pattern is unusual, or there is scarring or patchy loss",
+          "**Biotin warning:** biotin supplements can disturb some blood test results, including thyroid. Tell your doctor and stop it as advised before tests"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Actually Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Treat the cause:** iron tablets for proven iron deficiency, thyroid treatment, managing PCOS, correcting a poor diet. Take iron as advised and not for years without tests. (See our guide on iron, calcium and vitamin D tablets.)",
+          "**Minoxidil (2% or 5% foam) on the scalp:** the best-proven treatment for female pattern loss. It needs **at least 4 to 6 months** to show results, may cause extra shedding in the first weeks, and must be continued to keep the benefit. It is not for pregnancy or breastfeeding. Some women get unwanted facial hair or scalp irritation. Low-dose oral minoxidil is used by some dermatologists under supervision",
+          "**Hormone-blocking medicines** such as spironolactone, for some women with high male hormone effects, only under a doctor and not in pregnancy",
+          "**PRP, low-level laser:** some evidence of benefit in some women, but results vary and costs are high. Discuss with a dermatologist first",
+          "**Eat enough protein, iron-rich foods and calories** (dal, eggs, paneer, chicken, fish, green leafy vegetables, sprouts, nuts and seeds). Avoid crash diets",
+          "**Be gentle:** avoid tight styles, too much heat and harsh chemical treatments. Do not brush wet hair roughly",
+          "**Be patient:** hair grows only about 1 cm a month, so any treatment needs months"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "Finasteride and similar tablets",
+        "text": "Finasteride and dutasteride are **not for women who may become pregnant,** because they can harm a male baby. Do not take a man’s hair-loss tablets. Any hormonal medicine for hair loss should be started only by a doctor."
+      },
+      {
+        "type": "heading",
+        "text": "After Delivery"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shedding two to four months after delivery is very common and is not a sign of weakness or poor milk. It happens because the pregnancy hormones that kept your hair in the growing phase drop. Eat well, take the vitamins your doctor advises, and expect regrowth over 6 to 12 months. See a doctor if it does not settle, or if you also feel very tired, cold, low or breathless, since thyroid problems and anaemia are common after delivery."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Oiling daily and head massage stops hair fall.\"",
+            "Oiling feels good and can reduce breakage, but it does not treat the causes of hair loss"
+          ],
+          [
+            "\"Washing hair often makes it fall.\"",
+            "Hair that falls while washing was already ready to shed. Regular washing keeps the scalp healthy"
+          ],
+          [
+            "\"Biotin tablets fix hair loss.\"",
+            "Biotin helps only in the rare case of biotin deficiency. It can also disturb blood test results"
+          ],
+          [
+            "\"Cutting hair makes it grow thicker and faster.\"",
+            "Hair grows from the root. Trimming removes split ends but does not change thickness or speed"
+          ],
+          [
+            "\"Hair loss after delivery means permanent loss.\"",
+            "It is usually temporary, and hair regrows over 6 to 12 months"
+          ],
+          [
+            "\"Hair loss in women is always from stress.\"",
+            "Stress can trigger shedding, but iron, thyroid, hormones and family tendency are very common causes that need checking"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Shedding that rises for a few weeks after fever, delivery or a crash diet, then settles, with no bald patches",
+            "Eat well, be gentle with your hair and wait. Hair should recover in a few months"
+          ],
+          [
+            "🟡 Consultation",
+            "Shedding for more than 3 months, a widening parting, visible thinning, irregular periods, acne or extra body hair, tiredness, heavy periods, weight change, or thinning after starting a new medicine",
+            "Book a consultation for blood tests (haemoglobin, ferritin, TSH) and a treatment plan"
+          ],
+          [
+            "🔴 See a doctor soon",
+            "Round bald patches, hair loss with a painful, red, scaly or pus-filled scalp, smooth shiny bald areas, or sudden loss of eyebrows and eyelashes",
+            "See a dermatologist as soon as you can. Scarring conditions can destroy hair roots permanently if untreated"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can order the right blood tests, explain your ferritin and thyroid results, and plan treatment in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Academy of Dermatology; British Association of Dermatologists; NHS; US FDA safety communication on biotin and laboratory tests; reviews of minoxidil in female pattern hair loss). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Losing more hair than usual? Ask a doctor online which tests you need."
+      }
+    ]
+  },
+  {
+    "slug": "sunscreen-how-to-choose-use-spf-pa-broad-spectrum-dark-skin-indian-sun-myths-guide",
+    "title": "Sunscreen: How to Choose and Use It (SPF, PA++++), Dark Skin and Indian Sun Myths",
+    "description": "Do you need sunscreen in India, on dark skin, indoors or on cloudy days? What SPF and PA mean, how much to apply, reapplying, chemical vs mineral sunscreen, babies, and common myths.",
+    "specialization": "Dermatologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "🧴",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many people in India think sunscreen is only for fair skin, for beaches or for foreign countries. In fact, strong sun, tanning, dark spots and early skin ageing are everyday concerns here, and daily sunscreen is one of the most useful and cheapest things you can do for your skin. This guide explains what SPF and PA mean, how to pick a sunscreen, how much to use and when to reapply, and which popular beliefs are wrong."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Choose a **broad-spectrum sunscreen with SPF 30 or higher and PA+++ or PA++++.** Apply about **two finger-lengths for the face and neck,** 15 to 20 minutes before going out, and **reapply every 2 hours** when outdoors or after sweating or swimming. Dark skin also tans, gets dark spots and can get skin cancer, so it needs sunscreen too. Pair it with shade, a hat and sunglasses. Do not rely on sunscreen alone for babies under 6 months, who should be kept out of direct sun."
+      },
+      {
+        "type": "heading",
+        "text": "Why Sun Protection Matters"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tanning and dark patches:** sun makes the skin produce more pigment, and it worsens melasma and dark spots after pimples",
+          "**Early ageing:** wrinkles, rough skin and uneven colour come mainly from sun, not just age",
+          "**Sunburn:** red, painful or blistered skin after a long time in strong sun",
+          "**Skin cancer:** less common in dark skin but it does occur, and it is often found late, on the palms, soles, nails and mouth as well",
+          "**Eye damage:** sun can contribute to cataract and other eye problems, so sunglasses with UV protection matter too"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "SPF and PA: What the Labels Mean"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Label",
+          "What it tells you",
+          "What to look for"
+        ],
+        "rows": [
+          [
+            "SPF (Sun Protection Factor)",
+            "Protection against UVB, the rays that burn",
+            "SPF 30 blocks about 97 percent of UVB and SPF 50 about 98 percent. Choose 30 or more. Higher numbers add little, and no sunscreen blocks everything"
+          ],
+          [
+            "PA+ to PA++++",
+            "Protection against UVA, the rays that cause tanning, ageing and pigmentation",
+            "PA+++ or PA++++ is good. This label is common on Asian-made products"
+          ],
+          [
+            "Broad spectrum",
+            "Covers both UVA and UVB",
+            "Always pick this"
+          ],
+          [
+            "Water resistant",
+            "Keeps working for 40 or 80 minutes in water or sweat",
+            "Not waterproof. Reapply after swimming, sweating or towel drying"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Chemical vs Mineral Sunscreen"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "How it works",
+          "Pros and cons"
+        ],
+        "rows": [
+          [
+            "Chemical (organic) filters",
+            "Absorb UV and turn it into heat",
+            "Light, clear texture and easy to wear. May sting the eyes or irritate sensitive skin in a few people"
+          ],
+          [
+            "Mineral (physical) filters: zinc oxide, titanium dioxide",
+            "Sit on the skin and reflect and scatter UV",
+            "Gentle for sensitive skin, acne-prone skin and children. Can leave a white cast on dark skin. Tinted or newer micro-fine versions reduce this"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The best sunscreen is the one you like enough to use every day. For melasma and dark spots, a tinted sunscreen with iron oxide also helps block visible light, which can worsen pigmentation in darker skin."
+      },
+      {
+        "type": "heading",
+        "text": "How to Use It"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Apply as the last step of skincare** and before makeup, on clean dry skin",
+          "**Use enough.** For the face and neck, squeeze a line of sunscreen along two fingers (the “two-finger rule”). For the whole body an adult needs roughly a shot-glass amount. Most people use far too little",
+          "**Apply 15 to 20 minutes before going out** and cover the ears, back of the neck, tops of the feet, hands and lips (use an SPF lip balm)",
+          "**Reapply every 2 hours** when outdoors, and after swimming, heavy sweating or wiping your face. Makeup powders with SPF are not enough on their own",
+          "**Add other protection:** shade between 10 am and 4 pm, a wide-brim hat or umbrella, UV-blocking sunglasses and light, full-sleeve cotton clothing",
+          "**Check the date.** Sunscreen expires, and heat in a car or bag can spoil it. Throw it away if the colour or smell changes",
+          "**Patch test** a new product behind the ear or on the inner arm for a day if your skin is sensitive"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Babies and Children"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Under 6 months:** keep out of direct sun. Use shade, light clothing and a hat. Sunscreen is not routinely advised, but a small amount on small exposed areas is acceptable if shade is not possible, as advised by a paediatrician",
+          "**6 months and older:** use a gentle mineral or paediatric sunscreen, SPF 30 or higher, on exposed skin, with a hat and clothing",
+          "**Teach the habit early.** Children who get sunburn have a higher risk of skin problems later"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Does Sunscreen Cause Vitamin D Deficiency?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many Indians are low in vitamin D, but this is mainly because most of us cover our skin and avoid the sun in the middle of the day, or work indoors. Studies of people who use sunscreen as normally applied have not clearly shown that it causes vitamin D deficiency, since most people apply too little to block all UVB. If you are worried, get your vitamin D level checked and take supplements if your doctor advises, rather than skipping sunscreen."
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Dark or brown skin does not need sunscreen.\"",
+            "Melanin gives some natural protection, roughly the equivalent of a low SPF, but dark skin still tans, gets pigmentation and can get skin cancer"
+          ],
+          [
+            "\"I do not need it on cloudy days or indoors.\"",
+            "Up to 80 percent of UV can pass through thin clouds, and UVA passes through window glass. Use it daily if you are outdoors or near windows for long"
+          ],
+          [
+            "\"SPF 100 is twice as strong as SPF 50.\"",
+            "SPF 50 blocks about 98 percent of UVB and SPF 100 about 99 percent. How much you apply and how often you reapply matters more"
+          ],
+          [
+            "\"One application in the morning lasts all day.\"",
+            "Sunscreen wears off with sweat, rubbing and time. Reapply every 2 hours in the sun"
+          ],
+          [
+            "\"A tan is healthy.\"",
+            "A tan is the skin’s response to UV damage. It is not a sign of good health"
+          ],
+          [
+            "\"Sunscreen clogs pores and causes acne.\"",
+            "Choose “non-comedogenic” or gel and fluid types if your skin is oily or acne-prone. Skipping sunscreen worsens post-acne marks"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild tan or a little redness that settles in a day or two, and no pain or blisters",
+            "Cool the skin, moisturise, and use sunscreen and cover-up from now on"
+          ],
+          [
+            "🟡 Consultation",
+            "Spreading dark patches (melasma), a rash or itching after sunscreen or sun, frequent sunburn, a mole that changes, or a sore that does not heal",
+            "Book a consultation. A dermatologist can advise a suitable sunscreen and treatment"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Severe sunburn with large blisters, fever, chills, vomiting, confusion, extreme thirst or a very fast heartbeat (possible heat stroke), or a baby with sunburn",
+            "Go to a hospital the same day. Move to a cool place and sip fluids while you get help"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A dermatologist can recommend a sunscreen that suits your skin type and check dark spots or moles in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Academy of Dermatology; NHS; World Health Organization; British Association of Dermatologists; Indian Association of Dermatologists, Venereologists and Leprologists). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Dark spots, tan or a sunscreen that does not suit you? Ask a doctor online."
+      }
+    ]
   }
 ];
