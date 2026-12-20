@@ -684,4 +684,10 @@ export const INTERNAL_LINKS = {
   'fever for more than a week': 'fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide',
   'recurring fever': 'fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide',
   'thyroid diet': 'thyroid-diet-what-to-eat-and-avoid-hypothyroidism-cabbage-soy-millets-iodine-myths-thyroid-me-kya-khaye-guide',
+  'hangover': 'how-long-does-alcohol-stay-in-your-body-blood-breath-urine-hangover-drink-driving-limit-india-guide',
+  'drink driving': 'how-long-does-alcohol-stay-in-your-body-blood-breath-urine-hangover-drink-driving-limit-india-guide',
+  'lower cholesterol': 'how-to-lower-cholesterol-naturally-indian-diet-foods-oils-exercise-ldl-triglycerides-when-statins-guide',
+  'ozempic': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
+  'mounjaro': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
+  'rybelsus': 'ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide',
 };

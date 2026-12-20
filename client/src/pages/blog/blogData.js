@@ -61640,5 +61640,773 @@ export const articles = [
         "text": "Thyroid report or tablet doubts? Ask a doctor online."
       }
     ]
+  },
+  {
+    "slug": "how-long-does-alcohol-stay-in-your-body-blood-breath-urine-hangover-drink-driving-limit-india-guide",
+    "title": "How Long Does Alcohol Stay in Your Body? Blood, Breath, Hangover and the Morning After",
+    "description": "How fast the body clears alcohol, standard drinks in Indian pegs and beer bottles, why you can fail a breath test next morning, myths about sobering up, and danger signs.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🍺",
+    "content": [
+      {
+        "type": "intro",
+        "text": "“How long does alcohol stay in the body?” was one of the health questions Indians searched most in 2026. People ask it before driving the next morning, before a medical test, before breastfeeding, or after a heavy night. The short answer: the liver clears alcohol at a fixed, slow speed, and nothing you eat or drink makes it faster. This guide explains how long alcohol stays in the blood and breath, how many “standard drinks” are in common Indian pegs and bottles, why you may still be over the driving limit the morning after, the myths about sobering up, and the danger signs of alcohol poisoning."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**The liver clears about one standard drink (10 g of alcohol) an hour, and nothing speeds this up: not coffee, nimbu pani, a cold shower or vomiting.** **One 30 ml peg of whisky is about 1 standard drink. A 650 ml bottle of strong beer is about 4.** **After a heavy night you can still be over India’s driving limit (30 mg per 100 ml of blood) the next morning.** **Alcohol shows on breath and blood tests for up to about a day, and special urine tests can detect it for up to 3 to 5 days.** **Confusion, vomiting while drowsy, slow breathing, fits, or not waking up are signs of alcohol poisoning. Call 112. Blurred vision after drinking illicit liquor is an emergency.**"
+      },
+      {
+        "type": "heading",
+        "text": "How the Body Clears Alcohol"
+      },
+      {
+        "type": "paragraph",
+        "text": "Alcohol is absorbed from the stomach and gut into the blood within 30 to 90 minutes. About 90% of it is then broken down by the liver. The liver works at a steady pace of roughly one standard drink an hour in most adults. The rest leaves through breath, urine and sweat. If you drink faster than one drink an hour, alcohol builds up in the blood."
+      },
+      {
+        "type": "paragraph",
+        "text": "The same drink gives a higher blood level in women, smaller people, older adults, and on an empty stomach. Food slows absorption but does not reduce the total amount the liver has to clear."
+      },
+      {
+        "type": "heading",
+        "text": "Standard Drinks in Indian Measures"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Drink",
+          "Alcohol",
+          "About how many standard drinks (10 g each)"
+        ],
+        "rows": [
+          [
+            "Whisky, rum, vodka: 1 small peg (30 ml, about 43%)",
+            "About 10 g",
+            "1"
+          ],
+          [
+            "1 large peg (60 ml)",
+            "About 20 g",
+            "2"
+          ],
+          [
+            "Regular beer: 1 bottle (650 ml, about 5%)",
+            "About 26 g",
+            "2.5"
+          ],
+          [
+            "Strong beer: 1 bottle (650 ml, about 8%)",
+            "About 41 g",
+            "4"
+          ],
+          [
+            "Wine: 1 glass (150 ml, about 12%)",
+            "About 14 g",
+            "1.5"
+          ],
+          [
+            "Half bottle (nip) of whisky: 180 ml",
+            "About 60 g",
+            "6"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "So 4 large pegs is about 8 standard drinks, which takes the liver around 8 hours or more to clear, counting from the last drink."
+      },
+      {
+        "type": "heading",
+        "text": "How Long It Shows Up in Tests"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Test",
+          "Usually detects alcohol for up to"
+        ],
+        "rows": [
+          [
+            "Breath (breathalyser)",
+            "About 12 to 24 hours, depending on how much you drank"
+          ],
+          [
+            "Blood",
+            "About 12 hours"
+          ],
+          [
+            "Urine (standard)",
+            "About 12 to 24 hours"
+          ],
+          [
+            "Urine (special EtG test)",
+            "About 3 to 5 days after heavy drinking"
+          ],
+          [
+            "Hair",
+            "Up to about 90 days"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These are rough ranges. They vary with how much you drank, your size, your liver and the test used."
+      },
+      {
+        "type": "heading",
+        "text": "Driving the Next Morning"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**India’s legal limit is 30 mg of alcohol per 100 ml of blood** (Motor Vehicles Act, section 185), checked by a breathalyser or blood test. This can be crossed with 2 standard drinks in some people",
+          "**After heavy drinking until late night, you can still be over the limit at 7 or 8 in the morning,** even after sleep",
+          "**Sleep, a bath, coffee or breakfast do not lower the level.** Only time does",
+          "**If you have had more than a couple of drinks, do not drive or ride until the next afternoon.** Take a cab, an auto or a sober driver"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myths About Sobering Up"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Nimbu pani, buttermilk or curd brings the nasha down fast.\"",
+            "They may settle the stomach, but the liver clears alcohol at the same speed"
+          ],
+          [
+            "\"Strong coffee sobers you up.\"",
+            "Coffee makes you more awake, not less drunk. This can make people think they are safe to drive"
+          ],
+          [
+            "\"Vomiting removes the alcohol.\"",
+            "Most alcohol is already in the blood. Vomiting while drunk can cause choking"
+          ],
+          [
+            "\"Beer is light, so it does not count.\"",
+            "A strong beer bottle has about as much alcohol as 4 small pegs"
+          ],
+          [
+            "\"I can hold my drink, so my level is lower.\"",
+            "Tolerance hides the feeling of being drunk. The blood level is the same"
+          ],
+          [
+            "\"Detox drinks or tablets flush alcohol out.\"",
+            "No drink or tablet makes the liver work faster"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Alcohol, Medicines, Pregnancy and Breastfeeding"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Do not drink with sleeping pills, anxiety medicines, strong painkillers or allergy tablets that cause drowsiness.** Together they can slow breathing",
+          "**Metronidazole and tinidazole** (common for loose motions and infections): avoid alcohol during the course and for 2 to 3 days after. It can cause severe vomiting and a racing heart",
+          "**Diabetes medicines and insulin:** alcohol can cause low sugar many hours later, even the next morning",
+          "**Paracetamol:** regular heavy drinking raises the risk of liver damage. Do not exceed the normal dose",
+          "**Pregnancy:** no amount of alcohol is known to be safe. Avoid it completely",
+          "**Breastfeeding:** alcohol passes into milk at about the same level as in blood. If you have a drink, wait about 2 to 3 hours per drink before feeding. Pumping and throwing away milk does not speed this up"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Hangover: What Helps"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Water, ORS or coconut water** for dehydration, and a light meal like khichdi, toast or curd rice",
+          "**Rest and sleep.** A hangover usually settles within 24 hours",
+          "**Avoid “hair of the dog”** (drinking more in the morning). It only delays the hangover and is a warning sign of dependence",
+          "**For a headache, ask a pharmacist** what is safe for you. Avoid aspirin and ibuprofen on an empty or upset stomach"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Danger Signs: Alcohol Poisoning and Illicit Liquor"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Signs of alcohol poisoning:** confusion, vomiting while drowsy, slow or irregular breathing, fits, pale or bluish skin, low body temperature, or the person cannot be woken",
+          "**What to do:** call 112. Do not leave them alone. Lay them on their side so they do not choke on vomit. Do not give coffee or a cold shower, and do not make them vomit",
+          "**Illicit or unlabelled liquor** (“hooch”, kachi sharab) can contain methanol, which causes blindness and death. Blurred vision, severe stomach pain, breathlessness or vomiting 12 to 24 hours after drinking it needs a hospital at once, even if others who drank feel fine"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on alcohol and your health.)"
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "An occasional mild hangover after a few drinks, settling within a day",
+            "Fluids, food and rest. Do not drive until fully sober"
+          ],
+          [
+            "🟡 Consultation",
+            "Drinking most days, needing a drink in the morning, shaking or sweating when you stop, family worried about your drinking, or you drink while taking regular medicines",
+            "Book a consultation. Help to cut down or stop is confidential and effective"
+          ],
+          [
+            "🔴 Emergency",
+            "Signs of alcohol poisoning, vomiting blood, confusion, fits, or blurred vision after drinking illicit liquor",
+            "Call 112 or go to the nearest hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A private **online consultation** is a good first step if you want to cut down or stop. Stopping suddenly after heavy daily drinking can be dangerous, so do it with a doctor’s help."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (WHO, NHS, US National Institute on Alcohol Abuse and Alcoholism (NIAAA), Motor Vehicles Act 1988 section 185, Ministry of Road Transport and Highways). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want help to cut down on alcohol? Talk to a doctor online, privately."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-lower-cholesterol-naturally-indian-diet-foods-oils-exercise-ldl-triglycerides-when-statins-guide",
+    "title": "How to Lower Cholesterol Naturally: Indian Diet, Oils, Exercise and When You Need Medicine",
+    "description": "How to bring down LDL cholesterol and triglycerides with Indian food: fibre, oils and ghee, nuts, eggs, exercise, how much diet can lower it, when statins are needed, and myths.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "9 min",
+    "image": "🫒",
+    "content": [
+      {
+        "type": "intro",
+        "text": "“How to lower cholesterol naturally” was one of the health questions Indians searched most in 2026. Many people get a lipid profile report with high LDL or triglycerides and want to fix it with food before starting medicine. Diet and lifestyle do help, and for some people they are enough. For others, especially those with diabetes, heart disease or a strong family history, medicine is also needed. This guide explains what really lowers cholesterol, how much difference each change makes, which Indian foods and oils help, and when medicine is the safer choice."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Diet and lifestyle together usually lower LDL (bad) cholesterol by about 10 to 20%. Triglycerides often fall more.** **The biggest food changes are less saturated fat (ghee, butter, vanaspati, fried and bakery food), more soluble fibre (oats, isabgol, dal, rajma, fruit), and a handful of nuts a day.** **Cut sugar, sweets, maida and alcohol to bring triglycerides down.** **Walk briskly 150 minutes a week and lose extra weight around the belly.** **If you have diabetes, heart disease, a past stroke, or LDL of 190 mg/dL or more, food alone is usually not enough. Do not refuse or stop a statin without talking to your doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "Know Your Numbers First"
+      },
+      {
+        "type": "paragraph",
+        "text": "A lipid profile shows LDL (“bad”) cholesterol, HDL (“good”) cholesterol, triglycerides and total cholesterol. For most adults, LDL below 100 mg/dL and triglycerides below 150 mg/dL are the goals. People with diabetes, heart disease or a past stroke need a lower LDL target, often below 70 or even 55, set by their doctor. (See our guide on the lipid profile chart.)"
+      },
+      {
+        "type": "heading",
+        "text": "What Lowers Cholesterol and by How Much"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Change",
+          "Effect (approximate)"
+        ],
+        "rows": [
+          [
+            "Replace saturated fat (ghee, butter, vanaspati, fried food, bakery items) with healthier oils, nuts and seeds",
+            "Lowers LDL by about 5 to 10%"
+          ],
+          [
+            "Soluble fibre: oats, isabgol, barley, dal, rajma, chana, apple, guava",
+            "Lowers LDL by about 5%"
+          ],
+          [
+            "A handful of nuts (about 30 g) most days: almonds, walnuts, peanuts",
+            "Lowers LDL by about 5%"
+          ],
+          [
+            "Losing 5 to 10% of body weight",
+            "Lowers triglycerides a lot, and LDL a little"
+          ],
+          [
+            "Cutting sugar, sweets, maida and alcohol",
+            "Lowers triglycerides a lot"
+          ],
+          [
+            "Regular brisk walking or other exercise",
+            "Lowers triglycerides and raises HDL a little"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These effects partly add up. Combining several changes gives the best result. Recheck the lipid profile after about 3 months."
+      },
+      {
+        "type": "heading",
+        "text": "Indian Foods That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Oats and isabgol:** about 3 g of oat fibre (beta-glucan) a day, from around 70 to 80 g of oats, or 1 to 2 teaspoons of isabgol twice a day with water, lowers LDL",
+          "**Dal, rajma, chana, lobia and sprouts** at least once or twice a day",
+          "**Vegetables and fruit:** at least 5 servings a day. Guava, apple, orange, papaya, bhindi, brinjal and green leafy vegetables are good choices",
+          "**Whole grains:** whole wheat, bajra, jowar, ragi and brown rice instead of maida",
+          "**Nuts and seeds:** almonds, walnuts, peanuts, flaxseed (alsi) and til, unsalted and unfried",
+          "**Fish** like sardine, mackerel (bangda) or rohu, 2 times a week if you eat fish, mainly helps triglycerides",
+          "**Curd, buttermilk and low-fat milk** in place of full-cream dairy and malai"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Oils, Ghee and Fats"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Fat",
+          "What to know"
+        ],
+        "rows": [
+          [
+            "Mustard, groundnut, rice bran, sunflower, soybean, olive oil",
+            "Better choices. Using two oils in rotation is advised by ICMR-NIN. Keep the total small"
+          ],
+          [
+            "Ghee and butter",
+            "High in saturated fat. Keep to 1 to 2 teaspoons a day, or less if your LDL is high"
+          ],
+          [
+            "Coconut oil and palm oil",
+            "Also high in saturated fat. Use in small amounts"
+          ],
+          [
+            "Vanaspati (dalda) and reused frying oil",
+            "Contain trans fat, the worst type for the heart. Avoid"
+          ],
+          [
+            "Total oil, ghee and butter",
+            "About 4 to 6 teaspoons a day for most adults, all fats counted together"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Every plant oil is “cholesterol-free”, so that label means little. What matters is the type of fat and the amount. (See our guide on ghee.)"
+      },
+      {
+        "type": "heading",
+        "text": "Eggs, Meat and Dairy"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Eggs:** for most healthy people, 1 egg a day is fine. The cholesterol in food raises blood cholesterol only a little in most people. People with diabetes or high LDL may be advised to limit yolks",
+          "**Chicken and fish** are better than red meat. Remove the skin and avoid deep-fried versions",
+          "**Limit red meat and processed meat** like sausages, salami and bacon",
+          "**Full-cream milk, malai, cheese and paneer** add saturated fat. Use them in smaller amounts"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on how many eggs a day are safe.)"
+      },
+      {
+        "type": "heading",
+        "text": "Lifestyle Changes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Walk briskly for 30 minutes on 5 days a week,** and add muscle exercise 2 days a week",
+          "**Lose belly fat:** a waist above 90 cm in men or 80 cm in women raises triglycerides and lowers HDL",
+          "**Stop smoking and all tobacco.** It lowers HDL and damages arteries",
+          "**Cut alcohol.** Even small amounts raise triglycerides in some people",
+          "**Control sugar and thyroid.** Uncontrolled diabetes and an underactive thyroid both raise cholesterol"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When Medicine Is Needed"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Food alone is usually not enough** if you have heart disease, a past stroke, diabetes, kidney disease, or LDL of 190 mg/dL or more",
+          "**LDL of 190 or more, or high cholesterol in young family members,** can be a genetic condition (familial hypercholesterolaemia). Other family members should be tested",
+          "**Statins** are the main medicine. They are safe for most people, lower LDL by about 30 to 50%, and reduce heart attacks and strokes. Muscle pain is less common than people fear, and other options exist if it happens",
+          "**Keep the diet changes when you take a statin.** They work together",
+          "**Do not stop the statin when the report becomes normal.** It is normal because of the medicine"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guide on statins.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Thin people don’t get high cholesterol.\"",
+            "Many slim Indians have high LDL or triglycerides, often from family history or belly fat. Get tested"
+          ],
+          [
+            "\"Cholesterol-free oil is heart-healthy.\"",
+            "All plant oils are cholesterol-free. The type and amount of fat matter"
+          ],
+          [
+            "\"Garlic, arjun bark or amla juice can replace statins.\"",
+            "Their effect is small or unproven. They do not replace medicine when you need it"
+          ],
+          [
+            "\"High cholesterol always causes symptoms.\"",
+            "It usually causes none until a heart attack or stroke. Only a blood test shows it"
+          ],
+          [
+            "\"Once the report is normal, I can stop the statin.\"",
+            "Stopping usually brings LDL back up within weeks"
+          ],
+          [
+            "\"Desi ghee is fine in any amount.\"",
+            "Ghee is high in saturated fat. Small amounts are fine for most people, not large amounts"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "LDL below 100, triglycerides below 150, no diabetes or heart disease",
+            "Keep healthy habits. Recheck every 3 to 5 years, or as advised"
+          ],
+          [
+            "🟡 Consultation",
+            "LDL 100 or more, triglycerides 150 or more, diabetes, high BP, family history of early heart attack, or you want to try diet before medicine",
+            "Book a consultation to work out your heart risk and plan diet or medicine"
+          ],
+          [
+            "🔴 Emergency",
+            "Chest pain or pressure, breathlessness, sweating, or sudden weakness of one side or slurred speech",
+            "Call 112 or go to the nearest hospital now"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can work out your heart risk from your lipid profile, BP, sugar and family history in an **online consultation**, and tell you whether diet alone is enough. (See our guides on cholesterol, heart disease prevention and the lipid profile.)"
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (Lipid Association of India expert consensus, ICMR-NIN Dietary Guidelines for Indians 2024, European Society of Cardiology dyslipidaemia guidelines, American Heart Association, NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "High cholesterol on your report? Ask a doctor online whether diet is enough."
+      }
+    ]
+  },
+  {
+    "slug": "ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide",
+    "title": "Ozempic, Wegovy, Mounjaro and Rybelsus: Side Effects and Safe Use in India",
+    "description": "Common and serious side effects of semaglutide and tirzepatide (Ozempic, Wegovy, Rybelsus, Mounjaro), who should not take them, muscle loss, weight regain, generics and safe use.",
+    "specialization": "Endocrinologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "9 min",
+    "image": "💉",
+    "content": [
+      {
+        "type": "intro",
+        "text": "“What are the side effects of Ozempic and Rybelsus?” was one of the health questions Indians searched most in 2026. Medicines like semaglutide (Ozempic, Wegovy, Rybelsus) and tirzepatide (Mounjaro) are now sold in India, and since the semaglutide patent ended in March 2026, cheaper generic versions from Indian companies have also arrived. These medicines can help people with diabetes and obesity lose weight and control sugar. But they are prescription medicines with real side effects, and they are not for everyone who wants to look slimmer. This guide explains the common and serious side effects, who should not take them, how to reduce problems, and what happens when you stop."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**The most common side effects are nausea, vomiting, loose motions, constipation, acidity, burping and feeling full. They are usually worst in the first weeks and after each dose increase, and often settle.** **Serious but less common problems include pancreatitis (severe stomach pain going to the back), gallstones, dehydration with kidney strain, and low sugar if taken with insulin or some diabetes tablets.** **Do not take them in pregnancy, or with a personal or family history of medullary thyroid cancer or MEN2.** **Much of the weight usually comes back after stopping, unless habits change.** **Use them only with a doctor’s prescription and follow-up, and buy from a licensed pharmacy.**"
+      },
+      {
+        "type": "heading",
+        "text": "What These Medicines Are"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Medicine",
+          "Brand examples in India",
+          "How it is taken",
+          "Approved use"
+        ],
+        "rows": [
+          [
+            "Semaglutide",
+            "Ozempic, and generics",
+            "Injection once a week",
+            "Type 2 diabetes"
+          ],
+          [
+            "Semaglutide",
+            "Wegovy, and generics",
+            "Injection once a week",
+            "Weight loss in obesity"
+          ],
+          [
+            "Semaglutide (oral)",
+            "Rybelsus, and generics",
+            "Tablet once a day",
+            "Type 2 diabetes"
+          ],
+          [
+            "Tirzepatide",
+            "Mounjaro",
+            "Injection once a week",
+            "Type 2 diabetes and obesity"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "They copy gut hormones (GLP-1, and GIP for tirzepatide) that make you feel full, slow the emptying of the stomach, and help the body release insulin when sugar is high. Prices are changing quickly as generics launch, so check with your pharmacist."
+      },
+      {
+        "type": "heading",
+        "text": "Common Side Effects"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Side effect",
+          "What helps"
+        ],
+        "rows": [
+          [
+            "Nausea, feeling full quickly",
+            "Eat small meals slowly, stop when full, avoid oily and fried food"
+          ],
+          [
+            "Vomiting",
+            "Small sips of water or ORS. Tell your doctor if it continues, as the dose may need to stay lower longer"
+          ],
+          [
+            "Loose motions",
+            "Fluids and ORS. Usually settles in days"
+          ],
+          [
+            "Constipation",
+            "Water, vegetables, fruit and fibre. Walk daily"
+          ],
+          [
+            "Acidity, burping, heartburn",
+            "Smaller meals, no late heavy dinners, avoid lying down after eating"
+          ],
+          [
+            "Tiredness, headache, dizziness",
+            "Often from eating and drinking too little. Keep up fluids and protein"
+          ],
+          [
+            "Injection-site redness",
+            "Change the site each week (stomach, thigh or upper arm)"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Doctors start with a low dose and increase it slowly, usually every 4 weeks, to reduce these effects. Do not jump to a higher dose on your own."
+      },
+      {
+        "type": "heading",
+        "text": "Serious Side Effects to Know"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pancreatitis:** severe, constant pain in the upper stomach that may go to the back, with or without vomiting. Stop the medicine and get urgent care",
+          "**Gallstones and gallbladder problems:** pain under the right ribs, fever, or yellow eyes. More likely with fast weight loss",
+          "**Dehydration and kidney strain:** from vomiting or loose motions. Drink enough fluids and tell your doctor if you cannot keep fluids down",
+          "**Low sugar:** if taken with insulin, glimepiride, gliclazide or similar tablets. Shaking, sweating or confusion means treat at once with glucose or sugar. The doctor may lower those doses",
+          "**Eye changes in diabetes:** when sugar falls quickly, diabetic eye disease can get worse for a while. Get your eyes checked if you have diabetic retinopathy",
+          "**Thyroid tumours:** seen in animal studies. Not used in people with a personal or family history of medullary thyroid cancer or MEN2. Tell your doctor about any neck lump or hoarse voice",
+          "**Before surgery or endoscopy:** tell the doctor you take it. Food can stay in the stomach longer, which matters for anaesthesia"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Not Take Them (or Needs Extra Care)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pregnant women, and women planning pregnancy.** Semaglutide should be stopped at least 2 months before a planned pregnancy. Ask your doctor about breastfeeding",
+          "**People with a personal or family history of medullary thyroid cancer or MEN2**",
+          "**People who have had pancreatitis**",
+          "**People with an eating disorder,** or people who are not overweight and want to lose weight for looks",
+          "**Children and teenagers,** unless a specialist prescribes it",
+          "**Tirzepatide and birth control pills:** it can make the pill less effective for about 4 weeks after starting and after each dose increase. Use a backup method such as condoms"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Muscle Loss, Hair Fall and “Ozempic Face”"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Muscle loss:** part of the weight lost can be muscle. Eat protein at every meal (dal, paneer, eggs, chicken, fish, curd) and do muscle exercises 2 to 3 days a week",
+          "**Hair fall:** can happen a few months after fast weight loss, as with any big weight loss. It usually recovers",
+          "**Loose skin on the face (“Ozempic face”):** comes from fast fat loss, not from the medicine itself. Slower loss helps",
+          "**Nutrient gaps:** eating very little can lead to low iron, B12 and other nutrients. Eat a balanced diet, not just less"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When You Stop"
+      },
+      {
+        "type": "paragraph",
+        "text": "These medicines work only while you take them. In a large study of semaglutide for weight loss, people regained about two-thirds of the lost weight within a year of stopping. Appetite returns, so the habits you build while on the medicine (portion sizes, protein, activity, sleep) decide how much weight stays off. Talk to your doctor before stopping, especially if you have diabetes, because sugar can rise again."
+      },
+      {
+        "type": "heading",
+        "text": "Buying Safely"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**These are prescription-only medicines.** Use them only after a doctor checks you and plans follow-up",
+          "**Buy from a licensed pharmacy,** not from social media, gyms or unknown websites. Fake and wrongly dosed products are sold online",
+          "**Generics are the same medicine** if approved and sold by licensed companies. The dose and pen or tablet may differ, so learn the correct use",
+          "**Store injection pens as directed,** usually in the fridge before first use, never in the freezer",
+          "**Rybelsus tablet:** take on an empty stomach with no more than half a glass of plain water, and wait at least 30 minutes before eating, drinking or taking other medicines"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "(See our guides on GLP-1 weight-loss medicines, healthy weight loss, and the Indian diet plan for weight loss.)"
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"It melts fat, so I can eat anything.\"",
+            "It reduces appetite. Diet and activity still decide the result and what happens after stopping"
+          ],
+          [
+            "\"It is just a diabetes injection, so it is harmless.\"",
+            "It is a powerful medicine with real side effects. It needs a doctor’s supervision"
+          ],
+          [
+            "\"Once I lose the weight, it stays off.\"",
+            "Most people regain much of the weight after stopping unless habits change"
+          ],
+          [
+            "\"Cheap pens from Instagram are the same.\"",
+            "Unlicensed products can be fake, contaminated or wrongly dosed"
+          ],
+          [
+            "\"A higher dose works faster, so I will increase it myself.\"",
+            "Raising the dose fast increases vomiting, dehydration and other side effects"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild nausea or fullness in the first weeks that is getting better, eating and drinking enough",
+            "Small meals, fluids, protein. Mention it at your next follow-up"
+          ],
+          [
+            "🟡 Consultation",
+            "Side effects that do not settle, constipation for days, hair fall, weight loss stalled, planning pregnancy, or you want to start or stop the medicine",
+            "Book a consultation. The doctor may adjust the dose or plan"
+          ],
+          [
+            "🔴 Emergency",
+            "Severe stomach pain going to the back, repeated vomiting and unable to keep fluids down, yellow eyes, fainting, signs of low sugar that do not improve, or a swollen face or difficulty breathing after the injection",
+            "Stop the medicine and go to the nearest hospital or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can check whether these medicines suit you, and plan the dose and follow-up, in an **online consultation**. Keep your weight, sugar reports and list of medicines ready."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (US FDA prescribing information for Ozempic, Wegovy, Rybelsus and Mounjaro, NICE technology appraisals for semaglutide and tirzepatide, STEP 1 trial extension (Wilding et al., 2022), NHS, Central Drugs Standard Control Organisation (CDSCO)). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Thinking about a weight-loss injection? Ask a doctor online if it suits you."
+      }
+    ]
   }
 ];

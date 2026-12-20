@@ -585,4 +585,7 @@ export const titlesHi = {
   "indian-diet-plan-for-weight-loss-veg-non-veg-meal-chart-portion-sizes-how-much-to-eat-guide": "Weight Loss Diet Plan (Vajan Ghatane Ka Diet Chart): Veg Aur Non-Veg, Kitna Khayein",
   "fever-for-more-than-a-week-or-keeps-coming-back-causes-tests-typhoid-malaria-tb-when-to-worry-guide": "Ek Hafte Se Zyada Bukhar Ya Baar-Baar Bukhar Aana: Karan Aur Jaanch",
   "thyroid-diet-what-to-eat-and-avoid-hypothyroidism-cabbage-soy-millets-iodine-myths-thyroid-me-kya-khaye-guide": "Thyroid Mein Kya Khayein Aur Kya Na Khayein: Thyroid Diet Aur Khane Ke Myth",
+  "how-long-does-alcohol-stay-in-your-body-blood-breath-urine-hangover-drink-driving-limit-india-guide": "Sharab Sharir Mein Kitni Der Rehti Hai? Khoon, Saans, Hangover Aur Agli Subah",
+  "how-to-lower-cholesterol-naturally-indian-diet-foods-oils-exercise-ldl-triglycerides-when-statins-guide": "Cholesterol Kaise Kam Karein: Bharatiya Khana, Tel, Exercise Aur Dawai Kab Zaroori",
+  "ozempic-wegovy-mounjaro-rybelsus-side-effects-semaglutide-tirzepatide-weight-loss-medicine-india-guide": "Ozempic, Wegovy, Mounjaro Aur Rybelsus Ke Side Effects Aur Surakshit Istemal",
 };

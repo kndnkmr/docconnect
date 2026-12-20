@@ -154,4 +154,10 @@ export const MORE = {
       items: [{ label: '🙂 Healthy, not a carrier', value: '1 in 4', w: 0.25 }, { label: '🙂 Healthy carrier, like the parents', value: '2 in 4', w: 0.5 }, { label: '🩺 Has the condition', value: '1 in 4', w: 0.25 }] },
     hi: { title: 'जब माता-पिता दोनों एक ही खराब जीन के कैरियर हों', alt: 'हर प्रेगनेंसी में: 4 में 1 संभावना बच्चा स्वस्थ और कैरियर नहीं, 4 में 2 स्वस्थ कैरियर, 4 में 1 को बीमारी', caption: 'यह संभावना हर प्रेगनेंसी में एक जैसी रहती है।',
       items: [{ label: '🙂 स्वस्थ, कैरियर नहीं', value: '4 में 1', w: 0.25 }, { label: '🙂 स्वस्थ कैरियर, माता-पिता की तरह', value: '4 में 2', w: 0.5 }, { label: '🩺 बीमारी है', value: '4 में 1', w: 0.25 }] } }],
+
+  'how-long-does-alcohol-stay-in-your-body-blood-breath-urine-hangover-drink-driving-limit-india-guide': [{ after: 7, kind: 'bars',
+    en: { title: 'Standard drinks in common Indian servings', alt: 'Small peg 1 standard drink, wine glass 1.5, large peg 2, regular beer bottle 2.5, strong beer bottle 4, half bottle of whisky 6', caption: 'The liver clears about 1 standard drink an hour.',
+      items: [{ label: '🥃 Small peg (30 ml)', value: '1', w: 0.16 }, { label: '🍷 Wine glass (150 ml)', value: '1.5', w: 0.24 }, { label: '🥃 Large peg (60 ml)', value: '2', w: 0.32 }, { label: '🍺 Regular beer (650 ml)', value: '2.5', w: 0.4 }, { label: '🍺 Strong beer (650 ml)', value: '4', w: 0.64 }, { label: '🍾 Half bottle whisky (180 ml)', value: '6', w: 0.95 }] },
+    hi: { title: 'आम भारतीय मात्रा में स्टैंडर्ड ड्रिंक', alt: 'छोटा पैग 1 स्टैंडर्ड ड्रिंक, वाइन का गिलास 1.5, बड़ा पैग 2, सामान्य बीयर की बोतल 2.5, स्ट्रॉन्ग बीयर की बोतल 4, व्हिस्की का अद्धा 6', caption: 'लिवर लगभग एक घंटे में 1 स्टैंडर्ड ड्रिंक साफ़ करता है।',
+      items: [{ label: '🥃 छोटा पैग (30 ml)', value: '1', w: 0.16 }, { label: '🍷 वाइन का गिलास (150 ml)', value: '1.5', w: 0.24 }, { label: '🥃 बड़ा पैग (60 ml)', value: '2', w: 0.32 }, { label: '🍺 सामान्य बीयर (650 ml)', value: '2.5', w: 0.4 }, { label: '🍺 स्ट्रॉन्ग बीयर (650 ml)', value: '4', w: 0.64 }, { label: '🍾 व्हिस्की का अद्धा (180 ml)', value: '6', w: 0.95 }] } }],
 };
