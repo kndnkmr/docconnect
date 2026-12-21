@@ -342,7 +342,7 @@ function BlogList() {
         )}
 
         <section id="blog-results" className="scroll-mt-20">
-          {teTab && !q && <p className="text-xs text-gray-600 mb-2">తెలుగు వ్యాసాలు, ఎక్కువ చదివినవి మొదట. ఇవి జాగ్రత్తగా తెలుగులోకి అనువదించినవి; తెలుగు పాఠకుల సమీక్ష జరుగుతోంది.</p>}
+          {teTab && !q && <p className="text-xs text-gray-600 mb-2">తెలుగు వ్యాసాలు, ఎక్కువ చదివినవి మొదట. ఇవి జాగ్రత్తగా తెలుగులోకి అనువదించి, తెలుగు పాఠకులు సమీక్షించినవి.</p>}
           <h2 className="text-base font-bold text-gray-900 mb-2">
             {q ? t.resultsFor(list.length, q) : category === 'all' ? t.latest : teTab ? `తెలుగు వ్యాసాలు (${list.length})` : t.topicArticles(hi ? active.hi : active.en)}
           </h2>
