@@ -8,8 +8,9 @@ import { articles } from '../src/pages/blog/blogData.js';
 import { buildSearchIndex } from '../src/utils/searchIndex.js';
 import { smartSearch } from '../src/utils/smartSearch.js';
 import { CONCEPTS, parseTerm } from '../src/utils/searchConcepts.js';
+import { titlesHi as romanTitles } from '../src/pages/blog/titlesHi.js';
 
-const index = buildSearchIndex(articles);
+const index = buildSearchIndex(articles, { romanTitles });
 const run = (q, opts = {}) => smartSearch(articles, q, { index, ...opts });
 const titles = (q, n = 12) => run(q).results.slice(0, n).map((a) => a.title);
 const hasTitle = (list, re) => list.some((t) => re.test(t));
@@ -127,4 +128,44 @@ test('Hindi: filler words (में, क्या, कैसे, न) never blo
 
 test('Hindi index stays a reasonable size', () => {
   assert.ok(JSON.stringify(buildSearchIndex(hiDocs, { maxKeywords: 22, maxHeadings: 240 })).length < 600000);
+});
+
+// ---------------- Hinglish (Roman Hindi) and real reader queries ----------------
+test('Hinglish: real Search Console queries find the right article', () => {
+  const cases = [
+    ['hichki aane ka karan in english', /Hiccup/i], ['body pr neel kyu padte hai', /Bruis/i], ['sir ki ju in english', /Lice/i],
+    ['eye darkness kyu hota hai', /Dark Circles/i], ['nail kala kyu hota hai', /Nail/i], ['nakhun kale hone ka karan', /Nail/i],
+    ['khasra kyu hota hai', /Measles/i], ['khasra ki alamat', /Measles/i], ['typhoid bukhar', /Typhoid/i],
+    ['chickenpox kitne din me thik hota hai', /Chickenpox/i], ['ovulation kitne din ka hota hai', /Ovulation/i],
+    ['ovulation date kaise nikale', /Ovulation/i], ['28 din ke period me ovulation kab hota hai', /Ovulation/i],
+    ['pairo ka thanda hona', /Cold Hands and Feet/i], ['sgpt ka full form', /SGPT/i],
+    ['pregnancy mein sugar badh jaaye to kya karen', /Pregnancy/i],
+    ['dengue ke lakshan', /Dengue/i], ['piliya', /Jaundice/i], ['safed pani', /Discharge/i], ['baal jhadna rokne ke upay', /Hair/i],
+  ];
+  for (const [q, re] of cases) assert.ok(hasTitle(titles(q, 3), re), `${q} → ${titles(q, 3).join(' | ')}`);
+});
+
+test('Hindi (Devanagari) real queries, including long sentences', () => {
+  const cases = [
+    ['नाखून खराब होने का इलाज', /Nail/i], ['नाखून सड़ने के कारण', /Nail/i], ['छोटी माता के लक्षण', /Chickenpox/i],
+    ['ओवुलेशन कैलकुलेटर इन हिंदी', /Ovulation/i], ['टीकाकरण चार्ट', /Vaccin/i], ['चेहरे पर दाग', /Acne|Dark Spots|Pigment/i],
+    ['रूसी', /Dandruff/i], ['लूज मोशन', /Diarrh|Loose/i], ['गले में खराश', /Throat/i], ['कब्ज का इलाज', /Constipation/i],
+  ];
+  for (const [q, re] of cases) assert.ok(hasTitle(hiTop(q, 3), re), `${q} → ${hiTop(q, 3).join(' | ')}`);
+});
+
+test('ranking: the article that is about the topic comes first', () => {
+  assert.match(hiTop('डायबिटीज़ में क्या खाएं', 1)[0], /Diabetes Diet/i);
+  assert.match(titles('hart attack', 3).join(' | '), /Heart Attack/i);
+  assert.match(titles('diabetes diet', 1)[0], /Diabetes Diet/i);
+});
+
+test('typo correction does not damage ordinary Hinglish words', () => {
+  assert.equal(run('tarika').corrected, null);
+  assert.equal(run('chickenpox kitne din me thik hota hai').corrected, null);
+  assert.equal(run('kamzori door karne ke upay').corrected, null);
+});
+
+test('asking for two things with few perfect matches still shows the best partial matches', () => {
+  assert.ok(hi('टीकाकरण चार्ट').results.length >= 5);
 });

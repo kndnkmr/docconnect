@@ -14,7 +14,7 @@ const STOP = new Set(('a about above after again all also am an and any are as a
   + 'may might also one two three four five six seven eight nine ten per often usually common commonly many much like even ever every get gets got make makes made need needs take takes taken use used using way ways say says see seen well still try tries lot lots people person doctor doctors patient patients talk online consultation consult book advice ask asking note notes tip tips').split(/\s+/));
 
 // Hindi filler words (normalised spelling: no nukta, ं instead of ँ). Dropped from queries and from the Hindi index.
-export const HI_STOP = new Set(('है हैं था थे थी हो होता होती होते होना हुआ हुई हुए के की का को में मे से पर और या भी ही तो कि जो यह ये वह वो एक इस उस इन उन कर करें करना करने करता करती करते सकते सकता सकती चाहिए चाहिये लिए लिये साथ बहुत जब तब तक कब कैसे क्या क्यों कौन कितना कितनी कहां बारे बताएं बताइए दें दे लें ले जाता जाती जाते जाना जाएं आना आती आता आते लगना लगती लगता न ना नहीं मत अगर यदि वाले वाली वाला बाद पहले अपने आप मैं मेरा मेरी मुझे हम हमें इसे उसे इसके इसका इसकी उनके उनकी जैसे सबसे अधिक ज्यादा कम रहा रही रहे रहती रहता गया गई गए जाए जाएगा कुछ सभी हर लोग लोगों अक्सर कभी फिर तरह ऐसे ऐसा वैसे जरूर सिर्फ केवल क्योंकि लेकिन परंतु मगर इसलिए अथवा तथा द्वारा अंदर बाहर ऊपर नीचे दौरान बजाय').split(/\s+/));
+export const HI_STOP = new Set(('है हैं था थे थी हो होता होती होते होना हुआ हुई हुए के की का को में मे से पर और या भी ही तो कि जो यह ये वह वो एक इस उस इन उन कर करें करना करने करता करती करते सकते सकता सकती चाहिए चाहिये लिए लिये साथ बहुत जब तब तक कब कैसे क्या क्यों कौन कितना कितनी कहां बारे बताएं बताइए दें दे लें ले जाता जाती जाते जाना जाएं आना आती आता आते लगना लगती लगता न ना नहीं मत अगर यदि वाले वाली वाला बाद पहले अपने आप मैं मेरा मेरी मुझे हम हमें इसे उसे इसके इसका इसकी उनके उनकी जैसे सबसे अधिक ज्यादा कम रहा रही रहे रहती रहता गया गई गए जाए जाएगा कुछ सभी हर लोग लोगों अक्सर कभी फिर तरह ऐसे ऐसा वैसे जरूर सिर्फ केवल क्योंकि लेकिन परंतु मगर इसलिए अथवा तथा द्वारा अंदर बाहर ऊपर नीचे दौरान बजाय होने होगा होगी होंगे जाने करने पाना पाने खराब अच्छा ठीक सही जल्दी तुरंत आसान बेस्ट').split(/\s+/));
 
 // Devanagari spelling variants all collapse to one form so "खाँसी" = "खांसी", "ज़ुकाम" = "जुकाम",
 // "डॉक्टर" = "डाक्टर". Used on queries, concept triggers and article text alike.
@@ -61,7 +61,7 @@ function blockStrings(b) {
 }
 
 // articles: [{ slug, title, description, content: [...] }] -> { [slug]: [h, k] }
-export function buildSearchIndex(articles, { maxKeywords = 26, maxHeadings = 260 } = {}) {
+export function buildSearchIndex(articles, { maxKeywords = 26, maxHeadings = 260, romanTitles = null } = {}) {
   const conceptStems = new Set(allConceptTerms().flatMap((t) => tokenize(t).map(stem)));
   const docs = articles.map((a) => {
     const tf = new Map();
@@ -90,7 +90,7 @@ export function buildSearchIndex(articles, { maxKeywords = 26, maxHeadings = 260
     for (const [w, n] of tf) if (n >= 2 && conceptStems.has(w)) keys.add(w);
     let h = heads.join(' | ').toLowerCase();
     if (h.length > maxHeadings) h = `${h.slice(0, maxHeadings)}`;
-    index[a.slug] = [h, [...keys].join(' ')];
+    index[a.slug] = romanTitles && romanTitles[a.slug] ? [h, [...keys].join(' '), romanTitles[a.slug]] : [h, [...keys].join(' ')];
   }
   return index;
 }
@@ -100,8 +100,8 @@ export function mergeIndexes(a, b) {
   if (!b) return a;
   const out = { ...a };
   for (const [slug, [h, k]] of Object.entries(b)) {
-    const [h0 = '', k0 = ''] = out[slug] || [];
-    out[slug] = [`${h0} | ${h}`, `${k0} ${k}`.trim()];
+    const [h0 = '', k0 = '', r0] = out[slug] || [];
+    out[slug] = r0 ? [`${h0} | ${h}`, `${k0} ${k}`.trim(), r0] : [`${h0} | ${h}`, `${k0} ${k}`.trim()];
   }
   return out;
 }

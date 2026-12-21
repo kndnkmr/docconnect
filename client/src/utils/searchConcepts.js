@@ -19,7 +19,7 @@ export const CONCEPTS = [
     ['sex', 'sexual', 'sexuality', 'intercourse', 'safe sex', 'sex drive^.9', 'libido^.9', 'erectile^.9', 'erection^.9', 'ejaculat*^.9', 'premature ejaculation', 'sti^.9', 'std^.9', 'sexually transmitted^.9',
       'condom^.8', 'contracepti*^.8', 'nightfall^.8', 'swapndosh^.8', 'masturbation^.8', 'impotence^.8', 'testosterone^.7', 'sperm^.7', 'semen^.7', 'hiv^.6', 'hpv^.6', 'genital^.6', 'i-pill^.6', 'fertility^.5',
       'painful intercourse^.8', 'vaginal^.5', 'menopause^.3', 'conceive^.45']),
-  C('erection', ['erection', 'erectile', 'erectile dysfunction', 'impotence', 'ed', 'नपुंसकता', 'इरेक्शन', 'लिंग', 'पुरुष कमज़ोरी', 'mardana kamzori', 'mardana'],
+  C('erection', ['erection', 'erectile', 'erectile dysfunction', 'impotence', 'ed', 'नपुंसकता', 'इरेक्शन', 'लिंग', 'लिंग में तनाव', 'लिंग का तनाव', 'लिंग में तनाव नहीं', 'लिंग ढीला', 'पुरुष कमज़ोरी', 'mardana kamzori', 'mardana', 'ling mein tanav'],
     ['erectile', 'erection', 'impotence', 'libido^.9', 'sex drive^.9', 'premature ejaculation^.9', 'ejaculat*^.8', 'testosterone^.8', 'sexual^.8', 'low energy^.5', 'nightfall^.6', 'diabetes^.2', 'blood pressure^.15']),
   C('sti', ['std', 'stds', 'sti', 'stis', 'sexually transmitted', 'hiv', 'aids', 'gonorrhoea', 'gonorrhea', 'syphilis', 'herpes', 'chlamydia', 'एचआईवी', 'एड्स', 'यौन रोग', 'गुप्त रोग', 'gupt rog'],
     ['sti^1', 'std^1', 'sexually transmitted', 'sexual health', 'safe sex^.9', 'condom^.8', 'hiv^.9', 'hpv^.8', 'herpes^.7', 'genital^.7', 'hepatitis^.45', 'cervical cancer^.5', 'sex^.6']),
@@ -77,7 +77,7 @@ export const CONCEPTS = [
     ['kidney', 'creatinine^.9', 'egfr^.9', 'dialysis^.9', 'urine^.6', 'stone*^.7', 'uti^.4', 'urolog*^.6', 'bp^.25', 'diabetes^.25', 'swelling^.3']),
   C('urine', ['urine', 'urinary', 'uti', 'peshab', 'pishab', 'burning urination', 'पेशाब', 'पेशाब में जलन', 'मूत्र', 'यूरिन'],
     ['urine', 'urinary^.95', 'uti^.95', 'urination^.95', 'bladder^.9', 'kidney^.5', 'stone*^.5', 'prostate^.7', 'incontinence^.8', 'leaking^.7', 'blood in urine^.9', 'burning^.6']),
-  C('liver', ['liver', 'jigar', 'jaundice', 'piliya', 'sgpt', 'fatty liver', 'hepatitis', 'cirrhosis', 'लिवर', 'जिगर', 'पीलिया', 'हेपेटाइटिस'],
+  C('liver', ['liver', 'jigar', 'fatty liver', 'hepatitis', 'cirrhosis', 'लिवर', 'जिगर', 'हेपेटाइटिस'],
     ['liver', 'jaundice^.9', 'hepatitis^.9', 'fatty liver^1', 'cirrhosis^.95', 'sgpt^.9', 'sgot^.9', 'alcohol^.5', 'yellow eyes^.8', 'paracetamol^.3']),
   C('asthma', ['asthma', 'breathing', 'breathless', 'breathlessness', 'wheezing', 'inhaler', 'dama', 'saans', 'साँस', 'सांस', 'दमा', 'अस्थमा', 'सांस फूलना', 'साँस फूलना'],
     ['asthma', 'breath*', 'wheez*^.9', 'inhaler^.9', 'lungs^.7', 'copd^.8', 'pneumonia^.6', 'cough^.5', 'allerg*^.4', 'pollution^.45', 'oxygen^.7', 'spo2^.7', 'pranayam*^.6', 'yoga for asthma^.9']),
@@ -101,7 +101,7 @@ export const CONCEPTS = [
     ['skin', 'rash^.9', 'itch*^.9', 'eczema^.85', 'psoriasis^.85', 'fungal^.8', 'ringworm^.8', 'hives^.85', 'allerg*^.6', 'dermat*^.7', 'acne^.5', 'sunscreen^.5', 'pigmentation^.6', 'dry skin^.9', 'scabies^.8']),
   C('acne', ['acne', 'pimple', 'pimples', 'mudhase', 'muhase', 'pimple marks', 'acne scars', 'dark spots', 'मुँहासे', 'मुंहासे', 'पिंपल', 'दाग', 'दाग धब्बे'],
     ['acne', 'pimple*', 'scar*^.9', 'dark spot*^.85', 'pigmentation^.7', 'blackhead*^.8', 'face^.5', 'oily skin^.8', 'sunscreen^.4', 'melasma^.6', 'skin^.4']),
-  C('hair', ['hair', 'hair fall', 'hairfall', 'baal', 'baal jhadna', 'dandruff', 'baldness', 'gaanjapan', 'बाल', 'बाल झड़ना', 'बालों का झड़ना', 'रूसी', 'गंजापन'],
+  C('hair', ['hair', 'hair fall', 'hairfall', 'baal', 'baal jhadna', 'baldness', 'gaanjapan', 'बाल', 'बाल झड़ना', 'बालों का झड़ना', 'गंजापन'],
     ['hair', 'hair fall^1', 'hair loss^1', 'dandruff^.9', 'bald*^.9', 'scalp^.85', 'minoxidil^.8', 'ferritin^.7', 'iron^.45', 'thyroid^.4', 'biotin^.7', 'pcos^.4', 'lice^.5', 'grey*^.6']),
   C('eye', ['eye', 'eyes', 'aankh', 'aankhen', 'vision', 'nazar', 'eyesight', 'chashma', 'spectacles', 'आंख', 'आँख', 'आँखें', 'नज़र', 'चश्मा', 'नजर कमज़ोर'],
     ['eye*', 'vision^.95', 'sight^.9', 'cataract^.9', 'glaucoma^.9', 'lasik^.9', 'spectacle*^.8', 'glasses^.8', 'contact lens*^.8', 'conjunctivitis^.9', 'screen*^.5', 'squint^.8', 'ophthalm*^.7']),
@@ -175,5 +175,57 @@ export const HI_LOAN = {
   'फ्लू': 'flu', 'मसूड़े': 'gum', 'मुंह': 'mouth', 'छाले': 'ulcer', 'पेशाब': 'urine', 'मल': 'stool',
   'पानी': 'water', 'नमक': 'salt', 'चीनी': 'sugar', 'घी': 'ghee', 'दूध': 'milk', 'दही': 'curd', 'चाय': 'tea', 'कॉफी': 'coffee', 'अंडा': 'egg', 'अंडे': 'egg',
   'फल': 'fruit', 'सब्जी': 'vegetable', 'सब्ज़ी': 'vegetable', 'चावल': 'rice', 'रोटी': 'roti', 'आंवला': 'amla', 'हल्दी': 'turmeric', 'अदरक': 'ginger',
-  'डी': 'd', 'सी': 'c', 'जलन': 'burning', 'खाएं': 'diet', 'खाएँ': 'diet', 'खाये': 'diet', 'खाइए': 'diet', 'खाना': 'food', 'खाने': 'food', 'खानपान': 'diet', 'आहार': 'diet', 'परहेज': 'diet', 'चोट': 'injury', 'मोच': 'sprain', 'फ्रैक्चर': 'fracture', 'जलना': 'burn', 'सांप': 'snake', 'कुत्ते': 'dog',
+  'डी': 'd', 'सी': 'c', 'चेहरे': 'face', 'चेहरा': 'face', 'जलन': 'burning', 'खाएं': 'diet', 'खाएँ': 'diet', 'खाये': 'diet', 'खाइए': 'diet', 'खाना': 'food', 'खाने': 'food', 'खानपान': 'diet', 'आहार': 'diet', 'परहेज': 'diet', 'चोट': 'injury', 'मोच': 'sprain', 'फ्रैक्चर': 'fracture', 'जलना': 'burn', 'सांप': 'snake', 'कुत्ते': 'dog',
 };
+
+// ---- Roman-script Hindi (Hinglish) -------------------------------------------------
+// Filler words that carry no search meaning ("hichki aane ka karan kya hai").
+export const ROMAN_STOP = new Set(('kyu kyun kyon hota hoti hote hona hain ho hoga hogi jata jaata jati jaati jaye jaaye jaane aata aati aate aane aana aa aaya aayi pad padte padta padti padna kitne kitna kitni din kab kaise kaisa kre kare kren karen karna kar karte karta karti rahi rahe raha rahta rahti gaye gaya gayi lag laga lagi lage agar ya to pr par ne bhi hi na nahi nhi mat wala wali wale nikale nikalna nikalta badh badhna badhta ek is us iske uske mujhe mera meri mere apne kuch koi sabse zyada jyada bahut thoda full form in english hindi meaning matlab mein me ko se ka ki ke hai kya ki bhai karne karni karo kijiye kijie door dur tarika tarike tariqa tarikay rakhe rakhen rakhna peena pina jayega jayegi hone honi honge honay lagta lagti lagte lagne jaana hoon hun please plz batao batayen bataye bataiye chahiye chahie sakta sakti sakte lete lena dena lekar liye liya hua hui hue tha thi the vo woh yeh ye').split(/\s+/));
+
+// Hinglish word → English search words (only used for words that are not already a known trigger).
+export const HI_ROMAN = {
+  lakshan: 'symptoms', lakshano: 'symptoms', alamat: 'symptoms', alamaat: 'symptoms', ilaj: 'treatment', ilaaj: 'treatment', upchar: 'treatment', ilaz: 'treatment',
+  karan: 'causes', wajah: 'causes', vajah: 'causes', upay: 'remedy', upaay: 'remedy', gharelu: 'home', nuskhe: 'remedy', nuskha: 'remedy', ghar: 'home',
+  samasya: 'problem', dikkat: 'problem', takleef: 'problem', taklif: 'problem', bimari: 'problem', bimaari: 'problem', rog: 'problem', roknay: 'prevention', rokne: 'prevention',
+  nakhun: 'nail', nakhoon: 'nail', nakhuno: 'nail', pair: 'feet', pairo: 'feet', pairon: 'feet', paon: 'feet', pao: 'feet', haath: 'hands', hath: 'hands', haathon: 'hands',
+  aankh: 'eye', aankhon: 'eye', aankhein: 'eye', ankh: 'eye', gala: 'throat', gale: 'throat', muh: 'mouth', mooh: 'mouth', munh: 'mouth', chehra: 'face', chehre: 'face',
+  seena: 'chest', seene: 'chest', peeth: 'back', bhookh: 'appetite', pyas: 'thirst', khujli: 'itching', jalan: 'burning', sujan: 'swelling', soojan: 'swelling',
+  ghav: 'wound', phoda: 'boil', phunsi: 'pimple', phunsiyan: 'pimple', daad: 'ringworm', chhale: 'ulcer', chale: 'ulcer', kala: 'dark', kale: 'dark', kali: 'dark',
+  neela: 'blue', neele: 'blue', peela: 'yellow', peele: 'yellow', lal: 'red', safed: 'white', badan: 'body', shareer: 'body', sharir: 'body', body: 'body',
+  garmi: 'heat', dhoop: 'sun', barish: 'monsoon', thakan: 'tired', kamzor: 'weakness', kamjor: 'weakness', motapa: 'weight', patla: 'underweight', patle: 'underweight',
+  bachche: 'child', bacchon: 'child', bachon: 'child', bachcha: 'child', mahila: 'women', mahilaon: 'women', aurat: 'women', purush: 'men', budhape: 'elderly', budhapa: 'elderly',
+  khana: 'food', khane: 'food', khaye: 'diet', khayein: 'diet', khaen: 'diet', parhej: 'diet', dawai: 'medicine', dawa: 'medicine', davai: 'medicine', goli: 'tablet', goliyan: 'tablet',
+  operation: 'surgery', jaanch: 'test', janch: 'test', report: 'report', ghatana: 'reduce', ghatayein: 'reduce', badhana: 'increase', badhayein: 'increase',
+};
+
+// Extra concepts for everyday Hinglish / Hindi queries (merged into CONCEPTS below).
+export const MORE_CONCEPTS = [
+  C('bruise', ['bruise', 'bruises', 'bruising', 'neel', 'neel padna', 'neel pad', 'body par neel', 'नील', 'नील पड़ना', 'नीले निशान', 'नील के निशान'],
+    ['bruis*', 'easy bruising^1', 'platelet*^.5', 'vitamin c^.4', 'vitamin k^.5', 'blood thinner*^.5', 'bleeding^.4', 'low platelet^.5']),
+  C('nails', ['nail', 'nails', 'nakhun', 'nakhoon', 'nail fungus', 'toenail', 'toenails', 'नाखून', 'नाखून खराब', 'नाखून सड़ना', 'पैर के नाखून'],
+    ['nail*', 'fungal^.7', 'fungus^.6', 'toenail*^.9', 'fingernail*^.9', 'ingrown^.8', 'psoriasis^.25', 'anaemia^.25']),
+  C('lice', ['lice', 'louse', 'ju', 'joon', 'jun', 'sir ki ju', 'sir ju', 'head lice', 'जूं', 'जुएं', 'जू', 'सिर की जूं', 'सिर में जुएं'],
+    ['lice', 'head lice', 'nits^.9', 'scalp^.6', 'itch*^.4', 'dandruff^.3']),
+  C('measles', ['measles', 'khasra', 'khasre', 'खसरा', 'rubella', 'mmr', 'german measles'],
+    ['measles', 'rubella^.8', 'mmr^.7', 'rash^.4', 'vaccin*^.4', 'fever^.3', 'chickenpox^.3']),
+  C('chickenpox', ['chickenpox', 'chicken pox', 'chhoti mata', 'choti mata', 'chotimata', 'छोटी माता', 'छोटी माता के लक्षण', 'varicella', 'smallpox'],
+    ['chickenpox', 'varicella', 'shingles^.6', 'blister*^.5', 'rash^.4', 'itch*^.4', 'vaccin*^.3', 'measles^.3']),
+  C('ovulation', ['ovulation', 'ovulate', 'ovulation date', 'ovulation calculator', 'ovulation period', 'fertile days', 'fertile window', 'safe period', 'ओवुलेशन', 'ओव्यूलेशन', 'ओवुलेशन कैलकुलेटर', 'अंडोत्सर्ग'],
+    ['ovulation', 'fertile^.95', 'fertile days', 'cycle^.5', 'conceive^.5', 'pregnan*^.35', 'periods^.35', 'pcos^.3', 'tracking^.4']),
+  C('coldhands', ['cold hands', 'cold feet', 'cold hands and feet', 'pair thanda', 'pairo thanda', 'pairon thanda', 'thanda pair', 'thande pair', 'haath pair thande', 'thande haath pair', 'haath thanda', 'हाथ पैर ठंडे', 'पैर ठंडे', 'हाथ ठंडे', 'ठंडे हाथ पैर'],
+    ['cold hands', 'cold feet', 'hands and feet^.9', 'raynaud*^.8', 'circulation^.7', 'poor circulation^.8', 'anaemia^.4', 'thyroid^.4', 'low blood pressure^.3']),
+  C('discharge', ['white discharge', 'safed pani', 'safed paani', 'सफेद पानी', 'ल्यूकोरिया', 'leucorrhoea', 'leukorrhea', 'leucorrhea', 'discharge', 'vaginal discharge', 'सफेद पानी की समस्या'],
+    ['discharge', 'leucorrhoea', 'white discharge', 'vaginal^.7', 'yeast^.6', 'thrush^.6', 'infection*^.4', 'itching^.3']),
+  C('sgpt', ['sgpt', 'sgot', 'alt', 'ast', 'liver enzymes', 'liver function', 'lft', 'एसजीपीटी', 'एसजीओटी'],
+    ['sgpt', 'sgot', 'liver function^.9', 'lft^.9', 'enzyme*^.8', 'liver^.6']),
+  C('darkcircles', ['dark circles', 'dark circle', 'eye darkness', 'kale ghere', 'aankhon neeche kale ghere', 'काले घेरे', 'आँखों के नीचे काले घेरे', 'डार्क सर्कल'],
+    ['dark circles', 'under eyes^.9', 'under-eye^.9', 'eye bags^.8', 'puffy eyes^.7', 'sleep^.3', 'screen*^.3', 'anaemia^.25']),
+  C('throat', ['throat', 'sore throat', 'gala dard', 'gale mein kharash', 'kharash', 'गला', 'गले', 'गले में खराश', 'खराश', 'tonsil', 'tonsils', 'टॉन्सिल', 'गले में दर्द'],
+    ['throat', 'sore throat', 'tonsil*^.9', 'strep*^.7', 'voice^.5', 'hoarse*^.6', 'cough^.4', 'cold^.4']),
+  C('tb', ['tb', 'tuberculosis', 'टीबी', 'क्षय रोग', 'तपेदिक'],
+    ['tuberculosis', 'tb', 'sputum^.6', 'cough^.5', 'contact tracing^.5', 'weight loss^.3']),
+  C('jaundice', ['jaundice', 'piliya', 'pilia', 'पीलिया', 'yellow eyes', 'peeli aankhen', 'पीली आँखें'],
+    ['jaundice', 'yellow eyes^.9', 'yellow skin^.9', 'bilirubin^.8', 'newborn jaundice^.8', 'hepatitis^.6', 'liver^.45']),
+];
+MORE_CONCEPTS.push(C('dandruff', ['dandruff', 'dandruf', 'roosi', 'flaky scalp', 'itchy scalp', 'रूसी', 'सिर में रूसी', 'सिर की रूसी'], ['dandruff', 'scalp^.8', 'seborrh*^.8', 'flaky^.8', 'hair^.4', 'itch*^.35', 'fungal^.3']));
+CONCEPTS.push(...MORE_CONCEPTS);

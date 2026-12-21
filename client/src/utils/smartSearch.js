@@ -11,13 +11,16 @@
 //      meanings before loose relations, a small boost for well-read articles.
 // Falls back to titles + descriptions while the index is still downloading.
 import { HI_WORDS, FAMILY_OF, OPTIONAL, STOP } from './blogSearch.js';
-import { CONCEPTS, parseTerm, HI_LOAN } from './searchConcepts.js';
+import { CONCEPTS, parseTerm, HI_LOAN, ROMAN_STOP, HI_ROMAN } from './searchConcepts.js';
 import { stem, tokenize, normalizeDev, HI_STOP } from './searchIndex.js';
 
 const FIELD_W = { title: 6, head: 3, desc: 2.5, key: 2, spec: 1.5 };
 const MIN_SCORE = 1.2;
 const MAX_PREFIX_TERMS = 14;
 const REL_CUTOFF = 0.32; // drop matches far weaker than the best one
+const REL_CUTOFF_MULTI = 0.5; // stricter when the reader asked for two or more things
+const CONCEPT_BOOST = 1.25;
+const OPTIONAL_SHARE = 0.35; // how much "treatment", "causes", "remedy" words count
 
 // ---- trigger lookup (built once) -------------------------------------------------
 const TRIGGERS = new Map(); // normalised trigger → concepts[]
@@ -35,6 +38,8 @@ for (const c of CONCEPTS) {
 const CONCEPT_TERMS = new Map(CONCEPTS.map((c) => [c.id, c.terms.map(parseTerm)]));
 
 const DEV = /[\u0900-\u097F]/;
+// Colour / quality words ("kala" = dark): they help ranking but never decide what the search is about.
+const ADJECTIVES = new Set(['dark', 'blue', 'yellow', 'red', 'white', 'prevention', 'reduce', 'increase', 'report', 'face']);
 const LOAN = new Map(Object.entries(HI_LOAN).map(([k, v]) => [normalizeDev(k), v]));
 
 // ---- per-article field preparation (cached per data set) -----------------------
@@ -55,7 +60,7 @@ function prepare(articles, index, titlesHi) {
   for (const a of articles) {
     const idx = (index && index[a.slug]) || ['', ''];
     const f = {
-      title: fieldOf(`${a.title} ${(titlesHi && titlesHi[a.slug]) || ''}`),
+      title: fieldOf(`${a.title} ${(titlesHi && titlesHi[a.slug]) || ''} ${idx[2] || ''}`),
       desc: fieldOf(a.description),
       spec: fieldOf(a.specialization),
       head: fieldOf(idx[0]),
@@ -64,6 +69,7 @@ function prepare(articles, index, titlesHi) {
     docs.set(a.slug, f);
     const seen = new Set();
     for (const fld of Object.values(f)) for (const w of fld.arr) if (w.length >= 3 && !seen.has(w)) { seen.add(w); vocab.set(w, (vocab.get(w) || 0) + 1); }
+    f.titleLen = tokenize(a.title, 2).length;
   }
   c = { articles, sig, docs, vocab, fuzzyPool: null };
   cache.set(holder, c);
@@ -93,20 +99,25 @@ function fuzzyPool(c) {
   if (c.fuzzyPool) return c.fuzzyPool;
   const pool = new Map(c.vocab);
   // Words we know from concepts / families count as very common so they win ties.
-  for (const k of TRIGGERS.keys()) if (!k.includes(' ') && /^[a-z0-9]+$/.test(k)) pool.set(k, Math.max(pool.get(k) || 0, 500));
+  for (const k of TRIGGERS.keys()) if (!k.includes(' ') && (/^[a-z0-9]+$/.test(k) || DEV.test(k))) pool.set(k, Math.max(pool.get(k) || 0, 500));
   for (const w of FAMILY_OF.keys()) if (!w.includes(' ') && /^[a-z0-9]+$/.test(w)) pool.set(w, Math.max(pool.get(w) || 0, 400));
   c.fuzzyPool = pool;
   return pool;
 }
 
 function fuzzyFix(word, c) {
-  if (word.length < 4 || !/^[a-z]+$/.test(word)) return null;
-  const max = word.length <= 5 ? 1 : 2;
+  const dev = DEV.test(word);
+  if (!dev && (word.length < 4 || !/^[a-z]+$/.test(word))) return null;
+  const w = dev ? stem(word) : word;
+  if (dev && w.length < 5) return null; // short Hindi words are too easy to confuse
+  const max = (dev ? w.length <= 6 : w.length <= 7) ? 1 : 2;
   let best = null;
   for (const [v, df] of fuzzyPool(c)) {
-    if (v.length < 3 || Math.abs(v.length - word.length) > max || v[0] !== word[0] && max === 1 && v[1] !== word[1]) continue;
-    const d = editDistance(word, v, max);
+    if (DEV.test(v) !== dev || v.length < 3 || Math.abs(v.length - w.length) > max) continue;
+    if (v[0] !== w[0] && (dev || (max === 1 && v[1] !== w[1]))) continue;
+    const d = editDistance(w, v, max);
     if (d > max) continue;
+    if (df < (dev ? 6 : w.length <= 4 ? 25 : 2)) continue; // only correct towards words that really are common here
     if (!best || d < best.d || (d === best.d && df > best.df)) best = { v, d, df };
   }
   return best ? best.v : null;
@@ -144,6 +155,34 @@ function conceptTermList(concept, c) {
 }
 
 // ---- query analysis --------------------------------------------------------------
+// One "unit" = one thing the reader asked for, with every word that can satisfy it.
+function unitFromWord(t, c, { typing = false } = {}) {
+  const terms = new Map();
+  const fam = FAMILY_OF.get(t);
+  if (fam) {
+    for (const w of fam) {
+      const ts = tokenize(w, 1).map(stem);
+      if (ts.length === 1) terms.set(`s:${ts[0]}`, { stem: ts[0], w: w === t ? 1 : 0.9 });
+      else terms.set(`p:${ts.join(' ')}`, { phrase: ` ${ts.join(' ')} `, w: 0.9 });
+    }
+    return { terms, known: true };
+  }
+  const s = stem(t);
+  const known = c.vocab.has(s);
+  if (known || DEV.test(t)) terms.set(`s:${s}`, { stem: s, w: 1 });
+  if (typing && t.length >= 2) {
+    for (const v of prefixTerms(s, c)) {
+      if (!terms.has(`s:${v}`)) terms.set(`s:${v}`, { stem: v, w: 0.8 });
+      // "dandruf" → also what "dandruff" means (hair, scalp…), a little softer.
+      if (t.length >= 4) for (const concept of TRIGGERS.get(v) || []) {
+        for (const [key, e] of conceptTermList(concept, c)) if (!terms.has(key)) terms.set(key, { ...e, w: e.w * 0.7 });
+      }
+    }
+  }
+  if (!terms.size) terms.set(`s:${s}`, { stem: s, w: 1 });
+  return { terms, known: known || terms.size > 1 };
+}
+
 export function analyzeQuery(query, c) {
   const raw = String(query || '').trim().toLowerCase();
   if (!raw) return { units: [], corrected: null };
@@ -173,11 +212,23 @@ export function analyzeQuery(query, c) {
     mapped.push(hit ? hit[1] : t);
   });
   toks = mapped.length ? mapped : toks;
+
+  // ---- Hinglish filler ("kyu hota hai", "ke", "ka") never carries meaning. Keep a word that is
+  // also a real trigger/family word ("me", "to") only when it is one.
+  const trimmed = toks.filter((t) => DEV.test(t) || !ROMAN_STOP.has(t) || TRIGGERS.has(t));
+  toks = trimmed.length ? trimmed : toks;
   const lastIdx2 = toks.length - 1;
 
-  // Fix obvious typos before looking for meaning (not the word still being typed).
+  // Words inside a phrase we know ("eye darkness") are never "corrected".
+  const inPhrase = new Array(toks.length).fill(false);
+  for (let n = Math.min(MAX_N, toks.length); n >= 1; n -= 1) {
+    for (let i = 0; i + n <= toks.length; i += 1) {
+      if (TRIGGERS.has(toks.slice(i, i + n).join(' '))) for (let k = i; k < i + n; k += 1) inPhrase[k] = true;
+    }
+  }
+  // ---- Fix obvious typos before looking for meaning (not the word still being typed).
   toks = toks.map((t, i) => {
-    if (!/^[a-z]+$/.test(t) || isKnown(t, c)) return t;
+    if (inPhrase[i] || isKnown(t, c) || HI_ROMAN[t] || LOAN.has(t) || /^\d+$/.test(t)) return t;
     const isLast = i === lastIdx2 && endsTyping;
     if (isLast && t.length >= 2 && prefixTerms(stem(t), c).length) return t; // still typing
     const fix = fuzzyFix(t, c);
@@ -187,7 +238,7 @@ export function analyzeQuery(query, c) {
 
   const units = [];
   const used = new Array(toks.length).fill(false);
-  // 1. Concept triggers, longest phrase first ("heart attack", "loose motion").
+  // 1. Concept triggers, longest phrase first ("heart attack", "loose motion", "pairo thanda").
   for (let n = Math.min(MAX_N, toks.length); n >= 1; n -= 1) {
     for (let i = 0; i + n <= toks.length; i += 1) {
       if (used.slice(i, i + n).some(Boolean)) continue;
@@ -203,36 +254,33 @@ export function analyzeQuery(query, c) {
         const ts = tokenize(gram, 1).map(stem);
         if (ts.length === 1) terms.set(`s:${ts[0]}`, { stem: ts[0], w: 1 });
         else terms.set(`p:${ts.join(' ')}`, { phrase: ` ${ts.join(' ')} `, w: 1 });
-      } else if (!gram.includes(" ")) terms.set(`s:${stem(gram)}`, { stem: stem(gram), w: 1 });
-      units.push({ typed: gram, optional: false, terms: [...terms.values()], pos: i });
+      } else if (!gram.includes(' ')) terms.set(`s:${stem(gram)}`, { stem: stem(gram), w: 1 });
+      units.push({ typed: gram, optional: false, concept: true, terms: [...terms.values()], pos: i });
     }
   }
-  // 2. Remaining words: legacy families, vocabulary words, prefixes.
+  // 2. Remaining words: Hinglish words, legacy families, vocabulary words, prefixes.
   toks.forEach((t, i) => {
     if (used[i] || STOP.has(t)) return;
-    const optional = OPTIONAL.has(t) || (DEV.test(t) && !c.vocab.has(stem(t)) && !FAMILY_OF.has(t) && !(i === lastIdx2 && endsTyping));
-    const fam = FAMILY_OF.get(t);
-    const terms = new Map();
-    if (fam) {
-      for (const w of fam) {
-        const ts = tokenize(w, 1).map(stem);
-        if (ts.length === 1) terms.set(`s:${ts[0]}`, { stem: ts[0], w: w === t ? 1 : 0.9 });
-        else terms.set(`p:${ts.join(' ')}`, { phrase: ` ${ts.join(' ')} `, w: 0.9 });
+    const typing = i === lastIdx2 && endsTyping;
+    // Hinglish word with an English meaning (nakhun → nail, lakshan → symptoms).
+    const eng = !FAMILY_OF.has(t) && HI_ROMAN[t];
+    const engOptional = eng && ADJECTIVES.has(eng);
+    if (eng) {
+      for (const w of eng.split(' ')) {
+        const optional = OPTIONAL.has(w) || engOptional;
+        const u = TRIGGERS.has(w) ? null : unitFromWord(w, c);
+        if (TRIGGERS.has(w)) {
+          const terms = new Map();
+          for (const concept of TRIGGERS.get(w)) for (const [key, e] of conceptTermList(concept, c)) { const old = terms.get(key); if (!old || old.w < e.w) terms.set(key, e); }
+          terms.set(`s:${stem(w)}`, { stem: stem(w), w: 1 });
+          units.push({ typed: t, optional, terms: [...terms.values()], pos: i });
+        } else units.push({ typed: t, optional, terms: [...u.terms.values()], pos: i });
       }
-    } else {
-      const s = stem(t);
-      if (c.vocab.has(s) || /[\u0900-\u097F]/.test(t)) terms.set(`s:${s}`, { stem: s, w: 1 });
-      if (i === lastIdx2 && endsTyping && t.length >= 2) {
-        for (const v of prefixTerms(s, c)) {
-          if (!terms.has(`s:${v}`)) terms.set(`s:${v}`, { stem: v, w: 0.8 });
-          // "dandruf" → also what "dandruff" means (hair, scalp…), a little softer.
-          if (t.length >= 4) for (const concept of TRIGGERS.get(v) || []) {
-            for (const [key, e] of conceptTermList(concept, c)) if (!terms.has(key)) terms.set(key, { ...e, w: e.w * 0.7 });
-          }
-        }
-      }
-      if (!terms.size) terms.set(`s:${s}`, { stem: s, w: 1 });
+      return;
     }
+    const { terms, known } = unitFromWord(t, c, { typing: typing && t.length >= 2 });
+    // A word nothing in the blog matches (and that is not being typed) must not block the search.
+    const optional = OPTIONAL.has(t) || !known || ADJECTIVES.has(t);
     units.push({ typed: t, optional, terms: [...terms.values()], pos: i });
   });
   units.sort((a, b) => a.pos - b.pos);
@@ -254,11 +302,31 @@ function unitScore(doc, unit) {
   }
   if (!per.length) return 0;
   per.sort((a, b) => b - a);
-  return per[0] + 0.2 * (per[1] || 0) + 0.1 * (per[2] || 0);
+  const s = per[0] + 0.2 * (per[1] || 0) + 0.1 * (per[2] || 0);
+  if (unit.optional) return s * OPTIONAL_SHARE; // "treatment", "causes"… only break ties
+  return unit.concept ? s * CONCEPT_BOOST : s; // a known topic outweighs a plain word beside it
+}
+
+// How much of the TITLE the query accounts for: every asked-for thing in the title, and a title
+// that is mostly about it ("Diabetes Diet" beats a long title that merely contains both words).
+function titleFit(doc, units) {
+  let unitsInTitle = 0; const matched = new Set();
+  for (const u of units) {
+    if (u.optional) continue;
+    let inTitle = false;
+    for (const e of u.terms) {
+      if (e.w < 0.7) continue;
+      if (e.phrase) { if (doc.title.norm.includes(e.phrase)) { inTitle = true; e.phrase.trim().split(' ').forEach((x) => matched.add(x)); } }
+      else if (doc.title.set.has(e.stem)) { inTitle = true; matched.add(e.stem); }
+    }
+    if (inTitle) unitsInTitle += 1;
+  }
+  const leading = doc.title.arr.slice(0, 2).some((w) => matched.has(w));
+  return { unitsInTitle, leading, density: matched.size / Math.max(4, doc.titleLen) };
 }
 
 // articles: [{slug,title,description,specialization,publishedDate}]
-// opts: { index, titlesHi, views, limit }
+// opts: { index, titlesHi, views }
 export function smartSearch(articles, query, opts = {}) {
   const { index = null, titlesHi = null, views = null } = opts;
   const c = prepare(articles, index, titlesHi);
@@ -267,23 +335,34 @@ export function smartSearch(articles, query, opts = {}) {
   const required = units.filter((u) => !u.optional);
   const must = required.length ? required : units;
   const need = must.length <= 2 ? must.length : Math.ceil(must.length * 0.6);
-  const phrase = tokenize(String(query), 1).map(stem);
-  const scored = [];
-  for (const a of articles) {
-    const doc = c.docs.get(a.slug);
-    let total = 0; let hits = 0;
-    for (const u of units) {
-      const s = unitScore(doc, u);
-      total += s;
-      if (s > 0 && must.includes(u)) hits += 1;
+  const phrase = tokenize(String(corrected || query), 1).map(stem);
+  const rank = (needed) => {
+    const out = [];
+    for (const a of articles) {
+      const doc = c.docs.get(a.slug);
+      let total = 0; let hits = 0;
+      for (const u of units) {
+        const s = unitScore(doc, u);
+        total += s;
+        if (s > 0 && must.includes(u)) hits += 1;
+      }
+      if (hits < needed || total < MIN_SCORE) continue;
+      const fit = titleFit(doc, units);
+      if (must.length >= 2) total += 3 * (fit.unitsInTitle / must.length);
+      total += 2.5 * fit.density + (fit.leading ? 2 : 0); // a title that starts with the topic is the most on-topic
+      if (phrase.length >= 2 && doc.title.norm.includes(` ${phrase.join(' ')} `)) total += 6;
+      if (views) total *= 1 + 0.06 * Math.log10(1 + (views[a.slug] || 0));
+      out.push({ a, s: total });
     }
-    if (hits < need || total < MIN_SCORE) continue;
-    if (phrase.length >= 2 && doc.title.norm.includes(` ${phrase.join(' ')} `)) total += 6;
-    if (views) total *= 1 + 0.06 * Math.log10(1 + (views[a.slug] || 0));
-    scored.push({ a, s: total });
-  }
+    return out;
+  };
+  let scored = rank(need);
+  // Asked for two or more things and almost nothing has them all? Show the best partial matches
+  // instead of an empty page (articles with everything still rank first).
+  if (scored.length < 6 && must.length >= 2) scored = rank(Math.max(1, must.length - 1));
   scored.sort((x, y) => y.s - x.s || new Date(y.a.publishedDate) - new Date(x.a.publishedDate));
   const top = scored.length ? scored[0].s : 0;
-  const kept = top > 4 ? scored.filter((x) => x.s >= top * REL_CUTOFF) : scored;
+  const cut = must.length >= 2 ? REL_CUTOFF_MULTI : REL_CUTOFF;
+  const kept = top > 4 ? scored.filter((x) => x.s >= top * cut) : scored;
   return { results: kept.map((x) => x.a), corrected, corrections: corrections || [], units };
 }
