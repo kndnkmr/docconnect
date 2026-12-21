@@ -575,6 +575,9 @@ export const blogViewAPI = {
   // Counts for all articles (for a "most read" list) → { counts: { slug: n } }
   getAll: () => API.get('/blog-views'),
 
+  // Top articles by unique readers in the last 7 days → { items: [{ slug, week, rising }] } (empty while reads are thin)
+  getTrending: () => API.get('/blog-views/trending'),
+
   // Like / unlike one article → { likes }
   setLike: (slug, liked) => API.post(`/blog-views/${slug}/like`, { liked }),
 };

@@ -93,6 +93,7 @@ const TXT = {
     continue: '↩ Continue reading', saved: '⭐ Saved', popular: '🔥 Most read', latest: 'Latest articles', topicArticles: (t) => `${t} articles`,
     more: 'Show more articles ↓', min: 'read', consult: '🩺 Talk to a doctor from home', consultBtn: 'Find a doctor →', readPct: (p) => `${p}% read`,
     suggestionsFor: (q) => `Top matches for “${q}”`, seeAll: (n) => `See all ${n} →`, showingFor: (c) => `Showing results for “${c}”`,
+    trending: '📈 Trending this week', updatedDaily: 'updated daily', thisWeek: (n) => `${n} this week`, rising: '▲ rising',
   },
   hi: {
     title: 'स्वास्थ्य जानकारी', sub: (n) => `${n} लेख · आसान भाषा में, डॉक्टरों द्वारा जाँचे हुए`, readsAfter: ' बार पढ़े गए, और गिनती जारी है',
@@ -101,6 +102,7 @@ const TXT = {
     continue: '↩ पढ़ना जारी रखें', saved: '⭐ सेव किए हुए', popular: '🔥 सबसे ज़्यादा पढ़े गए', latest: 'नए लेख', topicArticles: (t) => `${t} के लेख`,
     more: 'और लेख देखें ↓', min: 'में पढ़ें', consult: '🩺 घर बैठे डॉक्टर से बात करें', consultBtn: 'डॉक्टर खोजें →', readPct: (p) => `${p}% पढ़ा`,
     suggestionsFor: (q) => `“${q}” से मिलते लेख`, seeAll: (n) => `सभी ${n} देखें →`, showingFor: (c) => `“${c}” के नतीजे दिखा रहे हैं`,
+    trending: '📈 इस हफ़्ते ट्रेंडिंग', updatedDaily: 'रोज़ अपडेट', thisWeek: (n) => `${n} इस हफ़्ते`, rising: '▲ बढ़त',
   },
 };
 
@@ -112,6 +114,7 @@ function BlogList() {
   const [category, setCategory] = useState('all');
   const [shown, setShown] = useState(PAGE);
   const [views, setViews] = useState({});
+  const [trending, setTrending] = useState([]); // top articles this week (empty until there are enough reads)
   const [titlesHi, setTitlesHi] = useState(null);
   const [voiceOk] = useState(() => isVoiceSupported());
   const [cont] = useState(() => getContinue());
@@ -128,6 +131,11 @@ function BlogList() {
   useEffect(() => {
     let cancelled = false;
     blogViewAPI.getAll().then(({ data }) => { if (!cancelled && data && data.counts) setViews(data.counts); }).catch(() => {});
+    return () => { cancelled = true; };
+  }, []);
+  useEffect(() => {
+    let cancelled = false;
+    blogViewAPI.getTrending().then(({ data }) => { if (!cancelled && data && Array.isArray(data.items)) setTrending(data.items); }).catch(() => {});
     return () => { cancelled = true; };
   }, []);
   // Hindi (Devanagari) titles only when needed (Hindi mode, or someone searches) — a
@@ -191,6 +199,7 @@ function BlogList() {
     const ranked = [...articles].map((a) => ({ a, n: views[a.slug] || 0 })).filter((x) => x.n > 0).sort((x, y) => y.n - x.n).slice(0, 8);
     return ranked.length ? ranked : START_HERE_SLUGS.map((s) => ({ a: articles.find((x) => x.slug === s), n: 0 })).filter((x) => x.a);
   }, [views]);
+  const trendingCards = useMemo(() => trending.map((it) => ({ ...it, a: articles.find((x) => x.slug === it.slug) })).filter((x) => x.a).slice(0, 6), [trending]);
   const suggestions = q ? list.slice(0, 4) : [];
 
   // ---- Open articles fast: download ahead of the tap ----
@@ -323,6 +332,23 @@ function BlogList() {
           </section>
         )}
 
+        {isDefault && trendingCards.length > 0 && (
+          <section className="mb-5" aria-label={t.trending}>
+            <h2 className="text-base font-bold text-gray-900 mb-2 flex items-center gap-2">{t.trending} <span className="text-[10.5px] font-bold text-emerald-800 bg-emerald-100 rounded-full px-2 py-0.5">{t.updatedDaily}</span></h2>
+            <div className="-mx-4 px-4 flex gap-3 overflow-x-auto snap-x pb-1">
+              {trendingCards.map(({ a, week, rising }, i) => (
+                <Link key={a.slug} to={hrefOf(a.slug)} {...early(a.slug)} onClick={() => trackEvent('trending_click', { article_slug: a.slug, rank: i + 1 })} className="snap-start flex-shrink-0 w-48 bg-amber-50 rounded-2xl border border-amber-200 p-3 shadow-sm hover:border-amber-300">
+                  <span className="flex items-center justify-between">
+                    <span className="text-2xl" aria-hidden="true">{a.image}</span>
+                    <span className="text-xs font-bold text-gray-500">#{i + 1}</span>
+                  </span>
+                  <span className="block text-sm font-semibold text-gray-900 mt-1 line-clamp-2">{titleOf(a)}</span>
+                  <span className="block text-xs text-gray-600 mt-1">👁 {t.thisWeek(week)}{rising ? <> · <span className="font-bold text-emerald-700">{t.rising}</span></> : null}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
         {isDefault && popular.length > 0 && (
           <section className="mb-5" aria-label={t.popular}>
             <h2 className="text-base font-bold text-gray-900 mb-2">{t.popular}</h2>

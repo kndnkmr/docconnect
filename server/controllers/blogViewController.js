@@ -16,7 +16,26 @@
 // simple refresh doesn't pump the count. We deliberately keep this lightweight
 // rather than building heavy bot protection for a vanity metric.
 
+const crypto = require('crypto');
 const BlogView = require('../models/BlogView');
+const BlogViewDay = require('../models/BlogViewDay');
+const { istDay, lastDays, buildTrending } = require('../utils/trending');
+
+// ---- Daily reads (for "Trending this week") ----
+// A reader counts ONCE per article per day: we remember a one-way hash of (IP + article + day)
+// in memory only (never stored, never logged). A restart just forgets it, which at worst lets a
+// reader be counted once more that day.
+const seenToday = new Map(); // hash -> day
+let seenDay = '';
+function firstReadToday(req, slug, day) {
+  if (seenDay !== day) { seenToday.clear(); seenDay = day; }
+  const h = crypto.createHash('sha1').update(`${req.ip}|${slug}|${day}`).digest('hex');
+  if (seenToday.has(h)) return false;
+  if (seenToday.size > 200000) seenToday.clear(); // safety valve
+  seenToday.set(h, day);
+  return true;
+}
+const KEEP_DAYS = 45;
 
 // Basic slug sanity check — matches the slug style used in blogData.js
 // (lowercase letters, numbers, hyphens). Rejects anything else so the counter
@@ -43,6 +62,19 @@ const incrementView = async (req, res) => {
       { new: true, upsert: true, setDefaultsOnInsert: true }
     );
 
+    // Trending counts each reader once a day; a failure here never affects the reader.
+    try {
+      const day = istDay();
+      if (firstReadToday(req, slug, day)) {
+        await BlogViewDay.updateOne(
+          { slug, day },
+          { $inc: { count: 1 }, $setOnInsert: { expiresAt: new Date(Date.now() + KEEP_DAYS * 86400000) } },
+          { upsert: true }
+        );
+      }
+    } catch (e) {
+      if (e.code !== 11000) console.error('[blog-views] daily count error:', e.message);
+    }
     return res.json({ slug, count: doc.count, likes: doc.likes || 0 });
   } catch (error) {
     // A duplicate-key race on first insert is harmless — treat as success-ish
@@ -136,4 +168,29 @@ const getAllViews = async (req, res) => {
   }
 };
 
-module.exports = { incrementView, getView, getAllViews, setLike };
+// ============================================
+// TRENDING - top articles by unique readers in the last 7 days
+// Endpoint: GET /api/blog-views/trending   (public, cached 10 minutes)
+// ============================================
+// Returns { items: [{ slug, week, rising }] }. items is EMPTY until the best article has at
+// least TRENDING_MIN reads in the week, so the page shows no thin or empty list.
+const TRENDING_MIN = 20;
+let trendingCache = { at: 0, data: { items: [] } };
+const getTrending = async (req, res) => {
+  try {
+    if (Date.now() - trendingCache.at < 10 * 60 * 1000) return res.json(trendingCache.data);
+    const days = lastDays(14);
+    const [rows, first] = await Promise.all([
+      BlogViewDay.find({ day: { $in: days } }, 'slug day count -_id').lean(),
+      BlogViewDay.findOne({}, 'day -_id').sort({ day: 1 }).lean(),
+    ]);
+    const { items } = buildTrending(rows, { min: TRENDING_MIN, limit: 6, firstDay: first ? first.day : null });
+    const data = { items: items.map(({ slug, week, rising }) => ({ slug, week, rising })) };
+    trendingCache = { at: Date.now(), data };
+    return res.json(data);
+  } catch (error) {
+    console.error('[blog-views] trending error:', error.message);
+    return res.json({ items: [] }); // the page just hides the row
+  }
+};
+module.exports = { incrementView, getView, getAllViews, setLike, getTrending };
