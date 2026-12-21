@@ -565,6 +565,19 @@ export const reviewAPI = {
 // BLOG VIEW API calls (public per-article read counter)
 // ============================================
 
+// Anonymous reading depth (utils/readTracker.js): one tiny beacon when the reader leaves.
+// text/plain so the browser sends it without a CORS pre-flight; errors are always ignored.
+export const blogReadAPI = {
+  send: (slug, payload) => {
+    try {
+      const url = `${API.defaults.baseURL}/blog-reads/${slug}`;
+      const body = JSON.stringify(payload);
+      if (typeof navigator !== 'undefined' && navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' }))) return;
+      fetch(url, { method: 'POST', body, keepalive: true, headers: { 'Content-Type': 'text/plain' } }).catch(() => {});
+    } catch { /* never bother the reader */ }
+  },
+};
+
 export const blogViewAPI = {
   // Current view count + likes for one article (no increment) → { count, likes }
   get: (slug) => API.get(`/blog-views/${slug}`),

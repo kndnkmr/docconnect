@@ -20,6 +20,7 @@
 
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { markDoctorClick } from '../utils/readTracker';
 
 // Your GA4 Measurement ID. Configurable via a VITE_ env var (so it can be
 // swapped per environment or rotated without a code change), with the current
@@ -37,6 +38,8 @@ const GA_MEASUREMENT_ID = import.meta.env.VITE_GA_MEASUREMENT_ID || 'G-28BZZQPPX
 // details (e.g. { doctor_id, article_slug }).
 export function trackEvent(eventName, params = {}) {
   try {
+    // Reading-depth stats also record whether a reader tapped "find a doctor" on an article.
+    if (eventName === 'find_doctor_click' && params && params.article_slug) markDoctorClick();
     if (typeof window === 'undefined' || typeof window.gtag !== 'function') return;
     if (!eventName) return;
     window.gtag('event', eventName, { ...params, send_to: GA_MEASUREMENT_ID });

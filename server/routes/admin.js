@@ -28,6 +28,9 @@ router.get('/stats', getStats);
 // and pay (reads attribution stored at signup). ?days=90 by default.
 router.get('/marketing', require('../controllers/adminController').getMarketing);
 
+// GET /api/admin/blog-reads - how far readers get in each article (anonymous counts)
+router.get('/blog-reads', require('../controllers/blogReadController').getReadingSummary);
+
 // POST /api/admin/reviews - record an offline review on an EXISTING completed
 // appointment (needs the appointment id).
 router.post('/reviews', require('../controllers/reviewController').createOfflineReview);

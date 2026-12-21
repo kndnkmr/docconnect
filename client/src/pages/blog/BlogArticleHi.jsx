@@ -19,7 +19,8 @@ import { trackEvent } from '../../components/Analytics';
 import { articleMeta } from './blogMeta';
 import { useLang } from '../../context/LangContext';
 import { hasHindiDev, loadHindi } from './hindiAvailable';
-import { blogViewAPI } from '../../services/api';
+import { blogViewAPI, blogReadAPI } from '../../services/api';
+import { startReadTracking } from '../../utils/readTracker';
 import { hasTelugu } from './teAvailable';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { ShortCard, SubscribeCard } from '../../components/YouTubeCards';
@@ -252,6 +253,8 @@ export default function BlogArticleHi() {
     }).catch(() => {});
     return () => { off = true; };
   }, [slug]);
+  // Anonymous reading depth (how far readers get): see utils/readTracker.js
+  useEffect(() => startReadTracking({ slug, lang: 'hi', send: blogReadAPI.send }), [slug]);
   // Top-bar English / हिंदी switch: this page is Hindi, so the switch shows हिंदी here,
   // and tapping English opens the English article.
   const navigate = useNavigate();
@@ -397,7 +400,7 @@ export default function BlogArticleHi() {
           <button type="button" onClick={nativeShare} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}>📤 शेयर</button>
         </div>
         <p className="mb-6 text-xs text-gray-500">यह अंग्रेज़ी लेख का हिंदी अनुवाद है। कुछ चिकित्सा शब्द (जैसे ORS, BP) अंग्रेज़ी में ही रखे गए हैं। कोई अंतर हो तो अंग्रेज़ी लेख ही मान्य है।</p>
-        <div className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
+        <div data-read-body className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
           {content.map((b, i) => (
             <Fragment key={i}>
               {isTriageTable(b) ? <TriageCards b={b} inline={inline} />

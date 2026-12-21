@@ -44,7 +44,8 @@ import { withBrandNote, englishSpeakable } from './brandNote';
 import { isTriageTable, TriageCards, isMythTable, MythCards, Figure } from '../../components/ArticleVisuals';
 import { VISUALS } from './visuals';
 import { hasArticle, loadArticleBody, readyArticle, prefetchArticle, articleFailed, whenArticleSettles } from './articleBodies';
-import { blogViewAPI } from '../../services/api';
+import { blogViewAPI, blogReadAPI } from '../../services/api';
+import { startReadTracking } from '../../utils/readTracker';
 import { hasTelugu } from './teAvailable';
 import { hasHindiDev } from './hindiAvailable';
 import { INTERNAL_LINKS } from './linkMap';
@@ -406,6 +407,9 @@ function BlogArticle({ defaultLang = 'en' }) {
     };
   }, [article, slug, hiUi]);
 
+  // Anonymous reading depth (how far readers get): see utils/readTracker.js
+  const articleReady = !!article;
+  useEffect(() => (articleReady ? startReadTracking({ slug, lang: 'en', send: blogReadAPI.send }) : undefined), [slug, articleReady]);
   // ---- 🔊 Listen (the phone reads the article aloud; free, works offline) ----
   // Pause = stop and remember the sentence, so it resumes reliably even on
   // phones where speechSynthesis.pause() is broken.
@@ -930,7 +934,7 @@ function BlogArticle({ defaultLang = 'en' }) {
             auto-links are deduped across the whole article (each target linked
             once) and never link back to this same article. Renders either the
             English content or, when the reader picks it, the Hinglish version. */}
-        <div ref={bodyRef} className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
+        <div ref={bodyRef} data-read-body className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
           {renderedBody}
         </div>
 

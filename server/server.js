@@ -422,6 +422,8 @@ app.use('/api/push', pushRoutes);
 // shown on each article, independent of Google Analytics)
 const blogViewRoutes = require('./routes/blogView');
 app.use('/api/blog-views', blogViewRoutes);
+// Blog reading depth (anonymous counters; powers the admin Reading tab)
+app.use('/api/blog-reads', require('./routes/blogRead'));
 
 // ---- STEP 7: Handle 404 (route not found) ----
 // If none of the routes above matched, this catches it

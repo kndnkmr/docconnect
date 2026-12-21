@@ -17,6 +17,8 @@ import { Helmet } from 'react-helmet-async';
 import toast from 'react-hot-toast';
 import SEO from '../../components/SEO';
 import { trackEvent } from '../../components/Analytics';
+import { blogReadAPI } from '../../services/api';
+import { startReadTracking } from '../../utils/readTracker';
 import { articleMeta } from './blogMeta';
 import { hasTelugu, loadTelugu } from './teAvailable';
 
@@ -150,6 +152,9 @@ export default function BlogArticleTe() {
   useEffect(() => { window.scrollTo(0, 0); }, [slug]);
   // Counts Telugu reads so the pilot shows whether Telugu readers exist.
   useEffect(() => { if (te) trackEvent('telugu_article_view', { article_slug: slug }); }, [te, slug]);
+  // Anonymous reading depth (how far readers get): see utils/readTracker.js
+  const teReady = !!te;
+  useEffect(() => (teReady ? startReadTracking({ slug, lang: 'te', send: blogReadAPI.send }) : undefined), [slug, teReady]);
 
   // No such article, or no Telugu version yet: go to the page that exists.
   if (!meta) return <Navigate to="/blog" replace />;
@@ -221,7 +226,7 @@ export default function BlogArticleTe() {
           <button type="button" onClick={nativeShare} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}>📤 షేర్</button>
         </div>
         <p className="mb-6 text-xs text-gray-500">ఇది ఇంగ్లీష్ వ్యాసానికి తెలుగు అనువాదం. ఏదైనా తేడా ఉంటే ఇంగ్లీష్ వ్యాసమే ప్రామాణికం.</p>
-        <div className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
+        <div data-read-body className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
           {te.content.map((b, i) => block(b, i))}
         </div>
         <div className="mt-10 mb-6 rounded-2xl border border-primary-200 bg-primary-50 p-5 text-center">
