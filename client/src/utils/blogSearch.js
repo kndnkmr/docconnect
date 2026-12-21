@@ -12,7 +12,7 @@
 //      boost the ranking but are not required.
 // Tests: tests/blogSearch.test.mjs.
 
-const HI_WORDS = [
+export const HI_WORDS = [
   [/पेट/, 'stomach'], [/दर्द/, 'pain'], [/बुखार/, 'fever'], [/खांसी|खाँसी/, 'cough'], [/जुकाम|सर्दी/, 'cold'],
   [/सिर ?दर्द|सिर/, 'headache'], [/माइग्रेन/, 'migraine'], [/शुगर|डायबिटीज|मधुमेह/, 'diabetes'],
   [/बीपी|ब्लड ?प्रेशर|रक्तचाप/, 'bp'], [/दिल|हार्ट|हृदय/, 'heart'], [/सीने|छाती/, 'chest'],
@@ -30,7 +30,7 @@ const HI_WORDS = [
 // Families of words that mean (roughly) the same problem. Any one matching
 // counts. Terms match from the start of a word ("back" ≠ "feedback");
 // short ones (≤3 letters) must be the whole word ("gas" ≠ "gastric").
-const FAMILIES = [
+export const FAMILIES = [
   ['stomach', 'pet', 'gut', 'abdomen', 'abdominal', 'belly', 'digestion', 'digestive', 'acidity', 'gas', 'peptic', 'ibs', 'bloating', 'gastritis', 'indigestion'],
   ['diabetes', 'sugar', 'diabetic', 'glucose', 'madhumeh', 'hba1c', 'insulin'],
   ['bp', 'blood pressure', 'hypertension', 'pressure'],
@@ -68,13 +68,13 @@ const FAMILIES = [
 ];
 
 // Help the ranking but never required on their own.
-const OPTIONAL = new Set(['pain', 'pains', 'ache', 'dard', 'problem', 'problems', 'issue', 'symptom', 'symptoms', 'sign', 'signs',
+export const OPTIONAL = new Set(['pain', 'pains', 'ache', 'dard', 'problem', 'problems', 'issue', 'symptom', 'symptoms', 'sign', 'signs',
   'treatment', 'cure', 'ilaj', 'ilaaj', 'jhadna', 'jhadte', 'girna', 'girte', 'nahi', 'aati', 'aata', 'remedy', 'remedies', 'home', 'causes', 'cause', 'tips']);
 // Too common to mean anything.
-const STOP = new Set(['kya', 'hai', 'ka', 'ki', 'ke', 'ko', 'me', 'mein', 'se', 'aur', 'and', 'the', 'of', 'in', 'for', 'how', 'to',
+export const STOP = new Set(['kya', 'hai', 'ka', 'ki', 'ke', 'ko', 'me', 'mein', 'se', 'aur', 'and', 'the', 'of', 'in', 'for', 'how', 'to',
   'what', 'is', 'my', 'a', 'an', 'on', 'with', 'kaise', 'kyu', 'kyon', 'hota', 'hoti', 'mera', 'meri', 'mujhe']);
 
-const FAMILY_OF = new Map();
+export const FAMILY_OF = new Map();
 for (const fam of FAMILIES) for (const w of fam) FAMILY_OF.set(w, fam);
 const PHRASES = FAMILIES.flat().filter((w) => w.includes(' ')).sort((a, b) => b.length - a.length);
 

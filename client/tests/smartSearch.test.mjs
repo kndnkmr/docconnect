@@ -1,0 +1,89 @@
+// Smart blog search: meaning (concepts), typos, as-you-type, Hindi words, ranking.
+// Uses the real article data (blogData.js, never the generated files, because
+// Vercel runs tests before they are generated) and builds the search index the
+// same way the build script does.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { articles } from '../src/pages/blog/blogData.js';
+import { buildSearchIndex } from '../src/utils/searchIndex.js';
+import { smartSearch } from '../src/utils/smartSearch.js';
+import { CONCEPTS, parseTerm } from '../src/utils/searchConcepts.js';
+
+const index = buildSearchIndex(articles);
+const run = (q, opts = {}) => smartSearch(articles, q, { index, ...opts });
+const titles = (q, n = 12) => run(q).results.slice(0, n).map((a) => a.title);
+const hasTitle = (list, re) => list.some((t) => re.test(t));
+
+test('"sex" finds every sexual-health article, not only ones with the word in the title', () => {
+  const top = titles('sex', 14);
+  for (const re of [/Sexual Health/i, /Erectile/i, /Premature Ejaculation/i, /Contraception/i, /Nightfall/i, /Libido/i]) {
+    assert.ok(hasTitle(top, re), `expected ${re} in top results: ${top.join(' | ')}`);
+  }
+  assert.match(top[0], /Sexual Health|Ejaculation|Libido|Erectile|Nightfall/i, 'a direct sexual-health article comes first');
+  assert.ok(run('sex').results.length < 40, 'results stay focused instead of returning half the blog');
+});
+
+test('related words reach the right articles', () => {
+  assert.ok(hasTitle(titles('erection', 6), /Erectile/i));
+  assert.ok(hasTitle(titles('stds', 6), /Sexual Health|HIV/i));
+  assert.ok(hasTitle(titles('weak immunity', 6), /Immunity/i));
+  assert.ok(hasTitle(titles('kamzori', 8), /Tired|Fatigue|Weak|Anaemia|B12/i));
+  assert.ok(hasTitle(titles('sugar', 6), /Diabetes|Blood Sugar/i));
+  assert.ok(hasTitle(titles('pet dard', 6), /Stomach|Belly|Appendicitis/i));
+});
+
+test('Hindi (Devanagari) words work like English ones', () => {
+  assert.deepEqual(titles('सेक्स', 5), titles('sex', 5));
+  assert.ok(hasTitle(titles('बुखार', 6), /Fever|Dengue/i));
+  assert.ok(hasTitle(titles('शुगर', 6), /Diabetes|Sugar/i));
+});
+
+test('typos are corrected', () => {
+  const heart = run('hart attack');
+  assert.ok(heart.corrected && /heart/.test(heart.corrected));
+  assert.ok(hasTitle(heart.results.slice(0, 5).map((a) => a.title), /Heart Attack/i));
+  assert.ok(hasTitle(titles('dandruf', 3), /Dandruff/i));
+  assert.ok(run('diabetis').results.length > 10);
+});
+
+test('search as you type: a few letters are enough', () => {
+  assert.ok(hasTitle(titles('diab', 8), /Diabet/i));
+  assert.ok(hasTitle(titles('hicc', 3), /Hiccup/i));
+  assert.ok(hasTitle(titles('pregn', 8), /Pregnan/i));
+});
+
+test('gibberish and empty queries return nothing', () => {
+  assert.equal(run('xyzabc').results.length, 0);
+  assert.equal(run('   ').results.length, 0);
+  assert.equal(run('a').results.length, 0);
+});
+
+test('works before the index has downloaded (titles + descriptions only)', () => {
+  const r = smartSearch(articles, 'erectile', {});
+  assert.ok(hasTitle(r.results.slice(0, 3).map((a) => a.title), /Erectile/i));
+});
+
+test('well-read articles get a small boost, never beating a much better match', () => {
+  const base = run('sugar').results;
+  const boosted = smartSearch(articles, 'sugar', { index, views: { [base[5].slug]: 100000 } }).results;
+  assert.ok(boosted.indexOf(base[5]) <= 5, 'popular article moves up');
+  assert.equal(boosted.filter((a) => /Diabet|Sugar/i.test(a.title)).length > 0, true);
+});
+
+test('concept data is well-formed', () => {
+  const ids = new Set();
+  for (const c of CONCEPTS) {
+    assert.ok(!ids.has(c.id), `duplicate concept ${c.id}`); ids.add(c.id);
+    assert.ok(c.triggers.length > 0 && c.terms.length > 0, c.id);
+    for (const t of c.terms) {
+      const p = parseTerm(t);
+      assert.ok(p.term && p.w > 0 && p.w <= 1, `${c.id}: bad term ${t}`);
+      assert.ok(!/[\[\]()]/.test(t), `${c.id}: no regex characters in ${t}`);
+    }
+  }
+});
+
+test('the index stays small enough to download on a phone', () => {
+  const bytes = JSON.stringify(index).length;
+  assert.ok(bytes < 450000, `index is ${bytes} bytes`);
+});

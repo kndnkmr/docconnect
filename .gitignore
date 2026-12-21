@@ -46,6 +46,7 @@ client/src/pages/blog/blogMeta.js
 client/src/pages/blog/articles/
 # 3 newest articles per specialty, for doctor pages (same generator).
 client/src/pages/blog/specialtyArticles.js
+client/src/pages/blog/searchIndex.js
 
 # On-phone report reader files (Tesseract.js worker, cores, English data).
 # Copied from node_modules by scripts/copy-tesseract.mjs on every build/dev.

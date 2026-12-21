@@ -16,7 +16,7 @@ import { blogViewAPI } from '../../services/api';
 import { trackEvent } from '../../components/Analytics';
 import { useLang } from '../../context/LangContext';
 import VoiceSearch, { isVoiceSupported } from '../../components/VoiceSearch';
-import { searchArticles } from '../../utils/blogSearch';
+import { smartSearch } from '../../utils/smartSearch';
 import { KITCHEN_SLUGS } from './kitchenArticles';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { getContinue, getSaved } from '../../utils/blogReading';
@@ -91,7 +91,7 @@ const TXT = {
     noResults: (q) => `No articles for “${q}”`, noResultsHint: 'Try a simpler word (e.g. "fever", "BP"), or pick a topic.', showAll: 'Show all articles',
     continue: '↩ Continue reading', saved: '⭐ Saved', popular: '🔥 Most read', latest: 'Latest articles', topicArticles: (t) => `${t} articles`,
     more: 'Show more articles ↓', min: 'read', consult: '🩺 Talk to a doctor from home', consultBtn: 'Find a doctor →', readPct: (p) => `${p}% read`,
-    suggestionsFor: (q) => `Top matches for “${q}”`, seeAll: (n) => `See all ${n} →`,
+    suggestionsFor: (q) => `Top matches for “${q}”`, seeAll: (n) => `See all ${n} →`, showingFor: (c) => `Showing results for “${c}”`,
   },
   hi: {
     title: 'स्वास्थ्य जानकारी', sub: (n) => `${n} लेख · आसान भाषा में, डॉक्टरों द्वारा जाँचे हुए`, readsAfter: ' बार पढ़े गए, और गिनती जारी है',
@@ -99,7 +99,7 @@ const TXT = {
     noResults: (q) => `“${q}” के लिए कोई लेख नहीं मिला`, noResultsHint: 'कोई आसान शब्द लिखें (जैसे "बुखार", "BP"), या कोई विषय चुनें।', showAll: 'सभी लेख दिखाएं',
     continue: '↩ पढ़ना जारी रखें', saved: '⭐ सेव किए हुए', popular: '🔥 सबसे ज़्यादा पढ़े गए', latest: 'नए लेख', topicArticles: (t) => `${t} के लेख`,
     more: 'और लेख देखें ↓', min: 'में पढ़ें', consult: '🩺 घर बैठे डॉक्टर से बात करें', consultBtn: 'डॉक्टर खोजें →', readPct: (p) => `${p}% पढ़ा`,
-    suggestionsFor: (q) => `“${q}” से मिलते लेख`, seeAll: (n) => `सभी ${n} देखें →`,
+    suggestionsFor: (q) => `“${q}” से मिलते लेख`, seeAll: (n) => `सभी ${n} देखें →`, showingFor: (c) => `“${c}” के नतीजे दिखा रहे हैं`,
   },
 };
 
@@ -117,6 +117,9 @@ function BlogList() {
   const [saved] = useState(() => getSaved());
   const [teTitles, setTeTitles] = useState(null);
   const [hindiTitles, setHindiTitles] = useState(null);
+  // Smart-search index (headings + key words of every article, ~95 KB gzipped): fetched
+  // only when someone actually searches. Until it arrives, titles + descriptions are searched.
+  const [searchIdx, setSearchIdx] = useState(null);
   const sentinel = useRef(null);
 
   // Read counts (non-blocking; the page works without them).
@@ -131,6 +134,11 @@ function BlogList() {
     if (titlesHi || (!hi && !query)) return;
     import('./hindiTitles').then((m) => setTitlesHi(m.hindiTitles)).catch(() => {});
   }, [hi, query, titlesHi]);
+
+  useEffect(() => {
+    if (searchIdx || !query.trim()) return;
+    import('./searchIndex').then((m) => setSearchIdx(m.searchIndex)).catch(() => {});
+  }, [query, searchIdx]);
 
   // Telugu titles (one small generated file) only when the తెలుగు tab is opened.
   useEffect(() => {
@@ -151,12 +159,13 @@ function BlogList() {
   const sorted = useMemo(() => [...articles].sort((a, b) => new Date(b.publishedDate) - new Date(a.publishedDate)), []);
   const q = query.trim();
   const active = TOPIC_TABS.find((c) => c.key === category) || TOPIC_TABS[0];
+  const found = useMemo(() => (q ? smartSearch(sorted, q, { index: searchIdx, titlesHi, views }) : null), [q, sorted, searchIdx, titlesHi, views]);
   const list = useMemo(() => {
-    const base = q ? searchArticles(sorted, q, titlesHi || {}) : sorted;
+    const base = found ? found.results : sorted;
     if (active.te) return base.filter((a) => TE_SET.has(a.slug)).sort((x, y) => (views[y.slug] || 0) - (views[x.slug] || 0));
     if (active.slugs) return base.filter((a) => active.slugs.has(a.slug));
     return active.specs ? base.filter((a) => active.specs.includes(a.specialization)) : base;
-  }, [q, sorted, titlesHi, active, views]);
+  }, [found, sorted, active, views]);
   useEffect(() => { setShown(PAGE); }, [q, category]);
 
   // Draw more as the reader nears the end (button stays as a fallback).
@@ -243,7 +252,7 @@ function BlogList() {
           {/* Live top matches right under the box */}
           {suggestions.length > 0 && (
             <div className="mt-2 bg-white rounded-2xl shadow-lg overflow-hidden text-gray-900" role="list" aria-label={t.suggestionsFor(q)}>
-              <p className="px-4 pt-3 pb-1 text-xs text-gray-600">{t.suggestionsFor(q)}</p>
+              <p className="px-4 pt-3 pb-1 text-xs text-gray-600">{found && found.corrected ? t.showingFor(found.corrected) : t.suggestionsFor(q)}</p>
               {suggestions.map((a) => (
                 <Link key={a.slug} to={hrefOf(a.slug)} role="listitem" {...early(a.slug)} onClick={() => trackEvent('blog_suggestion_click', { article_slug: a.slug })}
                   className="flex items-center gap-3 px-4 py-2.5 hover:bg-primary-50 border-t border-gray-100">
