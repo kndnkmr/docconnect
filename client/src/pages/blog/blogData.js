@@ -10745,8 +10745,8 @@ export const articles = [
   },
   {
     slug: 'living-well-with-a-chronic-condition-guide',
-    title: 'Living Well with a Long-Term Condition: A Practical Guide',
-    description: 'A diagnosis like diabetes, high blood pressure, or asthma is not the end of a good life — it is the start of managing it well. A supportive guide to living fully with a chronic condition.',
+    title: 'Living With a Chronic Condition: Daily Habits, Mind and Your Doctor',
+    description: 'Living with diabetes, high BP, asthma or another long-term illness? The daily habits that matter most, caring for your mind, and working well with your doctor.',
     specialization: 'General Physician',
     publishedDate: '2026-08-06',
     readTime: '7 min',
@@ -11614,8 +11614,8 @@ export const articles = [
   },
   {
     slug: 'why-you-bruise-easily-causes-when-to-worry-guide',
-    title: "Bruising Easily or Unexplained Bruises? Causes and When to See a Doctor",
-    description: "Why do you bruise so easily? Common harmless reasons, medicines and conditions that cause unexplained bruising, and the warning signs that need a doctor.",
+    title: "Why Do I Bruise So Easily? Causes and When to See a Doctor",
+    description: "Bruising easily or finding unexplained bruises? Common harmless reasons, medicines and conditions that cause it, and the warning signs that need a doctor.",
     specialization: 'General Physician',
     publishedDate: '2026-08-06',
     readTime: '6 min',
@@ -12010,8 +12010,8 @@ export const articles = [
   },
   {
     slug: 'stomach-growling-rumbling-why-it-happens-guide',
-    title: 'Why Does My Stomach Growl and Rumble?',
-    description: 'That loud gurgle from your belly — in a quiet meeting, of course — is usually completely normal. A light, informative guide to why your stomach rumbles, what it means, and the rare times it is worth checking.',
+    title: 'Why Does My Stomach Growl? Causes and When to Worry',
+    description: 'Why does your stomach growl and rumble? It is usually completely normal. A light guide to what it means and the rare times it is worth checking.',
     specialization: 'Gastroenterologist',
     publishedDate: '2026-08-06',
     readTime: '5 min',
@@ -21063,8 +21063,8 @@ export const articles = [
   },
   {
     "slug": "brain-fog-forgetfulness-poor-concentration-causes-guide",
-    "title": "Brain Fog: Causes, Treatment and What Helps (Forgetfulness, Poor Focus)",
-    "description": "Forgetful, can't focus, head feels \"foggy\"? The common fixable causes (sleep, stress, B12, thyroid), simple tests, and signs that need a neurologist.",
+    "title": "Causes of Brain Fog: Forgetfulness, Poor Focus and What Helps",
+    "description": "Causes of brain fog: the common fixable reasons (sleep, stress, B12, thyroid), simple tests, and the signs that need a neurologist.",
     "specialization": "Neurologist",
     "publishedDate": "2026-11-01",
     "readTime": "7 min",
