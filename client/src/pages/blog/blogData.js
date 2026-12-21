@@ -67411,5 +67411,1885 @@ export const articles = [
         "text": "Thinking about LASIK or tired of glasses? Ask an eye doctor online."
       }
     ]
+  },
+  {
+    "slug": "kapalbhati-anulom-vilom-bhramari-pranayama-how-to-do-benefits-who-should-avoid-guide",
+    "title": "Kapalbhati, Anulom Vilom and Bhramari: How to Do Them, Real Benefits and Who Should Avoid Them",
+    "description": "A clear guide to Kapalbhati, Anulom Vilom and Bhramari pranayama: step-by-step method, how long to practise, what research shows, big claims that are false, and who should avoid them (BP, heart, hernia, pregnancy, reflux).",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🌬️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Kapalbhati and Anulom Vilom are two of the most popular breathing practices in India, shown on TV and shared in videos with big promises: cures for diabetes, thyroid, blocked arteries and even cancer. Breathing exercises can be calming and good for fitness, but they are not cures, and a forceful practice like Kapalbhati can cause harm in some people. This guide explains how to do three common pranayamas, what the research honestly shows, and who should avoid them."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**Anulom Vilom** (alternate nostril breathing) and **Bhramari** (humming) are gentle, slow and safe for most people. **Kapalbhati** uses sharp, forceful exhalations and is **not** for people with high or uncontrolled BP, heart disease, hernia, pregnancy, active acid reflux or ulcer, recent surgery, epilepsy or vertigo. Start slowly and stop if you feel dizzy. These practices can help relaxation and breath control. They do not cure diabetes, thyroid disease, blockages or cancer, and they are never a reason to stop medicines."
+      },
+      {
+        "type": "heading",
+        "text": "The Three Practices Compared"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Kapalbhati",
+          "Anulom Vilom",
+          "Bhramari"
+        ],
+        "rows": [
+          [
+            "Type",
+            "Forceful, fast exhalations",
+            "Slow, gentle alternate-nostril breathing",
+            "Slow breathing with a humming sound"
+          ],
+          [
+            "Effect",
+            "Stimulating, works the belly muscles",
+            "Calming, balancing",
+            "Very calming, soothing the mind"
+          ],
+          [
+            "Risk",
+            "Highest. Can cause dizziness, and raises pressure in the belly and chest",
+            "Low",
+            "Low"
+          ],
+          [
+            "Best time",
+            "Empty stomach, morning, 3 to 4 hours after food",
+            "Any time, ideally on an empty stomach or 2 hours after food",
+            "Any time. Good before sleep"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Do Anulom Vilom"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Sit comfortably** with a straight back, on a chair or the floor. Relax your shoulders",
+          "**Close the right nostril** with your right thumb. **Breathe in slowly** through the left nostril for about 4 counts",
+          "**Close the left nostril** with your ring finger, release the thumb, and **breathe out slowly** through the right for about 4 to 6 counts",
+          "**Breathe in through the right,** close it, and **breathe out through the left.** This is one round",
+          "**Keep it smooth and quiet,** with no force and **no holding the breath** if you are a beginner or have BP or heart problems",
+          "**Do 5 to 10 minutes,** or 10 to 20 rounds. Stop if you feel dizzy or breathless"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Do Kapalbhati (If You Are Fit for It)"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Sit with a straight back** on an empty stomach, at least 3 to 4 hours after a meal. Place your hands on your knees",
+          "**Take a normal breath in.** Then **push the breath out sharply** through the nose by pulling the belly in quickly. The breath in happens by itself, passively, as the belly relaxes",
+          "**Start with 20 to 30 strokes** at a slow pace, about 1 stroke a second. Then rest and breathe normally",
+          "**Do 2 to 3 rounds.** Beginners should keep the total to a few minutes. Increase only slowly, over weeks",
+          "**Stop at once** if you feel dizzy, get a headache, chest or belly pain, or feel your heart racing"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How to Do Bhramari"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Sit comfortably** with your eyes closed. Place your index fingers gently on the small flap in front of each ear, or simply rest your hands on your knees. **Do not press hard on the ears**",
+          "**Breathe in slowly** through the nose",
+          "**Breathe out slowly** with a soft humming sound, like a bee, with your lips closed. Feel the vibration in the head and face",
+          "**Repeat 5 to 10 times,** and then sit quietly for a minute. Avoid it if you have an ear infection or ear pain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What the Research Shows"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Slow breathing** (like Anulom Vilom and Bhramari) can lower heart rate and BP a little in the short term, and help people feel calmer. Many studies are small and short",
+          "**Kapalbhati:** studies are few and small. They suggest mild effects on breathing and relaxation. There is no good evidence that it cures disease or burns belly fat in a special way",
+          "**Breathing practices help best alongside** medicines, a healthy diet, activity and sleep, not instead of them",
+          "**Training the breath** can build awareness and help in stress, but it is not a treatment for diabetes, thyroid problems, heart blockages or cancer"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid or Ask a Doctor First"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Condition",
+          "Advice"
+        ],
+        "rows": [
+          [
+            "High or uncontrolled BP, heart disease, or a past stroke",
+            "Avoid Kapalbhati and breath holding. Gentle Anulom Vilom and Bhramari only, after your doctor agrees"
+          ],
+          [
+            "Pregnancy",
+            "Avoid Kapalbhati and breath holding. Only slow, gentle breathing with your doctor’s approval"
+          ],
+          [
+            "Hernia, piles, recent abdominal or chest surgery, slipped disc",
+            "Avoid Kapalbhati, since it raises pressure in the belly"
+          ],
+          [
+            "Acid reflux, stomach ulcer, or a full stomach",
+            "Avoid Kapalbhati, and never practise right after meals"
+          ],
+          [
+            "Epilepsy, vertigo or frequent dizziness, severe anxiety or panic attacks",
+            "Avoid fast or forceful breathing, which can trigger symptoms"
+          ],
+          [
+            "Glaucoma, asthma, COPD, nosebleeds, or a cold or blocked nose",
+            "Ask a doctor first. Avoid forceful practices during a flare-up or when blocked"
+          ],
+          [
+            "Heavy periods",
+            "Some teachers advise avoiding Kapalbhati during heavy bleeding. Listen to your body"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Kapalbhati cures diabetes, thyroid, cancer and blocked arteries.\"",
+            "No breathing practice cures these. They can be part of a healthy routine, alongside treatment"
+          ],
+          [
+            "\"The more you do, the better. Do it for an hour.\"",
+            "Long, forceful practice can cause dizziness, belly pain or worsen BP. Short and regular is safer"
+          ],
+          [
+            "\"Kapalbhati melts belly fat.\"",
+            "You cannot lose fat from one area by working that area. Belly fat reduces with overall weight loss through food, activity and sleep"
+          ],
+          [
+            "\"I can stop my BP or sugar tablets once I do pranayama.\"",
+            "Never stop medicines on your own. Ask your doctor, who will adjust them only if your readings stay normal"
+          ],
+          [
+            "\"Anulom Vilom must be done holding the breath for a long time.\"",
+            "Beginners should not hold the breath at all. Slow, smooth breathing is what matters"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Medical Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Slight light-headedness that passes in a few seconds when you start, or a feeling of calm",
+            "Slow down, breathe normally between rounds, and keep the practice gentle"
+          ],
+          [
+            "🟡 Consultation",
+            "You have BP, heart, lung, hernia, reflux or pregnancy issues, you get headaches or dizziness with practice, or you want to use pranayama alongside medicines",
+            "Check with a doctor before starting, and ask which practices suit you"
+          ],
+          [
+            "🔴 Stop and get help today",
+            "Chest pain, fainting, severe breathlessness, a very fast or irregular heartbeat, a sudden severe headache, or weakness on one side during or after practice",
+            "Stop at once. Call 112 or go to a hospital"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can check your BP and heart, tell you which breathing practices are safe for you and how to fit them with your medicines in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (reviews of slow breathing and yoga breathing trials; NHS; Ministry of AYUSH yoga protocol; Morarji Desai National Institute of Yoga). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want to start pranayama safely with BP or other health issues? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-weight-loss-belly-fat-does-it-work-best-asanas-surya-namaskar-diet-guide",
+    "title": "Yoga for Weight Loss and Belly Fat: Does It Work? What Helps and What Does Not",
+    "description": "Can yoga reduce weight and belly fat? What studies show, how many calories yoga burns, which styles and poses help most, why spot reduction is a myth, how to combine yoga with food, walking and sleep, and who should be careful.",
+    "specialization": "General Physician",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "⚖️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "“Do this yoga pose and lose belly fat in 7 days” is one of the commonest promises online. Yoga is good for the body and mind, but it is not a quick fat-burner. The honest answer is that yoga can help with weight loss as one part of a plan that includes food, other activity and sleep, and some styles of yoga burn more calories than others. This guide explains what research shows, what to practise, and why the food on your plate matters more than any pose."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Yoga alone usually leads to **small weight loss.** A gentle class burns about as much as a slow walk, while **faster flowing styles (Surya Namaskar, power yoga)** burn more. You **cannot reduce fat from just the belly** by doing belly poses. Safe weight loss is about **0.5 to 1 kg a week,** from eating less, moving more (walking plus strength work) and sleeping 7 to 8 hours. Yoga helps by building the habit, easing stress and improving awareness of hunger. In Indians, a waist of **90 cm or more in men and 80 cm or more in women** signals higher health risk."
+      },
+      {
+        "type": "heading",
+        "text": "What Studies Show"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Weight:** reviews of trials suggest yoga leads to small drops in weight and BMI, mostly in people who were overweight, and more with regular, longer programmes",
+          "**Waist and metabolic health:** some trials show better waist size, BP, sugar and cholesterol, helped by regular practice",
+          "**Habits:** people who practise yoga often report eating more mindfully, sleeping better and feeling less stress, which supports weight control",
+          "**Not a quick fix:** results are modest and many studies are small. Yoga works best with other changes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Which Yoga Burns More?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Style",
+          "Effort",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Gentle or restorative yoga",
+            "Light",
+            "Great for stress, sleep and flexibility. Burns few calories"
+          ],
+          [
+            "Hatha yoga (holding poses)",
+            "Light to moderate",
+            "Builds strength and balance. Good for beginners"
+          ],
+          [
+            "Surya Namaskar at a steady pace",
+            "Moderate",
+            "A good all-round routine. Burns more as you speed up and add rounds. (See our guide on Surya Namaskar.)"
+          ],
+          [
+            "Power or vinyasa yoga",
+            "Moderate to vigorous",
+            "Flowing, strong style. Burns the most, but is not for beginners or those with joint or heart problems"
+          ],
+          [
+            "Brisk walking (for comparison)",
+            "Moderate",
+            "30 minutes a day is easy, free and well proven. Combine it with yoga"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Poses That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Surya Namaskar,** 6 to 12 rounds at a steady pace, working the whole body",
+          "**Standing poses** such as Utkatasana (chair pose), Virabhadrasana (warrior) and Trikonasana (triangle), which build leg and core strength",
+          "**Core poses** such as Naukasana (boat pose), Setu Bandhasana (bridge) and plank, held for short times and built up slowly",
+          "**Twists** such as Ardha Matsyendrasana, for a stretched and toned feeling. They do not burn belly fat directly",
+          "**Relaxation (Shavasana, breathing)** at the end, to lower stress, which helps with appetite and sleep"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Making It Work: A Simple Plan"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Yoga 4 to 5 days a week,** 30 to 45 minutes, including a few rounds of Surya Namaskar",
+          "**Walk 30 minutes** most days, and add 2 days of strength work (squats, push-ups on a wall or floor, resistance bands) as your doctor permits",
+          "**Fix your food,** because this is where most weight loss happens. Cut sugary drinks, sweets, fried snacks and large portions. Fill half the plate with vegetables, a quarter with dal, egg, paneer, fish or chicken, and a quarter with roti or rice. (See our guide on an Indian weight-loss diet.)",
+          "**Sleep 7 to 8 hours.** Short sleep makes you hungrier and raises cravings. (See our guide on sleep and weight gain.)",
+          "**Do not crash diet.** Aim for 0.5 to 1 kg a week. Fast loss brings back more fat and can cause hair loss and weakness",
+          "**Track your waist,** weight and energy every 2 to 4 weeks, not every day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Be Careful"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Joint pain, knee or back problems:** avoid deep knee bends and jumping, and ask a doctor or physiotherapist for gentle versions",
+          "**High BP, heart disease, diabetes, thyroid problems or pregnancy:** check with your doctor first, and avoid forceful breathing and head-down poses if advised",
+          "**Obesity with breathlessness or chest pain on effort:** get a check-up before starting a vigorous routine",
+          "**Eating disorders or a history of them:** talk to a doctor before a weight-loss programme",
+          "**Persistent unexplained weight gain** with tiredness, a swollen face or constipation may be thyroid or another condition. Get tested rather than only exercising"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Belly poses burn belly fat.\"",
+            "Fat comes off the whole body, and where it goes first depends on your genes. Belly poses strengthen muscles, but do not remove belly fat by themselves"
+          ],
+          [
+            "\"I can eat what I like if I do yoga every day.\"",
+            "Food decides most of your weight. A snack can cancel what a whole class burns"
+          ],
+          [
+            "\"Hot yoga or sweating a lot burns more fat.\"",
+            "Sweat is water, not fat. Heat can cause dizziness and dehydration"
+          ],
+          [
+            "\"Kapalbhati or detox drinks flush out fat.\"",
+            "No breathing practice or drink removes fat. See our guide on pranayama for who should avoid Kapalbhati"
+          ],
+          [
+            "\"Weight loss in a week by yoga is possible.\"",
+            "Real fat loss takes weeks to months. Fast scale changes are mostly water"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Slow, steady weight loss of about 0.5 to 1 kg a week, with good energy, on yoga, walking and a balanced diet",
+            "Keep going and track your waist and weight monthly"
+          ],
+          [
+            "🟡 Consultation",
+            "Weight gain despite diet and activity, a waist above 90 cm (men) or 80 cm (women), diabetes or BP, tiredness, or a family history of heart disease",
+            "Book a consultation for tests (thyroid, sugar, cholesterol) and a personal plan"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Chest pain, fainting, severe breathlessness or palpitations during exercise, or rapid unexplained weight loss or gain with swelling",
+            "Stop exercising and go to a hospital. Call 112 for chest pain or fainting"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor or dietitian can check for causes of weight gain and build a diet and activity plan that suits you in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (reviews of yoga and body weight trials; ICMR-NIN Dietary Guidelines for Indians 2024; Consensus Statement for Diagnosis of Obesity and Abdominal Obesity in Asian Indians; WHO physical activity guidelines; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Trying to lose weight with yoga and diet? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-diabetes-blood-sugar-safe-asanas-vajrasana-precautions-hypoglycemia-guide",
+    "title": "Yoga for Diabetes: What Helps Blood Sugar, Safe Asanas and Precautions",
+    "description": "Can yoga control diabetes? What studies show about HbA1c and sugar, safe poses and Vajrasana after meals, precautions for low sugar, eye, foot and nerve problems, and why yoga never replaces diabetes medicines.",
+    "specialization": "Endocrinologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🧘",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many people with diabetes are told that yoga can cure sugar, and some stop their medicines after watching a video. This is dangerous. The honest picture is that regular yoga can help blood sugar a little, along with food, walking and medicines. It also helps stress, sleep, BP and weight, which all matter in diabetes. This guide explains what the evidence shows, which poses are safe, and the precautions needed with low sugar, eye, foot and nerve problems."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Reviews of trials suggest yoga can lower **HbA1c by a small amount (about 0.3 to 0.5 percentage points)** and fasting sugar, along with weight and BP. That is useful but modest. Yoga **does not cure diabetes** and is **never a reason to stop or cut medicines on your own.** If you take insulin or tablets like glimepiride, **carry glucose** and avoid long sessions on an empty stomach, because sugar can fall. Check with a doctor if you have eye damage (retinopathy), foot numbness, heart disease or high BP."
+      },
+      {
+        "type": "heading",
+        "text": "How Yoga May Help in Diabetes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Muscle activity** uses sugar from the blood. Regular movement makes the body respond better to insulin",
+          "**Weight and waist:** helps reduce belly fat, which improves insulin action",
+          "**Stress:** stress hormones raise sugar. Breathing and relaxation can lower stress",
+          "**BP and sleep:** both often improve with yoga and relaxation",
+          "**Habit and motivation:** people who practise yoga often find it easier to follow diet and medicines",
+          "**Walking after meals** helps even more directly. A 10 to 15 minute walk after each meal lowers the sugar rise. Add this to yoga"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Poses and Practices That Suit Most People With Diabetes"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Practice",
+          "Why it is useful",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Surya Namaskar (slow, 4 to 8 rounds)",
+            "Whole-body movement",
+            "Keep the pace slow. Skip it if you have eye damage, high BP or heart problems, or modify it"
+          ],
+          [
+            "Tadasana, Trikonasana, Virabhadrasana",
+            "Build leg and core strength and balance",
+            "Use a wall or chair for balance if your feet are numb"
+          ],
+          [
+            "Ardha Matsyendrasana, Bhujangasana, Setu Bandhasana",
+            "Gentle twist, back bend and bridge for flexibility",
+            "Do not believe claims that they “revive the pancreas.” They are good for movement, not for curing diabetes"
+          ],
+          [
+            "Vajrasana (sitting on the heels) for 5 to 10 minutes after a meal",
+            "Eases digestion, and a short sit is easy after food",
+            "Some small studies suggest a mild help to sugar after meals. Avoid it if you have knee pain or numb feet. Walking after meals is better evidenced"
+          ],
+          [
+            "Anulom Vilom, Bhramari, Shavasana",
+            "Slow breathing and relaxation",
+            "Safe for most. Avoid forceful Kapalbhati if you have BP or heart problems"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Precautions That Matter"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Low sugar (hypoglycemia):** if you take insulin or tablets like glimepiride, glipizide or gliclazide, do not practise for a long time on an empty stomach. Check your sugar before and after, and **keep glucose tablets or sugar nearby.** If you feel shaky, sweaty or dizzy, stop and treat it. (See our guide on low blood sugar.)",
+          "**Timing:** practise 1 to 2 hours after a meal, and not right after eating or injecting insulin",
+          "**Eye damage (retinopathy):** avoid head-down poses (Sirshasana, Sarvangasana, deep forward bends), forceful breath holding and straining, as they can raise pressure in the eye and cause bleeding. Ask your eye doctor",
+          "**Foot numbness (neuropathy):** check your feet daily, practise on a mat and not barefoot on rough floors, do not do balance poses without support, and avoid poses that strain the feet",
+          "**Kidney disease, heart disease or high BP:** get advice before starting, and avoid heavy, strenuous practice",
+          "**Drink water** and carry it. Avoid hot yoga, which can cause dehydration and dizziness",
+          "**Check your sugar** regularly, and note how yoga changes it, so your doctor can adjust medicines if sugar keeps running low"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yoga can cure diabetes, so I can stop my medicines.\"",
+            "Yoga helps control sugar but does not cure type 2 diabetes. Never stop or change medicines without your doctor"
+          ],
+          [
+            "\"Certain poses massage the pancreas and restore insulin.\"",
+            "There is no good evidence that poses repair the pancreas. Benefits come from movement, weight loss and less stress"
+          ],
+          [
+            "\"Do yoga on an empty stomach for best results, even on insulin.\"",
+            "On insulin or sulfonylurea tablets this can cause dangerous low sugar. Eat on time and carry glucose"
+          ],
+          [
+            "\"Headstand and shoulder stand are the best for diabetes.\"",
+            "Head-down poses can be unsafe with eye or BP problems. Skip them unless your doctors say it is fine"
+          ],
+          [
+            "\"Yoga is enough. I do not need walking or diet control.\"",
+            "Yoga works best with diet, walking and medicines. A short walk after meals has some of the best evidence for sugar control"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Stable sugar, no eye, foot or heart problems, and you practise gently 1 to 2 hours after meals",
+            "Continue, monitor your sugar and keep your usual medicines and check-ups"
+          ],
+          [
+            "🟡 Consultation",
+            "Sugar dropping or swinging with yoga, you are on insulin or sulfonylureas, eye or kidney damage, foot numbness or sores, high BP or heart disease, or you want to change medicines",
+            "Book a consultation before changing your practice or any medicine"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Confusion, sweating and shaking that do not improve after sugar, a sugar reading under 54 mg/dL, chest pain, fainting, a sudden change in vision, or a foot wound that is red, swollen or smells",
+            "Treat low sugar first if you can swallow, then go to a hospital. Call 112 if the person is not fully awake"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your sugar logs, adjust medicines safely and tell you which exercises suit your eyes, feet and heart in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (reviews and meta-analyses of yoga trials in type 2 diabetes; American Diabetes Association Standards of Care on physical activity; ICMR guidelines for management of type 2 diabetes; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Want to add yoga to your diabetes care safely? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-high-blood-pressure-safe-asanas-pranayama-what-to-avoid-guide",
+    "title": "Yoga for High Blood Pressure: Safe Asanas, Breathing and What to Avoid",
+    "description": "Can yoga lower high BP? What studies show, the safest poses and breathing practices, which poses and pranayamas to avoid (headstand, breath holding, Kapalbhati), how to practise safely with BP tablets, and warning signs.",
+    "specialization": "Cardiologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "💓",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Yoga is often advised for high blood pressure, and it can help. But some yoga practices raise BP or put strain on the heart, and some people are told they can stop their tablets once they take up yoga, which is not safe. This guide explains what research shows, which poses and breathing practices are safest, which to avoid, and how to practise sensibly if you take BP medicines."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Studies suggest regular yoga, slow breathing and relaxation can lower BP by about **4 to 5 mmHg (the top number)** on average, which is helpful but modest. It is an **add-on to medicines and a low-salt diet, not a replacement.** The safest practices are **gentle poses, slow breathing and Shavasana.** Avoid **headstand and shoulder stand, long breath holding, forceful Kapalbhati and Bhastrika, and heavy straining.** If your BP is **180/110 or higher,** or you have chest pain or severe headache, get it treated first."
+      },
+      {
+        "type": "heading",
+        "text": "What Studies Show"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Small average fall in BP:** reviews of trials find drops of a few mmHg in people with raised BP, a little more with breathing and meditation practices and with regular, longer programmes",
+          "**Other benefits:** better weight, sleep, stress and heart rate, which help the heart",
+          "**Not a cure:** most people with high BP still need medicines to reach target, and yoga helps them do so with less strain",
+          "**Habit counts:** a daily 20 to 30 minute practice is better than a long weekly class"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Practices"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Practice",
+          "How to do it",
+          "Why it suits high BP"
+        ],
+        "rows": [
+          [
+            "Shavasana (corpse pose)",
+            "Lie on your back, arms and legs relaxed, eyes closed, for 5 to 10 minutes, breathing naturally",
+            "Relaxes the body and calms the nervous system"
+          ],
+          [
+            "Slow diaphragmatic breathing",
+            "Breathe in through the nose for 4 counts and out for 6, letting the belly rise and fall, for 5 to 10 minutes",
+            "Slow breathing lowers heart rate and BP a little. No breath holding"
+          ],
+          [
+            "Anulom Vilom and Bhramari",
+            "Slow, smooth, quiet, without holding the breath",
+            "Calming and low risk. (See our guide on pranayama.)"
+          ],
+          [
+            "Tadasana, Vrikshasana (with support), gentle Trikonasana",
+            "Standing poses, held for a few breaths",
+            "Build leg strength and balance without strain. Use a wall for balance if needed"
+          ],
+          [
+            "Marjariasana-Bitilasana (cat-cow), Bhujangasana (gentle), Setu Bandhasana (low)",
+            "Slow movements with the breath",
+            "Gentle spinal movement. Keep the head level with or above the heart for long holds"
+          ],
+          [
+            "Walking, 30 minutes most days",
+            "Brisk but able to talk",
+            "Has stronger evidence for lowering BP than most yoga. Combine both"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Avoid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Headstand (Sirshasana) and shoulder stand (Sarvangasana),** and other poses where the head is below the heart for long. They raise BP in the head and put pressure on the neck",
+          "**Holding the breath for long (kumbhaka)** and forceful breathing: **Kapalbhati and Bhastrika** are not for people with uncontrolled BP",
+          "**Straining and bearing down,** which sharply raises BP for a few seconds. Breathe out as you move, and do not clench",
+          "**Very hot rooms (hot yoga),** which can cause dizziness and a sudden drop in BP",
+          "**Standing up fast** from a forward bend or from lying down. Rise slowly, especially on BP tablets",
+          "**Long, intense sessions** when you are not used to them"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Practising Safely on BP Medicines"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Take your medicines as usual** and never skip them because you practise yoga",
+          "**Check your BP at home** at the same time each day, and note the numbers. Share them with your doctor",
+          "**Start gently** with 10 to 15 minutes and build up",
+          "**Rise slowly** from every pose and sit for a moment if you feel light-headed",
+          "**Drink water** and avoid practising on a very full or empty stomach",
+          "**If your BP drops too low** (dizziness, a top number under 100), tell your doctor, because your tablets may need adjusting. Do not change them yourself"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yoga can cure high BP, so I can stop my tablets.\"",
+            "Yoga lowers BP a little, but most people still need medicines. Stopping them can lead to stroke or heart attack"
+          ],
+          [
+            "\"Headstand sends blood to the brain and lowers BP.\"",
+            "Head-down poses can raise BP and eye pressure. They are not safe for people with high BP"
+          ],
+          [
+            "\"Fast pranayama like Kapalbhati and Bhastrika is best for BP.\"",
+            "Forceful breathing can raise BP and cause dizziness. Slow breathing is the safe choice"
+          ],
+          [
+            "\"If I feel fine, my BP must be normal.\"",
+            "High BP often has no symptoms. Only a measurement tells you"
+          ],
+          [
+            "\"Less salt is not needed if I do yoga.\"",
+            "Salt, weight, alcohol and tobacco matter a lot. Yoga adds to them but does not replace them"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "BP in your target range, no symptoms, and gentle yoga and slow breathing feel comfortable",
+            "Continue medicines and check BP regularly"
+          ],
+          [
+            "🟡 Consultation",
+            "BP above 140/90 on repeated readings, dizziness or very low readings on tablets, you are newly diagnosed, you have heart, kidney or eye disease, or you plan a new exercise routine",
+            "Book a consultation to review readings and medicines and to plan safe exercise"
+          ],
+          [
+            "🔴 See a doctor today",
+            "BP of 180/110 or higher, or any high reading with chest pain, severe headache, blurred vision, breathlessness, confusion or weakness on one side",
+            "Go to a hospital or call 112. Do not wait to see if it settles"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your BP readings and medicines and tell you which exercises and breathing practices are safe in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (meta-analyses of yoga and blood pressure; European Society of Cardiology and Indian Guidelines on Hypertension; American Heart Association; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "High BP and want to start yoga safely? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-in-pregnancy-safe-asanas-trimester-guide-what-to-avoid-guide",
+    "title": "Yoga in Pregnancy: Safe Asanas by Trimester, What to Avoid and When to Stop",
+    "description": "Is yoga safe during pregnancy? Safe poses and breathing in each trimester, what to avoid (hot yoga, deep twists, Kapalbhati, lying flat), who should not do yoga, and warning signs to stop.",
+    "specialization": "Gynaecologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🤰",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Gentle yoga is one of the best forms of exercise in a healthy pregnancy. It can ease back pain, help sleep, calm the mind and prepare you for labour. But pregnancy changes your balance, joints and blood flow, and some popular poses and breathing practices are not safe. This guide explains what is generally safe in each trimester, what to avoid, who should not do yoga, and the warning signs that mean stop and call your doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "In a healthy pregnancy, **gentle prenatal yoga is generally safe once your doctor agrees.** Focus on **slow movement, breathing and relaxation.** **Avoid** hot yoga, deep twists and backbends, strong belly work, jumping, holding the breath, **Kapalbhati and Bhastrika,** and staying flat on your back for long in later pregnancy. Do not start anything new if you have **bleeding, a low-lying placenta, a risk of early labour, high BP or twins** without your doctor’s approval. **Stop and call your doctor** for bleeding, leaking fluid, pain, dizziness or reduced baby movements."
+      },
+      {
+        "type": "heading",
+        "text": "Before You Start"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Ask your doctor or gynaecologist** at an antenatal visit. Most healthy pregnancies are fine for light yoga, but some are not",
+          "**Choose a trained prenatal yoga teacher,** or a class made for pregnancy, and tell them how many weeks you are",
+          "**If you were not active before,** start gently with 10 to 15 minutes, and build up slowly",
+          "**Do not start new, difficult practices** in pregnancy. Stick to simple ones",
+          "**Do not use online videos for general or power yoga.** Use videos made for pregnancy"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Practices by Trimester"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Trimester",
+          "What helps",
+          "What to watch"
+        ],
+        "rows": [
+          [
+            "First (weeks 1 to 12)",
+            "Gentle breathing, Tadasana, cat-cow, seated side stretches, Baddha Konasana (butterfly), relaxation",
+            "Nausea and tiredness are common, so go slowly. Avoid getting too hot. Do not do intense or new practices"
+          ],
+          [
+            "Second (weeks 13 to 27)",
+            "Cat-cow, supported Malasana (squat) with a block or wall, wide-legged standing poses with support, side-lying relaxation, Vrikshasana (tree) near a wall",
+            "The belly grows and balance changes, so use a wall or chair. Avoid lying flat on your back for long. Use cushions to raise the upper body, or lie on your left side"
+          ],
+          [
+            "Third (weeks 28 to 40)",
+            "Gentle hip and pelvic opening: Baddha Konasana, supported squat, cat-cow, pelvic floor (Kegel) awareness, slow breathing and relaxation for labour",
+            "Reduce intensity. Avoid poses that strain the belly. Stop if you feel Braxton Hicks tightening or pelvic pain. Rest often"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Avoid"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Hot yoga or hot rooms:** overheating, especially in early pregnancy, can be harmful. Keep the room cool and drink water",
+          "**Kapalbhati, Bhastrika and breath holding (kumbhaka):** they raise pressure in the belly and reduce oxygen. Use only slow, easy breathing",
+          "**Deep twists, closed twists and strong backbends** that squeeze or overstretch the belly. If you twist, open the knees wide and twist from the upper back, away from the belly",
+          "**Lying flat on your back for long** after the first trimester, which can press on the large vein and make you dizzy. Use a bolster, or lie on your left side",
+          "**Lying face down (Bhujangasana, Salabhasana, Dhanurasana)** once the belly grows, and **strong abdominal work** such as Naukasana (boat) and full plank",
+          "**Headstand, shoulder stand and other inversions,** and poses that are risky for balance or falls",
+          "**Surya Namaskar in its full, fast form:** if you do it, keep the pace slow, skip the deep forward and back bends, and ask your doctor first",
+          "**Pushing into pain or overstretching:** pregnancy hormones make joints loose, so it is easy to overstretch"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Not Do Yoga Without Medical Approval"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vaginal bleeding or spotting**",
+          "**Placenta praevia** (low-lying placenta) or a weak cervix",
+          "**Risk of early labour,** or a history of preterm birth in this pregnancy",
+          "**High BP, pre-eclampsia, gestational diabetes** that is not controlled, or poor baby growth",
+          "**Twins or more,** depending on your doctor’s advice",
+          "**Leaking of fluid, severe anaemia, or heart or lung disease**",
+          "**Persistent pain, dizziness or fainting**"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yoga in pregnancy makes labour easier and guarantees normal delivery.\"",
+            "It can help fitness, comfort and relaxation, but it cannot guarantee how labour or delivery will go"
+          ],
+          [
+            "\"Kapalbhati and Surya Namaskar are fine if you did them before pregnancy.\"",
+            "Forceful breathing and deep bends are best avoided in pregnancy, even if you were experienced before"
+          ],
+          [
+            "\"Squatting poses can cause a miscarriage.\"",
+            "Gentle, supported squats are generally safe in a healthy pregnancy. Miscarriage is mostly due to chromosome and other causes that yoga does not cause"
+          ],
+          [
+            "\"Bed rest and no exercise is always safest.\"",
+            "In a healthy pregnancy, light activity is encouraged. Rest is advised only for specific problems"
+          ],
+          [
+            "\"If my body bends easily, I can go deeper in the pose.\"",
+            "Hormones make joints loose, so you can overstretch without feeling it. Stay gentle"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Stop and See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild tiredness, normal stretch feeling, and Braxton Hicks that settle with rest",
+            "Slow down, rest, drink water and keep the practice gentle"
+          ],
+          [
+            "🟡 Consultation",
+            "Back or pelvic pain with movement, swelling of the feet, repeated dizziness, high BP readings, or you are unsure whether a pose is safe",
+            "Ask your gynaecologist or book a consultation before continuing"
+          ],
+          [
+            "🔴 Stop and see a doctor today",
+            "Vaginal bleeding, leaking fluid, regular painful tightenings before 37 weeks, severe or constant belly pain, chest pain, severe breathlessness, fainting, severe headache with blurred vision, or reduced baby movements",
+            "Stop at once and go to a hospital or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A gynaecologist can tell you whether yoga is safe in your pregnancy and which practices to choose or avoid in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American College of Obstetricians and Gynecologists on exercise in pregnancy; Royal College of Obstetricians and Gynaecologists; NHS; Ministry of AYUSH and Ministry of Health and Family Welfare guidance on antenatal care). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Pregnant and want to do yoga? Ask a doctor online which poses are safe for you."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-knee-pain-arthritis-safe-poses-chair-yoga-what-to-avoid-guide",
+    "title": "Yoga for Knee Pain and Arthritis: Safe Poses, Chair Yoga and What to Avoid",
+    "description": "Can yoga help knee pain and osteoarthritis? What studies show, safe and gentle poses, chair yoga, which poses to avoid (Vajrasana, Padmasana, deep squats), tips to protect your knees, and when to see a doctor.",
+    "specialization": "Orthopedic",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🦵",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Knee pain is one of the commonest reasons people over 40 avoid exercise, and many are told to rest. In fact, for most cases of knee arthritis (osteoarthritis), gentle movement and stronger thigh muscles reduce pain and stiffness. Yoga can be part of this, but some popular poses, such as sitting on the heels (Vajrasana) or cross-legged (Padmasana), put heavy strain on a painful knee. This guide explains which poses are safe, how to use a chair, and when to see a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "For knee **osteoarthritis,** gentle yoga with **strengthening of the thigh muscles** can reduce pain and improve movement. **Chair yoga** and standing poses with support are safest. **Avoid** deep knee bends, sitting on the heels (Vajrasana), cross-legged poses (Padmasana, Virasana), deep squats and any pose that gives sharp or catching pain. A little ache is acceptable, but **sharp pain means stop.** See a doctor for a swollen, hot or locked knee, an injury, a knee that gives way, or pain at night."
+      },
+      {
+        "type": "heading",
+        "text": "What Research Shows"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Exercise is a core treatment** for knee osteoarthritis in all major guidelines, along with weight loss if you are overweight",
+          "**Yoga trials** in knee osteoarthritis show improved pain, stiffness and function in many people, with results similar to other gentle exercise. Studies are small",
+          "**Strong thigh muscles (quadriceps)** take load off the knee. Gentle standing poses with support build them",
+          "**Every extra kilo of weight** adds several kilos of load on the knee when walking, so even a small weight loss helps",
+          "**Rest alone makes the knee stiffer and weaker.** Movement within comfort is better"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Poses and Chair Yoga"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pose",
+          "How to do it",
+          "Notes for knees"
+        ],
+        "rows": [
+          [
+            "Seated leg raise (chair)",
+            "Sit tall on a chair. Straighten one knee slowly, hold for 3 to 5 seconds, and lower. 8 to 10 times each leg",
+            "Builds the thigh muscle with no weight on the knee"
+          ],
+          [
+            "Chair pose with support (sit-to-stand)",
+            "Stand up from a chair slowly without pushing with your hands, and sit down slowly. 5 to 10 times",
+            "A functional strengthening move for daily life"
+          ],
+          [
+            "Tadasana (mountain) and gentle weight shifts",
+            "Stand tall, feet hip-width apart, shift your weight slowly from foot to foot, holding a chair or wall",
+            "Improves balance and leg strength"
+          ],
+          [
+            "Setu Bandhasana (bridge), low",
+            "Lie on your back with knees bent, feet flat. Lift the hips a little, hold 3 to 5 breaths",
+            "Strengthens hips and thighs. Keep the lift small"
+          ],
+          [
+            "Supine leg stretch (strap)",
+            "Lie on your back, loop a strap or towel around one foot, and lift the leg with the knee slightly bent",
+            "Stretches the back of the thigh without loading the knee"
+          ],
+          [
+            "Ankle and knee mobility",
+            "Lying or sitting, slowly bend and straighten the knee, and circle the ankles, within comfort",
+            "Keeps the joint moving and eases morning stiffness"
+          ],
+          [
+            "Shavasana and slow breathing",
+            "Lie with a cushion under the knees if that is comfortable",
+            "Relaxes the body and helps pain tolerance"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Poses to Avoid or Modify"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Vajrasana (sitting on the heels),** Virasana and deep kneeling: they bend the knee fully and compress it. Sit on a chair, or on a cushion or bolster between the legs if you must kneel",
+          "**Padmasana (lotus), Siddhasana and other cross-legged sitting** on the floor if they twist or hurt the knee. Sit on a chair or a high cushion",
+          "**Deep squats (Malasana, Utkatasana) and lunges** with a deep knee bend. Keep the knee bend small, and keep the knee above the ankle and in line with the toes",
+          "**Twisting the knee with the foot fixed,** as in some forward bends and Virabhadrasana. Turn from the hips, not the knee",
+          "**Jumping, fast Surya Namaskar lunges and floor poses** that need you to get up and down quickly",
+          "**Any pose with sharp, pinching or catching pain,** or a feeling that the knee will give way",
+          "**Use props:** a folded blanket under the knees, a cushion to sit on, a chair, a wall and a strap all make poses safer"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Protect Your Knees Every Day"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Warm up** with a few minutes of walking or gentle movement before practising",
+          "**The pain rule:** mild stretching or a dull ache that settles within an hour is acceptable. Sharp pain, swelling or pain that lasts into the next day means do less",
+          "**Lose weight if you are overweight.** Even 5 percent helps",
+          "**Wear supportive footwear** and use a walking stick on the opposite side if you need it",
+          "**Use heat** for stiffness and a cold pack for a swollen, sore knee. Avoid long periods of sitting without moving",
+          "**Take painkillers carefully:** use paracetamol first, and use anti-inflammatory tablets only as advised, especially if you have kidney, stomach or heart problems"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Knee arthritis means I must rest and stop exercising.\"",
+            "Rest makes the knee stiffer and weaker. Gentle regular movement and muscle strengthening are the core treatment"
+          ],
+          [
+            "\"Vajrasana is good for knee pain.\"",
+            "It bends the knee fully and can aggravate pain. Avoid it with painful knees, or use props"
+          ],
+          [
+            "\"Cracking sounds in the knee mean it is wearing out.\"",
+            "Painless clicking is very common and usually harmless. Pain, swelling or locking is what needs a check"
+          ],
+          [
+            "\"Knee replacement is the only answer once there is arthritis.\"",
+            "Most people manage well for years with exercise, weight control, painkillers and injections if needed. Surgery is for advanced cases"
+          ],
+          [
+            "\"Calcium and glucosamine tablets will rebuild cartilage.\"",
+            "Evidence for glucosamine is weak. Exercise and weight loss help more"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild stiffness or ache that eases with movement, no swelling, and you can walk and climb stairs",
+            "Gentle yoga, walking and strengthening. Keep your weight in check"
+          ],
+          [
+            "🟡 Consultation",
+            "Knee pain for more than 2 to 3 weeks, pain that limits walking or stairs, repeated swelling, clicking with pain, stiffness lasting over 30 minutes in the morning, or pain after an injury",
+            "Book a consultation. You may need an exam, an X-ray and a physiotherapy plan"
+          ],
+          [
+            "🔴 See a doctor today",
+            "A hot, red, very swollen knee, especially with fever, a knee that is locked or cannot bear weight, severe pain after a fall or twist, a deformed knee, or sudden calf swelling and pain",
+            "See a doctor the same day. A hot swollen joint with fever can be an infection"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor or orthopaedic specialist can examine your knee, advise on tests and exercises and plan safe movement in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (Osteoarthritis Research Society International; American College of Rheumatology and Arthritis Foundation guideline for knee osteoarthritis; reviews of yoga for knee osteoarthritis; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Knee pain and want to stay active? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "jala-neti-how-to-do-safely-neti-pot-water-salt-sinus-allergy-risks-guide",
+    "title": "Jala Neti (Nasal Wash): How to Do It Safely, Water, Salt and Risks",
+    "description": "Jala neti or nasal saline rinse for sinus, allergy and cold: how to do it step by step, the right water and salt, how often, who should not do it, and the rare but serious infection risk from unsafe water.",
+    "specialization": "ENT Specialist",
+    "publishedDate": "2026-12-20",
+    "readTime": "7 min",
+    "image": "🫗",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Jala neti, rinsing the nose with salt water, is an old yogic practice that doctors now also recommend as nasal saline irrigation. It can ease a blocked nose, sinus congestion and allergy symptoms, and it helps after nasal surgery. But it must be done the right way. The water must be safe, because tap water has caused rare, fatal brain infections. This guide explains how to do it step by step, with the right water and salt, and who should not do it."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Use **only distilled, boiled-and-cooled, or sterile water,** never plain tap water. Mix about **half a level teaspoon of non-iodised salt in 250 ml (one glass) of lukewarm water.** Lean forward, tilt the head, pour in one nostril and let it come out of the other, with the mouth open. Do it **once or twice a day** during a cold or allergy, and clean the pot after each use. **Do not** do it with an ear infection, a completely blocked nose, nosebleeds or after recent nose surgery without advice. **Severe headache, stiff neck or fever after neti needs urgent care.**"
+      },
+      {
+        "type": "heading",
+        "text": "What the Evidence Says"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Chronic sinus problems:** saline rinsing reduces symptoms such as blockage and discharge, and is advised in sinus guidelines",
+          "**Allergic rhinitis and colds:** it can reduce nasal symptoms and the amount of medicine needed, especially in children and adults with allergy",
+          "**After nose or sinus surgery:** doctors often prescribe it to keep the nose clean while it heals",
+          "**What it does not do:** it does not cure migraine, eye problems, asthma, sleep issues or brain conditions, despite claims. It is a nasal cleaning method, not a cure-all"
+        ]
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "The water must be safe",
+        "text": "Tap water can carry tiny organisms. In the nose they are harmless to drink, but **very rarely an amoeba (Naegleria fowleri) in untreated water can enter the brain through the nose and cause a deadly infection.** Use **distilled or sterile water, or water that has been boiled for at least 1 minute and then cooled.** Do not use plain tap, tank, well or borewell water. Boiling and cooling is the cheapest safe way."
+      },
+      {
+        "type": "heading",
+        "text": "How to Do Jala Neti Step by Step"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "**Prepare the water:** boil clean water, let it cool until it is lukewarm (body temperature, not hot), and measure 250 ml. Add **half a level teaspoon of non-iodised salt** (rock salt or pickling salt) and stir until dissolved. It should taste like tears, not seawater",
+          "**Fill a clean neti pot** or a squeeze bottle or syringe made for nasal rinsing",
+          "**Stand over a basin or sink** and bend forward. Tilt your head to the side, about 45 degrees, with the forehead a little higher than the chin",
+          "**Keep your mouth open and breathe through it.** Never speak or swallow while the water is in",
+          "**Place the spout in the upper nostril** so it seals gently, and raise the pot so the water flows in. It will pass through the nose and come out of the lower nostril. Use about half the water",
+          "**Switch sides** and repeat with the other nostril",
+          "**Blow your nose gently,** one side at a time, not hard. Bend forward a few times and let the rest drain out. Do not hold your breath or tilt backwards",
+          "**Do not go outside straight away,** and avoid a cold draught. Wait a few minutes"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Often and Equipment Care"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**During a cold, sinus flare or allergy season:** once or twice a day, as long as it helps",
+          "**For long-term use:** most people do it once a day or a few times a week. Very frequent use for years may wash away the nose’s own protective mucus and has been linked with more sinus infections in some studies, so use it when you need it",
+          "**Make a fresh salt solution every time.** Do not reuse leftover water",
+          "**Wash the neti pot with hot soapy water after every use,** rinse well with safe water, and let it air-dry. Replace squeeze bottles often",
+          "**Do not share** your pot with others",
+          "**Do not use salt that has added anti-caking agents, or iodine, if it stings.** If it burns, the solution may be too strong or the water too hot or cold"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Not Do It"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situation",
+          "Advice"
+        ],
+        "rows": [
+          [
+            "A completely blocked nose, or one nostril fully blocked",
+            "Do not force water. Use a decongestant spray for a day or two first, only as your doctor advises"
+          ],
+          [
+            "Ear infection, ear pain or a perforated eardrum",
+            "Avoid it. Water can pass to the middle ear"
+          ],
+          [
+            "Frequent nosebleeds, or recent nose or sinus surgery",
+            "Do it only if your ENT doctor advises"
+          ],
+          [
+            "Young children",
+            "Not with a neti pot. Doctors use saline drops or sprays made for children"
+          ],
+          [
+            "Difficulty swallowing, weak throat muscles, or a person who is unconscious or confused",
+            "Avoid it. Water can go into the lungs"
+          ],
+          [
+            "Sutra neti (passing a rubber catheter or thread through the nose)",
+            "Do it only under a trained teacher, if at all. It can cause nosebleeds and injury"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Tap water with salt is fine for neti.\"",
+            "Salt does not make unsafe water safe. Use distilled, sterile, or boiled-and-cooled water"
+          ],
+          [
+            "\"Neti cures migraine, eyesight problems and asthma.\"",
+            "There is no good evidence for this. It helps nasal blockage and sinus and allergy symptoms"
+          ],
+          [
+            "\"More salt makes it work better.\"",
+            "Too much salt burns and irritates. Half a teaspoon per glass is right"
+          ],
+          [
+            "\"It is fine to do neti with hot water for a cold.\"",
+            "Hot water can burn the nasal lining. Use lukewarm water"
+          ],
+          [
+            "\"Water coming into the mouth or ear means I did it wrong and it is dangerous.\"",
+            "A little water in the throat is common if the head is tilted wrongly. Tilt forward, mouth open, and breathe through the mouth"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Mild stinging, a little water in the throat, or a short feeling of fullness in the ear that passes",
+            "Check water temperature and salt, tilt forward, and try again gently, or skip a day"
+          ],
+          [
+            "🟡 Consultation",
+            "A blocked nose for more than 10 days, facial pain and thick green or yellow discharge, nosebleeds, ear pain after neti, or no relief after a week",
+            "Book a consultation, ideally with an ENT specialist"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Severe headache, fever, stiff neck, vomiting, confusion, drowsiness, seizures or a change in smell or taste that comes on suddenly in the days after nasal rinsing",
+            "Go to a hospital immediately or call 112. Tell them you used a nasal rinse"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor or ENT specialist can check whether nasal rinsing suits you and advise on sinus and allergy treatment in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (US CDC and US FDA advice on safe water for nasal irrigation; European Position Paper on Rhinosinusitis (EPOS 2020); Cochrane reviews of saline nasal irrigation; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Blocked nose or sinus trouble? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-thyroid-hypothyroidism-asanas-sarvangasana-myths-what-helps-guide",
+    "title": "Yoga for Thyroid: What Helps, What Is Myth, and Safe Practice with Thyroid Tablets",
+    "description": "Can yoga cure thyroid problems? What research shows for hypothyroidism and hyperthyroidism, whether Sarvangasana and Matsyasana work on the thyroid, safe poses and breathing, cautions, and why tablets must continue.",
+    "specialization": "Endocrinologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🧘‍♀️",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Many people with thyroid problems are told that a few yoga poses, especially the shoulder stand (Sarvangasana) and fish pose (Matsyasana), will “activate” the thyroid and let them stop their tablets. Yoga is good for the body and mind, and it can help with the tiredness, weight and stress that come with thyroid disease. But it does not cure thyroid disease, and stopping tablets can be dangerous. This guide explains what is known, which practices are safe, and the cautions."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Yoga **can help with stress, sleep, mood, energy and weight** in thyroid disease. A few small studies in hypothyroidism show better quality of life and sometimes small changes in TSH, but **there is no good evidence that poses “revive” the thyroid or replace levothyroxine.** **Never stop thyroid tablets** because you do yoga. **Avoid neck-straining poses** if you have neck problems, and avoid vigorous heating practices in an **overactive thyroid.** Get TSH checked as your doctor advises."
+      },
+      {
+        "type": "heading",
+        "text": "What Is Known and Not Known"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Quality of life:** small trials of yoga in hypothyroidism report better energy, mood and sleep. This is valuable",
+          "**TSH and thyroid hormones:** a few small studies show slight improvement, but the studies are small, short and not strong enough to say yoga treats the condition",
+          "**Weight and stress:** hypothyroid weight gain is partly water and partly slower metabolism. Regular activity, good sleep and less stress help control weight once thyroid hormone is adequate",
+          "**Poses “pressing” the thyroid:** there is no evidence that Sarvangasana or Matsyasana stimulate the gland. The thyroid makes hormone under the control of the brain’s TSH signal, not because of neck pressure",
+          "**Tablets:** levothyroxine replaces a hormone that the body is not making. Yoga does not provide that hormone"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Practices That Are Generally Safe"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Practice",
+          "Why it can help",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Surya Namaskar (steady, gentle pace)",
+            "Whole-body movement, helps weight and energy",
+            "Start with 3 to 4 rounds and build slowly. In hyperthyroidism, keep it light"
+          ],
+          [
+            "Bhujangasana, Setu Bandhasana, Ardha Matsyendrasana",
+            "Gentle back and hip movement, improves posture and circulation",
+            "Keep the neck neutral and avoid overstretching"
+          ],
+          [
+            "Supported fish pose or gentle neck stretches",
+            "Eases the front of the neck and shoulders",
+            "Use support and move slowly. Stop with dizziness or neck pain"
+          ],
+          [
+            "Anulom Vilom, Bhramari, Ujjayi (soft)",
+            "Slow breathing, calming and steady",
+            "Safe for most. Avoid forceful Kapalbhati in hyperthyroidism, with palpitations, or high BP"
+          ],
+          [
+            "Yoga nidra, meditation, Shavasana",
+            "Reduce stress and improve sleep",
+            "Helpful in both over- and underactive thyroid"
+          ],
+          [
+            "Walking 30 minutes a day and light strength work",
+            "Helps weight, mood and bones",
+            "Often more effective than any single pose"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Cautions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Shoulder stand (Sarvangasana), headstand and plough pose (Halasana)** put weight on the neck. Avoid them if you have a neck or back problem, a thyroid lump or goitre that is large, high BP, glaucoma, or are pregnant. They are not needed for the thyroid",
+          "**Overactive thyroid (hyperthyroidism):** with palpitations, tremor and anxiety, choose slow, calming practices. Avoid hot yoga, long fast sessions and forceful breathing, which can raise the heart rate",
+          "**Underactive thyroid (hypothyroidism):** if you feel very tired, cold or have muscle pain, start light. Muscles can be weak and cramp, so warm up and build slowly",
+          "**Take levothyroxine as advised,** usually on an empty stomach with water, 30 to 60 minutes before breakfast, and keep your usual timing. Doing yoga does not change the dose",
+          "**Check TSH** about every 6 to 12 months once stable, or as your doctor says, and 6 to 8 weeks after any dose change. Do not change the dose yourself",
+          "**Biotin supplements** can disturb thyroid blood tests. Tell your doctor before testing"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Sarvangasana presses the thyroid and cures it.\"",
+            "There is no evidence for this. The thyroid is controlled by hormone signals from the brain, not by neck pressure"
+          ],
+          [
+            "\"After a few months of yoga I can stop my thyroid tablet.\"",
+            "Stopping can bring back symptoms and cause harm. Only your doctor can change the dose, based on tests"
+          ],
+          [
+            "\"Yoga and Kapalbhati can melt the weight gained from thyroid.\"",
+            "Weight improves when thyroid hormone is corrected, with food, activity and sleep. No breathing practice melts fat"
+          ],
+          [
+            "\"Thyroid problems are caused only by stress, so relaxing will fix it.\"",
+            "Most hypothyroidism is autoimmune. Stress can make symptoms feel worse, but relaxation does not remove the cause"
+          ],
+          [
+            "\"Natural ways like kelp or iodine supplements are better than tablets.\"",
+            "Extra iodine can harm in many thyroid conditions. Use iodine or kelp supplements only if a doctor advises"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Stable thyroid on tablets, normal TSH, and you practise gently with good energy",
+            "Continue your tablets and yoga, and keep up TSH checks"
+          ],
+          [
+            "🟡 Consultation",
+            "Tiredness, weight change, constipation, hair loss, cold or heat intolerance, palpitations, a neck swelling, or a TSH that is not in range, or you want to change your tablets",
+            "Book a consultation and ask about a thyroid test (TSH, T3, T4)"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Chest pain, fainting, a very fast or irregular heartbeat, very high fever with confusion in someone with hyperthyroidism, or extreme sleepiness, very slow heartbeat, low body temperature or confusion in someone with severe hypothyroidism",
+            "Go to a hospital or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your thyroid tests, check that your tablet dose is right and advise on safe exercise in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American Thyroid Association guidelines on hypothyroidism and hyperthyroidism; Indian Thyroid Society; small randomised trials and reviews of yoga in hypothyroidism; US FDA safety communication on biotin; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Thyroid problem and want to use yoga safely? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-acidity-gas-constipation-vajrasana-pawanmuktasana-asanas-and-what-to-avoid-guide",
+    "title": "Yoga for Acidity, Gas and Constipation: Poses That Help and What to Avoid",
+    "description": "Which yoga poses help acidity, gas, bloating and constipation? Vajrasana after meals, Pawanmuktasana, twists and squats, which poses make reflux worse, timing around meals, and when symptoms need a doctor.",
+    "specialization": "Gastroenterologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🌿",
+    "content": [
+      {
+        "type": "intro",
+        "text": "Acidity, gas and constipation are among the commonest stomach complaints, and many people turn to yoga for them. Some poses really do help digestion and ease gas and bowel movement. Others, done at the wrong time or by the wrong person, make reflux worse. This guide explains which poses help each problem, when to practise relative to meals, which poses to avoid, and the warning signs that need a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "**For gas and constipation:** Pawanmuktasana (wind-relieving pose), cat-cow, gentle twists, squat (Malasana) and a short walk help, along with **fibre, water and a regular routine.** **For acidity:** sit upright after meals, wait **2 to 3 hours** before bending or twisting, and avoid forward bends, inversions and strong belly work on a full stomach. **Vajrasana for 5 to 10 minutes after meals** is gentle and may ease digestion, but skip it with knee pain. Yoga supports treatment, but **black stools, vomiting blood, trouble swallowing or weight loss need a doctor.**"
+      },
+      {
+        "type": "heading",
+        "text": "Poses That Help Each Problem"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pose",
+          "How to do it",
+          "Helps with"
+        ],
+        "rows": [
+          [
+            "Pawanmuktasana (wind-relieving pose)",
+            "Lie on your back, bring one knee, then both, towards the chest, and hug them gently. Breathe slowly for 5 to 8 breaths. Rock a little side to side",
+            "Trapped gas, bloating, constipation. Practise on an empty stomach, not after a meal"
+          ],
+          [
+            "Marjariasana-Bitilasana (cat-cow)",
+            "On hands and knees, arch the back up as you breathe out, and dip it down as you breathe in, slowly, 8 to 10 times",
+            "Gentle belly massage, gas and bloating"
+          ],
+          [
+            "Ardha Matsyendrasana (seated twist)",
+            "Sit with a straight spine, bend one knee over the other leg, and twist gently to look back. Hold 5 breaths each side",
+            "Constipation and sluggish digestion. Not right after meals, and not if you have a hernia or are pregnant"
+          ],
+          [
+            "Malasana (garland squat), supported if needed",
+            "Squat with feet wide, hands together at the chest, back straight. Use a cushion under the hips or hold a support. 5 to 8 breaths",
+            "Constipation. It mimics the natural toilet position. Avoid with knee pain or piles flare-up"
+          ],
+          [
+            "Bhujangasana (cobra), low and gentle",
+            "Lie on your belly, lift the chest a little with the elbows bent, breathe slowly",
+            "Stretches the belly. Avoid after meals, with a hernia, or in pregnancy"
+          ],
+          [
+            "Vajrasana (sitting on the heels)",
+            "Sit on your heels with a straight back, hands on thighs, for 5 to 10 minutes after a meal",
+            "The only pose usually advised after eating. It may ease digestion and bloating. Avoid with knee pain, or sit on a cushion or chair"
+          ],
+          [
+            "Slow diaphragmatic breathing and Shavasana",
+            "Belly breathing for 5 to 10 minutes, lying or sitting",
+            "Stress worsens acidity and IBS-type symptoms. Relaxation helps"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Timing: When to Practise"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Empty stomach or 2 to 3 hours after a meal** for most poses, especially twists, bends and belly work",
+          "**Only Vajrasana** (or a short gentle walk of 10 to 15 minutes) right after eating",
+          "**Morning, before breakfast,** is a good time for Pawanmuktasana and squats if you are constipated, along with a glass of water and a regular toilet routine",
+          "**Do not practise** on a full stomach, when you feel acid coming up, or when you are in pain"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Poses and Practices to Avoid With Acidity or Reflux"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Forward bends, deep bends and inversions** (headstand, shoulder stand, plough) on a full stomach, which push stomach contents up",
+          "**Strong belly work** such as boat pose, full plank and crunches after eating",
+          "**Forceful breathing: Kapalbhati, Bhastrika and Agnisar Kriya** in people with active reflux, ulcer or hernia. They raise pressure in the belly",
+          "**Lying flat right after meals,** which causes reflux. Keep the head and chest higher when you rest, and avoid eating 3 hours before bed",
+          "**Practising hot yoga or in a very hot room** after meals"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Matters Even More Than Poses"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**For acidity:** smaller meals, an early light dinner, less spicy, fried and oily food, less tea and coffee, no smoking or alcohol, and weight loss if needed. (See our guides on acidity and chronic reflux.)",
+          "**For constipation:** more fibre (fruit, vegetables, whole grains, dal), 2 to 3 litres of fluids, regular activity, and not ignoring the urge to go. (See our guide on constipation.)",
+          "**For gas and bloating:** eat slowly, avoid fizzy drinks and chewing gum, and note foods that trigger it. (See our guides on bloating and on too much belching.)",
+          "**Stress:** worry and poor sleep upset the gut. Breathing and relaxation help"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yoga can permanently cure acidity and constipation.\"",
+            "Yoga can help, but the causes are mostly food, habits and stress. Medicines may still be needed for reflux or ulcers"
+          ],
+          [
+            "\"Do Kapalbhati and Agnisar to cure gas and acidity.\"",
+            "Forceful belly breathing can worsen reflux and is not for people with ulcers or hernia"
+          ],
+          [
+            "\"Lie down after lunch for digestion.\"",
+            "Lying flat after meals worsens reflux. A short walk or Vajrasana is better"
+          ],
+          [
+            "\"Drinking lots of water during poses flushes the stomach.\"",
+            "Too much water right before or during practice can cause discomfort. Sip as needed, and drink well through the day"
+          ],
+          [
+            "\"Burning in the chest is always acidity, so yoga is enough.\"",
+            "Heart attack can feel like acidity. New, severe or effort-related chest discomfort needs urgent medical help"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to See a Doctor"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Occasional acidity, gas or constipation linked to a heavy meal, travel or stress, that settles in a day or two",
+            "Simple food changes, water, a walk, and the poses above"
+          ],
+          [
+            "🟡 Consultation",
+            "Acidity or heartburn more than twice a week, constipation or gas for more than 3 weeks, a change in bowel habit, a need for antacids most days, or symptoms after age 50",
+            "Book a consultation. You may need tests for H. pylori, reflux or other causes"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Black or bloody stools, vomiting blood or coffee-ground material, trouble or pain swallowing, severe or constant belly pain, unexplained weight loss, a swollen hard belly with no passing of gas or stool, or chest pain with sweating or breathlessness",
+            "Go to a hospital the same day. Call 112 for chest pain"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can look for the cause of acidity, gas or constipation and tell you which exercises and food changes suit you in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (American College of Gastroenterology guidelines on GERD and chronic constipation; NHS; Indian Society of Gastroenterology; reviews of yoga for digestive symptoms). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Acidity, gas or constipation that keeps coming back? Ask a doctor online."
+      }
+    ]
+  },
+  {
+    "slug": "yoga-for-asthma-lungs-breathing-exercises-safe-pranayama-inhaler-precautions-guide",
+    "title": "Yoga and Breathing Exercises for Asthma and Healthy Lungs: What Helps and Precautions",
+    "description": "Can yoga help asthma and lung health? What studies show, safe breathing exercises (diaphragmatic and pursed-lip breathing, Anulom Vilom), poses, precautions with inhalers, triggers to avoid, and why yoga cannot replace asthma treatment.",
+    "specialization": "Pulmonologist",
+    "publishedDate": "2026-12-20",
+    "readTime": "8 min",
+    "image": "🪷",
+    "content": [
+      {
+        "type": "intro",
+        "text": "People with asthma are often told to do yoga and pranayama to “strengthen the lungs,” and some are told to stop their inhalers. Yoga and breathing exercises can help some people feel better and breathe more easily, and they are good for general lung fitness. But asthma is a condition of inflamed, twitchy airways that needs regular treatment, and the wrong breathing practice can trigger an attack. This guide explains what helps, what to avoid and how to practise safely alongside your inhalers."
+      },
+      {
+        "type": "callout",
+        "variant": "warning",
+        "title": "⚡ Quick answer",
+        "text": "Reviews of trials suggest yoga and breathing training can **modestly improve asthma symptoms and quality of life,** and sometimes lung function, but they **do not replace inhalers.** **Slow, relaxed breathing** (diaphragmatic breathing, pursed-lip breathing, gentle Anulom Vilom) is the safest. **Avoid** forceful breathing (Kapalbhati, Bhastrika), long breath holding, and cold, dusty or smoky places. **Never practise during an attack.** Keep your reliever inhaler nearby, and **do not stop your controller medicines.** Struggling to speak, blue lips or no relief from the inhaler is an emergency."
+      },
+      {
+        "type": "heading",
+        "text": "What Research Shows"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Asthma:** a Cochrane review found that yoga likely improves quality of life and symptoms a little in people with mild to moderate asthma, and may reduce the need for medicine in some. The studies were small and varied",
+          "**Breathing retraining** (slow, diaphragmatic breathing, nose breathing, and breathing control) helps some people reduce breathlessness and anxiety about their breathing",
+          "**COPD and after lung illness:** pursed-lip and diaphragmatic breathing, with walking and strength work, are part of pulmonary rehabilitation and are helpful",
+          "**General lung fitness:** regular activity improves breathing efficiency and stamina. It does not “clean” the lungs",
+          "**Not a replacement:** the most important treatment for asthma is the right inhaler, taken regularly, and avoiding triggers"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safe Breathing Exercises"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Exercise",
+          "How to do it",
+          "Helps with"
+        ],
+        "rows": [
+          [
+            "Diaphragmatic (belly) breathing",
+            "Sit or lie comfortably, one hand on the belly. Breathe in slowly through the nose so the belly rises, and breathe out slowly through the mouth or nose so it falls. 5 to 10 minutes",
+            "Uses the main breathing muscle, reduces shallow chest breathing and calms the airways"
+          ],
+          [
+            "Pursed-lip breathing",
+            "Breathe in through the nose for 2 counts. Breathe out slowly through lips pursed as if blowing a candle, for 4 counts",
+            "Slows breathing and keeps airways open. Helps in breathlessness and COPD"
+          ],
+          [
+            "Anulom Vilom (gentle)",
+            "Slow alternate-nostril breathing, with no breath holding",
+            "Calming and low risk. Stop if it brings on a cough or tightness. (See our guide on pranayama.)"
+          ],
+          [
+            "Bhramari (humming)",
+            "Slow breath out with a hum",
+            "Prolongs the out-breath and relaxes. Avoid if you have ear pain"
+          ],
+          [
+            "Walking and light activity",
+            "Brisk walking within comfort, using your reliever before exercise if your doctor says so",
+            "Builds stamina. Often the best “lung exercise”"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Poses That May Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Sukhasana or chair sitting** with a straight back, for breathing practice",
+          "**Bhujangasana (low), Setu Bandhasana and gentle chest-opening poses** to ease tight chest and shoulder muscles. Keep them slow and comfortable",
+          "**Cat-cow and side stretches** that move the ribs with the breath",
+          "**Shavasana** for relaxation. Stress and anxiety can tighten the airways",
+          "**Tadasana and standing poses** to improve posture, which helps the lungs expand"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Precautions for People With Asthma"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Keep taking your controller inhaler** as prescribed, and keep your reliever inhaler within reach every time you practise",
+          "**Do not start during an attack,** a cold or when you are wheezing. Wait until you are well, and practise gently",
+          "**Avoid forceful breathing and hyperventilation:** Kapalbhati, Bhastrika and rapid breathing can trigger cough and wheeze",
+          "**Avoid long breath holding (kumbhaka),** which can increase breathlessness and anxiety",
+          "**Choose clean, warm, dust-free air.** Avoid practising in cold air, outdoors on high-pollen or high-pollution days, in smoky rooms, or near incense and strong smells",
+          "**Exercise-induced symptoms:** warm up slowly. Your doctor may advise a puff of the reliever before exercise",
+          "**Know your action plan** and your peak flow if you use one. Learn the early signs of an attack"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Myth vs Fact"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Myth",
+          "Fact"
+        ],
+        "rows": [
+          [
+            "\"Yoga and pranayama can cure asthma, so I can stop my inhaler.\"",
+            "Asthma is a long-term condition that needs treatment. Yoga helps some people, but stopping controller medicine can cause a severe attack"
+          ],
+          [
+            "\"Inhalers are addictive or weaken the lungs.\"",
+            "Inhalers deliver small doses straight to the airways. They protect the lungs by controlling inflammation. Uncontrolled asthma is what damages them"
+          ],
+          [
+            "\"Kapalbhati cleans and strengthens the lungs.\"",
+            "Forceful breathing can trigger wheeze and cough in asthma. Slow, gentle breathing is safer and works well for relaxation"
+          ],
+          [
+            "\"Holding the breath longer increases lung capacity.\"",
+            "Breath holding does not improve lung capacity and can bring on breathlessness in people with lung disease"
+          ],
+          [
+            "\"Cold drinks and curd cause asthma.\"",
+            "Asthma is triggered by allergens, infection, smoke, cold air and exercise, not by a particular food in most people. Avoid a food only if it clearly sets off your symptoms"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "When to Get Medical Help"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Your situation",
+          "What to do"
+        ],
+        "rows": [
+          [
+            "🟢 Usually fine",
+            "Well-controlled asthma, no night symptoms, and gentle breathing practice feels comfortable",
+            "Continue your medicines, practise gently and review your asthma at least once a year"
+          ],
+          [
+            "🟡 Consultation",
+            "Cough or wheeze more than twice a week, waking at night with symptoms, using the reliever more often, symptoms with exercise, or breathing practice that brings on a cough or tightness",
+            "Book a consultation to review treatment and the inhaler technique"
+          ],
+          [
+            "🔴 See a doctor today",
+            "Severe breathlessness, cannot speak a full sentence, blue or grey lips, no relief after the reliever, a silent chest, drowsiness or confusion, or chest pain",
+            "Use the reliever as per your plan and go to a hospital at once or call 112"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A doctor can review your asthma control and inhaler technique and advise which breathing and yoga practices suit you in an **online consultation**."
+      },
+      {
+        "type": "callout",
+        "variant": "info",
+        "title": "A note on sources",
+        "text": "General education based on trusted guidance (Cochrane review of yoga for asthma; Global Initiative for Asthma (GINA); Indian Chest Society and National College of Chest Physicians asthma guidelines; British Thoracic Society; NHS). It does not replace an assessment by a doctor."
+      },
+      {
+        "type": "callout",
+        "variant": "tip",
+        "title": "Talk to a doctor from home",
+        "text": "Asthma and want to use breathing exercises safely? Ask a doctor online."
+      }
+    ]
   }
 ];
