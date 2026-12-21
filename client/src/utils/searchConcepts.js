@@ -158,3 +158,22 @@ export function allConceptTerms() {
   for (const c of CONCEPTS) for (const t of c.terms) set.add(parseTerm(t).term);
   return [...set];
 }
+
+// Hindi words people type in Devanagari for things we write in English (loanwords), plus
+// the "filler" nouns ("लक्षण" = symptoms) that only help ranking. Keys are written naturally;
+// they are normalised (nukta, chandrabindu) when loaded. Values are English search words.
+export const HI_LOAN = {
+  'टेस्ट': 'test', 'जांच': 'test', 'स्टोन': 'stone', 'पथरी': 'stone', 'इन्फेक्शन': 'infection', 'इंफेक्शन': 'infection', 'संक्रमण': 'infection',
+  'टैबलेट': 'tablet', 'टेबलेट': 'tablet', 'गोली': 'tablet', 'दवा': 'medicine', 'दवाई': 'medicine', 'दवाइयां': 'medicine', 'डॉक्टर': 'doctor',
+  'सर्जरी': 'surgery', 'ऑपरेशन': 'surgery', 'स्कैन': 'scan', 'एक्सरे': 'xray', 'एक्स-रे': 'xray', 'टीबी': 'tb', 'क्षय': 'tb', 'तपेदिक': 'tb',
+  'कैल्शियम': 'calcium', 'प्रोटीन': 'protein', 'आयरन': 'iron', 'ज़िंक': 'zinc', 'जिंक': 'zinc', 'इंजेक्शन': 'injection', 'डाइट': 'diet',
+  'एक्सरसाइज': 'exercise', 'योगा': 'yoga', 'मेडिटेशन': 'meditation', 'स्ट्रेस': 'stress', 'पैनिक': 'panic', 'फीवर': 'fever', 'कफ': 'phlegm',
+  'वायरल': 'viral', 'बेबी': 'baby', 'किड्स': 'kids', 'चाइल्ड': 'child', 'ब्लड': 'blood', 'प्रेशर': 'pressure', 'एसिड': 'acid', 'यूरिक': 'uric',
+  'वीर्य': 'semen', 'शुक्राणु': 'sperm', 'शीघ्रपतन': 'ejaculation', 'लिंग': 'penis', 'योनि': 'vaginal', 'सफेद पानी': 'discharge', 'ल्यूकोरिया': 'discharge',
+  'बी12': 'b12', 'बी 12': 'b12', 'थायराइड': 'thyroid', 'हार्मोन': 'hormone', 'इलाज': 'treatment', 'उपचार': 'treatment', 'लक्षण': 'symptoms',
+  'कारण': 'causes', 'उपाय': 'remedy', 'घरेलू': 'home', 'नुस्खे': 'remedy', 'नुस्खा': 'remedy', 'समस्या': 'problem', 'परेशानी': 'problem', 'तकलीफ': 'problem',
+  'फ्लू': 'flu', 'मसूड़े': 'gum', 'मुंह': 'mouth', 'छाले': 'ulcer', 'पेशाब': 'urine', 'मल': 'stool',
+  'पानी': 'water', 'नमक': 'salt', 'चीनी': 'sugar', 'घी': 'ghee', 'दूध': 'milk', 'दही': 'curd', 'चाय': 'tea', 'कॉफी': 'coffee', 'अंडा': 'egg', 'अंडे': 'egg',
+  'फल': 'fruit', 'सब्जी': 'vegetable', 'सब्ज़ी': 'vegetable', 'चावल': 'rice', 'रोटी': 'roti', 'आंवला': 'amla', 'हल्दी': 'turmeric', 'अदरक': 'ginger',
+  'डी': 'd', 'सी': 'c', 'जलन': 'burning', 'खाएं': 'diet', 'खाएँ': 'diet', 'खाये': 'diet', 'खाइए': 'diet', 'खाना': 'food', 'खाने': 'food', 'खानपान': 'diet', 'आहार': 'diet', 'परहेज': 'diet', 'चोट': 'injury', 'मोच': 'sprain', 'फ्रैक्चर': 'fracture', 'जलना': 'burn', 'सांप': 'snake', 'कुत्ते': 'dog',
+};

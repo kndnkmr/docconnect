@@ -87,3 +87,44 @@ test('the index stays small enough to download on a phone', () => {
   const bytes = JSON.stringify(index).length;
   assert.ok(bytes < 450000, `index is ${bytes} bytes`);
 });
+
+// ---------------- Hindi (Devanagari) ----------------
+// Hindi words come from the Hindi article files themselves (not generated files).
+const hiDocs = []; const hiTitles = {};
+for (const a of articles) {
+  try {
+    const m = await import(`../src/pages/blog/hindi/${a.slug}.js`);
+    hiDocs.push({ slug: a.slug, content: m.default.content || [] });
+    hiTitles[a.slug] = m.default.title || '';
+  } catch { /* no Hindi version */ }
+}
+const { mergeIndexes } = await import('../src/utils/searchIndex.js');
+const hiIndex = mergeIndexes(index, buildSearchIndex(hiDocs, { maxKeywords: 22, maxHeadings: 240 }));
+const hi = (q) => smartSearch(articles, q, { index: hiIndex, titlesHi: hiTitles });
+const hiTop = (q, n = 4) => hi(q).results.slice(0, n).map((a) => a.title);
+
+test('Hindi: common Devanagari searches reach the right articles', () => {
+  const cases = [
+    ['किडनी स्टोन', /Kidney Stones/i], ['पथरी', /Kidney Stones/i], ['विटामिन डी', /Vitamin D/i], ['वीर्य', /Fertility|Nightfall|Vasectomy/i],
+    ['प्रेगनेंसी टेस्ट', /Pregnancy Test/i], ['दांत में दर्द', /Toothache|Tooth/i], ['हिचकी', /Hiccups/i], ['खून की कमी', /Anaemia|Iron|Haemoglobin/i],
+    ['बाल झड़ना', /Hair/i], ['पेट दर्द', /Stomach|Belly|Abdominal/i], ['घुटनों में दर्द', /Knee|Arthritis|Joint/i], ['बच्चों को उल्टी', /Vomiting|Spit-Up/i],
+    ['मुँहासे', /Acne/i], ['बवासीर', /Piles/i], ['यूरिक एसिड', /Uric/i], ['सूर्य नमस्कार', /Surya Namaskar/i], ['स्वप्नदोष', /Nightfall/i],
+  ];
+  for (const [q, re] of cases) assert.ok(hiTop(q, 4).some((t) => re.test(t)), `${q} → ${hiTop(q, 4).join(' | ')}`);
+});
+
+test('Hindi: spelling variants give the same answer', () => {
+  assert.deepEqual(hiTop('खाँसी', 5), hiTop('खांसी', 5));
+  assert.deepEqual(hiTop('ज़ुकाम', 5), hiTop('जुकाम', 5));
+  assert.deepEqual(hiTop('मुँहासे', 5), hiTop('मुंहासे', 5));
+});
+
+test('Hindi: filler words (में, क्या, कैसे, न) never block a search', () => {
+  for (const q of ['नींद न आना', 'मोटापा कैसे कम करें', 'डायबिटीज़ में क्या खाएं', 'आँखों में जलन', 'जुकाम बच्चों में', 'बुखार क्यों आता है']) {
+    assert.ok(hi(q).results.length > 0, `${q} returned nothing`);
+  }
+});
+
+test('Hindi index stays a reasonable size', () => {
+  assert.ok(JSON.stringify(buildSearchIndex(hiDocs, { maxKeywords: 22, maxHeadings: 240 })).length < 600000);
+});

@@ -13,9 +13,31 @@ import { parseTerm, allConceptTerms } from './searchConcepts.js';
 const STOP = new Set(('a about above after again all also am an and any are as at be because been before being below between both but by can could did do does doing down during each few for from further had has have having he her here hers him his how i if in into is it its just me more most my no nor not now of off on once only or other our out over own same she should so some such than that the their them then there these they this those through to too under until up very was we were what when where which while who whom why will with would you your yours '
   + 'may might also one two three four five six seven eight nine ten per often usually common commonly many much like even ever every get gets got make makes made need needs take takes taken use used using way ways say says see seen well still try tries lot lots people person doctor doctors patient patients talk online consultation consult book advice ask asking note notes tip tips').split(/\s+/));
 
+// Hindi filler words (normalised spelling: no nukta, ं instead of ँ). Dropped from queries and from the Hindi index.
+export const HI_STOP = new Set(('है हैं था थे थी हो होता होती होते होना हुआ हुई हुए के की का को में मे से पर और या भी ही तो कि जो यह ये वह वो एक इस उस इन उन कर करें करना करने करता करती करते सकते सकता सकती चाहिए चाहिये लिए लिये साथ बहुत जब तब तक कब कैसे क्या क्यों कौन कितना कितनी कहां बारे बताएं बताइए दें दे लें ले जाता जाती जाते जाना जाएं आना आती आता आते लगना लगती लगता न ना नहीं मत अगर यदि वाले वाली वाला बाद पहले अपने आप मैं मेरा मेरी मुझे हम हमें इसे उसे इसके इसका इसकी उनके उनकी जैसे सबसे अधिक ज्यादा कम रहा रही रहे रहती रहता गया गई गए जाए जाएगा कुछ सभी हर लोग लोगों अक्सर कभी फिर तरह ऐसे ऐसा वैसे जरूर सिर्फ केवल क्योंकि लेकिन परंतु मगर इसलिए अथवा तथा द्वारा अंदर बाहर ऊपर नीचे दौरान बजाय').split(/\s+/));
+
+// Devanagari spelling variants all collapse to one form so "खाँसी" = "खांसी", "ज़ुकाम" = "जुकाम",
+// "डॉक्टर" = "डाक्टर". Used on queries, concept triggers and article text alike.
+export function normalizeDev(w) {
+  return String(w || '').normalize('NFC')
+    .replace(/[\u093C\u200C\u200D]/g, '')
+    .replace(/\u0901/g, '\u0902')
+    .replace(/\u0949/g, '\u093E').replace(/\u0945/g, '\u0947')
+    .replace(/\u0911/g, '\u0906').replace(/\u090D/g, '\u090F');
+}
+const SUFFIXES_HI = ['ाइयां', 'ियों', 'ियां', 'ाओं', 'ाएं', 'ों', 'ें', 'ां'];
+export function hindiStem(w) {
+  let x = w;
+  for (const suf of SUFFIXES_HI) if (x.endsWith(suf) && x.length - suf.length >= 2) { x = x.slice(0, -suf.length); break; }
+  if (/[\u093E\u0940\u0947\u094B]$/.test(x) && x.length > 3) x = x.slice(0, -1); // trailing ा ी े ो
+  return x;
+}
+const DEV = /[\u0900-\u097F]/;
+
 // Light stemmer, applied to both the index and the query so they agree.
 export function stem(w) {
   w = String(w || '').toLowerCase();
+  if (DEV.test(w)) return hindiStem(normalizeDev(w));
   if (w.length > 4 && w.endsWith('ies')) return `${w.slice(0, -3)}y`;
   if (w.length > 4 && /(ss|x|ch|sh|z)es$/.test(w)) return w.slice(0, -2);
   if (w.length > 3 && w.endsWith('s') && !/(ss|us|is)$/.test(w)) return w.slice(0, -1);
@@ -23,8 +45,9 @@ export function stem(w) {
   return w;
 }
 
-export function tokenize(text, minLen = 2) {
-  return String(text || '').toLowerCase().replace(/\*\*/g, ' ').split(/[^a-z0-9\u0900-\u097F]+/).filter((w) => w.length >= minLen);
+export function tokenize(text, minLen = 2, { raw = false } = {}) {
+  const t = String(text || '').toLowerCase().replace(/\*\*/g, ' ');
+  return (raw ? t : normalizeDev(t)).split(/[^a-z0-9\u0900-\u097F]+/).filter((w) => w.length >= minLen);
 }
 
 function blockStrings(b) {
@@ -46,7 +69,7 @@ export function buildSearchIndex(articles, { maxKeywords = 26, maxHeadings = 260
     for (const b of a.content || []) {
       if (b.type === 'heading' && b.text) heads.push(b.text);
       for (const s of blockStrings(b)) for (const w of tokenize(s)) {
-        if (STOP.has(w) || /^\d+$/.test(w)) continue;
+        if (STOP.has(w) || HI_STOP.has(w) || /^\d+$/.test(w)) continue;
         const st = stem(w);
         tf.set(st, (tf.get(st) || 0) + 1);
       }
@@ -70,4 +93,15 @@ export function buildSearchIndex(articles, { maxKeywords = 26, maxHeadings = 260
     index[a.slug] = [h, [...keys].join(' ')];
   }
   return index;
+}
+
+// Combine the English and Hindi indexes: one entry per article holding both languages' words.
+export function mergeIndexes(a, b) {
+  if (!b) return a;
+  const out = { ...a };
+  for (const [slug, [h, k]] of Object.entries(b)) {
+    const [h0 = '', k0 = ''] = out[slug] || [];
+    out[slug] = [`${h0} | ${h}`, `${k0} ${k}`.trim()];
+  }
+  return out;
 }

@@ -17,6 +17,7 @@ import { trackEvent } from '../../components/Analytics';
 import { useLang } from '../../context/LangContext';
 import VoiceSearch, { isVoiceSupported } from '../../components/VoiceSearch';
 import { smartSearch } from '../../utils/smartSearch';
+import { mergeIndexes } from '../../utils/searchIndex';
 import { KITCHEN_SLUGS } from './kitchenArticles';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { getContinue, getSaved } from '../../utils/blogReading';
@@ -120,6 +121,7 @@ function BlogList() {
   // Smart-search index (headings + key words of every article, ~95 KB gzipped): fetched
   // only when someone actually searches. Until it arrives, titles + descriptions are searched.
   const [searchIdx, setSearchIdx] = useState(null);
+  const [searchIdxHi, setSearchIdxHi] = useState(null); // Hindi words, fetched only for Devanagari searches / Hindi mode
   const sentinel = useRef(null);
 
   // Read counts (non-blocking; the page works without them).
@@ -139,6 +141,12 @@ function BlogList() {
     if (searchIdx || !query.trim()) return;
     import('./searchIndex').then((m) => setSearchIdx(m.searchIndex)).catch(() => {});
   }, [query, searchIdx]);
+  const wantsHindiIdx = !!query.trim() && (hi || /[\u0900-\u097F]/.test(query));
+  useEffect(() => {
+    if (searchIdxHi || !wantsHindiIdx) return;
+    import('./searchIndexHi').then((m) => setSearchIdxHi(m.searchIndexHi)).catch(() => {});
+  }, [wantsHindiIdx, searchIdxHi]);
+  const fullIdx = useMemo(() => (searchIdx ? mergeIndexes(searchIdx, searchIdxHi) : null), [searchIdx, searchIdxHi]);
 
   // Telugu titles (one small generated file) only when the తెలుగు tab is opened.
   useEffect(() => {
@@ -159,7 +167,7 @@ function BlogList() {
   const sorted = useMemo(() => [...articles].sort((a, b) => new Date(b.publishedDate) - new Date(a.publishedDate)), []);
   const q = query.trim();
   const active = TOPIC_TABS.find((c) => c.key === category) || TOPIC_TABS[0];
-  const found = useMemo(() => (q ? smartSearch(sorted, q, { index: searchIdx, titlesHi, views }) : null), [q, sorted, searchIdx, titlesHi, views]);
+  const found = useMemo(() => (q ? smartSearch(sorted, q, { index: fullIdx, titlesHi, views }) : null), [q, sorted, fullIdx, titlesHi, views]);
   const list = useMemo(() => {
     const base = found ? found.results : sorted;
     if (active.te) return base.filter((a) => TE_SET.has(a.slug)).sort((x, y) => (views[y.slug] || 0) - (views[x.slug] || 0));

@@ -11,8 +11,8 @@
 //      meanings before loose relations, a small boost for well-read articles.
 // Falls back to titles + descriptions while the index is still downloading.
 import { HI_WORDS, FAMILY_OF, OPTIONAL, STOP } from './blogSearch.js';
-import { CONCEPTS, parseTerm } from './searchConcepts.js';
-import { stem, tokenize } from './searchIndex.js';
+import { CONCEPTS, parseTerm, HI_LOAN } from './searchConcepts.js';
+import { stem, tokenize, normalizeDev, HI_STOP } from './searchIndex.js';
 
 const FIELD_W = { title: 6, head: 3, desc: 2.5, key: 2, spec: 1.5 };
 const MIN_SCORE = 1.2;
@@ -33,6 +33,9 @@ for (const c of CONCEPTS) {
   }
 }
 const CONCEPT_TERMS = new Map(CONCEPTS.map((c) => [c.id, c.terms.map(parseTerm)]));
+
+const DEV = /[\u0900-\u097F]/;
+const LOAN = new Map(Object.entries(HI_LOAN).map(([k, v]) => [normalizeDev(k), v]));
 
 // ---- per-article field preparation (cached per data set) -----------------------
 const fieldOf = (text) => {
@@ -121,6 +124,11 @@ function prefixTerms(prefix, c) {
 function conceptTermList(concept, c) {
   const out = new Map(); // key → {phrase:boolean, stems|phrase, w}
   const put = (key, entry) => { const old = out.get(key); if (!old || old.w < entry.w) out.set(key, entry); };
+  // The concept's own Hindi words too, so Hindi titles and the Hindi index match.
+  for (const trig of concept.triggers) {
+    const dt = tokenize(trig, 1);
+    if (dt.length === 1 && DEV.test(dt[0])) put(`s:${stem(dt[0])}`, { stem: stem(dt[0]), w: 0.85 });
+  }
   for (const { term, w, prefix } of CONCEPT_TERMS.get(concept.id)) {
     const toks = tokenize(term, 1);
     if (!toks.length) continue;
@@ -141,23 +149,36 @@ export function analyzeQuery(query, c) {
   if (!raw) return { units: [], corrected: null };
   let toks = tokenize(raw, 1);
   const corrections = [];
-  const lastIdx = toks.length - 1;
   const endsTyping = !/\s$/.test(String(query)) && toks.length > 0;
 
-  // Devanagari words that map to English health words (पेट → stomach).
-  const mapped = [];
-  for (const t of toks) {
-    if (/[\u0900-\u097F]/.test(t) && !TRIGGERS.has(t)) {
-      const hit = HI_WORDS.find(([re]) => re.test(t));
-      mapped.push(hit ? hit[1] : t);
-    } else mapped.push(t);
+  // ---- Devanagari: spelling variants are already merged by tokenize(); now work out which
+  // words are phrases we know (पेट दर्द, खून की कमी), which are filler (में, कैसे, क्या), and which
+  // are loanwords or health words that map to English (टेस्ट → test, पेट → stomach).
+  const rawToks = tokenize(raw, 1, { raw: true });
+  const consumed = new Array(toks.length).fill(false);
+  for (let n = Math.min(MAX_N, toks.length); n >= 1; n -= 1) {
+    for (let i = 0; i + n <= toks.length; i += 1) {
+      if (consumed.slice(i, i + n).some(Boolean) || !toks.slice(i, i + n).every((x) => DEV.test(x))) continue;
+      const gram = toks.slice(i, i + n).join(' ');
+      if (TRIGGERS.has(gram) || (n === 1 && TRIGGERS.has(stem(gram)))) for (let k = i; k < i + n; k += 1) consumed[k] = true;
+    }
   }
-  toks = mapped;
+  const mapped = [];
+  toks.forEach((t, i) => {
+    if (!DEV.test(t) || consumed[i]) { mapped.push(t); return; }
+    if (HI_STOP.has(t)) return;
+    const loan = LOAN.get(t);
+    if (loan) { mapped.push(...loan.split(' ')); return; }
+    const hit = HI_WORDS.find(([re]) => re.test(t) || re.test(rawToks[i] || ''));
+    mapped.push(hit ? hit[1] : t);
+  });
+  toks = mapped.length ? mapped : toks;
+  const lastIdx2 = toks.length - 1;
 
   // Fix obvious typos before looking for meaning (not the word still being typed).
   toks = toks.map((t, i) => {
     if (!/^[a-z]+$/.test(t) || isKnown(t, c)) return t;
-    const isLast = i === lastIdx && endsTyping;
+    const isLast = i === lastIdx2 && endsTyping;
     if (isLast && t.length >= 2 && prefixTerms(stem(t), c).length) return t; // still typing
     const fix = fuzzyFix(t, c);
     if (fix) { corrections.push([t, fix]); return fix; }
@@ -182,14 +203,14 @@ export function analyzeQuery(query, c) {
         const ts = tokenize(gram, 1).map(stem);
         if (ts.length === 1) terms.set(`s:${ts[0]}`, { stem: ts[0], w: 1 });
         else terms.set(`p:${ts.join(' ')}`, { phrase: ` ${ts.join(' ')} `, w: 1 });
-      } else terms.set(`s:${gram}`, { stem: gram, w: 1 });
+      } else if (!gram.includes(" ")) terms.set(`s:${stem(gram)}`, { stem: stem(gram), w: 1 });
       units.push({ typed: gram, optional: false, terms: [...terms.values()], pos: i });
     }
   }
   // 2. Remaining words: legacy families, vocabulary words, prefixes.
   toks.forEach((t, i) => {
     if (used[i] || STOP.has(t)) return;
-    const optional = OPTIONAL.has(t);
+    const optional = OPTIONAL.has(t) || (DEV.test(t) && !c.vocab.has(stem(t)) && !FAMILY_OF.has(t) && !(i === lastIdx2 && endsTyping));
     const fam = FAMILY_OF.get(t);
     const terms = new Map();
     if (fam) {
@@ -201,7 +222,7 @@ export function analyzeQuery(query, c) {
     } else {
       const s = stem(t);
       if (c.vocab.has(s) || /[\u0900-\u097F]/.test(t)) terms.set(`s:${s}`, { stem: s, w: 1 });
-      if (i === lastIdx && endsTyping && t.length >= 2) {
+      if (i === lastIdx2 && endsTyping && t.length >= 2) {
         for (const v of prefixTerms(s, c)) {
           if (!terms.has(`s:${v}`)) terms.set(`s:${v}`, { stem: v, w: 0.8 });
           // "dandruf" → also what "dandruff" means (hair, scalp…), a little softer.

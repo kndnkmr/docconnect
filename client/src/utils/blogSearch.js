@@ -21,7 +21,7 @@ export const HI_WORDS = [
   [/मुंहासे|मुहांसे|पिंपल/, 'acne'], [/आंख|आँख|नज़र|नजर/, 'eye'], [/दांत|दाँत/, 'tooth'], [/कान/, 'ear'],
   [/बच्च|शिशु|बेबी/, 'child'], [/टीका|वैक्सीन/, 'vaccine'], [/नींद/, 'sleep'], [/तनाव|टेंशन|चिंता/, 'stress'],
   [/उदास|डिप्रेशन/, 'depression'], [/कमर/, 'back'], [/घुटन/, 'knee'], [/जोड़/, 'joint'], [/हड्डी/, 'bone'],
-  [/गैस|एसिडिटी|जलन/, 'acidity'], [/दस्त|लूज़ मोशन/, 'diarrhea'], [/कब्ज/, 'constipation'], [/उल्टी/, 'vomiting'],
+  [/गैस|एसिडिटी/, 'acidity'], [/दस्त|लूज़ मोशन/, 'diarrhea'], [/कब्ज/, 'constipation'], [/उल्टी/, 'vomiting'],
   [/सांस|साँस|दमा|अस्थमा/, 'asthma'], [/किडनी|गुर्दा/, 'kidney'], [/पेशाब|यूरिन/, 'urine'],
   [/पथरी/, 'stone'], [/एलर्जी/, 'allergy'], [/वज़न|वजन|मोटापा/, 'weight'], [/खून की कमी|एनीमिया/, 'anaemia'],
   [/कैंसर/, 'cancer'], [/लिवर|जिगर/, 'liver'], [/चक्कर/, 'dizziness'], [/कोलेस्ट्रॉल/, 'cholesterol'],
@@ -69,7 +69,7 @@ export const FAMILIES = [
 
 // Help the ranking but never required on their own.
 export const OPTIONAL = new Set(['pain', 'pains', 'ache', 'dard', 'problem', 'problems', 'issue', 'symptom', 'symptoms', 'sign', 'signs',
-  'treatment', 'cure', 'ilaj', 'ilaaj', 'jhadna', 'jhadte', 'girna', 'girte', 'nahi', 'aati', 'aata', 'remedy', 'remedies', 'home', 'causes', 'cause', 'tips']);
+  'treatment', 'cure', 'ilaj', 'ilaaj', 'jhadna', 'jhadte', 'girna', 'girte', 'nahi', 'aati', 'aata', 'remedy', 'remedies', 'home', 'causes', 'cause', 'tips', 'burning']);
 // Too common to mean anything.
 export const STOP = new Set(['kya', 'hai', 'ka', 'ki', 'ke', 'ko', 'me', 'mein', 'se', 'aur', 'and', 'the', 'of', 'in', 'for', 'how', 'to',
   'what', 'is', 'my', 'a', 'an', 'on', 'with', 'kaise', 'kyu', 'kyon', 'hota', 'hoti', 'mera', 'meri', 'mujhe']);
