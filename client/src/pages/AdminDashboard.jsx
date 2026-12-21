@@ -5,6 +5,7 @@
 import StepChips from './admin/StepChips';
 import { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { adminAPI, announcementAPI, complaintAPI, reviewAPI, blogViewAPI } from '../services/api';
+import ReadingTab from './admin/ReadingTab';
 // "Help patient" (edit details/family, book on their behalf) + "+ New patient".
 // Loaded only when an admin opens one.
 const HelpPatient = lazy(() => import('./admin/HelpPatient'));
@@ -913,6 +914,7 @@ function AdminDashboard() {
     { key: 'reviews', label: 'Reviews', icon: '⭐' },
     { key: 'whatsapp', label: 'WhatsApp', icon: '💬' },
     { key: 'blog', label: 'Blog Analytics', icon: '📈', onSelect: fetchBlogStats },
+    { key: 'reading', label: 'Reading', icon: '📖' },
   ];
   const selectTab = (item) => {
     setActiveTab(item.key);
@@ -1861,6 +1863,7 @@ function AdminDashboard() {
           <WhatsAppPosts onChanged={(d) => setChannelDone(!!d.postedToday)} />
         </Suspense>
       )}
+      {activeTab === 'reading' && <ReadingTab />}
       {activeTab === 'marketing' && (
         <div>
           <div className="bg-white rounded-xl shadow-md p-6 mb-6">

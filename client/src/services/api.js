@@ -402,6 +402,8 @@ export const adminAPI = {
 
   // Marketing: which traffic sources bring patients who book and pay.
   getMarketing: (days) => API.get('/admin/marketing', { params: days ? { days } : {} }),
+  // How far readers get in each article (anonymous counts) → { total, articles, byLang, bySrc, firstDay }
+  getBlogReads: (days) => API.get('/admin/blog-reads', { params: days ? { days } : {} }),
 
   // Record a review for a real in-person visit in ONE step: finds/creates the
   // patient, records the completed visit, attaches the review.
