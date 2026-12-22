@@ -62,7 +62,8 @@ function DueDateCalculator({ defaultLang }) {
     if (!r.error) trackEvent('tool_due_date_calculate', {}); // no health details to analytics
   };
 
-  const shareUrl = result && !result.error ? `${SITE}${TOOL_PATH}/${result.monthKey}` : `${SITE}${TOOL_PATH}`;
+  // Month landing pages exist in English only, so a Hindi reader shares the Hindi tool page.
+  const shareUrl = lang === 'hi' ? `${SITE}${TOOL_PATH}/hi` : (result && !result.error ? `${SITE}${TOOL_PATH}/${result.monthKey}` : `${SITE}${TOOL_PATH}`);
   const onShare = async () => {
     if (!result || result.error) return;
     const msg = t.shareMsg(monthLabel(result.monthKey), shareUrl);
