@@ -7,6 +7,7 @@ import * as kick from '../src/pages/tools/kickCount.js';
 import * as cal from '../src/pages/tools/checkupPlan.js';
 import * as period from '../src/pages/tools/periodCycle.js';
 import * as bp from '../src/pages/tools/bpSugar.js';
+import * as food from '../src/pages/tools/foodCalories.js';
 import { WHO_LMS } from '../src/pages/tools/whoGrowthData.js';
 
 const U = (y, m, d) => Date.UTC(y, m - 1, d);
@@ -160,7 +161,7 @@ test('blood sugar targets for people with diabetes', () => {
 });
 
 // ---- copy: both languages complete, links valid ----
-const modules = { growth, kick, cal, period, bp };
+const modules = { growth, kick, cal, period, bp, food };
 const keysOf = (o) => Object.keys(o).sort().join(',');
 test('every new tool has matching English and Hindi copy', () => {
   for (const [name, m] of Object.entries(modules)) {
@@ -209,4 +210,38 @@ test('no two files in pages/tools share a name apart from case and extension', (
     assert.ok(!seen.has(key), `${f} clashes with ${seen.get(key)}`);
     seen.set(key, f);
   }
+});
+
+// ---- food calories ----
+test('food stepper: first tap adds one serving, then half steps, minus from 1 goes to 0', () => {
+  assert.equal(food.nextServings(0, 1), 1);
+  assert.equal(food.nextServings(1, 1), 1.5);
+  assert.equal(food.nextServings(1.5, -1), 1);
+  assert.equal(food.nextServings(1, -1), 0);
+  assert.equal(food.nextServings(undefined, -1), 0);
+});
+test('food calories: totals, steps and daily share', () => {
+  let plate = {};
+  plate = food.setServings(plate, 'roti', 2);
+  plate = food.setServings(plate, 'daltadka', 1);
+  plate = food.setServings(plate, 'ghee', 1.5);
+  const t = food.totals(plate);
+  assert.equal(t.kcal, 420);     // 200 + 150 + 67.5 -> nearest 5
+  assert.equal(t.items, 3);
+  assert.equal(t.protein, 13);   // 6 + 7 + 0
+  assert.equal(food.share(1660, 'woman', 'sedentary').pct, 100);
+  assert.equal(food.share(1055, 'man', 'sedentary').pct, 50);
+  assert.deepEqual(food.setServings({ roti: 1 }, 'roti', 0), {});
+  assert.equal(food.setServings({}, 'roti', 99).roti, food.MAX_SERVINGS);
+  assert.equal(food.setServings({}, 'roti', 0.7).roti, 0.5);
+});
+test('food list: unique keys, sane values, both names', () => {
+  const keys = new Set();
+  for (const f of food.FOODS) {
+    assert.ok(!keys.has(f.key), f.key); keys.add(f.key);
+    assert.ok(f.kcal > 0 && f.kcal <= 600 && f.kcal % 5 === 0, `${f.key} kcal`);
+    assert.ok(f.protein >= 0 && f.protein <= 40, `${f.key} protein`);
+    assert.ok(f.en && f.hi && food.GROUPS.en[f.group] && food.GROUPS.hi[f.group], f.key);
+  }
+  assert.ok(food.FOODS.length >= 45);
 });

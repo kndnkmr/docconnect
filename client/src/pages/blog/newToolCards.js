@@ -3,7 +3,7 @@
 // Full literal Tailwind class strings (the build only keeps classes it can see).
 import {
   GROWTH_ARTICLE_SLUGS, growthPath, KICK_ARTICLE_SLUGS, kickPath, CHECKUP_ARTICLE_SLUGS, checkupPath,
-  PERIOD_ARTICLE_SLUGS, periodPath, BPSUGAR_ARTICLE_SLUGS, bpSugarPath,
+  PERIOD_ARTICLE_SLUGS, periodPath, BPSUGAR_ARTICLE_SLUGS, bpSugarPath, FOODCAL_ARTICLE_SLUGS, foodCalPath,
 } from '../tools/toolLinks';
 
 export const NEW_TOOL_CARDS = [
@@ -32,4 +32,9 @@ export const NEW_TOOL_CARDS = [
     en: { title: 'Is your BP or sugar normal?', sub: 'Free check · ranges and what to do next · stays on your phone' },
     hi: { title: 'Aapka BP ya sugar normal hai?', sub: 'Free check · range aur aage kya karein · jaankari phone par hi rehti hai' },
     hiDev: { title: 'क्या आपका BP या शुगर सामान्य है?', sub: 'मुफ़्त जाँच · रेंज और आगे क्या करें · जानकारी आपके फ़ोन में ही रहती है' } },
+  { set: FOODCAL_ARTICLE_SLUGS, path: foodCalPath, event: 'tool_food_calories_entry', emoji: '🍛',
+    box: 'border-lime-200 bg-lime-50 hover:bg-lime-100', t1: 'text-lime-800', t2: 'text-lime-700',
+    en: { title: 'How many calories in your meal?', sub: 'Free Indian food calorie calculator · stays on your phone' },
+    hi: { title: 'Aapke khane mein kitni calorie?', sub: 'Free Indian food calorie calculator · jaankari phone par hi rehti hai' },
+    hiDev: { title: 'आपके खाने में कितनी कैलोरी?', sub: 'मुफ़्त इंडियन फ़ूड कैलोरी कैलकुलेटर · जानकारी आपके फ़ोन में ही रहती है' } },
 ];

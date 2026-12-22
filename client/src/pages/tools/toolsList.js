@@ -74,6 +74,12 @@ export const TOOLS = [
     name: { en: 'BP and Sugar Check', hi: 'BP aur Sugar Check' },
     desc: { en: 'Is my BP or blood sugar normal? Ranges and what to do next', hi: 'Mera BP ya sugar normal hai? Range aur aage kya karein' },
   },
+  {
+    id: 'food_calories', path: '/tools/indian-food-calories', emoji: '🍛',
+    cls: 'bg-lime-50 border-lime-200 text-lime-900',
+    name: { en: 'Indian Food Calorie Calculator', hi: 'Indian Food Calorie Calculator' },
+    desc: { en: 'Calories and protein in roti, dal, rice, idli and more', hi: 'Roti, dal, chawal, idli aur bahut kuch mein calorie aur protein' },
+  },
 ];
 
 export const HUB_COPY = {

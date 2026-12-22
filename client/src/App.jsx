@@ -125,6 +125,7 @@ const KickCounter = lazy(() => import('./pages/tools/KickCounter'));
 const CheckupCalendar = lazy(() => import('./pages/tools/CheckupCalendar'));
 const PeriodTracker = lazy(() => import('./pages/tools/PeriodTracker'));
 const BpSugarCheck = lazy(() => import('./pages/tools/BpSugarCheck'));
+const FoodCalorieCheck = lazy(() => import('./pages/tools/FoodCalorieCheck'));
 const VaccinationSchedule = lazy(() => import('./pages/tools/VaccinationSchedule'));
 const ToolsHub = lazy(() => import('./pages/tools/ToolsHub'));
 const ReportSamjhao = lazy(() => import('./pages/tools/ReportSamjhao'));
@@ -259,6 +260,8 @@ function App() {
           <Route path="/tools/period-tracker/hi" element={<PeriodTracker defaultLang="hi" />} />
           <Route path="/tools/bp-sugar-check" element={<BpSugarCheck />} />
           <Route path="/tools/bp-sugar-check/hi" element={<BpSugarCheck defaultLang="hi" />} />
+          <Route path="/tools/indian-food-calories" element={<FoodCalorieCheck />} />
+          <Route path="/tools/indian-food-calories/hi" element={<FoodCalorieCheck defaultLang="hi" />} />
           {/* Baby vaccination schedule: English + Hindi. */}
           <Route path="/tools/vaccination-schedule" element={<VaccinationSchedule />} />
           <Route path="/tools/vaccination-schedule/hi" element={<VaccinationSchedule defaultLang="hi" />} />

@@ -189,3 +189,12 @@ export const BPSUGAR_ARTICLE_SLUGS = new Set([
   'low-blood-sugar-hypoglycemia-symptoms-what-to-do-15-15-rule-diabetes-causes-guide',
   'diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide',
 ]);
+export const FOODCAL_PATH = '/tools/indian-food-calories';
+export const foodCalPath = (lang) => (lang === 'hi' ? `${FOODCAL_PATH}/hi` : FOODCAL_PATH);
+export const FOODCAL_ARTICLE_SLUGS = new Set([
+  'balanced-diet-healthy-eating-simple-plate-guide',
+  'healthy-weight-loss-without-crash-diets-guide',
+  'does-ghee-make-you-fat-desi-ghee-heart-cholesterol-pregnancy-normal-delivery-myths-guide',
+  'best-cooking-oil-rice-grains-indian-food-mustard-oil-guide',
+  'cold-drinks-soda-cola-diet-soda-health-risks-sugar-teeth-healthier-alternatives-guide',
+]);
