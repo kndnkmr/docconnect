@@ -101,7 +101,7 @@ function KickCounter({ defaultLang }) {
         <p className="mt-4 text-xs text-gray-600 text-center leading-relaxed">🔒 {t.privacy}</p>
       </div>
       {outcome && (
-        <div aria-live="polite" className={`mt-4 rounded-xl border p-4 text-sm font-semibold ${good ? 'bg-emerald-50 border-emerald-300 text-emerald-900' : 'bg-red-50 border-red-300 text-red-900'}`}>{outcomeText}</div>
+        <div aria-live="polite" className={`mt-4 rounded-xl border p-4 text-sm font-semibold ${good ? 'bg-sky-50 border-sky-300 text-sky-900' : 'bg-red-50 border-red-300 text-red-900'}`}>{outcomeText}</div>
       )}
       <p className="mt-4 rounded-xl bg-red-50 border border-red-200 text-red-900 text-sm p-4">{t.goNow}</p>
       <div className="mt-4 bg-white rounded-2xl shadow-sm border border-gray-100 p-5">

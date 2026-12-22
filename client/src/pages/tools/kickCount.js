@@ -1,7 +1,11 @@
 // ============================================
 // Baby Kick Counter (count-to-10) — shared logic + copy
 // ============================================
-// MEDICAL BASIS: the "count-to-10" method. From about 28 weeks, once a day pick
+// MEDICAL BASIS (aligned with the published kick-count article, NHS / RCOG guidance): there is NO safe
+// fixed number of movements for every baby; what matters is the baby's own usual pattern, and any
+// reduction or change needs a same-day hospital check. The tool times how long 10 movements take so a
+// mother can compare with HER OWN earlier counts (history); it never calls a count "reassuring".
+// Older "count-to-10" wording kept below for context: From about 28 weeks, once a day pick
 // a time when the baby is usually active, lie on the left side, and count
 // movements (kicks, rolls, flutters; not hiccups) until you reach 10. Feeling
 // 10 movements within 2 hours is the usual reassurance. If 10 movements have not
@@ -52,7 +56,7 @@ export const COPY = {
       'Pick a time when your baby is usually active, such as after a meal.',
       'Lie on your left side or sit comfortably. Keep your phone beside you.',
       'Tap once for each kick, roll or flutter. Hiccups do not count.',
-      'Stop when you reach 10. Most babies take well under 2 hours.',
+      'Stop when you reach 10. There is no fixed number that suits every baby: compare with your own baby’s usual time.',
     ],
     start: 'Start counting',
     tap: 'Baby moved',
@@ -62,7 +66,7 @@ export const COPY = {
     cancel: 'Cancel',
     counted: (n) => `${n} of 10 movements`,
     time: 'Time so far',
-    resDone: (min) => `10 movements in ${min} minute${min === 1 ? '' : 's'}. This is reassuring. Count again tomorrow at a similar time.`,
+    resDone: (min) => `10 movements in ${min} minute${min === 1 ? '' : 's'}. Compare this with your usual times below. If it took clearly longer than usual, or the movements feel weaker or different, call your hospital today.`,
     resLate: 'It took more than 2 hours to feel 10 movements. Please call your doctor or visit the hospital today. Do not wait for tomorrow.',
     resShort: 'More than 2 hours have passed and you have not reached 10 movements. Please call your doctor or go to the hospital now.',
     resStopped: (n, min) => `Stopped at ${n} movement${n === 1 ? '' : 's'} after ${min} minute${min === 1 ? '' : 's'}.`,
@@ -79,11 +83,12 @@ export const COPY = {
     readMore: 'Read next',
     faqTitle: 'Frequently asked questions',
     howTitle: 'Why count kicks',
-    how: 'A baby who is well usually keeps moving at a steady pattern. A clear drop in movement can be an early sign that the baby needs help, and acting the same day can protect the baby. The count-to-10 method is simple: from about 28 weeks, once a day, count how long your baby takes to make 10 movements. Ten movements within 2 hours is the usual sign that all is well.',
+    how: 'A baby who is well usually keeps moving in a steady pattern of their own. A clear drop or change in movement can be an early sign that the baby needs help, and acting the same day can protect the baby. From about 28 weeks, this tool lets you time how long your baby takes to make 10 movements at a similar time each day, so you can see your baby’s usual time and notice if it gets longer. There is no fixed number that is safe for every baby: any reduction from your baby’s usual pattern needs a check.',
     faq: [
       { q: 'When should I start counting kicks?', a: 'Most doctors suggest from about 28 weeks. You will feel the first flutters much earlier, around 18 to 22 weeks, but a regular pattern is not set until the third trimester.' },
       { q: 'What counts as a movement?', a: 'Kicks, rolls, stretches, jabs and flutters all count. Hiccups, which feel like small regular jerks, do not.' },
       { q: 'My baby is less active at night or when I am busy. Is that normal?', a: 'Babies have sleep cycles of 20 to 40 minutes, so a quiet spell can be normal. Have something to eat or drink, lie on your left side and count again. If it is still less than usual, call your doctor.' },
+      { q: 'Is there a normal number of kicks?', a: 'No single number is safe for every baby. Doctors ask you to learn your own baby’s pattern. Fewer movements than usual, or a change in the pattern, needs a hospital check the same day, even if you have counted some kicks. Do not use cold water, sweets or a home heartbeat device to check.' },
       { q: 'What if I do not reach 10 in 2 hours?', a: 'Please call your doctor or go to the hospital the same day. Do not wait to see if tomorrow is better.' },
       { q: 'Do movements reduce near delivery?', a: 'The kind of movement may change as space gets tight, but the baby should not move clearly less. Always report reduced movement, even in the last weeks.' },
       { q: 'Is this a replacement for check-ups and scans?', a: 'No. It is an extra safety habit alongside your regular antenatal visits.' },
@@ -102,7 +107,7 @@ export const COPY = {
       'Aisa samay chunein jab baby aam taur par active rehta hai, jaise khaane ke baad.',
       'Baayin karvat letein ya araam se baithein. Phone paas rakhein.',
       'Har kick, palatna ya halki hulchal par ek tap karein. Hichki ginti mein nahi aati.',
-      '10 hone par ruk jaayein. Zyadatar bachche 2 ghante se bahut kam samay lete hain.',
+      '10 hone par ruk jaayein. Har baby ke liye koi tay number nahi hota: apne baby ke aam samay se milayein.',
     ],
     start: 'Ginna shuru karein',
     tap: 'Baby hila',
@@ -112,7 +117,7 @@ export const COPY = {
     cancel: 'Radd karein',
     counted: (n) => `${n} / 10 movement`,
     time: 'Ab tak ka samay',
-    resDone: (min) => `${min} minute mein 10 movement. Yeh tasalli ki baat hai. Kal isi samay ke aas-paas phir ginein.`,
+    resDone: (min) => `${min} minute mein 10 movement. Ise neeche apne pichhle samay se milayein. Agar aam se saaf zyada samay laga, ya hulchal kamzor ya alag lage, to aaj hi hospital ko phone karein.`,
     resLate: '10 movement mein 2 ghante se zyada lage. Kripya aaj hi doctor ko phone karein ya hospital jaayein. Kal ka intezaar na karein.',
     resShort: '2 ghante se zyada ho gaye aur 10 movement nahi hue. Kripya abhi doctor ko phone karein ya hospital jaayein.',
     resStopped: (n, min) => `${min} minute baad ${n} movement par roka.`,
@@ -129,11 +134,12 @@ export const COPY = {
     readMore: 'Aage padhein',
     faqTitle: 'Aksar pooche jaane waale sawaal',
     howTitle: 'Kick kyun ginte hain',
-    how: 'Swasth baby aam taur par ek tay pattern mein hilta hai. Hulchal mein saaf kami is baat ka shuruaati sanket ho sakti hai ki baby ko madad chahiye, aur usi din kadam uthane se baby ko bachaya ja sakta hai. Count-to-10 tareeka seedha hai: lagbhag 28 hafte ke baad, din mein ek baar, dekhein ki baby ko 10 movement karne mein kitna samay lagta hai. 2 ghante ke andar 10 movement hona aam taur par sab theek hone ka sanket hai.',
+    how: 'Swasth baby aam taur par apne ek tay pattern mein hilta hai. Hulchal mein saaf kami ya badlaav is baat ka shuruaati sanket ho sakta hai ki baby ko madad chahiye, aur usi din kadam uthane se baby ko bachaya ja sakta hai. Lagbhag 28 hafte se yeh tool roz ek jaise samay par 10 movement ka samay naapta hai, taaki aap apne baby ka aam samay jaanein aur samay badhne par dhyaan dein. Har baby ke liye koi ek surakshit number nahi hota: baby ke aam pattern se koi bhi kami jaanch maangti hai.',
     faq: [
       { q: 'Kick ginna kab shuru karein?', a: 'Zyadatar doctor lagbhag 28 hafte se kehte hain. Pehli halki hulchal 18 se 22 hafte ke beech hi mehsoos hone lagti hai, par ek niyamit pattern teesri timaahi mein banta hai.' },
       { q: 'Kya cheez movement mani jaati hai?', a: 'Kick, palatna, stretch karna, dhakka aur halki hulchal sab gine jaate hain. Hichki, jo chhote niyamit jhatke jaisi lagti hai, nahi ginte.' },
       { q: 'Baby raat ko ya jab main vyast hoon kam hilta hai. Kya yeh normal hai?', a: 'Bachchon ke neend ke chakra 20 se 40 minute ke hote hain, isliye shaanti ka daur normal ho sakta hai. Kuch kha-pee lein, baayin karvat letein aur phir ginein. Phir bhi aam se kam ho to doctor ko phone karein.' },
+      { q: 'Kya kick ka koi normal number hota hai?', a: 'Har baby ke liye koi ek surakshit number nahi hai. Doctor kehte hain apne baby ka pattern pehchaanein. Aam se kam hulchal, ya pattern mein badlaav ho to usi din hospital mein jaanch karayein, chahe kuch kick gine hon. Thanda paani, meetha ya ghar ka heartbeat device se jaanch na karein.' },
       { q: '2 ghante mein 10 na ho to kya karein?', a: 'Usi din doctor ko phone karein ya hospital jaayein. Kal behtar hoga, yeh dekhne ke liye ruke nahi.' },
       { q: 'Delivery ke paas hulchal kam ho jaati hai?', a: 'Jagah kam hone se hulchal ka tareeka badal sakta hai, par baby saaf kam nahi hilna chahiye. Aakhri hafton mein bhi kam hulchal ho to zaroor batayein.' },
       { q: 'Kya yeh check-up aur scan ki jagah le sakta hai?', a: 'Nahi. Yeh niyamit antenatal check-up ke saath ek extra suraksha aadat hai.' },
