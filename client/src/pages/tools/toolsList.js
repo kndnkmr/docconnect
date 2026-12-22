@@ -44,6 +44,36 @@ export const TOOLS = [
     name: { en: 'Protein and Water Check', hi: 'Protein aur Water Check' },
     desc: { en: 'How many grams of protein and litres of water you need each day', hi: 'Roz kitne gram protein aur kitne litre paani chahiye' },
   },
+  {
+    id: 'baby_growth', path: '/tools/baby-growth-check', emoji: '👶',
+    cls: 'bg-sky-50 border-sky-200 text-sky-900',
+    name: { en: 'Baby Growth Check (WHO charts)', hi: 'Baby Growth Check (WHO chart)' },
+    desc: { en: 'Is my baby’s weight and height normal? Percentile for 0 to 5 years', hi: 'Baby ka wazan aur lambai normal hai? 0 se 5 saal ka percentile' },
+  },
+  {
+    id: 'checkup_calendar', path: '/tools/pregnancy-checkup-calendar', emoji: '🗓',
+    cls: 'bg-fuchsia-50 border-fuchsia-200 text-fuchsia-900',
+    name: { en: 'Pregnancy Check-up Calendar', hi: 'Pregnancy Check-up Calendar' },
+    desc: { en: 'Which scan, test and vaccine is due, with dates', hi: 'Kaun sa scan, test aur teeka kab, tareekh ke saath' },
+  },
+  {
+    id: 'kick_counter', path: '/tools/kick-counter', emoji: '👣',
+    cls: 'bg-rose-50 border-rose-200 text-rose-900',
+    name: { en: 'Baby Kick Counter', hi: 'Baby Kick Counter' },
+    desc: { en: 'Count 10 movements and know when to call the doctor', hi: '10 movement ginein aur jaanein doctor ko kab phone karein' },
+  },
+  {
+    id: 'period_tracker', path: '/tools/period-tracker', emoji: '🌸',
+    cls: 'bg-purple-50 border-purple-200 text-purple-900',
+    name: { en: 'Period Tracker', hi: 'Period Tracker' },
+    desc: { en: 'Next period date, cycle length, late or irregular cycle check', hi: 'Agla period kab, cycle, late ya irregular period ki jaanch' },
+  },
+  {
+    id: 'bp_sugar', path: '/tools/bp-sugar-check', emoji: '🩺',
+    cls: 'bg-cyan-50 border-cyan-200 text-cyan-900',
+    name: { en: 'BP and Sugar Check', hi: 'BP aur Sugar Check' },
+    desc: { en: 'Is my BP or blood sugar normal? Ranges and what to do next', hi: 'Mera BP ya sugar normal hai? Range aur aage kya karein' },
+  },
 ];
 
 export const HUB_COPY = {

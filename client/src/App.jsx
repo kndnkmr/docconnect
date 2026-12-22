@@ -120,6 +120,11 @@ const DueDateCalculator = lazy(() => import('./pages/tools/DueDateCalculator'));
 const OvulationCalculator = lazy(() => import('./pages/tools/OvulationCalculator'));
 const WeightCheck = lazy(() => import('./pages/tools/WeightCheck'));
 const ProteinWaterCheck = lazy(() => import('./pages/tools/ProteinWaterCheck'));
+const BabyGrowthCheck = lazy(() => import('./pages/tools/BabyGrowthCheck'));
+const KickCounter = lazy(() => import('./pages/tools/KickCounter'));
+const CheckupCalendar = lazy(() => import('./pages/tools/CheckupCalendar'));
+const PeriodTracker = lazy(() => import('./pages/tools/PeriodTracker'));
+const BpSugarCheck = lazy(() => import('./pages/tools/BpSugarCheck'));
 const VaccinationSchedule = lazy(() => import('./pages/tools/VaccinationSchedule'));
 const ToolsHub = lazy(() => import('./pages/tools/ToolsHub'));
 const ReportSamjhao = lazy(() => import('./pages/tools/ReportSamjhao'));
@@ -244,6 +249,16 @@ function App() {
           <Route path="/tools/healthy-weight-check/hi" element={<WeightCheck defaultLang="hi" />} />
           <Route path="/tools/protein-water-check" element={<ProteinWaterCheck />} />
           <Route path="/tools/protein-water-check/hi" element={<ProteinWaterCheck defaultLang="hi" />} />
+          <Route path="/tools/baby-growth-check" element={<BabyGrowthCheck />} />
+          <Route path="/tools/baby-growth-check/hi" element={<BabyGrowthCheck defaultLang="hi" />} />
+          <Route path="/tools/kick-counter" element={<KickCounter />} />
+          <Route path="/tools/kick-counter/hi" element={<KickCounter defaultLang="hi" />} />
+          <Route path="/tools/pregnancy-checkup-calendar" element={<CheckupCalendar />} />
+          <Route path="/tools/pregnancy-checkup-calendar/hi" element={<CheckupCalendar defaultLang="hi" />} />
+          <Route path="/tools/period-tracker" element={<PeriodTracker />} />
+          <Route path="/tools/period-tracker/hi" element={<PeriodTracker defaultLang="hi" />} />
+          <Route path="/tools/bp-sugar-check" element={<BpSugarCheck />} />
+          <Route path="/tools/bp-sugar-check/hi" element={<BpSugarCheck defaultLang="hi" />} />
           {/* Baby vaccination schedule: English + Hindi. */}
           <Route path="/tools/vaccination-schedule" element={<VaccinationSchedule />} />
           <Route path="/tools/vaccination-schedule/hi" element={<VaccinationSchedule defaultLang="hi" />} />

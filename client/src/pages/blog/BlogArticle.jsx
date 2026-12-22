@@ -53,6 +53,7 @@ import { trackEvent } from '../../components/Analytics';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import YouTubeChannelCard from '../../components/YouTubeChannelCard';
 import { PREGNANCY_ARTICLE_SLUGS, dueDatePath, CYCLE_ARTICLE_SLUGS, ovulationPath, BABY_ARTICLE_SLUGS, vaccinePath, REPORT_ARTICLE_SLUGS, reportPath, WEIGHT_ARTICLE_SLUGS, weightPath, PROTEIN_WATER_ARTICLE_SLUGS, proteinWaterPath } from '../tools/toolLinks';
+import { NEW_TOOL_CARDS } from './newToolCards';
 
 // ---- Internal auto-linking ----
 // Turn key topic phrases in the body into links to their article (big SEO win
@@ -833,6 +834,22 @@ function BlogArticle({ defaultLang = 'en' }) {
             <span className="text-teal-700 font-semibold" aria-hidden="true">→</span>
           </Link>
         )}
+        {/* Newer tools (baby growth, kick counter, check-up calendar, period tracker, BP and sugar). */}
+        {NEW_TOOL_CARDS.filter((c) => c.set.has(slug)).map((c) => {
+          const hiMode = lang === 'hi' && hasHindi;
+          const txt = hiMode ? c.hi : c.en;
+          return (
+            <Link key={c.event} to={c.path(hiMode ? 'hi' : 'en')} onClick={() => trackEvent(c.event, { source: 'article_card', article_slug: slug })}
+              className={`mb-6 flex items-center gap-3 rounded-lg border px-4 py-3 transition-colors ${c.box}`}>
+              <span className="text-2xl" aria-hidden="true">{c.emoji}</span>
+              <span className="flex-1">
+                <span className={`block text-sm font-semibold ${c.t1}`}>{txt.title}</span>
+                <span className={`block text-xs ${c.t2}`}>{txt.sub}</span>
+              </span>
+              <span className={`${c.t1} font-semibold`} aria-hidden="true">→</span>
+            </Link>
+          );
+        })}
         {/* Lab-test articles: point to Report Samjhao. */}
         {REPORT_ARTICLE_SLUGS.has(slug) && (
           <Link

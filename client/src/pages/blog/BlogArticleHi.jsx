@@ -30,6 +30,7 @@ import { fallbackFor } from '../../utils/specialtyAvailability';
 import { depthPercent } from '../../utils/readTracker';
 import { noteProgress, isSaved, toggleSaved } from '../../utils/blogReading';
 import { PREGNANCY_ARTICLE_SLUGS, dueDatePath, CYCLE_ARTICLE_SLUGS, ovulationPath, BABY_ARTICLE_SLUGS, vaccinePath, REPORT_ARTICLE_SLUGS, reportPath, WEIGHT_ARTICLE_SLUGS, weightPath, PROTEIN_WATER_ARTICLE_SLUGS, proteinWaterPath } from '../tools/toolLinks';
+import { NEW_TOOL_CARDS } from './newToolCards';
 import { withBrandNote, hindiSpeakable } from './brandNote';
 import { isTriageTable, TriageCards, isMythTable, MythCards, Figure } from '../../components/ArticleVisuals';
 import { VISUALS } from './visuals';
@@ -500,6 +501,17 @@ export default function BlogArticleHi() {
             </div>
           </nav>
         )}
+        {NEW_TOOL_CARDS.filter((c) => c.set.has(slug)).map((c) => (
+          <Link key={c.event} to={c.path('hi')} onClick={() => trackEvent(c.event, { source: 'article_card', article_slug: slug })}
+            className={`mb-6 flex items-center gap-3 rounded-lg border px-4 py-3 transition-colors ${c.box}`}>
+            <span className="text-2xl" aria-hidden="true">{c.emoji}</span>
+            <span className="flex-1">
+              <span className={`block text-sm font-semibold ${c.t1}`}>{c.hiDev.title}</span>
+              <span className={`block text-xs ${c.t2}`}>{c.hiDev.sub}</span>
+            </span>
+            <span className={c.t1} aria-hidden="true">→</span>
+          </Link>
+        ))}
         {TOOL_CARDS.filter((c) => c.set.has(slug)).map((c) => (
           <Link key={c.event} to={c.path('hi')} onClick={() => trackEvent(c.event, { source: 'article_card', article_slug: slug })}
             className={`mb-6 flex items-center gap-3 rounded-lg border px-4 py-3 transition-colors ${c.box}`}>

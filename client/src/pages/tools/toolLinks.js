@@ -145,3 +145,47 @@ export const PROTEIN_WATER_ARTICLE_SLUGS = new Set([
   'strength-training-for-beginners-muscle-health-at-home-guide',
   'underweight-adults-low-bmi-how-to-gain-weight-healthily-guide',
 ]);
+
+// ---- Newer tools (baby growth, kick counter, check-up calendar, period tracker, BP and sugar) ----
+export const GROWTH_PATH = '/tools/baby-growth-check';
+export const growthPath = (lang) => (lang === 'hi' ? `${GROWTH_PATH}/hi` : GROWTH_PATH);
+export const GROWTH_ARTICLE_SLUGS = new Set([
+  'baby-weight-height-chart-by-month-guide',
+  'starting-solid-foods-baby-6-months-first-foods-guide',
+  'speech-delay-late-talking-child-guide',
+  'worms-in-children-deworming-signs-prevention-guide',
+  'baby-sleep-how-much-safe-sleep-routine-guide',
+]);
+export const KICK_PATH = '/tools/kick-counter';
+export const kickPath = (lang) => (lang === 'hi' ? `${KICK_PATH}/hi` : KICK_PATH);
+export const KICK_ARTICLE_SLUGS = new Set([
+  'baby-movements-in-pregnancy-kick-count-guide',
+  'labour-pain-signs-true-vs-false-labour-guide',
+]);
+export const CHECKUP_PATH = '/tools/pregnancy-checkup-calendar';
+export const checkupPath = (lang) => (lang === 'hi' ? `${CHECKUP_PATH}/hi` : CHECKUP_PATH);
+export const CHECKUP_ARTICLE_SLUGS = new Set([
+  'antenatal-care-pregnancy-checkups-what-to-expect-guide',
+  'pregnancy-scans-ultrasound-what-to-expect-guide',
+  'vaccines-in-pregnancy-what-is-recommended-guide',
+  'folic-acid-before-pregnancy-when-how-much-guide',
+]);
+export const PERIOD_PATH = '/tools/period-tracker';
+export const periodPath = (lang) => (lang === 'hi' ? `${PERIOD_PATH}/hi` : PERIOD_PATH);
+export const PERIOD_ARTICLE_SLUGS = new Set([
+  'period-late-not-pregnant-reasons-guide',
+  'pcos-diet-indian-food-plan-what-to-eat-guide',
+]);
+export const BPSUGAR_PATH = '/tools/bp-sugar-check';
+export const bpSugarPath = (lang) => (lang === 'hi' ? `${BPSUGAR_PATH}/hi` : BPSUGAR_PATH);
+export const BPSUGAR_ARTICLE_SLUGS = new Set([
+  'high-bp-the-silent-killer',
+  'normal-blood-pressure-by-age-chart-children-adults-elderly-bp-kitna-hona-chahiye-guide',
+  'how-to-control-high-bp-diet-salt-exercise-medicines-heart-care-bp-kaise-kam-kare-guide',
+  'low-blood-pressure-dizzy-on-standing-guide',
+  'diabetes-diet-what-to-eat-avoid-guide',
+  'diabetes-tests-hba1c-fasting-sugar-explained-guide',
+  'prediabetes-warning-stage-reverse-guide',
+  'low-blood-sugar-hypoglycemia-symptoms-what-to-do-15-15-rule-diabetes-causes-guide',
+  'diabetes-symptoms-early-signs-of-high-sugar-in-men-women-sugar-ke-lakshan-test-guide',
+]);
