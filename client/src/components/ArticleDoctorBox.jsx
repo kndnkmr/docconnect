@@ -13,7 +13,7 @@ import { trackEvent } from './Analytics';
 import useSpecialtyCounts from '../utils/useSpecialtyCounts';
 import { fallbackFor, specialtyHref } from '../utils/specialtyAvailability';
 import { cleanDoctorName } from '../utils/formatName';
-const LABEL_HI = {
+export const LABEL_HI = {
   'General Physician': 'सामान्य चिकित्सक', 'Internal Medicine': 'फिज़िशियन', Neurologist: 'न्यूरोलॉजिस्ट',
   Gynaecologist: 'स्त्री रोग विशेषज्ञ', Cardiologist: 'हृदय रोग विशेषज्ञ', Orthopedic: 'हड्डी रोग विशेषज्ञ',
   Dermatologist: 'त्वचा रोग विशेषज्ञ', Pediatrician: 'बाल रोग विशेषज्ञ', Dentist: 'दंत चिकित्सक',

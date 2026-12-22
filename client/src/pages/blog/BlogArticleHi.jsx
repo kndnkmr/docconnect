@@ -24,7 +24,11 @@ import { startReadTracking } from '../../utils/readTracker';
 import { hasTelugu } from './teAvailable';
 import WhatsAppChannelCard from '../../components/WhatsAppChannelCard';
 import { ShortCard, SubscribeCard } from '../../components/YouTubeCards';
-import ArticleDoctorBox from '../../components/ArticleDoctorBox';
+import ArticleDoctorBox, { LABEL_HI } from '../../components/ArticleDoctorBox';
+import useSpecialtyCounts from '../../utils/useSpecialtyCounts';
+import { fallbackFor } from '../../utils/specialtyAvailability';
+import { depthPercent } from '../../utils/readTracker';
+import { noteProgress } from '../../utils/blogReading';
 import { withBrandNote, hindiSpeakable } from './brandNote';
 import { isTriageTable, TriageCards, isMythTable, MythCards, Figure } from '../../components/ArticleVisuals';
 import { VISUALS } from './visuals';
@@ -255,6 +259,42 @@ export default function BlogArticleHi() {
   }, [slug]);
   // Anonymous reading depth (how far readers get): see utils/readTracker.js
   useEffect(() => startReadTracking({ slug, lang: 'hi', send: blogReadAPI.send }), [slug]);
+  // ---- Reading progress bar, sticky "डॉक्टर से बात करें" bar, Continue reading ----
+  // Same as the English page (it had these; the Hindi copy of the page had been left without them).
+  const specCounts = useSpecialtyCounts();
+  const barRef = useRef(null);
+  const endCtaRef = useRef(null);
+  const [showSticky, setShowSticky] = useState(false);
+  useEffect(() => {
+    if (!hi || !meta) return undefined;
+    let raf = 0; let lastNote = 0;
+    const measure = () => {
+      raf = 0;
+      const el = document.querySelector('[data-read-body]');
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const pct = depthPercent(r.top, r.height, window.innerHeight) / 100;
+      if (barRef.current) barRef.current.style.transform = `scaleX(${pct})`;
+      // Hide once the doctor box at the end is on screen.
+      const endCard = endCtaRef.current?.getBoundingClientRect();
+      const endVisible = endCard ? endCard.top < window.innerHeight : false;
+      setShowSticky(pct > 0.12 && !endVisible);
+      const now = Date.now();
+      if (now - lastNote > 2000 || pct >= 0.9) {
+        lastNote = now;
+        noteProgress({ slug, title: hi.title, image: meta.image, hi: true }, pct);
+      }
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(measure); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    measure();
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, [hi, meta, slug]);
   // Top-bar English / हिंदी switch: this page is Hindi, so the switch shows हिंदी here,
   // and tapping English opens the English article.
   const navigate = useNavigate();
@@ -318,6 +358,11 @@ export default function BlogArticleHi() {
   if (!hi) return <div className="container mx-auto px-4 max-w-3xl py-16 text-center text-gray-500" lang="hi">लोड हो रहा है…</div>;
   // Sharing: the link is the Hindi page, so whoever opens it lands on Hindi.
   const hiUrl = `${en}/hindi`;
+  // The specialty the doctor buttons offer: the article's own, or the nearest one that has doctors.
+  const ctaSpec = fallbackFor(meta.specialization, specCounts) || meta.specialization;
+  const ctaSwapped = ctaSpec !== meta.specialization;
+  const ctaLabel = LABEL_HI[ctaSpec] || ctaSpec;
+  const doctorsLink = `/doctors?specialization=${encodeURIComponent(ctaSpec)}`;
   const shareText = `${hi.title} — ProMedicoz\n${hiUrl}`;
   const track = (method) => trackEvent('share_article', { article_slug: slug, method, language: 'hi' });
   const copyLink = async () => {
@@ -349,6 +394,10 @@ export default function BlogArticleHi() {
         {hasTelugu(slug) && <link rel="alternate" hrefLang="te" href={`${en}/te`} />}
         <link rel="alternate" hrefLang="x-default" href={en} />
       </Helmet>
+      {/* Reading progress: a thin bar at the very top of the screen. */}
+      <div className="fixed top-0 left-0 right-0 h-1 z-[60] pointer-events-none" aria-hidden="true">
+        <div ref={barRef} className="h-full bg-primary-600 origin-left" style={{ transform: 'scaleX(0)' }} />
+      </div>
       <div className="max-w-3xl mx-auto">
         <Link to="/blog" className="text-primary-600 hover:underline text-sm mb-6 inline-block">← सभी लेख</Link>
         <div className="mb-8">
@@ -400,6 +449,21 @@ export default function BlogArticleHi() {
           <button type="button" onClick={nativeShare} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}>📤 शेयर</button>
         </div>
         <p className="mb-6 text-xs text-gray-500">यह अंग्रेज़ी लेख का हिंदी अनुवाद है। कुछ चिकित्सा शब्द (जैसे ORS, BP) अंग्रेज़ी में ही रखे गए हैं। कोई अंतर हो तो अंग्रेज़ी लेख ही मान्य है।</p>
+        {/* Top nudge for readers who are ready to act now; the fuller doctor box stays at the end. */}
+        <div className="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-primary-200 bg-primary-50 px-4 py-3">
+          <span className="text-sm text-gray-700">
+            {ctaSwapped
+              ? `इस बारे में डॉक्टर से बात करनी है? ProMedicoz पर एक वेरिफ़ाइड ${ctaLabel} अभी मदद कर सकते हैं, ऑनलाइन या सामने।`
+              : `${ctaLabel} से बात करनी है? ProMedicoz पर ऑनलाइन या सामने परामर्श लें।`}
+          </span>
+          <Link
+            to={doctorsLink}
+            onClick={() => trackEvent('find_doctor_click', { article_slug: slug, specialization: ctaSpec, cta_position: 'hindi_top' })}
+            className="btn btn-primary flex-shrink-0 px-4"
+          >
+            {ctaLabel} खोजें
+          </Link>
+        </div>
         <div data-read-body className="max-w-none" style={zoom !== 1 ? { zoom } : undefined}>
           {content.map((b, i) => (
             <Fragment key={i}>
@@ -411,7 +475,9 @@ export default function BlogArticleHi() {
           ))}
         </div>
         <ShortCard slug={slug} video={SHORTS[slug]} />
-        <ArticleDoctorBox slug={slug} specialization={meta.specialization} />
+        <div ref={endCtaRef}>
+          <ArticleDoctorBox slug={slug} specialization={meta.specialization} />
+        </div>
         <div className="mt-8 p-5 bg-primary-50 border border-primary-100 rounded-xl">
           <p className="text-base font-semibold text-gray-800">यह लेख काम का लगा? ❤</p>
           <p className="mt-1 text-sm text-gray-600">अच्छी स्वास्थ्य जानकारी आगे पहुँचनी चाहिए। अगर इससे आपको मदद मिली, तो इसे अपने परिवार और दोस्तों के साथ शेयर करें। हो सकता है आज उन्हें इसी की ज़रूरत हो।</p>
@@ -465,6 +531,29 @@ export default function BlogArticleHi() {
           </div>
         )}
         <p className="text-xs text-gray-500 mb-10">यह सिर्फ़ सामान्य जानकारी है, डॉक्टर की सलाह की जगह नहीं। आपातकाल में 112 या 108 पर कॉल करें।</p>
+      </div>
+      {/* Sticky "डॉक्टर से बात करें" bar: appears once the reader is into the article, sits above the
+          mobile bottom tabs, leaves room on the right for the WhatsApp button, and hides near the end
+          where the doctor box already is. Same as the English page. */}
+      <div
+        className={`fixed z-40 left-3 right-[4.5rem] md:left-1/2 md:right-auto md:-translate-x-1/2 md:w-[36rem] bottom-[calc(4.5rem+env(safe-area-inset-bottom))] md:bottom-4 transition-all duration-300 ${showSticky ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-3 pointer-events-none'}`}
+        aria-hidden={!showSticky}
+      >
+        <div className="flex items-center gap-2 rounded-2xl bg-white border border-primary-200 shadow-lg pl-3 pr-1.5 py-1.5">
+          <span className="text-xl" aria-hidden="true">🩺</span>
+          <span className="flex-1 min-w-0 leading-tight">
+            <span className="block text-[11px] text-gray-500">ऑनलाइन बात करें</span>
+            <span className="block text-sm font-semibold text-gray-800 leading-tight break-words">{ctaLabel}</span>
+          </span>
+          <Link
+            to={doctorsLink}
+            tabIndex={showSticky ? 0 : -1}
+            onClick={() => trackEvent('find_doctor_click', { article_slug: slug, specialization: ctaSpec, cta_position: 'hindi_sticky' })}
+            className="flex-shrink-0 rounded-xl bg-primary-600 text-white text-sm font-semibold px-3 py-2 hover:bg-primary-700"
+          >
+            डॉक्टर देखें
+          </Link>
+        </div>
       </div>
     </div>
   );
