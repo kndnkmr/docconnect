@@ -28,7 +28,8 @@ import ArticleDoctorBox, { LABEL_HI } from '../../components/ArticleDoctorBox';
 import useSpecialtyCounts from '../../utils/useSpecialtyCounts';
 import { fallbackFor } from '../../utils/specialtyAvailability';
 import { depthPercent } from '../../utils/readTracker';
-import { noteProgress } from '../../utils/blogReading';
+import { noteProgress, isSaved, toggleSaved } from '../../utils/blogReading';
+import { PREGNANCY_ARTICLE_SLUGS, dueDatePath, CYCLE_ARTICLE_SLUGS, ovulationPath, BABY_ARTICLE_SLUGS, vaccinePath, REPORT_ARTICLE_SLUGS, reportPath, WEIGHT_ARTICLE_SLUGS, weightPath, PROTEIN_WATER_ARTICLE_SLUGS, proteinWaterPath } from '../tools/toolLinks';
 import { withBrandNote, hindiSpeakable } from './brandNote';
 import { isTriageTable, TriageCards, isMythTable, MythCards, Figure } from '../../components/ArticleVisuals';
 import { VISUALS } from './visuals';
@@ -87,7 +88,7 @@ function block(b, idx) {
     case 'intro':
       return <p key={idx} className="text-gray-700 text-lg leading-relaxed mb-6 border-l-4 border-primary-400 pl-4">{inline(b.text)}</p>;
     case 'heading':
-      return <h2 key={idx} className="scroll-mt-24 text-2xl font-bold text-gray-800 mt-10 mb-4 leading-snug">{inline(b.text)}</h2>;
+      return <h2 key={idx} id={`sec-${idx}`} className="scroll-mt-24 text-2xl font-bold text-gray-800 mt-10 mb-4 leading-snug">{inline(b.text)}</h2>;
     case 'paragraph':
       return <p key={idx} className="text-gray-700 leading-relaxed mb-5 whitespace-pre-line text-[1.05rem]">{inline(b.text)}</p>;
     case 'list':
@@ -104,7 +105,7 @@ function block(b, idx) {
     case 'callout': {
       const s = CALLOUT[b.variant] || CALLOUT.info;
       return (
-        <div key={idx} className={`my-6 rounded-xl border p-4 sm:p-5 ${s.box}`}>
+        <div key={idx} id={`box-${idx}`} className={`scroll-mt-24 my-6 rounded-xl border p-4 sm:p-5 ${s.box}`}>
           <div className="flex items-start gap-3">
             <span className="text-xl flex-shrink-0">{s.icon}</span>
             <div className="flex-1">
@@ -163,6 +164,22 @@ function block(b, idx) {
       return null;
   }
 }
+
+// Free tool cards (same set and events as the English page, wording in Devanagari).
+const TOOL_CARDS = [
+  { set: PREGNANCY_ARTICLE_SLUGS, path: dueDatePath, event: 'tool_due_date_entry', emoji: '🤰', title: 'गर्भवती हैं? अपनी due date जानें', sub: 'कितने हफ़्ते · कौन-सी तिमाही · मुफ़्त',
+    box: 'border-pink-200 bg-pink-50 hover:bg-pink-100', t1: 'text-pink-800', t2: 'text-pink-700' },
+  { set: CYCLE_ARTICLE_SLUGS, path: ovulationPath, event: 'tool_ovulation_entry', emoji: '🌷', title: 'अगला पीरियड और fertile days जानें', sub: 'मुफ़्त ओव्यूलेशन कैलकुलेटर · तारीख़ें आपके फ़ोन में ही रहती हैं',
+    box: 'border-violet-200 bg-violet-50 hover:bg-violet-100', t1: 'text-violet-800', t2: 'text-violet-700' },
+  { set: WEIGHT_ARTICLE_SLUGS, path: weightPath, event: 'tool_weight_check_entry', emoji: '⚖', title: 'अपना BMI और कमर की जाँच करें', sub: 'मुफ़्त टूल · भारतीयों के लिए पैमाने · जानकारी आपके फ़ोन में ही रहती है',
+    box: 'border-emerald-200 bg-emerald-50 hover:bg-emerald-100', t1: 'text-emerald-800', t2: 'text-emerald-700' },
+  { set: PROTEIN_WATER_ARTICLE_SLUGS, path: proteinWaterPath, event: 'tool_protein_water_entry', emoji: '🥛', title: 'अपना रोज़ का प्रोटीन और पानी जानें', sub: 'मुफ़्त टूल · ICMR-NIN की सलाह · जानकारी आपके फ़ोन में ही रहती है',
+    box: 'border-teal-200 bg-teal-50 hover:bg-teal-100', t1: 'text-teal-800', t2: 'text-teal-700' },
+  { set: REPORT_ARTICLE_SLUGS, path: reportPath, event: 'tool_report_entry', emoji: '🧪', title: 'अपनी ब्लड रिपोर्ट समझें', sub: 'फ़ोटो लें या वैल्यू लिखें · रिपोर्ट आपके फ़ोन से बाहर नहीं जाती',
+    box: 'border-indigo-200 bg-indigo-50 hover:bg-indigo-100', t1: 'text-indigo-800', t2: 'text-indigo-700' },
+  { set: BABY_ARTICLE_SLUGS, path: vaccinePath, event: 'tool_vaccine_entry', emoji: '💉', title: 'बच्चे को टीका कब लगेगा?', sub: 'जन्म तारीख़ डालें · सरकारी शेड्यूल · मुफ़्त',
+    box: 'border-teal-200 bg-teal-50 hover:bg-teal-100', t1: 'text-teal-800', t2: 'text-teal-700' },
+];
 
 const toolBtn = 'inline-flex items-center gap-1.5 h-9 px-3 rounded-full border text-sm font-medium transition-colors';
 export default function BlogArticleHi() {
@@ -259,6 +276,26 @@ export default function BlogArticleHi() {
   }, [slug]);
   // Anonymous reading depth (how far readers get): see utils/readTracker.js
   useEffect(() => startReadTracking({ slug, lang: 'hi', send: blogReadAPI.send }), [slug]);
+  // ---- "इस लेख में" jump chips and ⭐ Save (same behaviour as the English page) ----
+  const sections = useMemo(() => content
+    .map((b, idx) => (b.type === 'heading' ? { id: `sec-${idx}`, text: String(b.text || '').replace(/\*\*/g, '') } : null))
+    .filter(Boolean), [content]);
+  const warnId = useMemo(() => {
+    const i = content.findIndex((b) => b.type === 'callout' && b.variant === 'warning');
+    return i >= 0 ? `box-${i}` : null;
+  }, [content]);
+  const jumpTo = (id, what) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    trackEvent('article_jump', { article_slug: slug, to: what });
+  };
+  const [saved, setSaved] = useState(false);
+  useEffect(() => { setSaved(isSaved(slug)); }, [slug]);
+  const onSave = () => {
+    const on = toggleSaved({ slug, title: meta?.titleHi || meta?.title || slug, image: meta?.image });
+    setSaved(on);
+    toast.success(on ? 'सेव हो गया, ब्लॉग पेज पर "सेव किए हुए" में मिलेगा' : 'सेव से हटा दिया');
+    trackEvent('article_save', { article_slug: slug, on });
+  };
   // ---- Reading progress bar, sticky "डॉक्टर से बात करें" bar, Continue reading ----
   // Same as the English page (it had these; the Hindi copy of the page had been left without them).
   const specCounts = useSpecialtyCounts();
@@ -447,8 +484,33 @@ export default function BlogArticleHi() {
           {/* The header switch is on हिंदी, so go back to English by switching it too; otherwise the English page would send the reader straight back here. */}
           <Link to={`/blog/${slug}`} lang="en" onClick={() => app.setLang('en')} className={`${toolBtn} bg-primary-50 border-primary-200 text-primary-700 hover:bg-primary-100`}>English</Link>
           <button type="button" onClick={nativeShare} className={`${toolBtn} bg-white border-gray-300 text-gray-700 hover:bg-gray-50`}>📤 शेयर</button>
+          <button type="button" onClick={onSave} aria-pressed={saved} className={`${toolBtn} ${saved ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-white border-gray-300 text-gray-700 hover:bg-gray-50'}`}>{saved ? '⭐ सेव हुआ' : '☆ बाद में पढ़ें'}</button>
         </div>
         <p className="mb-6 text-xs text-gray-500">यह अंग्रेज़ी लेख का हिंदी अनुवाद है। कुछ चिकित्सा शब्द (जैसे ORS, BP) अंग्रेज़ी में ही रखे गए हैं। कोई अंतर हो तो अंग्रेज़ी लेख ही मान्य है।</p>
+        {(warnId || sections.length >= 3) && (
+          <nav className="mb-6" aria-label="इस लेख में">
+            <p className="text-xs font-semibold tracking-wide text-gray-500 mb-2">इस लेख में</p>
+            <div className="flex gap-2 overflow-x-auto pb-1 -mx-1 px-1 snap-x" style={{ scrollbarWidth: 'none' }}>
+              {warnId && (
+                <button type="button" onClick={() => jumpTo(warnId, 'warning')} className="snap-start flex-shrink-0 h-9 px-3 rounded-full bg-red-50 border border-red-200 text-red-700 text-sm font-semibold hover:bg-red-100">⚠ खतरे के संकेत</button>
+              )}
+              {sections.length >= 3 && sections.map((x) => (
+                <button key={x.id} type="button" onClick={() => jumpTo(x.id, 'section')} className="snap-start flex-shrink-0 whitespace-nowrap h-9 px-3 rounded-full bg-gray-50 border border-gray-200 text-gray-700 text-sm hover:bg-primary-50 hover:border-primary-200">{x.text}</button>
+              ))}
+            </div>
+          </nav>
+        )}
+        {TOOL_CARDS.filter((c) => c.set.has(slug)).map((c) => (
+          <Link key={c.event} to={c.path('hi')} onClick={() => trackEvent(c.event, { source: 'article_card', article_slug: slug })}
+            className={`mb-6 flex items-center gap-3 rounded-lg border px-4 py-3 transition-colors ${c.box}`}>
+            <span className="text-2xl" aria-hidden="true">{c.emoji}</span>
+            <span className="flex-1">
+              <span className={`block text-sm font-semibold ${c.t1}`}>{c.title}</span>
+              <span className={`block text-xs ${c.t2}`}>{c.sub}</span>
+            </span>
+            <span className={c.t1} aria-hidden="true">→</span>
+          </Link>
+        ))}
         {/* Top nudge for readers who are ready to act now; the fuller doctor box stays at the end. */}
         <div className="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-primary-200 bg-primary-50 px-4 py-3">
           <span className="text-sm text-gray-700">

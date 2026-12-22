@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 const read = (f) => readFileSync(new URL(`../src/pages/blog/${f}`, import.meta.url), 'utf8');
-const events = (src) => new Set([...src.matchAll(/trackEvent\('([a-z_]+)'/g)].map((m) => m[1]));
+const events = (src) => new Set([...src.matchAll(/(?:trackEvent\(|\bevent: )'([a-z_]+)'/g)].map((m) => m[1]));
 const EN = events(read('BlogArticle.jsx'));
 const HI = events(read('BlogArticleHi.jsx'));
 const TE = events(read('BlogArticleTe.jsx'));
@@ -20,7 +20,7 @@ const NOT_APPLICABLE = {
 };
 // Known gaps, to be ported (kept visible here so they are not forgotten).
 const KNOWN_GAPS = {
-  hi: ['article_jump', 'article_save', 'tool_due_date_entry', 'tool_ovulation_entry', 'tool_protein_water_entry', 'tool_report_entry', 'tool_vaccine_entry', 'tool_weight_check_entry'],
+  hi: [],
   te: ['article_jump', 'article_listen', 'article_save', 'find_doctor_click', 'tool_due_date_entry', 'tool_ovulation_entry', 'tool_protein_water_entry', 'tool_report_entry', 'tool_vaccine_entry', 'tool_weight_check_entry'],
 };
 
