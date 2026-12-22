@@ -1,7 +1,7 @@
 // Baby growth, kick counter, check-up calendar, period tracker, BP and sugar (src/pages/tools/*)
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import * as growth from '../src/pages/tools/babyGrowth.js';
 import * as kick from '../src/pages/tools/kickCount.js';
 import * as cal from '../src/pages/tools/checkupPlan.js';
@@ -9,6 +9,9 @@ import * as period from '../src/pages/tools/periodCycle.js';
 import * as bp from '../src/pages/tools/bpSugar.js';
 import * as food from '../src/pages/tools/foodCalories.js';
 import { WHO_LMS } from '../src/pages/tools/whoGrowthData.js';
+import { articles } from '../src/pages/blog/blogData.js';
+// Slugs from the tracked source. (pages/blog/articles/ is generated during the build, after the tests, so it does not exist on a fresh checkout.)
+const SLUGS = new Set(articles.map((a) => a.slug));
 
 const U = (y, m, d) => Date.UTC(y, m - 1, d);
 const iso = (t) => new Date(t).toISOString().slice(0, 10);
@@ -191,12 +194,12 @@ test('growth advice exists for every band', () => {
 test('related articles exist as article files', () => {
   for (const [name, m] of Object.entries(modules)) {
     for (const slug of m.RELATED_ARTICLES || []) {
-      assert.ok(existsSync(new URL(`../src/pages/blog/articles/${slug}.js`, import.meta.url)), `${name}: ${slug}`);
+      assert.ok(SLUGS.has(slug), `${name}: ${slug}`);
     }
   }
   const links = readFileSync(new URL('../src/pages/tools/toolLinks.js', import.meta.url), 'utf8');
   for (const m of links.matchAll(/^\s+'([a-z0-9-]+)',$/gm)) {
-    assert.ok(existsSync(new URL(`../src/pages/blog/articles/${m[1]}.js`, import.meta.url)), `toolLinks: ${m[1]}`);
+    assert.ok(SLUGS.has(m[1]), `toolLinks: ${m[1]}`);
   }
 });
 
